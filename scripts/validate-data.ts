@@ -49,7 +49,7 @@ const generatedLessons = packed.l.map(([id, title, hsk, grammarIdx, exercises]) 
   exercises: exercises.map(([eId, type, prompt, ref, options, answer]) => ({
     id: eId, type, prompt, options, answer,
     wordId: ref >= 0 ? packed.w[ref]?.[0] : undefined,
-    grammarId: ref < -1 ? packed.g[-ref - 1]?.[0] : undefined
+    grammarId: ref < -1 ? packed.g[-ref - 2]?.[0] : undefined
   }))
 }))
 for (const w of generatedWords) {
@@ -57,8 +57,8 @@ for (const w of generatedWords) {
   ids.add(w.id)
   if (!w.hanzi || !w.pinyin || !w.meaning) problems.push(`incomplete generated word ${w.id}`)
 }
-if (generatedWords.some((w) => /(?:peddle|fracture|extort|fatigue|renovation|numerous|retort|radical)\b/i.test(w.meaning))) {
-  problems.push('generated word meanings contain untranslated English tails')
+if (generatedWords.some((w) => /(?:peddle|fracture|extort|fatigue|renovation|numerous|retort|radical)\b|see also|[一-鿿]|^(?:(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw)(?:\s*,\s*(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw))*):/i.test(w.meaning))) {
+  problems.push('generated word meanings contain untranslated English, Chinese, or POS residue')
 }
 if (generatedGrammar.length !== 593) problems.push(`expected 593 grammar topics, got ${generatedGrammar.length}`)
 for (const g of generatedGrammar) if (g.id) grammarIds.add(g.id)

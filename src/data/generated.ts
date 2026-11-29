@@ -3,6 +3,7 @@ import type { Exercise, GrammarPoint, HskLevel, Word } from '../types'
 
 // Packed format from scripts/build-data.ts: [id, hanzi, pinyin, meaning, hsk] etc.
 // One decode at module load keeps repeated keys and ids out of the download.
+// Exercise ref: >=0 word index, <=-2 grammar index, -1 none.
 type PackedWord = [string, string, string, string, HskLevel]
 type PackedExample = [string, string, string]
 type PackedGrammar = [string, string, string, string, PackedExample[], HskLevel]
@@ -20,7 +21,7 @@ export const generatedLessons = packed.l.map(([id, title, hsk, grammarIdx, exerc
   exercises: exercises.map(([eId, type, prompt, ref, options, answer, explanation]): Exercise => ({
     id: eId, type, prompt,
     wordId: ref >= 0 ? packed.w[ref][0] : undefined,
-    grammarId: ref < -1 ? packed.g[-ref - 1][0] : undefined,
+    grammarId: ref < -1 ? packed.g[-ref - 2][0] : undefined,
     options, answer, ...(explanation ? { explanation } : {})
   }))
 }))

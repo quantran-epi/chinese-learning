@@ -6,7 +6,7 @@ PWA/web-first học tiếng Trung từ Zero đến HSK 7-9, có lộ trình ch�
 
 ```bash
 npm install
-npm test                  # 26 tests, import trực tiếp TS engine/store/data
+npm test                  # test TS engine/store/data bằng node:test
 npm run validate:data     # kiểm tra dataset, id, pinyin, nghĩa tiếng Việt
 npm run build
 npm run preview

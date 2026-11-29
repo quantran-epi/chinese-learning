@@ -22,7 +22,13 @@ const Progress = lazy(() => import('./pages/Progress').then((m) => ({ default: m
 const Exam = lazy(() => import('./pages/Exam').then((m) => ({ default: m.Exam })))
 const LessonIntro = lazy(() => import('./pages/LessonIntro').then((m) => ({ default: m.LessonIntro })))
 
-registerSW({ immediate: true })
+registerSW({
+  immediate: true,
+  onNeedReload: () => {
+    // vite-plugin-pwa autoUpdate reloads by default; defer to pagehide so exams and quizzes are not interrupted mid-session.
+    window.addEventListener('pagehide', () => window.location.reload(), { once: true })
+  }
+})
 
 function App() {
   const { message } = useLearner()

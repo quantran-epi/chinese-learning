@@ -21,8 +21,7 @@ function normalize(s: string) {
   return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9一-鿿]/g, '')
 }
 function matches(heard: string, expected: string) {
-  const spoken = normalize(heard)
-  return spoken === normalize(expected) || spoken.endsWith(normalize(expected))
+  return normalize(heard) === normalize(expected)
 }
 
 export function Speak() {
@@ -32,6 +31,8 @@ export function Speak() {
   const [active, setActive] = useState(false)
   const recRef = useRef<Recognition | null>(null)
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const hasFinal = useRef(false)
+  const timedOut = useRef(false)
   const word = sample[index % sample.length]
 
   function finish() {
@@ -44,6 +45,7 @@ export function Speak() {
     if (timer.current) { clearTimeout(timer.current); timer.current = null }
     try { recRef.current?.stop() } catch { /* already stopped */ }
     finish()
+    if (!hasFinal.current) setHeard('')
   }
 
   useEffect(() => () => {
@@ -62,6 +64,8 @@ export function Speak() {
     rec.continuous = false
     rec.interimResults = true
     recRef.current = rec
+    hasFinal.current = false
+    timedOut.current = false
     let finalText = ''
     let heardAnything = false
 
@@ -73,13 +77,14 @@ export function Speak() {
         if (result.isFinal) finalText += result[0].transcript
         else interim += result[0].transcript
       }
-      if (finalText) { setHeard(finalText.trim()); finish() }
+      if (finalText) { hasFinal.current = true; setHeard(finalText.trim()); finish() }
       else if (interim) setHeard(interim.trim())
     }
     rec.onend = () => {
       const noResult = !heardAnything
       finish()
-      if (noResult) toast('Không nghe thấy gì. Nhấn "Nói nào" rồi nói gần micro hơn.')
+      if (!hasFinal.current) setHeard('')
+      if (noResult && !timedOut.current) toast('Không nghe thấy gì. Nhấn "Nói nào" rồi nói gần micro hơn.')
     }
     rec.onerror = (e) => {
       const message = e.error === 'not-allowed' || e.error === 'service-not-allowed'
@@ -88,6 +93,7 @@ export function Speak() {
           ? 'Không nghe thấy gì. Thử lại ở nơi yên tĩnh.'
           : 'Không nhận được giọng nói. Thử lại.'
       finish()
+      setHeard('')
       toast(message)
     }
 
@@ -95,7 +101,7 @@ export function Speak() {
     setHeard('')
     try {
       rec.start()
-      timer.current = setTimeout(() => { if (recRef.current === rec) { stop(); toast('Nghe quá lâu. Nhấn "Nói nào" rồi thử lại.') } }, 8000)
+      timer.current = setTimeout(() => { if (recRef.current === rec) { timedOut.current = true; stop(); toast('Nghe quá lâu. Nhấn "Nói nào" rồi thử lại.') } }, 8000)
     } catch {
       finish()
       toast('Không bật được micro. Kiểm tra quyền truy cập.')

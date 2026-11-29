@@ -1,7 +1,7 @@
 const studyMethods = [
   { title: 'Học theo lô nhỏ (chunking)', text: 'Học 5–7 từ mỗi lần, rồi tự kiểm tra lại cả lô. Não nhớ nhóm tốt hơn nhớ từng từ rời rạc; 72 bài trong app đã chia sẵn theo lô này.' },
   { title: 'Nhớ chủ động (active recall)', text: 'Đọc nghĩa rồi tự đoán chữ/pinyin trước khi bấm đáp án. Cố nhớ dù còn lúng túng hiệu quả hơn đọc lại nhiều lần.' },
-  { title: 'Lặp lại ngắt quãng (SRS)', text: 'Mở tab Ôn mỗi ngày, trả lời trước khi lật thẻ. Đánh giá "Khó/Lại" đúng sẽ đẩy từ khó lên gần hơn; "Dễ" sẽ đẩy xa hơn.' },
+  { title: 'Lặp lại ngắt quãng (SRS)', text: 'Mở tab Ôn mỗi ngày, trả lời trước khi lật thẻ. "Lại" đưa từ về 1 ngày, "Khó" giữ nhịp cũ nhưng giảm độ dễ, "Dễ" đẩy lịch xa hơn.' },
   { title: 'Nghe – nói theo cặp', text: 'Nghe mẫu zh-CN, nhắc lại ngay, rồi dùng tab Nói để so sánh. Với câu nghe trong bài: nghe 2–3 lần, tắt suy nghĩ chữ viết, chỉ chọn nghĩa.' },
   { title: 'Viết tay theo thứ tự nét', text: 'Xem nét → tự viết → so sánh. Viết tay kích hoạt trí nhớ cơ bắp; với chữ nhiều nét, bấm "Xem nét" trước khi tự viết.' },
   { title: 'Học theo ngữ cảnh, không học rời', text: 'Đọc ví dụ ngữ pháp và hội thoại trong tab Đọc; tra từ lạ trong Từ điển. Đặt từ vào câu giúp nhớ nghĩa và cách dùng cùng lúc.' },

@@ -19,12 +19,12 @@ export function Review() {
   const rawLevel = Number(params.get('level'))
   const scopedLevel = Number.isInteger(rawLevel) && rawLevel >= 1 && rawLevel <= 7 ? rawLevel as HskLevel : null
   const pool = scopedLevel ? words.filter((w) => w.hsk === scopedLevel) : words
-  const dueWords = pool.filter((w) => !state.srs[w.id] || isDue(state.srs[w.id]))
+  const dueWords = pool.filter((w) => !state.srs[w.id] || isDue(state.srs[w.id])).slice(0, 20)
   const [queue, setQueue] = useState<string[]>(() => dueWords.map((w) => w.id))
   const [graded, setGraded] = useState(0)
   const [flip, setFlip] = useState(false)
   useEffect(() => {
-    setQueue(dueWords.map((w) => w.id))
+    setQueue(dueWords.slice(0, 20).map((w) => w.id))
     setGraded(0)
     setFlip(false)
   }, [scopedLevel])
@@ -42,7 +42,7 @@ export function Review() {
   }
 
   function restart() {
-    setQueue(dueWords.map((w) => w.id))
+    setQueue(dueWords.slice(0, 20).map((w) => w.id))
     setGraded(0)
     setFlip(false)
   }

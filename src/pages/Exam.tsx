@@ -62,7 +62,7 @@ export function Exam() {
         </section>
       ) : (
         <section className="card stack">
-          <div className="progress"><i style={{ width: `${(index / questions.length) * 100}%` }} /></div>
+          <div className="progress"><i style={{ width: `${((index + (picked ? 1 : 0)) / questions.length) * 100}%` }} /></div>
           <div className="cn" style={{ fontSize: '2rem' }}>{q.word.hanzi}</div>
           <div className="word-pinyin">{q.word.pinyin}</div>
           <div className="stack">{q.options.map((o) => (

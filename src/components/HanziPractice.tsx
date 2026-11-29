@@ -10,6 +10,7 @@ export function HanziPractice({ char, pinyin, meaning }: { char: string; pinyin?
   const [feedback, setFeedback] = useState('')
   const [stroke, setStroke] = useState(0)
   const total = useRef(0)
+  const nextStroke = () => Math.min(stroke, Math.max(0, total.current - 1))
   const target = useRef<HTMLDivElement>(null)
   const writer = useRef<HanziWriter | null>(null)
 
@@ -61,11 +62,12 @@ export function HanziPractice({ char, pinyin, meaning }: { char: string; pinyin?
   function practice() {
     const w = writer.current
     if (!w) return
-    setFeedback(`Viết nét ${stroke + 1}/${total.current}. Chạm hoặc kéo trên bảng để viết.`)
+    const start = nextStroke()
+    setFeedback(`Viết nét ${start + 1}/${total.current}. Chạm hoặc kéo trên bảng để viết.`)
     w.hideCharacter({ duration: 0 })
     w.showOutline({ duration: 0 })
     w.quiz({
-      quizStartStrokeNum: stroke,
+      quizStartStrokeNum: start,
       leniency: 1,
       showHintAfterMisses: state.settings.handwritingHints ? 2 : false,
       onCorrectStroke: (d) => {
@@ -86,9 +88,9 @@ export function HanziPractice({ char, pinyin, meaning }: { char: string; pinyin?
       <div ref={target} className="write-board" aria-label={`Bảng viết chữ ${char}`} />
       {status === 'ready' && <>
         <div className="row" style={{ flexWrap: 'wrap', justifyContent: 'center' }}>
-          <button className="btn btn-ghost" onClick={() => watch(stroke)}>Xem nét {stroke + 1}</button>
+          <button className="btn btn-ghost" onClick={() => watch(nextStroke())}>Xem nét {nextStroke() + 1}</button>
           <button className="btn btn-ghost" onClick={watchAll}>Xem cả chữ</button>
-          <button className="btn" onClick={practice}>Tự viết nét {stroke + 1}</button>
+          <button className="btn" onClick={practice}>Tự viết nét {nextStroke() + 1}</button>
         </div>
         <div className={`card-soft ${feedback ? '' : 'muted'}`} style={{ width: '100%', textAlign: 'center' }} role="status">
           {feedback || 'Xem nét trước, rồi tự viết. Nét đúng sẽ chuyển sang nét tiếp theo.'}

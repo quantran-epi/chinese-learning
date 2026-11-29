@@ -1,6 +1,8 @@
 import type { Word } from '../types'
 import { useLearner } from '../state/LearnerContext'
 import { Icon } from './Icons'
+import { speak } from '../engine/speech'
+import { speedRates } from './SpeedPicker'
 
 export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer: boolean; onFlip?: () => void }) {
   const { state, saveWord, toast } = useLearner()
@@ -20,7 +22,13 @@ export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer:
           <Icon name="star" size={16} /> {saved ? 'Đã lưu' : 'Lưu'}
         </button>
       </div>
-      <div className="word-hanzi cn">{word.hanzi}</div>
+      <div className="row" style={{ justifyContent: 'center' }}>
+        <div className="word-hanzi cn">{word.hanzi}</div>
+        <button className="btn btn-ghost" style={{ minHeight: 40, padding: '0 12px' }} aria-label={`Nghe ${word.hanzi}`}
+          onClick={(e) => { e.stopPropagation(); if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }; if (!speak(word.hanzi, speedRates[state.settings.speechRate])) toast('Thiết bị không hỗ trợ phát âm') }}>
+          <Icon name="speak-out" size={16} />
+        </button>
+      </div>
       {showAnswer ? (
         <>
           <div className="word-pinyin">{word.pinyin}</div>

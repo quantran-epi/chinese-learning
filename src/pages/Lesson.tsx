@@ -24,6 +24,7 @@ export function Lesson() {
     if (!isListening || picked) return
     if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }
     if (!speak(word!.hanzi, speedRates[state.settings.speechRate])) toast('Thiết bị này không hỗ trợ phát âm tiếng Trung')
+    return () => { window.speechSynthesis.cancel() }
   }, [isListening, index, picked, state.settings.sound, state.settings.speechRate, word, toast])
 
   if (!lesson || !exercise || (!word && exercise.type !== 'grammar')) return (
@@ -48,7 +49,7 @@ export function Lesson() {
     <div className="app stack">
       <div className="row" style={{ justifyContent: 'space-between' }}>
         <button className="btn btn-ghost" onClick={() => navigate(`/lesson/${id}`)} aria-label="Thoát bài học">✕</button>
-        <div className="progress" style={{ flex: 1 }}><i style={{ width: `${(index / lesson.exercises.length) * 100}%` }} /></div>
+        <div className="progress" style={{ flex: 1 }}><i style={{ width: `${((index + (picked ? 1 : 0)) / lesson.exercises.length) * 100}%` }} /></div>
         <span className="muted">{index + 1}/{lesson.exercises.length}</span>
       </div>
 
@@ -81,9 +82,10 @@ export function Lesson() {
             <strong className="h2">{grammarPoint.title}</strong>
             <span className="chip chip-butter">Ngữ pháp</span>
           </div>
-          {grammarPoint.pattern && <div className="chip chip-mint" style={{ justifySelf: 'start' }}>{grammarPoint.pattern}</div>}
-          <div className="muted">{grammarPoint.explanation}</div>
-          {grammarPoint.examples[0] && (
+          {grammarPoint.pattern && exercise.prompt.includes(grammarPoint.pattern) ? null :
+            grammarPoint.pattern && <div className="chip chip-mint" style={{ justifySelf: 'start' }}>{grammarPoint.pattern}</div>}
+          {exercise.prompt.includes(grammarPoint.explanation) ? null : <div className="muted">{grammarPoint.explanation}</div>}
+          {grammarPoint.examples[0] && !exercise.prompt.includes(grammarPoint.examples[0].meaning) && (
             <div className="card-soft">
               <div className="cn" style={{ fontSize: '1.2rem' }}>{grammarPoint.examples[0].hanzi}</div>
               <div className="word-pinyin">{grammarPoint.examples[0].pinyin}</div>

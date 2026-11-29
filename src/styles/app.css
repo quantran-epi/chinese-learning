@@ -60,11 +60,11 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .stroke-step { display: flex; align-items: flex-start; gap: 12px; width: 100%; text-align: left; min-height: 56px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); color: var(--text) }
 .stroke-step:hover { background: var(--surface-soft) }
 .stroke-step.current { border-color: var(--primary); background: var(--surface-soft) }
-.stroke-step.done .stroke-num { background: var(--mint) }
+.stroke-step.done .stroke-num { background: var(--mint); color: var(--stroke-num-text, var(--text)) }
 .stroke-step > span:last-child { display: grid; gap: 2px; min-width: 0 }
 .stroke-step strong { font-size: var(--text-sm) }
 .stroke-step small { font-size: var(--text-xs) }
-.stroke-num { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--butter); font-weight: 800 }
+.stroke-num { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--stroke-num-bg, var(--butter)); color: var(--stroke-num-text, var(--text)); font-weight: 800 }
 .stroke-num.done { background: var(--mint) }
 a.stroke-step { text-decoration: none; color: var(--text) }
 a.stroke-step:hover { background: var(--surface-soft) }

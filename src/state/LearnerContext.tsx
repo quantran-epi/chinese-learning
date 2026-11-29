@@ -79,10 +79,10 @@ export function LearnerProvider({ children }: { children: ReactNode }) {
     setState((s) => setTheme(s, name))
   }, [])
 
-  // Apply the saved theme to the document before children render on first paint after hydration.
+  // Apply the saved theme after hydration; index.html already set it before first paint.
   useEffect(() => {
-    applyTheme(state.settings.theme)
-  }, [state.settings.theme])
+    if (ready) applyTheme(state.settings.theme)
+  }, [ready, state.settings.theme])
 
   const value = useMemo(() => ({ state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, speechRate, theme, toast, message }),
     [state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, speechRate, theme, toast, message])

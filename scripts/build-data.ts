@@ -49,9 +49,38 @@ const wordFixes: Record<string, string> = {
   '翻新|fānxīn': 'đổi mới; tu sửa lại; làm mới',
   '繁多|fánduō': 'nhiều; phong phú; đa dạng',
   '反驳|fǎnbó': 'bác bỏ; phản biện; phản đối',
-  '返还|fǎnhuán': 'trả lại; hoàn trả'
+  '返还|fǎnhuán': 'trả lại; hoàn trả',
+  // ponytail: translation chunks left source Chinese or English fragments after the Vietnamese gloss; cover only the affected keys and block leftovers in validation.
+  '各自|gèzì': 'mỗi người; riêng',
+  '生肖|shēngxiào': 'con giáp',
+  '串|chuàn': 'xâu; chuỗi',
+  '高端|gāoduān': 'cao cấp; đầu bảng',
+  '俱乐部|jùlèbù': 'câu lạc bộ',
+  '联想|liánxiǎng': 'liên tưởng; gợi nhớ',
+  '论坛|lùntán': 'diễn đàn',
+  '偶像|ǒuxiàng': 'thần tượng; ngẫu tượng',
+  '上述|shàngshù': 'nói trên; đã nêu ở trên',
+  '神经|shénjīng': 'dây thần kinh; thần kinh',
+  '师父|shīfu': 'sư phụ; thầy',
+  '收藏|shōucáng': 'sưu tầm; cất giữ',
+  '弹性|tánxìng': 'độ đàn hồi; tính linh hoạt',
+  '外交|wàijiāo': 'ngoại giao; đối ngoại',
+  '危机|wēijī': 'khủng hoảng; nguy cơ',
+  '纱|shā': 'vải mỏng; lưới',
+  '师资|shīzī': 'đội ngũ giáo viên',
+  '藤蔓|téngwàn': 'dây leo',
+  '统筹|tǒngchóu': 'thống nhất tính toán',
+  '无赖|wúlài': 'lưu manh; vô lễ',
+  '胸怀|xiōnghuái': 'lòng dạ; tâm trí',
+  '演绎|yǎnyì': 'diễn giải; suy diễn',
+  '有条不紊|yǒutiáo-bùwěn': 'có trật tự; ngăn nắp',
+  '约定俗成|yuēdìng-súchéng': 'theo thói quen hình thành; thành thông lệ',
+  '主宰|zhǔzǎi': 'chủ tể; làm chủ',
+  '纵然|zòngrán': 'dù; dù cho',
+  '空|kòng': 'chỗ trống; rảnh rỗi',
+  '地方|dìfāng': 'địa phương; khu vực'
 }
-const stripPos = (s: string) => s.replace(/^(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw):\s*/i, '')
+const stripPos = (s: string) => s.replace(/^(?:(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw)(?:\s*,\s*(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw))*):\s*/i, '')
 const curatedHanzi = new Set(curated.map((w) => w.hanzi))
 const seenKeys = new Set<string>()
 const out: Word[] = []
@@ -83,7 +112,7 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
 // Example sentences tied to the grammar rule. Keyed by the original English topic title.
 const grammarExamples: Record<string, { hanzi: string; pinyin: string; meaning: string }> = {
   'Existence and location with 是': { hanzi: '他在教室里。', pinyin: 'tā zài jiàoshì lǐ.', meaning: 'Anh ấy đang ở trong lớp học.' },
-  'Noun phrases as predicates in Chinese': { hanzi: '他是老师。', pinyin: 'tā shì lǎoshī.', meaning: 'Anh ấy là giáo viên.' },
+  'Noun phrases as predicates in Chinese': { hanzi: '今天星期一。', pinyin: 'jīntiān xīngqīyī.', meaning: 'Hôm nay là thứ Hai.' },
   '把 and 被: Object-focused and passive sentences': { hanzi: '我把门打开了。', pinyin: 'wǒ bǎ mén dǎkāi le.', meaning: 'Tôi đã mở cửa.' },
   'The prefixes 小- and 第-': { hanzi: '小王 / 第一', pinyin: 'xiǎo Wáng / dì-yī', meaning: 'Anh Vương / thứ nhất' }
 }
@@ -141,9 +170,9 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
       const others = pickDistinct(distractors, [w.meaning], lessonNo * 7 + i * 13, 2)
       if (i % 3 === 0) return { id: `g${level}-${lessonNo}-${i}`, type: 'choice', prompt: `「${w.hanzi}」nghĩa là gì?`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
       if (i % 3 === 1) return { id: `g${level}-${lessonNo}-${i}`, type: 'pinyin', prompt: `Chọn pinyin đúng cho ${w.hanzi}`, wordId: w.id, options: [w.pinyin, ...pickDistinct(pinyins, [w.pinyin], i * 3, 2)], answer: w.pinyin }
-      return { id: `g${level}-${lessonNo}-${i}`, type: 'listen', prompt: `Nghe và chọn nghĩa đúng cho „${w.hanzi}“`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
+      return { id: `g${level}-${lessonNo}-${i}`, type: 'listen', prompt: 'Nghe và chọn nghĩa đúng cho từ bạn nghe được', wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
     })
-    const points = [0, 1].map((j) => levelGrammar[(lessonNo * 2 + j) % levelGrammar.length]).filter(Boolean)
+    const points = [0, 1].map((j) => levelGrammar[Math.floor((lessonNo * levelGrammar.length) / 10) + j]).filter(Boolean)
     const grammarExercises: Exercise[] = points.flatMap((g, j) => {
       const items: Exercise[] = []
       const example = g.examples[0]
@@ -184,7 +213,7 @@ const packed = {
   w: out.map((w) => [w.id, w.hanzi, w.pinyin, w.meaning, w.hsk]),
   g: grammar.map((g) => [g.id, g.title, g.pattern, g.explanation, g.examples.map((e) => [e.hanzi, e.pinyin, e.meaning]), g.hsk]),
   l: lessons.map((l) => [l.id, l.title, l.hsk, (l.grammarIds ?? []).map((id) => grammarIndex.get(id)),
-    l.exercises.map((e) => [e.id, e.type, e.prompt, e.wordId ? wordIndex.get(e.wordId) : e.grammarId ? -(grammarIndex.get(e.grammarId)! + 1) : -1, e.options, e.answer, e.explanation ?? null])])
+    l.exercises.map((e) => [e.id, e.type, e.prompt, e.wordId ? wordIndex.get(e.wordId) : e.grammarId ? -(grammarIndex.get(e.grammarId)! + 2) : -1, e.options, e.answer, e.explanation ?? null])])
 }
 writeFileSync('src/data/hsk-generated.json', JSON.stringify(packed))
 console.log(`Generated ${out.length} words, ${lessons.length} lessons, ${grammar.length} grammar points.`)

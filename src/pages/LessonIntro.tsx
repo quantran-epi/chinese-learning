@@ -33,7 +33,7 @@ export function LessonIntro() {
   return (
     <div className="app stack">
       <div className="row" style={{ justifyContent: 'space-between' }}>
-        <button className="btn btn-ghost" onClick={() => navigate(-1)} aria-label="Quay lại">← Quay lại</button>
+        <button className="btn btn-ghost" onClick={() => navigate('/')} aria-label="Quay lại">← Quay lại</button>
         <span className="chip chip-mint">{hskLabel(lesson.hsk)}</span>
       </div>
       <header className="card stack">
