@@ -84,8 +84,8 @@ export function Lesson() {
           </div>
           {grammarPoint.pattern && exercise.prompt.includes(grammarPoint.pattern) ? null :
             grammarPoint.pattern && <div className="chip chip-mint" style={{ justifySelf: 'start' }}>{grammarPoint.pattern}</div>}
-          {exercise.prompt.includes(grammarPoint.explanation) ? null : <div className="muted">{grammarPoint.explanation}</div>}
-          {grammarPoint.examples[0] && !exercise.prompt.includes(grammarPoint.examples[0].meaning) && (
+          {exercise.answer === grammarPoint.explanation ? null : <div className="muted">{grammarPoint.explanation}</div>}
+          {grammarPoint.examples[0] && ![exercise.answer, exercise.prompt].some((s) => s?.includes(grammarPoint.examples[0].hanzi) || s?.includes(grammarPoint.examples[0].meaning)) && (
             <div className="card-soft">
               <div className="cn" style={{ fontSize: '1.2rem' }}>{grammarPoint.examples[0].hanzi}</div>
               <div className="word-pinyin">{grammarPoint.examples[0].pinyin}</div>

@@ -27,7 +27,7 @@ function matches(heard: string, expected: string) {
 export function Speak() {
   const { state, rate, toast } = useLearner()
   const [index, setIndex] = useState(0)
-  const [heard, setHeard] = useState('')
+  const [heard, setHeard] = useState<{ id: string; text: string } | null>(null)
   const [active, setActive] = useState(false)
   const recRef = useRef<Recognition | null>(null)
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
@@ -45,7 +45,7 @@ export function Speak() {
     if (timer.current) { clearTimeout(timer.current); timer.current = null }
     try { recRef.current?.stop() } catch { /* already stopped */ }
     finish()
-    if (!hasFinal.current) setHeard('')
+    if (!hasFinal.current) setHeard(null)
   }
 
   useEffect(() => () => {
@@ -77,13 +77,14 @@ export function Speak() {
         if (result.isFinal) finalText += result[0].transcript
         else interim += result[0].transcript
       }
-      if (finalText) { hasFinal.current = true; setHeard(finalText.trim()); finish() }
-      else if (interim) setHeard(interim.trim())
+      const id = word.id
+      if (finalText) { hasFinal.current = true; setHeard({ id, text: finalText.trim() }); finish() }
+      else if (interim) setHeard({ id, text: interim.trim() })
     }
     rec.onend = () => {
       const noResult = !heardAnything
       finish()
-      if (!hasFinal.current) setHeard('')
+      if (!hasFinal.current) setHeard(null)
       if (noResult && !timedOut.current) toast('Không nghe thấy gì. Nhấn "Nói nào" rồi nói gần micro hơn.')
     }
     rec.onerror = (e) => {
@@ -93,12 +94,12 @@ export function Speak() {
           ? 'Không nghe thấy gì. Thử lại ở nơi yên tĩnh.'
           : 'Không nhận được giọng nói. Thử lại.'
       finish()
-      setHeard('')
+      setHeard(null)
       toast(message)
     }
 
     setActive(true)
-    setHeard('')
+    setHeard(null)
     try {
       rec.start()
       timer.current = setTimeout(() => { if (recRef.current === rec) { timedOut.current = true; stop(); toast('Nghe quá lâu. Nhấn "Nói nào" rồi thử lại.') } }, 8000)
@@ -108,7 +109,7 @@ export function Speak() {
     }
   }
 
-  const match = !active && heard && matches(heard, word.hanzi)
+  const match = !active && heard?.id === word.id && matches(heard.text, word.hanzi)
 
   return (
     <div className="app stack">
@@ -122,12 +123,12 @@ export function Speak() {
         <button className="btn" onClick={listen}>{active ? 'Đang nghe… nhấn để dừng' : '🎤 Nói nào'}</button>
         {heard && <div className="card-soft">
           <div className="muted">{active ? 'Nghe được…' : 'Mình nghe được'}</div>
-          <div className="cn">{heard}</div>
+          <div className="cn">{heard.text}</div>
           {!active && <div className={match ? 'word-pinyin' : 'muted'}>{match ? 'Khớp rồi! Giỏi lắm.' : 'Chưa khớp. Nghe mẫu rồi thử lại.'}</div>}
         </div>}
         <div className="row">
           <button className="btn btn-ghost" onClick={() => { if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }; if (!speak(word.hanzi, speedRates[state.settings.speechRate])) toast('Thiết bị không hỗ trợ phát âm') }}>Nghe mẫu</button>
-          <button className="btn" onClick={() => { if (match) rate(word.id, 'good'); setHeard(''); setIndex((index + 1) % sample.length) }}>Từ tiếp</button>
+          <button className="btn" onClick={() => { if (match) rate(word.id, 'good'); setHeard(null); setIndex((index + 1) % sample.length) }}>Từ tiếp</button>
         </div>
         <div className="muted">Chấm điểm chỉ để gợi ý, không chặn tiến trình học.</div>
       </section>

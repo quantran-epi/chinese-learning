@@ -29,13 +29,14 @@ export function Exam() {
   const [score, setScore] = useState(0)
   const [left, setLeft] = useState(120)
   const [done, setDone] = useState(false)
+  const [timedOut, setTimedOut] = useState(false)
   const q = questions[index]
 
   useEffect(() => {
-    if (done) return
-    const timer = setInterval(() => setLeft((s) => { if (s <= 1) { setDone(true); return 0 } return s - 1 }), 1000)
+    if (done || timedOut) return
+    const timer = setInterval(() => setLeft((s) => { if (s <= 1) { setTimedOut(true); return 0 } return s - 1 }), 1000)
     return () => clearInterval(timer)
-  }, [done])
+  }, [done, timedOut])
 
   function choose(option: string) {
     if (picked) return
@@ -58,7 +59,7 @@ export function Exam() {
           <div className="h2">Kết thúc</div>
           <div className="word-hanzi">{score}/{questions.length}</div>
           <div className="muted">Đây là bản luyện từ vựng, chưa thay thế đề thi HSK chính thức.</div>
-          <button className="btn btn-block" onClick={() => { setIndex(0); setScore(0); setPicked(null); setLeft(120); setDone(false); toast('Bắt đầu lại') }}>Thử lại</button>
+          <button className="btn btn-block" onClick={() => { setIndex(0); setScore(0); setPicked(null); setLeft(120); setDone(false); setTimedOut(false); toast('Bắt đầu lại') }}>Thử lại</button>
         </section>
       ) : (
         <section className="card stack">
@@ -68,9 +69,10 @@ export function Exam() {
           <div className="stack">{q.options.map((o) => (
             <button key={o} className={`answer ${picked ? (o === q.word.meaning ? 'correct' : o === picked ? 'wrong' : '') : ''}`} onClick={() => choose(o)}>{o}</button>
           ))}</div>
-          {picked && <button className="btn btn-block" onClick={next}>{index + 1 === questions.length ? 'Xem kết quả' : 'Câu tiếp'}</button>}
+          {picked && !timedOut && <button className="btn btn-block" onClick={next}>{index + 1 === questions.length ? 'Xem kết quả' : 'Câu tiếp'}</button>}
         </section>
       )}
+      {timedOut && !done && <button className="btn btn-block" onClick={() => setDone(true)}>Hết giờ · Xem kết quả</button>}
     </div>
   )
 }

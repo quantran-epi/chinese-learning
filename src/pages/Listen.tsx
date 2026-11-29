@@ -14,7 +14,7 @@ export function Listen() {
   const [show, setShow] = useState(false)
   const [picked, setPicked] = useState<string | null>(null)
   const word = sample[index % sample.length]
-  const others = sample.filter((w) => w.id !== word.id).slice((index * 3) % 9, (index * 3) % 9 + 2)
+  const others = words.filter((w) => w.hsk === word.hsk && w.id !== word.id && w.meaning !== word.meaning).slice((index * 7) % Math.max(1, words.filter((w) => w.hsk === word.hsk).length - 4), (index * 7) % Math.max(1, words.filter((w) => w.hsk === word.hsk).length - 4) + 2)
 
   function speak() {
     if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }
@@ -31,8 +31,8 @@ export function Listen() {
         </div>
         <SpeedPicker />
         <button className="btn" onClick={speak}><Icon name="speak-out" size={18} /> Phát âm</button>
-        <button className="btn btn-ghost" onClick={() => setShow(!show)}>{show ? 'Ẩn' : 'Hiện'} phiên âm</button>
-        {show && <div className="card-soft"><div className="cn">{word.hanzi}</div><div className="word-pinyin">{word.pinyin}</div></div>}
+        <button className="btn btn-ghost" onClick={() => setShow(!show)}>{show ? 'Ẩn' : 'Hiện'} gợi ý</button>
+        {show && <div className="card-soft"><div className="word-pinyin">{word.pinyin}</div>{picked && <div className="cn">{word.hanzi}</div>}</div>}
         <div className="stack">
           {[word.meaning, ...others.map((w) => w.meaning)].sort().map((m) => (
             <button key={m} className={`answer ${picked ? (m === word.meaning ? 'correct' : m === picked ? 'wrong' : '') : ''}`}

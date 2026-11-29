@@ -6,13 +6,15 @@ import { speak } from '../engine/speech'
 import { speedRates } from '../components/SpeedPicker'
 import { Icon } from '../components/Icons'
 
+const normalize = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+
 export function Dictionary() {
   const { state, saveWord, toast } = useLearner()
   const [q, setQ] = useState('')
   const [hsk, setHsk] = useState<0 | HskLevel>(0)
   const results = useMemo(() => {
-    const needle = q.trim().toLowerCase()
-    return words.filter((w) => (hsk === 0 || w.hsk === hsk) && (!needle || w.hanzi.includes(needle) || w.pinyin.toLowerCase().includes(needle) || w.meaning.toLowerCase().includes(needle))).slice(0, 80)
+    const needle = normalize(q.trim())
+    return words.filter((w) => (hsk === 0 || w.hsk === hsk) && (!needle || w.hanzi.includes(q.trim()) || normalize(w.pinyin).includes(needle) || normalize(w.meaning).includes(needle))).slice(0, 80)
   }, [q, hsk])
 
   return (

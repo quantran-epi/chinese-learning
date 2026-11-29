@@ -184,9 +184,9 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
       })
       if (g.pattern) items.push({
         id: `gg${level}-${lessonNo}-${j}-p`, type: 'grammar', grammarId: g.id,
-        prompt: `Chọn mẫu đúng cho 「${g.title}」`,
-        options: [g.pattern, ...pickDistinct(grammarPatterns, [g.pattern], lessonNo * 3 + j * 5, 2)].sort(),
-        answer: g.pattern, explanation: g.explanation
+        prompt: `Chọn nghĩa đúng của mẫu 「${g.pattern}」`,
+        options: [g.explanation, ...pickDistinct(grammarExplanations, [g.explanation], lessonNo * 3 + j * 5, 2)].sort(),
+        answer: g.explanation, explanation: g.explanation
       })
       if (!items.length) items.push({
         id: `gg${level}-${lessonNo}-${j}-e`, type: 'grammar', grammarId: g.id,
