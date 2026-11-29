@@ -42,6 +42,7 @@ export function Profile() {
       <section className="card stack">
         <div className="h2">Từ vựng đã lưu</div>
         <div className="muted">{state.savedWords.length} / {words.length} từ · Lưu trên thiết bị, dùng được offline.</div>
+        <Link className="btn btn-ghost btn-block" to="/certificates">Xem danh sách đã lưu</Link>
       </section>
     </div>
   )

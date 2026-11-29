@@ -175,6 +175,7 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
   const pool = byLevel[level]
   const levelGrammar = grammar.filter((g) => g.hsk === level)
   const pinyins = [...new Set(pool.map((w) => w.pinyin))]
+  const normalizePinyin = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
   const stride = Math.max(1, Math.ceil(pool.length / 10))
   for (let lessonNo = 0; lessonNo < 10; lessonNo++) {
     const slice = pool.slice(lessonNo * stride, lessonNo * stride + 12)
@@ -182,7 +183,7 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
     const vocabExercises: Exercise[] = slice.slice(0, 5).map((w, i) => {
       const others = pickDistinct(distractors, [w.meaning], lessonNo * 7 + i * 13, 2)
       if (i % 3 === 0) return { id: `g${level}-${lessonNo}-${i}`, type: 'choice', prompt: `「${w.hanzi}」nghĩa là gì?`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
-      if (i % 3 === 1) return { id: `g${level}-${lessonNo}-${i}`, type: 'pinyin', prompt: `Chọn pinyin đúng cho ${w.hanzi}`, wordId: w.id, options: [w.pinyin, ...pickDistinct(pinyins, [w.pinyin], i * 3, 2)], answer: w.pinyin }
+      if (i % 3 === 1) return { id: `g${level}-${lessonNo}-${i}`, type: 'pinyin', prompt: `Chọn pinyin đúng cho ${w.hanzi}`, wordId: w.id, options: [w.pinyin, ...pickDistinct(pinyins, [w.pinyin], i * 3, 2).filter((p) => normalizePinyin(p) !== normalizePinyin(w.pinyin))], answer: w.pinyin }
       return { id: `g${level}-${lessonNo}-${i}`, type: 'listen', prompt: 'Nghe và chọn nghĩa đúng cho từ bạn nghe được', wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
     })
     const points = [0, 1].map((j) => levelGrammar[Math.floor((lessonNo * levelGrammar.length) / 10) + j]).filter(Boolean)
@@ -203,9 +204,9 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
       })
       if (!items.length) items.push({
         id: `gg${level}-${lessonNo}-${j}-e`, type: 'grammar', grammarId: g.id,
-        prompt: `Chọn giải thích đúng cho 「${g.title}」`,
+        prompt: `Chọn giải thích đúng cho điểm ngữ pháp số ${grammar.indexOf(g) + 1} trong cấp này`,
         options: [g.explanation, ...pickDistinct(grammarExplanations, [g.explanation], lessonNo * 3 + j * 5, 2)].sort(),
-        answer: g.explanation, explanation: g.explanation
+        answer: g.explanation
       })
       return items
     })

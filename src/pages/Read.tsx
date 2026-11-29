@@ -43,7 +43,7 @@ export function Read() {
               return (
                 <button key={i} className="btn btn-ghost" style={{ minHeight: 0, padding: '2px 6px', marginRight: 4 }}
                   onClick={() => setPicked(hanzi)}
-                  title={word ? `${word.pinyin} — ${word.meaning}` : 'Dấu câu'}>
+                  title={word ? (showPinyin ? `${word.pinyin} — ${word.meaning}` : word.meaning) : 'Dấu câu'}>
                   <span className="cn">{hanzi}</span>
                 </button>
               )

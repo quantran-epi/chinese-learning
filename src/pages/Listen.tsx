@@ -15,7 +15,9 @@ export function Listen() {
   const [show, setShow] = useState(false)
   const [picked, setPicked] = useState<string | null>(null)
   const word = sample[index % sample.length]
-  const others = words.filter((w) => w.hsk === word.hsk && w.id !== word.id && w.meaning !== word.meaning).slice((index * 7) % Math.max(1, words.filter((w) => w.hsk === word.hsk).length - 4), (index * 7) % Math.max(1, words.filter((w) => w.hsk === word.hsk).length - 4) + 2)
+  const eligible = words.filter((w) => w.hsk === word.hsk && w.id !== word.id && w.meaning !== word.meaning)
+  const start = (index * 7) % Math.max(1, eligible.length - 1)
+  const others = [...eligible.slice(start), ...eligible.slice(0, start)].slice(0, 2)
 
   function speak() {
     if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }
@@ -37,10 +39,14 @@ export function Listen() {
         <div className="stack">
           {[word.meaning, ...others.map((w) => w.meaning)].sort().map((m) => (
             <button key={m} className={`answer ${picked ? (m === word.meaning ? 'correct' : m === picked ? 'wrong' : '') : ''}`}
-              onClick={() => { if (picked) return; setPicked(m); rate(word.id, m === word.meaning ? 'good' : 'again') }}>{m}</button>
+              onClick={() => { if (!picked) setPicked(m) }}>{m}</button>
           ))}
         </div>
-        {picked && <button className="btn btn-block" onClick={() => { setPicked(null); setShow(false); setIndex((index + 1) % sample.length) }}>Câu tiếp</button>}
+        {picked && <div className="card-soft">
+          <strong>{picked === word.meaning ? 'Đúng rồi!' : 'Chưa đúng — thử chọn lại'}</strong>
+          {picked !== word.meaning && <button className="btn btn-ghost btn-block" onClick={() => setPicked(null)}>Chọn lại</button>}
+        </div>}
+        {picked && <button className="btn btn-block" onClick={() => { rate(word.id, picked === word.meaning ? 'good' : 'again'); setPicked(null); setShow(false); setIndex((index + 1) % sample.length) }}>Câu tiếp</button>}
         {state.settings.sound === false && <div className="muted">Âm thanh đang tắt. Bật trong phần Tôi.</div>}
         <button className="btn btn-ghost" onClick={() => setting('sound', !state.settings.sound)}>Âm thanh: {state.settings.sound ? 'bật' : 'tắt'}</button>
       </section>

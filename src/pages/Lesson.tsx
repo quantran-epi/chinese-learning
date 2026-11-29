@@ -18,7 +18,6 @@ export function Lesson() {
   const exercise = lesson?.exercises[index]
   const word = allWords.find((w) => w.id === exercise?.wordId)
   const grammarPoint = exercise?.grammarId ? allGrammar.find((g) => g.id === exercise.grammarId) : undefined
-  const lessonGrammar = (lesson?.grammarIds ?? []).map((gid) => allGrammar.find((g) => g.id === gid)).filter((g) => !!g)
   const isListening = exercise?.type === 'listen' && !!word
 
   useEffect(() => {
@@ -35,12 +34,13 @@ export function Lesson() {
   function choose(option: string) {
     if (picked) return
     setPicked(option)
-    const correct = option === exercise!.answer
-    if (word && !ratedWords.includes(word.id)) { rate(word.id, correct ? 'good' : 'again'); setRatedWords((ids) => [...ids, word.id]) }
-    else if (!word) practice(exercise!.id, correct)
   }
 
   function next() {
+    if (!picked) return
+    const correct = picked === exercise!.answer
+    if (word && !ratedWords.includes(word.id)) { rate(word.id, correct ? 'good' : 'again'); setRatedWords((ids) => [...ids, word.id]) }
+    else if (!word) practice(exercise!.id, correct)
     if (index + 1 < lesson!.exercises.length) { setIndex(index + 1); setPicked(null); return }
     finishLesson(lesson!.id)
     toast(`Hoàn thành ${lesson!.title}! +20 điểm`)
@@ -56,28 +56,6 @@ export function Lesson() {
         <span className="muted">{index + 1}/{lesson.exercises.length}</span>
       </div>
 
-      {lessonGrammar.length > 0 && (
-        <details className="card">
-          <summary className="h2" style={{ cursor: 'pointer' }}>Ngữ pháp trong bài ({lessonGrammar.length} điểm)</summary>
-          <div className="stack" style={{ marginTop: 12 }}>
-            {lessonGrammar.map((g) => (
-              <div className="card-soft stack" key={g!.id}>
-                <strong>{g!.title}</strong>
-                {g!.pattern && <div className="chip chip-mint" style={{ justifySelf: 'start' }}>{g!.pattern}</div>}
-                <div>{g!.explanation}</div>
-                {g!.examples.map((ex, i) => (
-                  <div className="card" key={i}>
-                    <div className="cn" style={{ fontSize: '1.15rem' }}>{ex.hanzi}</div>
-                    <div className="word-pinyin">{ex.pinyin}</div>
-                    <div className="muted">{ex.meaning}</div>
-                  </div>
-                ))}
-              </div>
-            ))}
-          </div>
-        </details>
-      )}
-
       <div className="row"><Mascot size={48} mood={correct ? 'cheer' : 'happy'} /><div className="h2">{exercise.prompt}</div></div>
       {exercise.type === 'grammar' && grammarPoint ? (
         <div className="card stack">
@@ -85,7 +63,7 @@ export function Lesson() {
             <strong className="h2">{grammarPoint.title}</strong>
             <span className="chip chip-butter">Ngữ pháp</span>
           </div>
-          {grammarPoint.pattern && exercise.prompt.includes(grammarPoint.pattern) ? null :
+          {grammarPoint.pattern && (exercise.prompt.includes(grammarPoint.pattern) || exercise.answer === grammarPoint.pattern) ? null :
             grammarPoint.pattern && <div className="chip chip-mint" style={{ justifySelf: 'start' }}>{grammarPoint.pattern}</div>}
           {exercise.answer === grammarPoint.explanation ? null : <div className="muted">{grammarPoint.explanation}</div>}
           {grammarPoint.examples[0] && ![exercise.answer, exercise.prompt].some((s) => s?.includes(grammarPoint.examples[0].meaning) || s?.split(/[\s\/]/).some((part) => part && grammarPoint.examples[0].hanzi.includes(part))) && (
@@ -115,6 +93,7 @@ export function Lesson() {
           <strong>{correct ? 'Đúng rồi! 🎉' : 'Chưa đúng — đáp án: ' + exercise.answer}</strong>
           {exercise.explanation && exercise.explanation !== exercise.answer && <div className="muted">{exercise.explanation}</div>}
           {word && <div>{word.pinyin} · {word.meaning}</div>}
+          {picked && <button className="btn btn-ghost btn-block" onClick={() => setPicked(null)}>Chọn lại</button>}
           <button className="btn btn-block" onClick={next}>{index + 1 < lesson.exercises.length ? 'Câu tiếp' : 'Kết thúc bài'}</button>
         </div>
       )}

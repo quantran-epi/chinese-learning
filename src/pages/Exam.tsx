@@ -18,7 +18,9 @@ export function Exam() {
   const [retry, setRetry] = useState(0)
   const questions = useMemo(() => {
     const pool = words.filter((w) => w.hsk === level)
-    const meanings = [...new Set(pool.map((w) => w.meaning))]
+    const counts = new Map<string, number>()
+    for (const w of pool) counts.set(w.meaning, (counts.get(w.meaning) ?? 0) + 1)
+    const meanings = [...counts.entries()].filter(([, n]) => n === 1).map(([m]) => m)
     return Array.from({ length: Math.min(10, meanings.length) }, (_, i) => {
       const meaning = meanings[(i * 7 + retry * 11) % meanings.length]
       const w = pool.find((x) => x.meaning === meaning)!
