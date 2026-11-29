@@ -31,7 +31,25 @@ const wordFixes: Record<string, string> = {
   '不动产|búdòngchǎn': 'tài sản bất động (không di dời được, thuật ngữ pháp lý)',
   '房地产|fángdìchǎn': 'nhà đất/bất động sản (lĩnh vực kinh doanh nhà đất)',
   '星球|xīngqiú': 'thiên thể; quả cầu trên bầu trời',
-  '行星|xíngxīng': 'hành tinh'
+  '行星|xíngxīng': 'hành tinh',
+  // ponytail: source glosses kept an English tail after the Vietnamese sense; drop it at build time instead of hand-editing six translation files.
+  '好评|hǎopíng': 'đánh giá tốt',
+  '偏旁|piānpáng': 'bộ chữ',
+  '部首|bùshǒu': 'bộ thủ',
+  '兜售|dōushòu': 'bán rong; chào hàng; rao bán',
+  '逗留|dòuliú': 'lưu lại; ở lại; tạm dừng',
+  '断裂|duànliè': 'gãy; nứt; đứt gãy',
+  '额外|éwài': 'thêm; ngoài; phụ thêm',
+  '讹诈|ézhà': 'tống tiền; lừa gạt; đòi tiền vô lý',
+  '遏制|èzhì': 'kiềm chế; kìm hãm; ngăn chặn',
+  '发射|fāshè': 'phóng; bắn; phát tín hiệu',
+  '发源|fāyuán': 'bắt nguồn; khởi nguồn',
+  '乏力|fálì': 'mệt; thiếu sức; yếu sức',
+  '法治|fǎzhì': 'pháp trị; cai trị bằng luật',
+  '翻新|fānxīn': 'đổi mới; tu sửa lại; làm mới',
+  '繁多|fánduō': 'nhiều; phong phú; đa dạng',
+  '反驳|fǎnbó': 'bác bỏ; phản biện; phản đối',
+  '返还|fǎnhuán': 'trả lại; hoàn trả'
 }
 const stripPos = (s: string) => s.replace(/^(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw):\s*/i, '')
 const curatedHanzi = new Set(curated.map((w) => w.hanzi))
@@ -159,5 +177,14 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
   }
 }
 
-writeFileSync('src/data/hsk-generated.json', JSON.stringify({ words: out, lessons, grammar }))
+// ponytail: pack repeated field names and long ids into index references (~30% smaller transfer); decoded once in src/data/all.ts. Upgrade to per-level chunks only if startup needs it.
+const wordIndex = new Map(out.map((w, i) => [w.id, i]))
+const grammarIndex = new Map(grammar.map((g, i) => [g.id, i]))
+const packed = {
+  w: out.map((w) => [w.id, w.hanzi, w.pinyin, w.meaning, w.hsk]),
+  g: grammar.map((g) => [g.id, g.title, g.pattern, g.explanation, g.examples.map((e) => [e.hanzi, e.pinyin, e.meaning]), g.hsk]),
+  l: lessons.map((l) => [l.id, l.title, l.hsk, (l.grammarIds ?? []).map((id) => grammarIndex.get(id)),
+    l.exercises.map((e) => [e.id, e.type, e.prompt, e.wordId ? wordIndex.get(e.wordId) : e.grammarId ? -(grammarIndex.get(e.grammarId)! + 1) : -1, e.options, e.answer, e.explanation ?? null])])
+}
+writeFileSync('src/data/hsk-generated.json', JSON.stringify(packed))
 console.log(`Generated ${out.length} words, ${lessons.length} lessons, ${grammar.length} grammar points.`)

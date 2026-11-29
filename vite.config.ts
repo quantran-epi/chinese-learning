@@ -6,7 +6,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 export default defineConfig({
   base: process.env.VITE_BASE_PATH ?? '/',
   build: {
-    // ponytail: full HSK1-9 dataset is one 2.4MB precached chunk (~477KB gzip). Split by level only when dictionary search needs level-scoped lazy loading.
+    // ponytail: full HSK1-9 dataset is one precached chunk (~336KB gzip after packing). Split by level only if dictionary needs level-scoped lazy loading.
     chunkSizeWarningLimit: 3000,
     rollupOptions: {
       output: {

@@ -38,8 +38,8 @@ test('speech rate defaults to normal', () => {
 
 test('lesson listen exercises expose audio and grade the spoken word', () => {
   assert.ok(allLessons.every((l) => l.exercises.some((e) => e.type === 'listen' && e.wordId && e.options.includes(e.answer))))
-  const generated = JSON.parse(readFileSync('src/data/hsk-generated.json', 'utf8')) as { words: { hanzi: string }[] }
-  assert.ok(generated.words.every((w) => !('example' in w)), 'generated words must not duplicate the word as an example')
+  const generated = JSON.parse(readFileSync('src/data/hsk-generated.json', 'utf8')) as { w: unknown[][] }
+  assert.ok(generated.w.every((w) => w.length === 5), 'packed generated words must hold id, hanzi, pinyin, meaning, hsk only')
   assert.ok(allWords.find((w) => w.id === 'w-你好')?.example, 'curated words keep authored examples')
 })
 

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Mascot } from '../components/Mascot'
+import { StudyGuide } from '../components/StudyGuide'
 import { SpeedPicker } from '../components/SpeedPicker'
 import { ThemePicker } from '../components/ThemePicker'
 import { currentStreak } from '../engine/store'
@@ -22,6 +23,10 @@ export function Profile() {
           <button key={lv} className={`chip ${state.level === lv ? 'chip-mint' : ''}`} onClick={() => { level(lv); toast(`Mục tiêu ${hskLabel(lv)}`) }}>{hskLabel(lv)}</button>
         ))}</div>
       </section>
+      <details className="card">
+        <summary className="h2" style={{ cursor: 'pointer' }}>Phương pháp học hiệu quả (12 cách)</summary>
+        <div style={{ marginTop: 12 }}><StudyGuide /></div>
+      </details>
       <Link className="btn btn-ghost btn-block" to="/start">Xem lại màn hình chào đầu</Link>
       <section className="card stack">
         <div className="h2">Cài đặt</div>

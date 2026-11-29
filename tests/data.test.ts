@@ -2,7 +2,9 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import { allWords, allLessons, allGrammar } from '../src/data/all'
-import generated from '../src/data/hsk-generated.json'
+import generatedRaw from '../src/data/hsk-generated.json'
+import { generatedGrammar, generatedLessons } from '../src/data/generated'
+const generated = { words: generatedRaw.w, grammar: generatedGrammar, lessons: generatedLessons }
 
 test('full dataset covers HSK1-9 vocabulary', () => {
   const counts = [1, 2, 3, 4, 5, 6, 7].map((lv) => allWords.filter((w) => w.hsk === lv).length)

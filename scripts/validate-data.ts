@@ -36,17 +36,35 @@ for (const level of [1, 2, 3, 4]) {
   }
 }
 
-const generated = JSON.parse(readFileSync('src/data/hsk-generated.json', 'utf8')) as { words: typeof words; lessons: typeof lessons; grammar: typeof grammarPoints }
-for (const w of generated.words) {
+const packed = JSON.parse(readFileSync('src/data/hsk-generated.json', 'utf8')) as {
+  w: [string, string, string, string, number][]
+  g: [string, string, string, string, unknown, number][]
+  l: [string, string, number, number[], [string, string, string, number, string[], string, string | null][]][]
+}
+const generatedWords = packed.w.map(([id, hanzi, pinyin, meaning]) => ({ id, hanzi, pinyin, meaning }))
+const generatedGrammar = packed.g.map(([id, title, pattern, explanation, examples, hsk]) => ({ id, title, pattern, explanation, examples, hsk }))
+const generatedLessons = packed.l.map(([id, title, hsk, grammarIdx, exercises]) => ({
+  id, title, hsk,
+  grammarIds: grammarIdx.map((i) => packed.g[i]?.[0]),
+  exercises: exercises.map(([eId, type, prompt, ref, options, answer]) => ({
+    id: eId, type, prompt, options, answer,
+    wordId: ref >= 0 ? packed.w[ref]?.[0] : undefined,
+    grammarId: ref < -1 ? packed.g[-ref - 1]?.[0] : undefined
+  }))
+}))
+for (const w of generatedWords) {
   if (ids.has(w.id)) problems.push(`duplicate generated word id ${w.id}`)
   ids.add(w.id)
   if (!w.hanzi || !w.pinyin || !w.meaning) problems.push(`incomplete generated word ${w.id}`)
 }
-if (generated.grammar.length !== 593) problems.push(`expected 593 grammar topics, got ${generated.grammar.length}`)
-for (const g of generated.grammar) grammarIds.add(g.id)
-for (const l of generated.lessons) {
+if (generatedWords.some((w) => /(?:peddle|fracture|extort|fatigue|renovation|numerous|retort|radical)\b/i.test(w.meaning))) {
+  problems.push('generated word meanings contain untranslated English tails')
+}
+if (generatedGrammar.length !== 593) problems.push(`expected 593 grammar topics, got ${generatedGrammar.length}`)
+for (const g of generatedGrammar) if (g.id) grammarIds.add(g.id)
+for (const l of generatedLessons) {
   if (!l.exercises.some((e) => e.type === 'listen')) problems.push(`no listen exercise in ${l.id}`)
-  for (const gid of l.grammarIds ?? []) if (!grammarIds.has(gid)) problems.push(`lesson ${l.id} references missing grammar ${gid}`)
+  for (const gid of l.grammarIds) if (!gid || !grammarIds.has(gid)) problems.push(`lesson ${l.id} references missing grammar ${gid}`)
   for (const e of l.exercises) {
     if (e.wordId && !ids.has(e.wordId)) problems.push(`lesson ${l.id} references missing word ${e.wordId}`)
     if (e.grammarId && !grammarIds.has(e.grammarId)) problems.push(`lesson ${l.id} references missing grammar ${e.grammarId}`)
