@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>015 · Cài đặt & hồ sơ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../themes/default.css">
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{background:var(--color-bg);font-family:var(--font-sans);color:var(--color-text);margin:0;padding-top:64px}
+button,input,select{font:inherit}button{cursor:pointer;border:0;background:none;color:inherit}[hidden]{display:none!important}
+.phone{background:var(--color-bg);min-height:100vh;max-width:430px;margin:0 auto;padding:16px;box-shadow:var(--shadow-lg);position:relative}
+.phone.wide-768{max-width:768px}.phone.wide-full{max-width:100%}
+.variant{display:none}.variant.active{display:block}
+.variant-tabs{position:fixed;top:0;left:0;right:0;z-index:70;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--color-border);display:flex;justify-content:center;gap:6px;padding:10px 16px;box-shadow:var(--shadow-sm)}
+.variant-tabs .tab{max-width:150px;padding:8px 12px;border-radius:var(--radius-full);background:var(--color-surface-soft);color:var(--color-text-muted);font-size:var(--text-xs);font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:.16s}
+.variant-tabs .tab:hover{color:var(--color-text);transform:translateY(-1px)}.variant-tabs .tab:active{transform:scale(.96)}
+.variant-tabs .tab.active{background:var(--color-primary);color:#fff;box-shadow:var(--shadow-md)}
+.status{display:flex;justify-content:space-between;align-items:center;font-size:var(--text-xs);font-weight:900;color:var(--color-text-muted);padding:2px 4px 12px}.status .icons{display:flex;gap:5px;align-items:center}
+.screen-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.icon-btn{width:38px;height:38px;border-radius:var(--radius-full);background:var(--color-surface);box-shadow:var(--shadow-sm);display:grid;place-items:center;transition:.16s;flex:none}
+.icon-btn:hover{background:var(--color-surface-soft);transform:translateY(-1px)}.icon-btn:active{transform:scale(.92)}
+h1{font-size:var(--text-xl);margin:0;font-weight:900;letter-spacing:-.02em}h2{font-size:var(--text-base);margin:0 0 8px;font-weight:900}h3{font-size:var(--text-sm);margin:0;font-weight:900}
+p{margin:0 0 10px;line-height:1.65}.muted{color:var(--color-text-muted)}.tiny{font-size:var(--text-xs)}
+.card{background:var(--color-surface);border-radius:var(--radius-lg);padding:16px;box-shadow:var(--shadow-md);margin-bottom:14px}
+.card.pink{background:var(--color-surface-soft)}.card.mint{background:#eaf8f3}.card.lilac{background:#f1ecfb}.card.butter{background:#fff5e0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:var(--radius-full);background:var(--color-surface);box-shadow:var(--shadow-sm);font-weight:900;font-size:var(--text-sm);transition:.16s}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow-md)}.btn:active{transform:scale(.96)}
+.btn.primary{background:var(--color-primary);color:#fff}.btn.primary:hover{background:var(--color-primary-hover)}
+.btn.mint{background:var(--color-mint);color:#23483e}.btn.ghost{background:transparent;box-shadow:none;border:1px solid var(--color-border)}.btn.wide{width:100%}
+.btn.danger{background:var(--color-danger);color:#fff}
+.chip{padding:7px 12px;border-radius:var(--radius-full);background:var(--color-surface);border:1px solid var(--color-border);font-size:var(--text-xs);font-weight:800;transition:.16s;white-space:nowrap}
+.chip:hover{border-color:var(--color-primary);color:var(--color-primary-hover)}.chip:active{transform:scale(.95)}
+.chip.on{background:var(--color-primary);border-color:var(--color-primary);color:#fff}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.cn{font-family:var(--font-cn)}.pinyin{color:var(--color-primary-hover);font-size:var(--text-xs);font-weight:800}
+.bottom-nav{position:sticky;bottom:0;margin:18px -16px -16px;padding:10px 16px max(10px,env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--color-border);display:flex;justify-content:space-around;z-index:20;border-radius:var(--radius-lg) var(--radius-lg) 0 0}
+.bottom-nav button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:.66rem;font-weight:800;color:var(--color-text-muted);min-width:56px;padding:4px;border-radius:12px;transition:.16s}
+.bottom-nav button:hover{color:var(--color-primary-hover);background:var(--color-surface-soft)}.bottom-nav button:active{transform:scale(.92)}.bottom-nav button.on{color:var(--color-primary-hover)}
+.toolbar{position:fixed;right:12px;bottom:12px;z-index:90;display:flex;gap:6px;padding:6px;background:rgba(255,255,255,.94);border:1px solid var(--color-border);border-radius:var(--radius-full);box-shadow:var(--shadow-lg);backdrop-filter:blur(10px)}
+.toolbar button{min-width:34px;height:34px;border-radius:var(--radius-full);padding:0 8px;font-size:var(--text-xs);font-weight:900;display:grid;place-items:center;transition:.16s}
+.toolbar button:hover{background:var(--color-surface-soft)}.toolbar button:active{transform:scale(.9)}.toolbar button.on{background:var(--color-primary);color:#fff}
+.theme-menu{position:fixed;right:12px;bottom:58px;z-index:91;background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);box-shadow:var(--shadow-lg);padding:8px;min-width:150px}
+.theme-menu button{display:block;width:100%;text-align:left;padding:8px 10px;border-radius:10px;font-size:var(--text-xs);font-weight:800}.theme-menu button:hover{background:var(--color-surface-soft)}
+.toast{position:fixed;left:50%;bottom:70px;transform:translate(-50%,14px);z-index:100;background:#33323a;color:#fff;border-radius:var(--radius-full);padding:10px 18px;font-size:var(--text-sm);font-weight:800;opacity:0;pointer-events:none;transition:.22s;box-shadow:var(--shadow-lg);max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+[data-annotation]{position:relative}
+body.show-annotations [data-annotation]:hover::after,body.show-annotations [data-annotation]:focus-visible::after{content:attr(data-annotation);position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);width:max-content;max-width:220px;background:#33323a;color:#fff;font-family:var(--font-sans);font-size:.7rem;font-weight:700;line-height:1.35;padding:7px 10px;border-radius:10px;z-index:60;box-shadow:var(--shadow-md);pointer-events:none;white-space:normal}
+/* sketch-specific */
+.setting-row{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--color-border);border-radius:10px;transition:.15s}
+.setting-row:last-child{border-bottom:0}.setting-row:hover{background:var(--color-surface-soft);padding-left:8px}.setting-row:active{transform:scale(.99)}
+.setting-icon{width:38px;height:38px;border-radius:var(--radius-sm);display:grid;place-items:center;flex:none;background:var(--color-surface-soft)}
+.setting-row > div:nth-child(2){flex:1;min-width:0}
+.toggle{width:46px;height:26px;border-radius:var(--radius-full);background:var(--color-border);padding:3px;flex:none;transition:.2s;position:relative}
+.toggle::after{content:"";display:block;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:var(--shadow-sm);transition:.2s}
+.toggle.on{background:var(--color-primary)}.toggle.on::after{transform:translateX(20px)}
+.segment{display:flex;background:var(--color-surface-soft);border-radius:var(--radius-full);padding:3px;gap:2px}
+.segment button{padding:6px 10px;border-radius:var(--radius-full);font-size:.7rem;font-weight:900;transition:.16s}
+.segment button:hover{color:var(--color-primary-hover)}.segment button.on{background:#fff;box-shadow:var(--shadow-sm)}
+.avatar{width:74px;height:74px;border-radius:var(--radius-full);background:#fff;box-shadow:var(--shadow-md);display:grid;place-items:center;position:relative;flex:none}
+.avatar::before,.avatar::after{content:"";position:absolute;top:26px;width:11px;height:14px;border-radius:50%;background:#33323a}.avatar::before{left:19px}.avatar::after{right:19px}
+.avatar .nose{position:absolute;top:42px;width:9px;height:6px;border-radius:50%;background:var(--color-primary)}
+.avatar .mouth{position:absolute;top:50px;width:16px;height:8px;border:2px solid #33323a;border-top:0;border-radius:0 0 10px 10px}
+.sheet-backdrop[hidden]{display:none!important}
+.sheet-backdrop{position:fixed;inset:0;background:rgba(51,50,58,.35);z-index:80;display:flex;align-items:flex-end;justify-content:center;backdrop-filter:blur(2px)}
+.sheet{width:100%;max-width:430px;background:#fff;border-radius:var(--radius-xl) var(--radius-xl) 0 0;padding:20px 16px max(20px,env(safe-area-inset-bottom));box-shadow:var(--shadow-lg);animation:rise .22s ease-out}
+@keyframes rise{from{transform:translateY(40px);opacity:.4}to{transform:translateY(0);opacity:1}}
+.field{margin-bottom:12px}.field label{display:block;font-size:var(--text-xs);font-weight:900;margin-bottom:5px}
+.field input,.field select{width:100%;padding:11px 12px;border-radius:var(--radius-sm);border:1px solid var(--color-border);outline:0;background:var(--color-bg);font-size:var(--text-sm)}
+.field input:focus,.field select:focus{border-color:var(--color-primary)}
+</style>
+</head>
+<body>
+<nav class="variant-tabs" aria-label="Biến thể thiết kế">
+  <button class="tab active" data-variant="a">A · Cài đặt</button>
+  <button class="tab" data-variant="b">B · Hồ sơ</button>
+  <button class="tab" data-variant="c">C · Dữ liệu</button>
+</nav>
+
+<main class="phone" id="phone">
+
+<!-- ============ VARIANT A ============ -->
+<section class="variant active" id="variant-a">
+  <div class="status"><span>9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11"><path d="M1 4a9 9 0 0 1 13 0M3.5 6.5a5.5 5.5 0 0 1 8 0M6 9a2 2 0 0 1 3 0" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg><svg width="16" height="11" viewBox="0 0 16 11"><rect x="1" y="1" width="12" height="9" rx="2.5" stroke="currentColor" stroke-width="1.4" fill="none"/><rect x="2.6" y="2.6" width="8" height="5.8" rx="1" fill="currentColor"/></svg></span></div>
+  <header class="screen-head"><div style="flex:1"><div class="tiny muted">TÙY CHỈNH</div><h1>Cài đặt</h1></div><button class="icon-btn" data-toast="Trợ giúp cài đặt" aria-label="Trợ giúp"><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M9 8v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="5.3" r="1" fill="currentColor"/></svg></button></header>
+  <div class="card" style="padding:6px 14px">
+    <div class="setting-row" data-setting="Mục tiêu ngày"><span class="setting-icon"><svg width="19" height="19" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" stroke="var(--color-primary-hover)" stroke-width="1.7" fill="none"/><circle cx="10" cy="10" r="3" stroke="var(--color-primary-hover)" stroke-width="1.7" fill="none"/></svg></span><div><div style="font-weight:900;font-size:var(--text-sm)">Mục tiêu mỗi ngày</div><div class="tiny muted" id="goalValue">10 phút · 20 từ</div></div><button class="chip" id="goalEdit">Đổi</button></div>
+    <div class="setting-row" data-setting="Nhắc nhở"><span class="setting-icon"><svg width="19" height="19" viewBox="0 0 20 20"><path d="M5 14V9a5 5 0 0 1 10 0v5l1.5 2H3.5L5 14Z" stroke="var(--color-lilac)" stroke-width="1.6" fill="none"/></svg></span><div><div style="font-weight:900;font-size:var(--text-sm)">Nhắc nhở học</div><div class="tiny muted" id="remindValue">19:00 mỗi ngày</div></div><button class="toggle on" id="remindToggle" aria-label="Bật nhắc nhở"></button></div>
+    <div class="setting-row" data-setting="Giọng đọc"><span class="setting-icon"><svg width="19" height="19" viewBox="0 0 20 20"><path d="M4 8v4h3l4 3V5L7 8H4Z" fill="var(--color-success)"/><path d="M13 7a4 4 0 0 1 0 6" stroke="var(--color-success)" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></span><div><div style="font-weight:900;font-size:var(--text-sm)">Giọng đọc ưa thích</div><div class="tiny muted">Chuẩn Bắc Kinh · nữ</div></div><button class="chip" data-toast="Chọn giọng đọc">Chọn</button></div>
+    <div class="setting-row" data-setting="Giao diện"><span class="setting-icon"><svg width="19" height="19" viewBox="0 0 18 18"><circle cx="9" cy="9" r="7" stroke="var(--color-butter)" stroke-width="1.6" fill="none"/><path d="M9 2a7 7 0 0 0 0 14Z" fill="var(--color-butter)"/></svg></span><div><div style="font-weight:900;font-size:var(--text-sm)">Giao diện</div><div class="tiny muted">Mascot pastel · mặc định</div></div><button class="chip" data-toast="Chủ đề: Mascot pastel">Sửa</button></div>
+  </div>
+  <h2 style="margin:16px 0 8px">Học tập</h2>
+  <div class="card" style="padding:6px 14px">
+    <div class="setting-row" data-setting="Pinyin"><span class="setting-icon"><svg width="19" height="19" viewBox="0 0 20 20"><text x="2" y="15" font-size="13" font-weight="800" fill="var(--color-primary-hover)">pīn</text></svg></span><div style="flex:1"><div style="font-weight:900;font-size:var(--text-sm)">Hiện pinyin</div><div class="tiny muted">Hiện trên HSK1–HSK2</div></div><button class="toggle on" id="pinyinToggle" aria-label="Hiện pinyin"></button></div>
+    <div class="setting-row" data-setting="Phản hồi"><span class="setting-icon"><svg width="19" height="19" viewBox="0 0 20 20"><path d="M3 5h14v10H8l-5 3V5Z" stroke="var(--color-mint)" stroke-width="1.6" fill="none"/></svg></span><div style="flex:1"><div style="font-weight:900;font-size:var(--text-sm)">Âm thanh & rung</div><div class="tiny muted">Phản hồi khi trả lời đúng</div></div><button class="toggle on" id="soundToggle" aria-label="Âm thanh"></button></div>
+  </div>
+  <div class="card lilac"><div class="tiny muted">GÓI HỌC</div><div style="font-weight:900;margin-top:4px">HSK1 → HSK4 · Đang học HSK2</div><button class="chip" style="margin-top:10px" data-toast="Đổi lộ trình học">Đổi lộ trình</button></div>
+  <nav class="bottom-nav" aria-label="Điều hướng"><button data-toast="Trang chủ"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 9 10 3l7 6v8h-5v-5H8v5H3V9Z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>Home</button><button data-toast="Học"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 16 8 10l3 3 6-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Học</button><button data-toast="Từ vựng"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="13" rx="3" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M7 4v13" stroke="currentColor" stroke-width="1.6"/></svg>Từ</button><button class="on"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3.2" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M4 17c0-3.3 2.7-5 6-5s6 1.7 6 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>Mine</button></nav>
+</section>
+
+<!-- ============ VARIANT B ============ -->
+<section class="variant" id="variant-b">
+  <div class="status"><span>9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11"><path d="M1 4a9 9 0 0 1 13 0M3.5 6.5a5.5 5.5 0 0 1 8 0M6 9a2 2 0 0 1 3 0" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg><svg width="16" height="11" viewBox="0 0 16 11"><rect x="1" y="1" width="12" height="9" rx="2.5" stroke="currentColor" stroke-width="1.4" fill="none"/><rect x="2.6" y="2.6" width="8" height="5.8" rx="1" fill="currentColor"/></svg></span></div>
+  <header class="screen-head"><div style="flex:1"><div class="tiny muted">HỒ SƠ</div><h1>Minh</h1></div><button class="icon-btn" data-toast="Chia sẻ hồ sơ"><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="4" cy="9" r="2" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="14" cy="4" r="2" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="14" cy="14" r="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="m6 8 6-3M6 10l6 3" stroke="currentColor" stroke-width="1.5"/></svg></button></header>
+  <div class="card pink" style="text-align:center;padding:20px">
+    <div class="avatar" style="margin:0 auto 10px"><span class="nose"></span><span class="mouth"></span></div>
+    <div style="font-size:var(--text-xl);font-weight:900" id="profileName">Minh</div>
+    <div class="tiny muted">@minh.hoc · Tham gia 14/09/2026</div>
+    <div class="chips" style="justify-content:center;margin-top:12px"><span class="chip on">Cấp 7</span><span class="chip">HSK2</span><span class="chip">12 ngày streak</span></div>
+    <button class="btn ghost" id="editProfile" style="margin-top:14px">Sửa hồ sơ</button>
+  </div>
+  <div class="card"><div class="tiny muted">TIẾN TRÌNH</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px;text-align:center">
+      <div style="background:var(--color-surface-soft);border-radius:var(--radius-md);padding:12px 6px"><div style="font-size:var(--text-xl);font-weight:900">340</div><div class="tiny muted">từ đã học</div></div>
+      <div style="background:#eaf8f3;border-radius:var(--radius-md);padding:12px 6px"><div style="font-size:var(--text-xl);font-weight:900">1.240</div><div class="tiny muted">XP tuần</div></div>
+      <div style="background:#f1ecfb;border-radius:var(--radius-md);padding:12px 6px"><div style="font-size:var(--text-xl);font-weight:900">18</div><div class="tiny muted">bài hoàn thành</div></div>
+    </div>
+  </div>
+  <div class="card" style="padding:6px 14px">
+    <div class="setting-row"><span class="setting-icon"><svg width="18" height="18" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3" stroke="var(--color-primary-hover)" stroke-width="1.6" fill="none"/><path d="M4 17c0-3 2.7-4.5 6-4.5s6 1.5 6 4.5" stroke="var(--color-primary-hover)" stroke-width="1.6" fill="none"/></svg></span><div><div style="font-weight:900;font-size:var(--text-sm)">Email</div><div class="tiny muted">minh@example.com</div></div></div>
+    <div class="setting-row"><span class="setting-icon"><svg width="18" height="18" viewBox="0 0 20 20"><rect x="3" y="5" width="14" height="10" rx="2" stroke="var(--color-mint)" stroke-width="1.6" fill="none"/><path d="M3 8h14" stroke="var(--color-mint)" stroke-width="1.6"/></svg></span><div><div style="font-weight:900;font-size:var(--text-sm)">Ngôn ngữ giao diện</div><div class="tiny muted">Tiếng Việt</div></div></div>
+  </div>
+  <button class="btn ghost wide" id="settingsShortcut">Đến cài đặt</button>
+  <nav class="bottom-nav" aria-label="Điều hướng"><button data-toast="Trang chủ"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 9 10 3l7 6v8h-5v-5H8v5H3V9Z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>Home</button><button data-toast="Học"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 16 8 10l3 3 6-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Học</button><button data-toast="Từ vựng"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="13" rx="3" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M7 4v13" stroke="currentColor" stroke-width="1.6"/></svg>Từ</button><button class="on"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3.2" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M4 17c0-3.3 2.7-5 6-5s6 1.7 6 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>Mine</button></nav>
+</section>
+
+<!-- ============ VARIANT C ============ -->
+<section class="variant" id="variant-c">
+  <div class="status"><span>9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11"><path d="M1 4a9 9 0 0 1 13 0M3.5 6.5a5.5 5.5 0 0 1 8 0M6 9a2 2 0 0 1 3 0" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg><svg width="16" height="11" viewBox="0 0 16 11"><rect x="1" y="1" width="12" height="9" rx="2.5" stroke="currentColor" stroke-width="1.4" fill="none"/><rect x="2.6" y="2.6" width="8" height="5.8" rx="1" fill="currentColor"/></svg></span></div>
+  <header class="screen-head"><button class="icon-btn" data-toast="Quay lại cài đặt"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M11 3 5 9l6 6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></button><div style="flex:1;text-align:center"><div class="tiny muted">QUẢN LÝ DỮ LIỆU</div><h1>Dữ liệu & sao lưu</h1></div></header>
+  <div class="card mint"><div style="display:flex;align-items:center;gap:10px"><div class="setting-icon" style="background:#d5f0e6"><svg width="19" height="19" viewBox="0 0 20 20"><path d="M4 6a6 6 0 0 1 12 0v8a6 6 0 0 1-12 0V6Z" stroke="var(--color-success)" stroke-width="1.6" fill="none"/><path d="m7 10 2 2 4-4" stroke="var(--color-success)" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></div><div style="flex:1"><div style="font-weight:900;font-size:var(--text-sm)">Dữ liệu trên thiết bị</div><div class="tiny muted">Cập nhật lần cuối: hôm nay, 09:24</div></div><span class="chip on">Ổn</span></div></div>
+  <div class="card" style="padding:6px 14px">
+    <div class="setting-row" data-action="export"><span class="setting-icon"><svg width="19" height="19" viewBox="0 0 20 20"><path d="M10 3v9M6 8l4 4 4-4M4 15h12" stroke="var(--color-lilac)" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div style="flex:1"><div style="font-weight:900;font-size:var(--text-sm)">Xuất JSON</div><div class="tiny muted">Tải toàn bộ tiến trình & từ vựng</div></div><button class="chip" id="exportBtn">Xuất</button></div>
+    <div class="setting-row" data-action="sync"><span class="setting-icon"><svg width="19" height="19" viewBox="0 0 20 20"><path d="M16 7A6 6 0 0 0 5 6M4 13a6 6 0 0 0 11 1" stroke="var(--color-primary-hover)" stroke-width="1.7" fill="none" stroke-linecap="round"/><path d="M5 3v4h4M15 17v-4h-4" stroke="var(--color-primary-hover)" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div style="flex:1"><div style="font-weight:900;font-size:var(--text-sm)">Đồng bộ đám mây</div><div class="tiny muted" id="syncStatus">Chưa bật · thiết bị này</div></div><button class="toggle" id="syncToggle" aria-label="Đồng bộ đám mây"></button></div>
+    <div class="setting-row" data-action="offline"><span class="setting-icon"><svg width="19" height="19" viewBox="0 0 20 20"><path d="M3 13a7 7 0 0 1 14 0M6 16a3.5 3.5 0 0 1 8 0" stroke="var(--color-butter)" stroke-width="1.7" fill="none" stroke-linecap="round"/><circle cx="10" cy="17" r="1.2" fill="var(--color-butter)"/></svg></span><div style="flex:1"><div style="font-weight:900;font-size:var(--text-sm)">Gói offline HSK2</div><div class="tiny muted">84 MB · đã tải 62 MB</div></div><button class="chip" id="offlineBtn">Tiếp tục</button></div>
+  </div>
+  <div class="card"><div class="tiny muted">BỘ NHỚ</div><div class="progress-track" style="margin:8px 0"><div class="progress-fill" id="storageBar" style="width:74%"></div></div><div class="tiny muted" id="storageText">62 / 84 MB đã tải · 74%</div></div>
+  <div class="card" style="border:2px solid var(--color-danger)"><h2 style="color:var(--color-danger)">Vùng nguy hiểm</h2><p class="tiny muted">Xóa toàn bộ tiến trình, từ đã lưu và huy hiệu. Không thể hoàn tác.</p><button class="btn danger wide" id="resetBtn">Đặt lại tiến trình</button></div>
+  <nav class="bottom-nav" aria-label="Điều hướng"><button data-toast="Trang chủ"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 9 10 3l7 6v8h-5v-5H8v5H3V9Z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>Home</button><button data-toast="Học"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 16 8 10l3 3 6-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Học</button><button data-toast="Từ vựng"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="13" rx="3" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M7 4v13" stroke="currentColor" stroke-width="1.6"/></svg>Từ</button><button class="on"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3.2" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M4 17c0-3.3 2.7-5 6-5s6 1.7 6 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>Mine</button></nav>
+</section>
+</main>
+
+<div id="editSheet" class="sheet-backdrop" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label="Sửa hồ sơ">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px"><h2 style="margin:0">Sửa hồ sơ</h2><button class="icon-btn" id="closeEdit" aria-label="Đóng"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    <div class="field"><label for="nameField">Tên hiển thị</label><input id="nameField" value="Minh"></div>
+    <div class="field"><label for="handleField">Tên người dùng</label><input id="handleField" value="minh.hoc"></div>
+    <div class="field"><label for="levelField">Trình độ hiện tại</label><select id="levelField"><option>HSK1</option><option selected>HSK2</option><option>HSK3</option><option>HSK4</option></select></div>
+    <button class="btn primary wide" id="saveProfile">Lưu thay đổi</button>
+  </div>
+</div>
+
+<div id="confirmModal" class="sheet-backdrop" hidden style="align-items:center">
+  <div class="sheet" style="max-width:360px;border-radius:var(--radius-lg);text-align:center" role="alertdialog" aria-modal="true" aria-label="Xác nhận">
+    <div style="width:52px;height:52px;border-radius:50%;background:#ffecec;display:grid;place-items:center;margin:0 auto 12px"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 4 2 20h20L12 4Z" stroke="var(--color-danger)" stroke-width="1.8" fill="none" stroke-linejoin="round"/><path d="M12 10v5" stroke="var(--color-danger)" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="18" r="1" fill="var(--color-danger)"/></svg></div>
+    <h2 style="margin-bottom:6px" id="confirmTitle">Đặt lại tiến trình?</h2>
+    <p class="tiny muted" id="confirmText">Toàn bộ XP, streak, từ đã lưu và huy hiệu sẽ bị xóa vĩnh viễn.</p>
+    <div style="display:flex;gap:10px;margin-top:16px"><button class="btn ghost" style="flex:1" id="confirmCancel">Hủy</button><button class="btn danger" style="flex:1" id="confirmYes">Xác nhận</button></div>
+  </div>
+</div>
+
+<aside class="toolbar" aria-label="Công cụ xem sketch">
+  <button id="themeBtn" title="Chủ đề" aria-label="Chủ đề"><svg width="16" height="16" viewBox="0 0 18 18"><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M9 2a7 7 0 0 0 0 14Z" fill="currentColor"/></svg></button>
+  <button data-view="375" title="375px" aria-label="Viewport 375">375</button>
+  <button data-view="768" title="768px" aria-label="Viewport 768">768</button>
+  <button data-view="full" title="Full" aria-label="Viewport đầy" style="font-size:.68rem">Full</button>
+  <button id="annotBtn" title="Chú thích" aria-label="Chú thích" data-annotation="Bật ghi chú thiết kế, rồi di chuột vào vùng có ghi chú">A</button>
+</aside>
+<div class="theme-menu" id="themeMenu" hidden><div class="tiny muted" style="padding:4px 10px 6px">CHỦ ĐỀ</div><button id="themeDefault">Mặc định · default</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.classList.remove('show'),1900)}
+$$('.variant-tabs .tab').forEach(b=>b.addEventListener('click',()=>{$$('.variant-tabs .tab').forEach(x=>x.classList.toggle('active',x===b));$$('.variant').forEach(v=>v.classList.toggle('active',v.id==='variant-'+b.dataset.variant));window.scrollTo({top:0,behavior:'smooth'})}));
+$$('[data-toast]').forEach(b=>b.addEventListener('click',()=>toast(b.dataset.toast)));
+$$('[data-view]').forEach(b=>b.addEventListener('click',()=>{const p=$('#phone');p.classList.remove('wide-768','wide-full');if(b.dataset.view!=='375')p.classList.add(b.dataset.view==='768'?'wide-768':'wide-full');$$('[data-view]').forEach(x=>x.classList.toggle('on',x===b));toast('Chiều rộng: '+b.dataset.view+'px')}));
+$('#themeBtn').addEventListener('click',()=>{const m=$('#themeMenu');m.hidden=!m.hidden});
+$('#themeDefault').addEventListener('click',()=>{document.documentElement.dataset.theme='default';$('#themeMenu').hidden=true;toast('Chủ đề: mặc định')});
+$('#annotBtn').addEventListener('click',()=>{const on=document.body.classList.toggle('show-annotations');$('#annotBtn').classList.toggle('on',on);toast(on?'Ghi chú thiết kế: bật':'Ghi chú thiết kế: tắt')});
+
+/* A: settings */
+$$('.toggle').forEach(t=>t.addEventListener('click',()=>{t.classList.toggle('on');const label=t.id==='remindToggle'?'Nhắc nhở':t.id==='pinyinToggle'?'Pinyin':t.id==='soundToggle'?'Âm thanh':t.id==='syncToggle'?'Đồng bộ':'Tùy chọn';toast(label+': '+(t.classList.contains('on')?'bật':'tắt'))}));
+$('#goalEdit').addEventListener('click',()=>{const opts=['5 phút · 10 từ','10 phút · 20 từ','15 phút · 30 từ','20 phút · 40 từ'],cur=opts.indexOf($('#goalValue').textContent.trim()),next=opts[(cur+1)%opts.length];$('#goalValue').textContent=next;toast('Mục tiêu mới: '+next)});
+
+/* B: profile edit sheet */
+$('#editProfile').addEventListener('click',()=>{$('#nameField').value=$('#profileName').textContent;$('#editSheet').hidden=false});
+$('#closeEdit').addEventListener('click',()=>{$('#editSheet').hidden=true});
+$('#editSheet').addEventListener('click',e=>{if(e.target===$('#editSheet'))$('#editSheet').hidden=true});
+$('#saveProfile').addEventListener('click',()=>{const n=$('#nameField').value.trim()||'Minh';$('#profileName').textContent=n;toast('Hồ sơ đã cập nhật · '+n);$('#editSheet').hidden=true});
+$('#settingsShortcut').addEventListener('click',()=>{$$('.tab').forEach(x=>x.classList.toggle('active',x.dataset.variant==='a'));$$('.variant').forEach(v=>v.classList.toggle('active',v.id==='variant-a'));window.scrollTo({top:0,behavior:'smooth'})});
+
+/* C: data controls */
+let pendingConfirm=null;
+function confirmDialog(title,text,onYes){$('#confirmTitle').textContent=title;$('#confirmText').textContent=text;pendingConfirm=onYes;$('#confirmModal').hidden=false}
+$('#confirmCancel').addEventListener('click',()=>{pendingConfirm=null;$('#confirmModal').hidden=true;toast('Đã hủy')});
+$('#confirmYes').addEventListener('click',()=>{const fn=pendingConfirm;pendingConfirm=null;$('#confirmModal').hidden=true;if(fn)fn()});
+$('#exportBtn').addEventListener('click',()=>confirmDialog('Xuất dữ liệu?','Tạo tệp JSON gồm 340 từ, 18 bài học và 6 huy hiệu. Tệp sẽ được tải xuống thiết bị.',()=>toast('Đã tạo chinese-learning-export.json')));
+$('#syncToggle').addEventListener('click',e=>setTimeout(()=>{const on=e.currentTarget.classList.contains('on');$('#syncStatus').textContent=on?'Đã bật · đồng bộ tự động':'Chưa bật · thiết bị này';toast(on?'Đồng bộ đám mây đã bật':'Đồng bộ đám mây đã tắt')},30));
+let download=62;
+$('#offlineBtn').addEventListener('click',()=>{const b=$('#offlineBtn');if(b.textContent==='Tiếp tục'){download=84;b.textContent='Hoàn tất';$('#storageBar').style.width='100%';$('#storageText').textContent='84 / 84 MB đã tải · 100%';toast('Đã tải gói offline HSK2')}else{toast('Gói offline HSK2 đã sẵn sàng')}});
+$('#resetBtn').addEventListener('click',()=>confirmDialog('Đặt lại tiến trình?','Toàn bộ XP, streak, từ đã lưu và huy hiệu sẽ bị xóa vĩnh viễn. Không thể hoàn tác.',()=>toast('Tiến trình đã được đặt lại')));
+</script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>008 — Giải thích ngữ pháp | Sketch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../themes/default.css">
+<style>
+*{box-sizing:border-box}
+body { background: var(--color-bg); font-family: var(--font-sans); color: var(--color-text); margin:0; padding-top:64px; }
+.phone { background:var(--color-bg); min-height:100vh; max-width:430px; margin:0 auto; padding:16px; box-shadow:var(--shadow-lg); }
+h1,h2,h3,h4,p{margin:0}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;transition:all .15s ease}
+button:hover{filter:brightness(1.06)} button:active{transform:scale(.95)}
+svg{display:block}
+#variant-nav{position:fixed;top:0;left:0;right:0;z-index:9998;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--color-border);padding:8px 12px;display:flex;gap:6px;align-items:center;justify-content:center}
+.variant-tab{font-size:var(--text-xs);font-weight:800;padding:8px 12px;border-radius:var(--radius-full);color:var(--color-text-muted);background:var(--color-bg);white-space:nowrap}
+.variant-tab.active{background:var(--color-primary);color:#fff;box-shadow:var(--shadow-md)}
+#sketch-tools{position:fixed;bottom:12px;right:12px;z-index:9999;font-family:system-ui;font-size:11px;background:rgba(35,32,40,.85);color:#fff;padding:7px 9px;border-radius:10px;opacity:.42;transition:opacity .2s;display:flex;gap:6px;align-items:center;flex-wrap:wrap;max-width:310px}
+#sketch-tools:hover{opacity:1}
+#sketch-tools button,#sketch-tools select{font-size:11px;background:#fff;color:#232028;border:0;border-radius:6px;padding:4px 6px;cursor:pointer}
+#sketch-tools button.active{background:var(--color-primary);color:#fff}
+#sketch-tools label{display:flex;gap:3px;align-items:center;cursor:pointer}
+.status{display:flex;justify-content:space-between;align-items:center;font-size:var(--text-xs);font-weight:800;color:var(--color-text-muted);padding:2px 4px 12px}
+.status .battery{display:inline-flex;gap:3px;align-items:center}.status .battery i{display:inline-block;width:3px;height:9px;background:var(--color-text-muted);border-radius:1px}
+.screen-head{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.icon-btn{width:34px;height:34px;border-radius:50%;background:var(--color-surface);box-shadow:var(--shadow-sm);display:grid;place-items:center;font-size:18px}
+.screen-head .titles small{display:block;font-size:var(--text-xs);color:var(--color-text-muted);font-weight:700}
+.screen-head .titles strong{font-size:var(--text-lg)}
+.card{background:var(--color-surface);border-radius:var(--radius-lg);padding:16px;box-shadow:var(--shadow-md);margin-bottom:14px}
+.card.soft{background:var(--color-surface-soft)}.card.mint{background:#eaf8f3}.card.lilac{background:#f2eefa}.card.butter{background:#fff7e5}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:var(--radius-full);padding:11px 18px;font-weight:800;font-size:var(--text-sm);background:var(--color-primary);color:#fff;box-shadow:var(--shadow-md)}
+.btn.mint{background:var(--color-mint);color:#23493f}.btn.ghost{background:var(--color-surface);color:var(--color-text);box-shadow:var(--shadow-sm);border:1px solid var(--color-border)}
+.btn.lilac{background:var(--color-lilac);color:#fff}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none!important}
+.btn-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.muted{color:var(--color-text-muted);font-size:var(--text-sm);font-weight:600}.tiny{font-size:var(--text-xs);color:var(--color-text-muted);font-weight:700}
+.cn{font-family:var(--font-cn)}
+.pill{display:inline-block;border-radius:var(--radius-full);padding:3px 10px;font-size:var(--text-xs);font-weight:800;background:#f6eef1;color:var(--color-primary)}
+.bottom-nav{display:flex;justify-content:space-around;background:var(--color-surface);border-top:1px solid var(--color-border);border-radius:var(--radius-lg) var(--radius-lg) 0 0;padding:10px 4px calc(10px + env(safe-area-inset-bottom));margin:24px -16px -16px;box-shadow:0 -6px 20px rgba(51,50,58,.06)}
+.bottom-nav button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:800;color:var(--color-text-muted);padding:4px 10px;border-radius:12px}
+.bottom-nav button.active{color:var(--color-primary);background:var(--color-surface-soft)}
+.panda{position:relative;width:38px;height:38px;flex:none}
+.panda .ear{position:absolute;top:0;width:13px;height:13px;background:#33323a;border-radius:50%}.panda .ear.l{left:1px}.panda .ear.r{right:1px}
+.panda .face{position:absolute;top:6px;left:3px;width:32px;height:30px;background:#fff;border:2px solid #33323a;border-radius:50%}
+.panda .eye{position:absolute;top:8px;width:7px;height:9px;background:#33323a;border-radius:50%}.panda .eye.l{left:8px}.panda .eye.r{right:8px}
+.panda .nose{position:absolute;top:19px;left:16px;width:6px;height:4px;background:var(--color-primary);border-radius:50%}
+[data-annotation]{position:relative;cursor:help}
+body.show-annotations [data-annotation]:hover::after{content:attr(data-annotation);position:absolute;left:0;bottom:calc(100% + 6px);z-index:50;background:#232028;color:#fff;font-size:10px;font-weight:700;font-family:system-ui;line-height:1.3;white-space:normal;width:max-content;max-width:230px;padding:6px 8px;border-radius:6px;box-shadow:var(--shadow-md);pointer-events:none}
+#toast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,12px);background:#232028;color:#fff;padding:10px 16px;border-radius:var(--radius-full);font-size:var(--text-sm);font-weight:700;z-index:10000;opacity:0;pointer-events:none;transition:all .25s;box-shadow:var(--shadow-lg);max-width:85vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* 008 */
+.chunk{display:inline-flex;flex-direction:column;align-items:center;gap:4px;padding:9px 10px;border-radius:var(--radius-md);margin:3px;min-width:56px;cursor:pointer;border:2px solid transparent}
+.chunk:hover{transform:translateY(-2px)}
+.chunk .han{font-family:var(--font-cn);font-size:var(--text-xl);font-weight:700}.chunk .py{font-size:var(--text-xs);font-weight:700;opacity:.75}.chunk .vi{font-size:10px;font-weight:800;color:var(--color-text-muted)}
+.chunk.sel{box-shadow:var(--shadow-md);transform:translateY(-3px)}
+.chunk.c1{background:#ffe6ec;color:#a83251}.chunk.c2{background:#e3f6ef;color:#24715a}.chunk.c3{background:#eee8fb;color:#5c469c}.chunk.c4{background:#fff3d8;color:#9a6a0b}
+.chunk.c1.sel{border-color:#ef8fa6}.chunk.c2.sel{border-color:#8fd4c1}.chunk.c3.sel{border-color:#b9a5e3}.chunk.c4.sel{border-color:#ffd783}
+.gloss{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center}
+.gloss .gl{font-size:var(--text-sm);font-weight:800;padding:5px 9px;border-radius:var(--radius-sm)}
+.legend{display:flex;gap:8px;flex-wrap:wrap}.legend span{font-size:10px;font-weight:800;padding:4px 8px;border-radius:var(--radius-full)}
+.sheet{position:fixed;left:0;right:0;bottom:0;background:var(--color-surface);border-radius:var(--radius-xl) var(--radius-xl) 0 0;box-shadow:0 -12px 36px rgba(51,50,58,.2);padding:20px;z-index:9997;transform:translateY(110%);transition:transform .25s ease;max-width:430px;margin:0 auto}
+.sheet.open{transform:translateY(0)}
+.sheet::before{content:'';display:block;width:38px;height:4px;background:var(--color-border);border-radius:4px;margin:0 auto 12px}
+.chip{padding:8px 14px;border-radius:var(--radius-full);background:var(--color-surface);box-shadow:var(--shadow-sm);border:2px solid transparent;font-size:var(--text-sm);font-weight:800;margin:3px}
+.chip.active{border-color:var(--color-lilac);background:#f2eefa}
+.bubble{max-width:86%;padding:10px 14px;border-radius:var(--radius-lg);margin-bottom:10px;font-size:var(--text-sm);font-weight:700;line-height:1.5}
+.bubble.them{background:var(--color-surface);box-shadow:var(--shadow-sm);border-bottom-left-radius:6px}
+.bubble.me{background:#e3f6ef;margin-left:auto;border-bottom-right-radius:6px}
+.bubble mark{background:var(--color-butter);border-radius:4px;padding:0 2px;cursor:pointer}
+.role{font-size:10px;font-weight:800;color:var(--color-text-muted);margin-bottom:3px}
+</style>
+</head>
+<body>
+<div id="variant-nav">
+  <button class="variant-tab active" data-v="a">A: Thẻ câu</button>
+  <button class="variant-tab" data-v="b">B: Công thức</button>
+  <button class="variant-tab" data-v="c">C: Trong hội thoại</button>
+</div>
+<main class="phone">
+<section class="variant" id="variant-a">
+  <div class="status"><span>9:41</span><span class="battery">▮▮▮ <i></i><i></i><i></i></span></div>
+  <div class="screen-head"><button class="icon-btn" data-toast="Quay lại bài học">‹</button><div class="titles"><small>Bài 4 · Ngữ pháp</small><strong data-annotation="Giải thích ngữ pháp bằng màu sắc">Câu đơn giản</strong></div><div class="panda" aria-hidden="true"><span class="ear l"></span><span class="ear r"></span><span class="face"></span><span class="eye l"></span><span class="eye r"></span><span class="nose"></span></div></div>
+  <div class="card lilac" style="text-align:center"><p class="muted">Chạm vào một từ để xem giải thích</p><div id="a-chunks" style="margin-top:10px" data-annotation="Mỗi màu là một vai trò ngữ pháp"></div></div>
+  <div class="card"><h3 style="font-size:var(--text-sm);margin-bottom:8px">Dịch từng phần</h3><div class="gloss" id="a-gloss"></div></div>
+  <div class="card soft" id="a-detail"><strong id="a-detail-title">Chưa chọn từ</strong><p class="muted" id="a-detail-text">Chạm vào các ô màu ở trên để xem vai trò của từng từ.</p></div>
+  <div class="legend"><span style="background:#ffe6ec;color:#a83251">Chủ ngữ</span><span style="background:#e3f6ef;color:#24715a">Động từ</span><span style="background:#eee8fb;color:#5c469c">Động từ phụ</span><span style="background:#fff3d8;color:#9a6a0b">Tân ngữ</span></div>
+  <div class="btn-row" style="margin-top:12px"><button class="btn ghost" id="a-play">► Nghe câu</button><button class="btn ghost" data-toast="Đã lưu câu vào sổ tay">＋ Lưu câu</button></div>
+  <div class="bottom-nav"><button class="active">▤<span>Học</span></button><button>♫<span>Nghe</span></button><button>✎<span>Viết</span></button><button>☺<span>Của tôi</span></button></div>
+</section>
+
+<section class="variant" id="variant-b" hidden>
+  <div class="status"><span>9:41</span><span class="battery">▮▮▮ <i></i><i></i><i></i></span></div>
+  <div class="screen-head"><button class="icon-btn" data-toast="Quay lại">‹</button><div class="titles"><small>Công thức · Mẫu câu</small><strong data-annotation="Công thức A 喜欢 B, thay A/B bằng chip">A 喜欢 B</strong></div><div class="panda" aria-hidden="true"><span class="ear l"></span><span class="ear r"></span><span class="face"></span><span class="eye l"></span><span class="eye r"></span><span class="nose"></span></div></div>
+  <div class="card mint" style="text-align:center">
+    <p class="tiny">Cấu trúc</p>
+    <div style="display:flex;gap:8px;justify-content:center;align-items:center;margin:10px 0">
+      <span id="b-a" class="pill" style="font-size:var(--text-lg);padding:8px 14px;background:#e3f6ef;color:#24715a">我</span>
+      <strong class="cn" style="font-size:var(--text-xl)">喜欢</strong>
+      <span id="b-b" class="pill" style="font-size:var(--text-lg);padding:8px 14px;background:#fff3d8;color:#9a6a0b">苹果</span>
+    </div>
+    <p id="b-vi" class="muted">Tôi thích ăn táo.</p>
+  </div>
+  <div class="card">
+    <h3 style="font-size:var(--text-sm);margin-bottom:6px">Thay A (người)</h3><div id="b-chips-a"></div>
+    <h3 style="font-size:var(--text-sm);margin:10px 0 6px">Thay B (đồ thích)</h3><div id="b-chips-b"></div>
+  </div>
+  <div class="card butter"><p class="tiny">Ví dụ khác</p><p id="b-example" class="cn" style="font-size:var(--text-lg);font-weight:700;margin-top:6px">她喜欢喝茶。</p><p class="muted">tā xǐhuan hē chá · Cô ấy thích uống trà</p></div>
+  <div class="btn-row"><button class="btn mint" id="b-random">Tạo câu ngẫu nhiên</button><button class="btn ghost" id="b-reset">Về mẫu gốc</button></div>
+  <div class="bottom-nav"><button class="active">▤<span>Học</span></button><button>♫<span>Nghe</span></button><button>✎<span>Viết</span></button><button>☺<span>Của tôi</span></button></div>
+</section>
+
+<section class="variant" id="variant-c" hidden>
+  <div class="status"><span>9:41</span><span class="battery">▮▮▮ <i></i><i></i><i></i></span></div>
+  <div class="screen-head"><button class="icon-btn" data-toast="Quay lại">‹</button><div class="titles"><small>Ngữ pháp trong hội thoại</small><strong data-annotation="Chạm vào phần được tô để mở giải thích">Tại quán cà phê</strong></div><div class="panda" aria-hidden="true"><span class="ear l"></span><span class="ear r"></span><span class="face"></span><span class="eye l"></span><span class="eye r"></span><span class="nose"></span></div></div>
+  <div class="card soft" id="c-chat" data-annotation="Đoạn hội thoại có điểm ngữ pháp được tô vàng"></div>
+  <div class="card mint"><p class="tiny">Mẹo nhỏ</p><p class="muted" style="margin-top:4px">Trong tiếng Trung, "喜欢" đứng sau chủ ngữ và trước đồ vật được thích — giống "thích" trong tiếng Việt.</p></div>
+  <div class="bottom-nav"><button class="active">▤<span>Học</span></button><button>♫<span>Nghe</span></button><button>✎<span>Viết</span></button><button>☺<span>Của tôi</span></button></div>
+</section>
+</main>
+<div class="sheet" id="c-sheet" role="dialog" aria-label="Giải thích ngữ pháp">
+  <h3 id="c-sheet-title" style="font-size:var(--text-lg)"></h3>
+  <p class="muted" id="c-sheet-body" style="line-height:1.55;margin:8px 0 14px"></p>
+  <div class="card lilac" id="c-sheet-example" style="margin-bottom:12px"></div>
+  <button class="btn" id="c-sheet-close" style="width:100%">Đã hiểu</button>
+</div>
+<div id="sketch-tools">
+  <label>Theme <select id="theme-switcher"><option value="default">Default</option></select></label>
+  <button data-view="375" class="active">375</button><button data-view="768">768</button><button data-view="full">Full</button>
+  <label><input type="checkbox" id="ann-toggle"> Chú thích</label>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* shared shell */
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1900)}
+function showVariant(v){document.querySelectorAll('.variant').forEach(s=>s.hidden=s.id!=='variant-'+v);document.querySelectorAll('.variant-tab').forEach(b=>b.classList.toggle('active',b.dataset.v===v));}
+document.querySelectorAll('.variant-tab').forEach(b=>b.addEventListener('click',()=>showVariant(b.dataset.v)));
+document.getElementById('theme-switcher').addEventListener('change',e=>{document.querySelector('link[href*=themes]').href='../themes/'+e.target.value+'.css';toast('Đổi theme: '+e.target.value)});
+document.querySelectorAll('#sketch-tools button[data-view]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#sketch-tools button[data-view]').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelector('.phone').style.maxWidth=b.dataset.view==='full'?'100%':b.dataset.view+'px';toast('Khung nhìn: '+b.dataset.view)}));
+document.getElementById('ann-toggle').addEventListener('change',e=>{document.body.classList.toggle('show-annotations',e.target.checked);toast(e.target.checked?'Hiện chú thích':'Ẩn chú thích')});
+document.querySelectorAll('[data-toast]').forEach(el=>el.addEventListener('click',()=>toast(el.dataset.toast)));
+
+/* A — color-coded chunks */
+const CHUNKS=[
+ {han:'我',py:'wǒ',vi:'tôi',role:'Chủ ngữ',cls:'c1',desc:'"我" (wǒ) = tôi. Đứng trước động từ, làm chủ ngữ của câu.'},
+ {han:'喜欢',py:'xǐhuan',vi:'thích',role:'Động từ',cls:'c2',desc:'"喜欢" (xǐhuan) = thích. Đứng sau chủ ngữ, trước danh từ.'},
+ {han:'吃',py:'chī',vi:'ăn',role:'Động từ phụ',cls:'c3',desc:'"吃" (chī) = ăn. Ở đây bổ nghĩa cho 喜欢: thích [ăn] ...'},
+ {han:'苹果',py:'píngguǒ',vi:'táo',role:'Tân ngữ',cls:'c4',desc:'"苹果" (píngguǒ) = quả táo. Là tân ngữ, đứng cuối câu.'},
+];
+document.getElementById('a-chunks').innerHTML=CHUNKS.map((c,i)=>`<div class="chunk ${c.cls}" data-i="${i}" tabindex="0" role="button"><span class="han">${c.han}</span><span class="py">${c.py}</span><span class="vi">${c.vi}</span></div>`).join('');
+document.getElementById('a-gloss').innerHTML='<span class="gl" style="background:#ffe6ec;color:#a83251">tôi</span><span class="gl" style="background:#e3f6ef;color:#24715a">thích</span><span class="gl" style="background:#eee8fb;color:#5c469c">ăn</span><span class="gl" style="background:#fff3d8;color:#9a6a0b">táo</span>';
+function pickChunk(i){const c=CHUNKS[i];document.querySelectorAll('#a-chunks .chunk').forEach((el,j)=>el.classList.toggle('sel',j===i));document.getElementById('a-detail-title').textContent=c.han+' — '+c.role;document.getElementById('a-detail-text').textContent=c.desc;toast(c.han+' = '+c.vi)}
+document.querySelectorAll('#a-chunks .chunk').forEach(el=>{el.addEventListener('click',()=>pickChunk(+el.dataset.i));el.addEventListener('keydown',e=>{if(e.key==='Enter')pickChunk(+el.dataset.i)})});
+document.getElementById('a-play').addEventListener('click',()=>{try{const ctx=new (window.AudioContext||window.webkitAudioContext)();[330,392,440,494].forEach((f,i)=>setTimeout(()=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;g.gain.setValueAtTime(.001,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.12,ctx.currentTime+.03);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.25);o.connect(g).connect(ctx.destination);o.start();o.stop(ctx.currentTime+.3)},i*220))}catch(e){}toast('wǒ xǐhuan chī píngguǒ')});
+
+/* B — formula swaps */
+const A_OPTS=[{han:'我',py:'wǒ',vi:'tôi'},{han:'你',py:'nǐ',vi:'bạn'},{han:'她',py:'tā',vi:'cô ấy'},{han:'他',py:'tā',vi:'anh ấy'}];
+const B_OPTS=[{han:'苹果',py:'píngguǒ',vi:'táo'},{han:'茶',py:'chá',vi:'trà'},{han:'米饭',py:'mǐfàn',vi:'cơm'},{han:'书',py:'shū',vi:'sách'}];
+let bA=0,bB=0;
+function renderB(){
+ document.getElementById('b-a').textContent=A_OPTS[bA].han;document.getElementById('b-b').textContent=B_OPTS[bB].han;
+ document.getElementById('b-vi').textContent=A_OPTS[bA].vi+' thích '+B_OPTS[bB].vi+'.';
+ document.getElementById('b-chips-a').innerHTML=A_OPTS.map((o,i)=>`<button class="chip ${i===bA?'active':''}" data-i="${i}" data-kind="a">${o.han} <span class="tiny">${o.vi}</span></button>`).join('');
+ document.getElementById('b-chips-b').innerHTML=B_OPTS.map((o,i)=>`<button class="chip ${i===bB?'active':''}" data-i="${i}" data-kind="b">${o.han} <span class="tiny">${o.vi}</span></button>`).join('');
+ document.querySelectorAll('#variant-b .chip').forEach(c=>c.addEventListener('click',()=>{const i=+c.dataset.i;if(c.dataset.kind==='a')bA=i;else bB=i;renderB();toast('Câu mới: '+A_OPTS[bA].han+'喜欢'+B_OPTS[bB].han)}));
+}
+renderB();
+document.getElementById('b-random').addEventListener('click',()=>{bA=Math.floor(Math.random()*A_OPTS.length);bB=Math.floor(Math.random()*B_OPTS.length);renderB();toast('Câu ngẫu nhiên')});
+document.getElementById('b-reset').addEventListener('click',()=>{bA=0;bB=0;renderB();toast('Về mẫu gốc')});
+
+/* C — grammar in context */
+const DIALOG=[
+ {role:'Nhân viên',cls:'them',parts:['你想喝什么？','nǐ xiǎng hē shénme','Bạn muốn uống gì?']},
+ {role:'Panda',cls:'me',parts:['我喜欢喝茶。','wǒ xǐhuan hē chá','Tôi thích uống trà.'],grammar:{title:'喜欢 + động từ',body:'Khi "喜欢" đi trước một động từ như "喝" (uống), nghĩa là thích làm việc gì đó. Cấu trúc: Chủ ngữ + 喜欢 + động từ + tân ngữ.',example:'我喜欢喝茶。· wǒ xǐhuan hē chá · Tôi thích uống trà.'}},
+ {role:'Nhân viên',cls:'them',parts:['好，绿茶可以吗？','hǎo, lǜchá kěyǐ ma','Được, trà xanh nhé?'],grammar:{title:'可以吗？ — lời hỏi lịch sự',body:'Thêm "可以吗" vào cuối câu để hỏi ý kiến nhẹ nhàng, tương đương "được không?".',example:'绿茶可以吗？· lǜchá kěyǐ ma · Trà xanh được không?'}},
+ {role:'Panda',cls:'me',parts:['可以，谢谢！','kěyǐ, xièxie','Được, cảm ơn!']},
+];
+document.getElementById('c-chat').innerHTML=DIALOG.map((d,i)=>`<div><div class="role">${d.role}</div><div class="bubble ${d.cls}" ${d.grammar?`data-g="${i}" data-annotation="Chạm để mở giải thích"`:''}>${d.grammar?`<mark>${d.parts[0]}</mark>`:d.parts[0]}<br><span class="tiny">${d.parts[1]}</span><br><span class="muted">${d.parts[2]}</span></div></div>`).join('');
+document.querySelectorAll('#c-chat .bubble[data-g]').forEach(b=>b.addEventListener('click',()=>{const g=DIALOG[+b.dataset.g].grammar;document.getElementById('c-sheet-title').textContent=g.title;document.getElementById('c-sheet-body').textContent=g.body;document.getElementById('c-sheet-example').textContent=g.example;document.getElementById('c-sheet').classList.add('open')}));
+document.getElementById('c-sheet-close').addEventListener('click',()=>document.getElementById('c-sheet').classList.remove('open'));
+</script>
+</body>
+</html>

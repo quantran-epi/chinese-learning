@@ -1,0 +1,103 @@
+import { useState } from 'react'
+import { dialogues, extraDialogues } from '../data/dialogues'
+import { allGrammar as grammarPoints, allWords as words } from '../data/all'
+import { useLearner } from '../state/LearnerContext'
+import { speak } from '../engine/speech'
+
+const shortText = ['今天', '我', '去', '学校', '。']
+
+export function Read() {
+  const { setting, state, saveWord, toast } = useLearner()
+  const [tab, setTab] = useState<'story' | 'grammar' | 'talk'>('story')
+  const [picked, setPicked] = useState<string | null>(null)
+  const [grammarLevel, setGrammarLevel] = useState<0 | 1 | 2 | 3 | 4>(1)
+  const [grammarLimit, setGrammarLimit] = useState(10)
+  const showPinyin = state.settings.pinyinByDefault
+  const play = (text: string) => { if (state.settings.sound) speak(text); else toast('Bật âm thanh để nghe mẫu') }
+  const shownGrammar = grammarPoints.filter((g) => grammarLevel === 0 || g.hsk === grammarLevel).slice(0, grammarLimit)
+
+  return (
+    <div className="app stack">
+      <header><div className="muted">Đọc & giao tiếp</div><div className="h1">Khám phá tiếng Trung</div></header>
+      <div className="row">
+        {([['story', 'Đọc'], ['grammar', 'Ngữ pháp'], ['talk', 'Hội thoại']] as const).map(([key, label]) => (
+          <button key={key} className={`chip ${tab === key ? 'chip-mint' : ''}`} onClick={() => setTab(key)}>{label}</button>
+        ))}
+      </div>
+      {tab === 'story' && (
+        <section className="card stack">
+          <div className="row" style={{ justifyContent: 'space-between' }}>
+            <span className="chip chip-butter">HSK 1</span>
+            <button className="btn btn-ghost" style={{ minHeight: 36 }} onClick={() => setting('pinyinByDefault', !showPinyin)}>
+              Pinyin: {showPinyin ? 'bật' : 'tắt'}
+            </button>
+          </div>
+          <div style={{ fontSize: '1.8rem', lineHeight: 2 }}>
+            {shortText.map((hanzi, i) => {
+              const word = words.find((w) => w.hanzi === hanzi)
+              return (
+                <button key={i} className="btn btn-ghost" style={{ minHeight: 0, padding: '2px 6px', marginRight: 4 }}
+                  onClick={() => setPicked(hanzi)}
+                  title={word ? `${word.pinyin} — ${word.meaning}` : 'Dấu câu'}>
+                  <span className="cn">{hanzi}</span>
+                </button>
+              )
+            })}
+          </div>
+          {picked && (() => {
+            const word = words.find((w) => w.hanzi === picked)
+            const saved = !!word && state.savedWords.includes(word.id)
+            return (
+              <div className="card-soft">
+                {word ? <><strong className="cn">{word.hanzi}</strong> · {word.pinyin} · {word.meaning}</> : <strong>Dấu câu</strong>}
+                {showPinyin && word && <div className="muted">{word.examplePinyin}</div>}
+                <button className="btn btn-ghost" style={{ marginLeft: 8, minHeight: 32 }} disabled={!word}
+                  onClick={() => { if (word) { saveWord(word.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') } }}>
+                  {saved ? '★ Đã lưu' : '☆ Lưu'}
+                </button>
+                {word && <button className="btn btn-ghost" style={{ minHeight: 32 }} onClick={() => play(word.hanzi)}>Nghe</button>}
+              </div>
+            )
+          })()}
+          <div className="muted">Chạm vào từ để xem nghĩa. Bật/tắt pinyin ở góc trên.</div>
+        </section>
+      )}
+      {tab === 'grammar' && (
+        <>
+        <div className="row">
+          {([1, 2, 3, 4, 0] as const).map((lv) => <button key={lv} className={`chip ${grammarLevel === lv ? 'chip-mint' : ''}`} onClick={() => { setGrammarLevel(lv); setGrammarLimit(10) }}>{lv === 0 ? 'Tất cả' : `HSK ${lv}`}</button>)}
+        </div>
+        <div className="stack">{shownGrammar.map((g) => (
+          <section className="card stack" key={g.id}>
+            <div className="row" style={{ justifyContent: 'space-between' }}><strong>{g.title}</strong><span className="chip">HSK {g.hsk}</span></div>
+            <div className="word-pinyin">{g.pattern}</div>
+            <div>{g.explanation}</div>
+            {g.examples.map((e) => <div key={e.hanzi} className="card-soft">
+              <div className="cn">{e.hanzi}</div>
+              {showPinyin && <div className="muted">{e.pinyin}</div>}
+              <div>{e.meaning}</div>
+              <button className="btn btn-ghost" style={{ minHeight: 32 }} onClick={() => play(e.hanzi)}>Nghe</button>
+            </div>)}
+          </section>
+        ))}</div>
+        <button className="btn btn-ghost btn-block" onClick={() => setGrammarLimit((n) => n + 10)}>Xem thêm ngữ pháp</button>
+        </>
+      )}
+      {tab === 'talk' && (
+        <div className="stack">{[...dialogues, ...extraDialogues].map((d) => (
+          <section className="card stack" key={d.id}>
+            <div className="row" style={{ justifyContent: 'space-between' }}><strong>{d.title}</strong><span className="chip chip-mint">HSK {d.hsk}</span></div>
+            {d.lines.map((line, i) => (
+              <div key={i} className="card-soft"><div className="muted">{line.speaker === 'a' ? 'Bạn' : 'Người khác'}</div>
+                <div className="cn">{line.hanzi}</div>
+                {showPinyin && <div className="muted">{line.pinyin}</div>}
+                <div>{line.meaning}</div>
+                <button className="btn btn-ghost" style={{ minHeight: 32 }} onClick={() => play(line.hanzi)}>Nghe</button>
+              </div>
+            ))}
+          </section>
+        ))}</div>
+      )}
+    </div>
+  )
+}

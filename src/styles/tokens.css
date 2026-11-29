@@ -1,0 +1,49 @@
+:root {
+  --bg: #fbf8f5;
+  --surface: #ffffff;
+  --surface-soft: #fff1f3;
+  --border: #efe0df;
+  --text: #33323a;
+  --text-muted: #817e8b;
+  --primary: #ef8fa6;
+  --primary-hover: #e37390;
+  --mint: #8fd4c1;
+  --lilac: #b9a5e3;
+  --butter: #ffd783;
+  --danger: #ef6f6f;
+  --success: #57b894;
+
+  --font-sans: 'Nunito', ui-rounded, system-ui, sans-serif;
+  --font-cn: 'Noto Sans SC', 'PingFang SC', system-ui, sans-serif;
+  --text-xs: .72rem;
+  --text-sm: .84rem;
+  --text-base: 1rem;
+  --text-lg: 1.18rem;
+  --text-xl: 1.45rem;
+  --text-2xl: 1.9rem;
+
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px;
+
+  --radius-sm: 10px; --radius-md: 16px; --radius-lg: 24px;
+  --radius-xl: 32px; --radius-full: 9999px;
+
+  --shadow-sm: 0 2px 0 rgba(51,50,58,.06);
+  --shadow-md: 0 6px 18px rgba(239,143,166,.14);
+  --shadow-lg: 0 14px 30px rgba(239,143,166,.2);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #23212a; --surface: #2e2b36; --surface-soft: #3a2d36;
+    --border: #443e4d; --text: #f4f0f2; --text-muted: #b2abb8;
+    --primary: #f3a2b7; --primary-hover: #f7bccb;
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --bg: #23212a; --surface: #2e2b36; --surface-soft: #3a2d36;
+  --border: #443e4d; --text: #f4f0f2; --text-muted: #b2abb8;
+  --primary: #f3a2b7; --primary-hover: #f7bccb;
+  color-scheme: dark;
+}

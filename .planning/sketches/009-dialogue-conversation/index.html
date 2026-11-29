@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>009 — Hội thoại | Sketch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../themes/default.css">
+<style>
+*{box-sizing:border-box}
+body { background: var(--color-bg); font-family: var(--font-sans); color: var(--color-text); margin:0; padding-top:64px; }
+.phone { background:var(--color-bg); min-height:100vh; max-width:430px; margin:0 auto; padding:16px; box-shadow:var(--shadow-lg); }
+h1,h2,h3,h4,p{margin:0}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;transition:all .15s ease}
+button:hover{filter:brightness(1.06)} button:active{transform:scale(.95)}
+svg{display:block}
+#variant-nav{position:fixed;top:0;left:0;right:0;z-index:9998;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--color-border);padding:8px 12px;display:flex;gap:6px;align-items:center;justify-content:center}
+.variant-tab{font-size:var(--text-xs);font-weight:800;padding:8px 12px;border-radius:var(--radius-full);color:var(--color-text-muted);background:var(--color-bg);white-space:nowrap}
+.variant-tab.active{background:var(--color-primary);color:#fff;box-shadow:var(--shadow-md)}
+#sketch-tools{position:fixed;bottom:12px;right:12px;z-index:9999;font-family:system-ui;font-size:11px;background:rgba(35,32,40,.85);color:#fff;padding:7px 9px;border-radius:10px;opacity:.42;transition:opacity .2s;display:flex;gap:6px;align-items:center;flex-wrap:wrap;max-width:310px}
+#sketch-tools:hover{opacity:1}
+#sketch-tools button,#sketch-tools select{font-size:11px;background:#fff;color:#232028;border:0;border-radius:6px;padding:4px 6px;cursor:pointer}
+#sketch-tools button.active{background:var(--color-primary);color:#fff}
+#sketch-tools label{display:flex;gap:3px;align-items:center;cursor:pointer}
+.status{display:flex;justify-content:space-between;align-items:center;font-size:var(--text-xs);font-weight:800;color:var(--color-text-muted);padding:2px 4px 12px}
+.status .battery{display:inline-flex;gap:3px;align-items:center}.status .battery i{display:inline-block;width:3px;height:9px;background:var(--color-text-muted);border-radius:1px}
+.screen-head{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.icon-btn{width:34px;height:34px;border-radius:50%;background:var(--color-surface);box-shadow:var(--shadow-sm);display:grid;place-items:center;font-size:18px}
+.screen-head .titles small{display:block;font-size:var(--text-xs);color:var(--color-text-muted);font-weight:700}
+.screen-head .titles strong{font-size:var(--text-lg)}
+.card{background:var(--color-surface);border-radius:var(--radius-lg);padding:16px;box-shadow:var(--shadow-md);margin-bottom:14px}
+.card.soft{background:var(--color-surface-soft)}.card.mint{background:#eaf8f3}.card.lilac{background:#f2eefa}.card.butter{background:#fff7e5}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:var(--radius-full);padding:11px 18px;font-weight:800;font-size:var(--text-sm);background:var(--color-primary);color:#fff;box-shadow:var(--shadow-md)}
+.btn.mint{background:var(--color-mint);color:#23493f}.btn.ghost{background:var(--color-surface);color:var(--color-text);box-shadow:var(--shadow-sm);border:1px solid var(--color-border)}
+.btn.lilac{background:var(--color-lilac);color:#fff}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none!important}
+.btn-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.muted{color:var(--color-text-muted);font-size:var(--text-sm);font-weight:600}.tiny{font-size:var(--text-xs);color:var(--color-text-muted);font-weight:700}
+.cn{font-family:var(--font-cn)}
+.pill{display:inline-block;border-radius:var(--radius-full);padding:3px 10px;font-size:var(--text-xs);font-weight:800;background:#f6eef1;color:var(--color-primary)}
+.bottom-nav{display:flex;justify-content:space-around;background:var(--color-surface);border-top:1px solid var(--color-border);border-radius:var(--radius-lg) var(--radius-lg) 0 0;padding:10px 4px calc(10px + env(safe-area-inset-bottom));margin:24px -16px -16px;box-shadow:0 -6px 20px rgba(51,50,58,.06)}
+.bottom-nav button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:800;color:var(--color-text-muted);padding:4px 10px;border-radius:12px}
+.bottom-nav button.active{color:var(--color-primary);background:var(--color-surface-soft)}
+.panda{position:relative;width:38px;height:38px;flex:none}
+.panda .ear{position:absolute;top:0;width:13px;height:13px;background:#33323a;border-radius:50%}.panda .ear.l{left:1px}.panda .ear.r{right:1px}
+.panda .face{position:absolute;top:6px;left:3px;width:32px;height:30px;background:#fff;border:2px solid #33323a;border-radius:50%}
+.panda .eye{position:absolute;top:8px;width:7px;height:9px;background:#33323a;border-radius:50%}.panda .eye.l{left:8px}.panda .eye.r{right:8px}
+.panda .nose{position:absolute;top:19px;left:16px;width:6px;height:4px;background:var(--color-primary);border-radius:50%}
+[data-annotation]{position:relative;cursor:help}
+body.show-annotations [data-annotation]:hover::after{content:attr(data-annotation);position:absolute;left:0;bottom:calc(100% + 6px);z-index:50;background:#232028;color:#fff;font-size:10px;font-weight:700;font-family:system-ui;line-height:1.3;white-space:normal;width:max-content;max-width:230px;padding:6px 8px;border-radius:6px;box-shadow:var(--shadow-md);pointer-events:none}
+#toast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,12px);background:#232028;color:#fff;padding:10px 16px;border-radius:var(--radius-full);font-size:var(--text-sm);font-weight:700;z-index:10000;opacity:0;pointer-events:none;transition:all .25s;box-shadow:var(--shadow-lg);max-width:85vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* 009 */
+.scene{background:linear-gradient(150deg,#fff1f3,#f2eefa);border-radius:var(--radius-lg);padding:12px;margin-bottom:12px;display:flex;gap:10px;align-items:center}
+.scene .shop{font-size:var(--text-sm);font-weight:800}
+.scene .shop small{display:block;font-size:var(--text-xs);color:var(--color-text-muted)}
+.big-panda{width:54px;height:54px;position:relative;flex:none}
+.big-panda .ear{position:absolute;top:0;width:20px;height:20px;background:#33323a;border-radius:50%}.big-panda .ear.l{left:2px}.big-panda .ear.r{right:2px}
+.big-panda .face{position:absolute;top:9px;left:6px;width:42px;height:40px;background:#fff;border:3px solid #33323a;border-radius:50%}
+.big-panda .eye{position:absolute;top:12px;width:10px;height:12px;background:#33323a;border-radius:50%}.big-panda .eye.l{left:11px}.big-panda .eye.r{right:11px}
+.big-panda .nose{position:absolute;top:27px;left:23px;width:8px;height:5px;background:var(--color-primary);border-radius:50%}
+.bubble{max-width:88%;padding:11px 14px;border-radius:var(--radius-lg);font-size:var(--text-sm);font-weight:700;line-height:1.5;margin-bottom:8px}
+.bubble.barista{background:var(--color-surface);box-shadow:var(--shadow-sm);border-bottom-left-radius:6px}
+.bubble.panda{background:#e3f6ef;margin-left:auto;border-bottom-right-radius:6px}
+.bubble .py{display:block;font-size:var(--text-xs);color:var(--color-text-muted);font-weight:700;margin-top:2px}
+.bubble .vi{display:block;font-size:var(--text-xs);color:var(--color-primary);font-weight:800;margin-top:3px}
+.reply{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:var(--radius-md);background:var(--color-surface);box-shadow:var(--shadow-sm);border:2px solid transparent;margin-bottom:8px}
+.reply .cn{font-size:var(--text-base);font-weight:700}.reply small{display:block;font-size:var(--text-xs);color:var(--color-text-muted);font-weight:700;margin-top:2px}
+.reply.correct{border-color:var(--color-success);background:#eaf8f3}.reply.wrong{border-color:var(--color-danger);background:#ffeaea}
+.turn{font-size:10px;font-weight:800;color:var(--color-text-muted);letter-spacing:.06em;text-transform:uppercase;margin:12px 0 6px}
+.transcript{background:var(--color-surface);border-radius:var(--radius-md);padding:9px 12px;margin-bottom:8px;box-shadow:var(--shadow-sm);border:2px solid transparent;cursor:pointer}
+.transcript.active{border-color:var(--color-lilac);background:#faf7ff}
+.transcript .role{font-size:10px;font-weight:800;color:var(--color-primary)}
+.transcript .hidden-vi{display:none;font-size:var(--text-xs);color:var(--color-text-muted);font-weight:700;margin-top:4px}
+.transcript.revealed .hidden-vi{display:block}
+.timer-ring{position:relative;width:104px;height:104px;margin:8px auto}
+.timer-ring text{font-family:var(--font-sans)}
+.prompt-card{background:var(--color-butter);border-radius:var(--radius-lg);padding:14px;text-align:center}
+.wave{display:flex;align-items:flex-end;gap:3px;height:42px;justify-content:center}
+.wave i{width:5px;border-radius:4px;background:var(--color-lilac);height:8px}
+.wave.go i{animation:wv 1s ease-in-out infinite alternate}.wave.go i:nth-child(2n){animation-delay:.15s}
+@keyframes wv{to{height:38px}}
+</style>
+</head>
+<body>
+<div id="variant-nav">
+  <button class="variant-tab active" data-v="a">A: Chọn câu trả lời</button>
+  <button class="variant-tab" data-v="b">B: Bản ghi hội thoại</button>
+  <button class="variant-tab" data-v="c">C: Nhập vai</button>
+</div>
+<main class="phone">
+<section class="variant" id="variant-a">
+  <div class="status"><span>9:41</span><span class="battery">▮▮▮ <i></i><i></i><i></i></span></div>
+  <div class="screen-head"><button class="icon-btn" data-toast="Quay lại bài học">‹</button><div class="titles"><small>Tình huống · Quán cà phê</small><strong data-annotation="Chọn câu trả lời phù hợp nhất">Chọn câu trả lời</strong></div><div class="panda" aria-hidden="true"><span class="ear l"></span><span class="ear r"></span><span class="face"></span><span class="eye l"></span><span class="eye r"></span><span class="nose"></span></div></div>
+  <div class="scene" data-annotation="Bối cảnh: quán cà phê ở Bắc Kinh"><div class="big-panda" aria-hidden="true"><span class="ear l"></span><span class="ear r"></span><span class="face"></span><span class="eye l"></span><span class="eye r"></span><span class="nose"></span></div><div class="shop">Quán cà phê · 咖啡馆<small>Bắc Kinh · 北京</small></div><span class="pill" id="a-progress">1 / 4</span></div>
+  <div class="bubble barista" data-annotation="Lời thoại của nhân viên"><span class="cn" id="a-line">你想喝什么？</span><span class="py" id="a-pinyin">nǐ xiǎng hē shénme</span><span class="vi" id="a-vi">Bạn muốn uống gì?</span></div>
+  <p class="tiny" style="margin-bottom:8px">Chọn phản hồi phù hợp:</p>
+  <div id="a-replies"></div>
+  <div class="card soft" id="a-feedback" style="display:none"><strong id="a-fb-title"></strong><p class="muted" id="a-fb-text"></p></div>
+  <div class="btn-row"><button class="btn ghost" id="a-play">► Nghe lại</button><button class="btn mint" id="a-next" style="display:none">Tiếp tục</button></div>
+  <div class="bottom-nav"><button class="active">▤<span>Học</span></button><button>♫<span>Nghe</span></button><button>✎<span>Viết</span></button><button>☺<span>Của tôi</span></button></div>
+</section>
+
+<section class="variant" id="variant-b" hidden>
+  <div class="status"><span>9:41</span><span class="battery">▮▮▮ <i></i><i></i><i></i></span></div>
+  <div class="screen-head"><button class="icon-btn" data-toast="Quay lại">‹</button><div class="titles"><small>Đọc lại · Gọi món</small><strong data-annotation="Chạm vào một lượt thoại để dịch">Bản ghi hội thoại</strong></div><div class="panda" aria-hidden="true"><span class="ear l"></span><span class="ear r"></span><span class="face"></span><span class="eye l"></span><span class="eye r"></span><span class="nose"></span></div></div>
+  <div class="btn-row" style="margin-bottom:12px"><button class="btn ghost" id="b-all">Hiện tất cả bản dịch</button><button class="btn ghost" id="b-none">Ẩn bản dịch</button></div>
+  <div id="b-transcript"></div>
+  <div class="card mint" style="margin-top:12px"><p class="tiny">Từ vựng mới</p><p class="muted" style="margin-top:4px">想 xiǎng = muốn · 喝 hē = uống · 些 xiē = một ít · 推荐 tuījiàn = giới thiệu</p></div>
+  <div class="bottom-nav"><button class="active">▤<span>Học</span></button><button>♫<span>Nghe</span></button><button>✎<span>Viết</span></button><button>☺<span>Của tôi</span></button></div>
+</section>
+
+<section class="variant" id="variant-c" hidden>
+  <div class="status"><span>9:41</span><span class="battery">▮▮▮ <i></i><i></i><i></i></span></div>
+  <div class="screen-head"><button class="icon-btn" data-toast="Quay lại">‹</button><div class="titles"><small>Nhập vai · Panda</small><strong data-annotation="Nhập vai, có đếm ngược và phản hồi giả lập">Đóng vai gọi món</strong></div><div class="panda" aria-hidden="true"><span class="ear l"></span><span class="ear r"></span><span class="face"></span><span class="eye l"></span><span class="eye r"></span><span class="nose"></span></div></div>
+  <div class="prompt-card" data-annotation="Nhiệm vụ cần nói"><p class="tiny">Nhiệm vụ</p><p class="cn" style="font-size:var(--text-lg);font-weight:700;margin-top:4px">Gọi một ly trà xanh</p><p class="muted" style="margin-top:2px">"Cho tôi một ly trà xanh, cảm ơn."</p></div>
+  <svg class="timer-ring" viewBox="0 0 100 100" aria-label="Đồng hồ đếm ngược">
+    <circle cx="50" cy="50" r="42" fill="none" stroke="#f6dce3" stroke-width="9"/>
+    <circle id="c-ring" cx="50" cy="50" r="42" fill="none" stroke="var(--color-primary)" stroke-width="9" stroke-linecap="round" stroke-dasharray="264" stroke-dashoffset="0" transform="rotate(-90 50 50)"/>
+    <text id="c-time" x="50" y="58" text-anchor="middle" font-size="26" font-weight="800" fill="var(--color-text)">20</text>
+    <text x="50" y="74" text-anchor="middle" font-size="9" font-weight="700" fill="var(--color-text-muted)">giây</text>
+  </svg>
+  <div class="wave" id="c-wave"></div>
+  <p class="tiny" style="text-align:center;margin-bottom:10px" id="c-status">Nhấn "Bắt đầu" để nhận lượt thoại</p>
+  <div class="btn-row" style="justify-content:center"><button class="btn" id="c-start">Bắt đầu</button><button class="btn ghost" id="c-speak" disabled>Nói</button><button class="btn ghost" id="c-reset">Đặt lại</button></div>
+  <div class="card butter" id="c-result" style="display:none;margin-top:14px"><p class="tiny">Phản hồi của nhân viên</p><p class="cn" style="font-size:var(--text-lg);font-weight:700;margin-top:4px">好的，给您绿茶。</p><p class="muted">hǎo de, gěi nín lǜchá · Vâng, đây là trà xanh của bạn.</p><p class="tiny" style="margin-top:8px;color:var(--color-success)">Đánh giá: phát âm 82% · đúng ý</p></div>
+  <div class="bottom-nav"><button class="active">▤<span>Học</span></button><button>♫<span>Nghe</span></button><button>✎<span>Viết</span></button><button>☺<span>Của tôi</span></button></div>
+</section>
+</main>
+
+<div id="sketch-tools">
+  <label>Theme <select id="theme-switcher"><option value="default">Default</option></select></label>
+  <button data-view="375" class="active">375</button><button data-view="768">768</button><button data-view="full">Full</button>
+  <label><input type="checkbox" id="ann-toggle"> Chú thích</label>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* shared shell */
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1900)}
+function showVariant(v){document.querySelectorAll('.variant').forEach(s=>s.hidden=s.id!=='variant-'+v);document.querySelectorAll('.variant-tab').forEach(b=>b.classList.toggle('active',b.dataset.v===v));}
+document.querySelectorAll('.variant-tab').forEach(b=>b.addEventListener('click',()=>showVariant(b.dataset.v)));
+document.getElementById('theme-switcher').addEventListener('change',e=>{document.querySelector('link[href*=themes]').href='../themes/'+e.target.value+'.css';toast('Đổi theme: '+e.target.value)});
+document.querySelectorAll('#sketch-tools button[data-view]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#sketch-tools button[data-view]').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelector('.phone').style.maxWidth=b.dataset.view==='full'?'100%':b.dataset.view+'px';toast('Khung nhìn: '+b.dataset.view)}));
+document.getElementById('ann-toggle').addEventListener('change',e=>{document.body.classList.toggle('show-annotations',e.target.checked);toast(e.target.checked?'Hiện chú thích':'Ẩn chú thích')});
+document.querySelectorAll('[data-toast]').forEach(el=>el.addEventListener('click',()=>toast(el.dataset.toast)));
+function speak(text){try{const ctx=new (window.AudioContext||window.webkitAudioContext)();[440,494,523].forEach((f,i)=>setTimeout(()=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=f;g.gain.setValueAtTime(.001,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.1,ctx.currentTime+.02);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.18);o.connect(g).connect(ctx.destination);o.start();o.stop(ctx.currentTime+.2)},i*130))}catch(e){}toast('Nghe: '+text)}
+
+/* A — choose your response */
+const TURNS=[
+ {line:'你想喝什么？',pinyin:'nǐ xiǎng hē shénme',vi:'Bạn muốn uống gì?',correct:1,opts:[
+  {cn:'我是学生。',py:'wǒ shì xuésheng',vi:'Tôi là học sinh.'},
+  {cn:'我想喝一杯茶。',py:'wǒ xiǎng hē yì bēi chá',vi:'Tôi muốn uống một ly trà.'},
+  {cn:'今天星期几？',py:'jīntiān xīngqī jǐ',vi:'Hôm nay là thứ mấy?'}]},
+ {line:'要红茶还是绿茶？',pinyin:'yào hóngchá háishì lǜchá',vi:'Bạn muốn trà đen hay trà xanh?',correct:0,opts:[
+  {cn:'绿茶，谢谢。',py:'lǜchá, xièxie',vi:'Trà xanh, cảm ơn.'},
+  {cn:'我不认识他。',py:'wǒ bú rènshi tā',vi:'Tôi không quen anh ấy.'},
+  {cn:'很远。',py:'hěn yuǎn',vi:'Rất xa.'}]},
+ {line:'要加糖吗？',pinyin:'yào jiā táng ma',vi:'Có muốn thêm đường không?',correct:2,opts:[
+  {cn:'我七点起床。',py:'wǒ qī diǎn qǐchuáng',vi:'Tôi dậy lúc 7 giờ.'},
+  {cn:'这是我的书。',py:'zhè shì wǒ de shū',vi:'Đây là sách của tôi.'},
+  {cn:'不加糖，谢谢。',py:'bù jiā táng, xièxie',vi:'Không thêm đường, cảm ơn.'}]},
+ {line:'一共二十八元。',pinyin:'yígòng èrshíbā yuán',vi:'Tổng cộng 28 tệ.',correct:0,opts:[
+  {cn:'好，给你钱。',py:'hǎo, gěi nǐ qián',vi:'Được, đây là tiền.'},
+  {cn:'我喜欢猫。',py:'wǒ xǐhuan māo',vi:'Tôi thích mèo.'},
+  {cn:'他在家。',py:'tā zài jiā',vi:'Anh ấy ở nhà.'}]},
+];
+let aIdx=0,aLocked=false;
+function renderA(){
+ const t=TURNS[aIdx];aLocked=false;
+ document.getElementById('a-progress').textContent=(aIdx+1)+' / 4';
+ document.getElementById('a-line').textContent=t.line;document.getElementById('a-pinyin').textContent=t.pinyin;document.getElementById('a-vi').textContent=t.vi;
+ document.getElementById('a-replies').innerHTML=t.opts.map((o,i)=>`<button class="reply" data-i="${i}"><span class="cn">${o.cn}</span><small>${o.py} · ${o.vi}</small></button>`).join('');
+ document.querySelectorAll('#a-replies .reply').forEach(b=>b.addEventListener('click',()=>{
+  if(aLocked)return;aLocked=true;const i=+b.dataset.i,ok=i===t.correct;
+  b.classList.add(ok?'correct':'wrong');
+  document.getElementById('a-feedback').style.display='block';
+  document.getElementById('a-fb-title').textContent=ok?'Tuyệt vời!':'Chưa phù hợp';
+  document.getElementById('a-fb-text').textContent=ok?'Câu này trả lời đúng lượt thoại. +10 xp':'Gợi ý: '+t.opts[t.correct].cn+' — '+t.opts[t.correct].vi;
+  document.getElementById('a-next').style.display='inline-flex';
+  toast(ok?'Đúng! +10 xp':'Chọn câu khác nhé');
+ }));
+ document.getElementById('a-feedback').style.display='none';document.getElementById('a-next').style.display='none';
+}
+document.getElementById('a-play').addEventListener('click',()=>speak(TURNS[aIdx].line));
+document.getElementById('a-next').addEventListener('click',()=>{if(aIdx<3){aIdx++;renderA()}else{toast('Hoàn thành hội thoại! +40 xp');aIdx=0;renderA()}});
+renderA();
+
+/* B — transcript tap to translate */
+const LINES=[
+ {role:'Nhân viên',cn:'你好！想喝点什么？',py:'nǐ hǎo! xiǎng hē diǎn shénme',vi:'Xin chào! Bạn muốn uống gì?'},
+ {role:'Panda',cn:'我想喝一杯绿茶。',py:'wǒ xiǎng hē yì bēi lǜchá',vi:'Tôi muốn uống một ly trà xanh.'},
+ {role:'Nhân viên',cn:'要热的还是冰的？',py:'yào rè de háishì bīng de',vi:'Bạn muốn nóng hay đá?'},
+ {role:'Panda',cn:'热的，谢谢。',py:'rè de, xièxie',vi:'Nóng, cảm ơn.'},
+ {role:'Nhân viên',cn:'好的，一共十五元。',py:'hǎo de, yígòng shíwǔ yuán',vi:'Vâng, tổng cộng 15 tệ.'},
+ {role:'Panda',cn:'给你钱。',py:'gěi nǐ qián',vi:'Đây là tiền.'},
+];
+document.getElementById('b-transcript').innerHTML=LINES.map((l,i)=>`<div class="transcript" data-i="${i}" tabindex="0" role="button"><div class="role">${l.role}</div><div class="cn" style="font-weight:700;font-size:var(--text-base)">${l.cn}</div><div class="tiny">${l.py}</div><div class="hidden-vi">${l.vi}</div></div>`).join('');
+document.querySelectorAll('#b-transcript .transcript').forEach(el=>{const go=()=>{el.classList.toggle('revealed');el.classList.toggle('active');toast(el.classList.contains('revealed')?'Đã hiện bản dịch':'Đã ẩn bản dịch')};el.addEventListener('click',go);el.addEventListener('keydown',e=>{if(e.key==='Enter')go()})});
+document.getElementById('b-all').addEventListener('click',()=>{document.querySelectorAll('#b-transcript .transcript').forEach(el=>{el.classList.add('revealed');el.classList.remove('active')});toast('Đã hiện tất cả bản dịch')});
+document.getElementById('b-none').addEventListener('click',()=>{document.querySelectorAll('#b-transcript .transcript').forEach(el=>el.classList.remove('revealed','active'));toast('Đã ẩn bản dịch')});
+
+/* C — role play timer */
+function fillWave(el,n=20){el.innerHTML=Array.from({length:n},()=>'<i></i>').join('')}
+fillWave(document.getElementById('c-wave'));
+let cTimer=null,cLeft=20,cStarted=false;
+function renderTimer(){document.getElementById('c-time').textContent=cLeft;document.getElementById('c-ring').style.strokeDashoffset=(264*(1-cLeft/20)).toFixed(1)}
+function stopTimer(){clearInterval(cTimer);cTimer=null}
+document.getElementById('c-start').addEventListener('click',()=>{
+ if(cStarted)return;cStarted=true;cLeft=20;renderTimer();
+ document.getElementById('c-status').textContent='Nhân viên: 你想喝什么？ (Bạn muốn uống gì?)';
+ document.getElementById('c-speak').disabled=false;
+ document.getElementById('c-wave').classList.add('go');
+ speak('你想喝什么');
+ cTimer=setInterval(()=>{cLeft--;renderTimer();if(cLeft<=0){stopTimer();document.getElementById('c-status').textContent='Hết giờ — nhấn "Nói" để thử lại';document.getElementById('c-wave').classList.remove('go');toast('Hết giờ rồi!')}},1000);
+ toast('Bắt đầu nhập vai — 20 giây');
+});
+document.getElementById('c-speak').addEventListener('click',()=>{
+ if(!cStarted)return;stopTimer();document.getElementById('c-wave').classList.remove('go');
+ document.getElementById('c-result').style.display='block';
+ document.getElementById('c-status').textContent='Đã nói xong · xem phản hồi bên dưới';
+ toast('Phản hồi giả lập: 82% phát âm');
+});
+document.getElementById('c-reset').addEventListener('click',()=>{stopTimer();cStarted=false;cLeft=20;renderTimer();document.getElementById('c-status').textContent='Nhấn "Bắt đầu" để nhận lượt thoại';document.getElementById('c-speak').disabled=true;document.getElementById('c-result').style.display='none';document.getElementById('c-wave').classList.remove('go');toast('Đặt lại nhập vai')});
+renderTimer();
+</script>
+</body>
+</html>

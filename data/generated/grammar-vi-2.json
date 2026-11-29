@@ -1,0 +1,392 @@
+{
+  "Using 面 to Express Position": {
+    "title": "Dùng 面 để diễn tả vị trí",
+    "explain": "面 chỉ một bề mặt hoặc một hướng, thường đứng sau từ chỉ phương hướng hoặc danh từ để tạo cụm chỉ vị trí.",
+    "pattern": "方位词/名词 + 面：前面有人；里面很冷。"
+  },
+  "Using 左 and 右 for Left and Right": {
+    "title": "Dùng 左 và 右 để chỉ bên trái và bên phải",
+    "explain": "左 và 右 nghĩa là trái và phải, thường đi với 边 hoặc 面 để chỉ hướng hoặc vị trí.",
+    "pattern": "左/右 + 边/面：左边、右手、右面。"
+  },
+  "Verb Reduplication: A Light or Brief Action": {
+    "title": "Lặp động từ: hành động nhẹ nhàng hoặc ngắn ngủi",
+    "explain": "Lặp động từ hoặc thêm 一下 làm hành động trở nên nhẹ nhàng, ngắn gọn, thử một chút.",
+    "pattern": "VV / V一V / V一下：看看、看一看、休息一下。"
+  },
+  "可能: Expressing Possibility": {
+    "title": "Dùng 可能 để diễn tả khả năng",
+    "explain": "可能 đặt trước động từ để nói điều gì đó có thể xảy ra, tức là “có lẽ”.",
+    "pattern": "可能 + V：他可能来了。"
+  },
+  "Separable Verbs: 帮忙、游泳、跳舞 and 跑步": {
+    "title": "Động từ tách được: 帮忙、游泳、跳舞 và 跑步",
+    "explain": "Một số động từ gồm động tố và danh tố có thể tách ra, cho phép chèn 了、过、一 或 các yếu tố khác vào giữa.",
+    "pattern": "帮 + 了 + 忙：帮了我一个忙；游了一次泳；跳了舞。"
+  },
+  "为什么: Asking Why": {
+    "title": "Hỏi lý do với 为什么",
+    "explain": "为什么 dùng để hỏi nguyên nhân, tức là “tại sao/vì sao”.",
+    "pattern": "为什么 + V？：你为什么迟到？"
+  },
+  "自己: Referring to Oneself": {
+    "title": "Dùng 自己 để nói về bản thân",
+    "explain": "自己 chỉ chính chủ ngữ hoặc người được nói tới, nhấn mạnh hành động do bản thân thực hiện.",
+    "pattern": "主语 + 自己 + V：我自己做；他自己去的。"
+  },
+  "那么、那样、这么、这样 and 每": {
+    "title": "那么、那样、这么、这样 và 每",
+    "explain": "这么/这样 nghĩa là “như thế này”, 那么/那样 là “như thế kia”; 每 chỉ “mỗi/every”.",
+    "pattern": "这么/这样 + Adj；那么/那样 + Adj；每 + 量词：这么大、那样说、每天。"
+  },
+  "Adjective Reduplication: AA and AABB": {
+    "title": "Lặp tính từ: AA và AABB",
+    "explain": "Lặp tính từ theo kiểu AA hoặc AABB làm ý nghĩa sinh động hơn, thường mang sắc thái vừa phải hoặc nhấn mạnh.",
+    "pattern": "AA：红红的、小小的；AABB：高高兴兴、干干净净。"
+  },
+  "万、好多 and 多: Large Numbers and Approximate Amounts": {
+    "title": "万、好多 và 多: số lớn và số lượng ước lượng",
+    "explain": "万 là mười nghìn, 好多 là “nhiều”, còn 多 sau số từ chỉ “hơn” con số đó.",
+    "pattern": "数词 + 万：一万；好多 + N：好多人；数词 + 多：十多个。"
+  },
+  "Specialised noun classifiers: 条、位、间 and 名": {
+    "title": "Lượng từ chuyên dụng: 条、位、间 và 名",
+    "explain": "条 dùng cho vật dài, 位 và 名 cho người, 间 cho phòng; dùng lượng từ đúng với danh từ.",
+    "pattern": "一条鱼；一位老师；一间房；一名学生。"
+  },
+  "The borrowed noun classifier 包": {
+    "title": "Lượng từ danh từ mượn 包",
+    "explain": "包 vốn là danh từ “gói, bao”, được mượn làm lượng từ cho những thứ được đóng gói hoặc bó lại.",
+    "pattern": "一包烟；一包糖；两包茶叶。"
+  },
+  "The verbal measure word 次": {
+    "title": "Lượng từ động từ 次",
+    "explain": "次 chỉ số lần xảy ra của một hành động, tương đương “lần”.",
+    "pattern": "V + 一次 / 一次 + V：去了一次北京；第一次来。"
+  },
+  "Degree adverbs: 多、好 and 最": {
+    "title": "Phó từ mức độ: 多、好 và 最",
+    "explain": "多 và 好 dùng để nhấn mạnh mức độ cao, mang sắc thái cảm thán; 最 chỉ mức độ cao nhất.",
+    "pattern": "多/好/最 + Adj：多漂亮！好大！最好。"
+  },
+  "一起 for doing something together": {
+    "title": "Dùng 一起 để làm gì đó cùng nhau",
+    "explain": "一起 đặt trước động từ để nói nhiều người cùng làm một việc.",
+    "pattern": "一起 + V：我们一起去；大家一起唱。"
+  },
+  "Time adverbs: 还、已经、有时、快、快要 and 正": {
+    "title": "Phó từ thời gian: 还、已经、有时、快、快要 và 正",
+    "explain": "还 là “vẫn”, 已经 là “đã”, 有时 là “đôi khi”, 快/快要 là “sắp”, 正 là “đang”.",
+    "pattern": "还/已经/有时/快/快要/正 + V：还在等、已经来了、有时去、快要下雨、正吃着。"
+  },
+  "Frequency adverbs: 常 and 经常": {
+    "title": "Phó từ tần suất: 常 và 经常",
+    "explain": "常 và 经常 đều chỉ hành động xảy ra thường xuyên; 常 gọn hơn, 经常 phổ biến trong khẩu ngữ.",
+    "pattern": "常/经常 + V：我常去；我经常看书。"
+  },
+  "别 for negative commands": {
+    "title": "Dùng 别 để ra mệnh lệnh phủ định",
+    "explain": "别 đặt trước động từ để bảo ai đó đừng làm gì, dùng cho mệnh lệnh hoặc lời nhắc nhở.",
+    "pattern": "别 + V：别说话！别急。"
+  },
+  "再 and 就 in linked actions and results": {
+    "title": "Dùng 再 và 就 trong hành động nối tiếp và kết quả",
+    "explain": "再 chỉ hành động lặp lại hoặc làm tiếp sau đó; 就 chỉ kết quả xảy ra ngay hoặc lập tức.",
+    "pattern": "V1 + 再 + V2：吃完饭再去；一叫就来了。"
+  },
+  "都、就 and 还是 for emphasis and choice": {
+    "title": "Dùng 都、就 và 还是 để nhấn mạnh và lựa chọn",
+    "explain": "都 chỉ “đều/toàn bộ” hoặc nhấn mạnh, 就 chỉ giới hạn hoặc nối kết quả, 还是 dùng trong câu hỏi lựa chọn hoặc chỉ “vẫn”.",
+    "pattern": "都：我都不知道；就：就他来了；还是：你去还是我去？"
+  },
+  "从: Marking a Time or Place Starting Point": {
+    "title": "Dùng 从 để đánh dấu điểm bắt đầu về thời gian hoặc nơi chốn",
+    "explain": "从 dẫn入场 thời gian hoặc nơi chốn bắt đầu của một hành động, trạng thái.",
+    "pattern": "从 + 时间/地点 + V：从明天开始；从北京来。"
+  },
+  "往: Marking Direction or a Route": {
+    "title": "Dùng 往 để đánh dấu hướng hoặc lộ trình",
+    "explain": "往 đứng trước từ chỉ hướng hoặc nơi đến để nói hành động đi về phía nào.",
+    "pattern": "往 + 方向 + V：往东走；往学校去。"
+  },
+  "从: Marking a Route of Passage": {
+    "title": "Dùng 从 để đánh dấu lộ trình đi qua",
+    "explain": "从 dẫn vào nơi chốn hoặc con đường mà chủ thể đi qua để đến nơi khác.",
+    "pattern": "从 + 地点 + V：从桥上过；从这儿走。"
+  },
+  "给: Introducing a Recipient or Beneficiary": {
+    "title": "Dùng 给 để nêu người nhận hoặc người được lợi",
+    "explain": "给 dẫn đối tượng nhận hành động hoặc người được hưởng lợi, tương đương “cho, tặng”.",
+    "pattern": "给 + 人 + V：给他打电话；送给他一本书。"
+  },
+  "比: Making Comparisons": {
+    "title": "Dùng 比 để so sánh",
+    "explain": "比 đưa đối tượng để so sánh, đứng trước đối tượng bị so và sau đối tượng chủ thể.",
+    "pattern": "A + 比 + B + Adj：他比我高。"
+  },
+  "跟: Introducing the Person Involved": {
+    "title": "Dùng 跟 để nêu người cùng tham gia",
+    "explain": "跟 nghĩa là “với/cùng”, dẫn người hoặc đối tượng cùng thực hiện hành động.",
+    "pattern": "跟 + 人 + V：我跟朋友聊天。"
+  },
+  "因为: Introducing a Cause": {
+    "title": "Dùng 因为 để nêu nguyên nhân",
+    "explain": "因为 dẫn nguyên nhân của một tình huống, thường đi với 所以 trong câu có kết quả.",
+    "pattern": "因为 + 原因，结果：因为下雨，我没去。"
+  },
+  "跟: Joining Nouns and Phrases": {
+    "title": "Dùng 跟 để nối danh từ và cụm từ",
+    "explain": "跟 có thể đóng vai trò liên từ “và”, nối các danh từ hoặc cụm từ có quan hệ ngang hàng.",
+    "pattern": "A + 跟 + B：苹果跟香蕉；他跟我都来了。"
+  },
+  "Conjunctions for Contrast, Choice, and Cause": {
+    "title": "Liên từ chỉ đối lập, lựa chọn và nguyên nhân",
+    "explain": "Các liên từ như 虽然……但是……, 或者……或者……, 因为……所以…… nối các vế có quan hệ đối lập, lựa chọn hoặc nhân quả.",
+    "pattern": "虽然……但是……；或者……或者……；因为……所以……。"
+  },
+  "得 and 地: Complement and Adverbial Markers": {
+    "title": "Dùng 得 và 地 làm dấu hiệu bổ ngữ và trạng ngữ",
+    "explain": "得 nối động từ với bổ ngữ mô tả mức độ hoặc kết quả; 地 nối trạng ngữ với động từ.",
+    "pattern": "V + 得 + 补语：跑得快；地 + V：高兴地说。"
+  },
+  "过 (guo): Experience at an Indefinite Time": {
+    "title": "Dùng 过 (guo) để nói kinh nghiệm ở thời điểm không xác định",
+    "explain": "过 đặt sau động từ để nói hành động đã từng xảy ra ở một thời điểm không xác định trong quá khứ.",
+    "pattern": "V + 过：我去过北京。"
+  },
+  "着 (zhe): Ongoing States and Accompanying Actions": {
+    "title": "Dùng 着 (zhe) để chỉ trạng thái tiếp diễn và hành động kèm theo",
+    "explain": "着 sau động từ chỉ trạng thái còn tiếp diễn hoặc hành động đi kèm với hành động chính.",
+    "pattern": "V + 着：门开着；坐着看电视。"
+  },
+  "Sentence-Final 呢, 吧, 的 and 啊": {
+    "title": "Các trợ từ cuối câu 呢, 吧, 的 và 啊",
+    "explain": "呢 tạo câu hỏi hoặc nhấn giọng, 吧 làm lời đề nghị, 的 nhấn mạnh sự thật, 啊 biểu cảm xúc.",
+    "pattern": "呢：你在哪儿呢？吧：走吧；的：我昨天来的；啊：好啊！"
+  },
+  "Chinese Verb-Complement Phrases": {
+    "title": "Cụm động từ-bổ ngữ trong tiếng Trung",
+    "explain": "Cụm gồm động từ và bổ ngữ đi sau, bổ ngữ nói rõ kết quả, hướng hoặc mức độ của hành động.",
+    "pattern": "V + 补语：看完、跑进屋、写得很好。"
+  },
+  "Chinese 的-Phrases and Omitted Nouns": {
+    "title": "Cụm 的 và danh từ được tỉnh lược",
+    "explain": "的 tạo cụm bổ nghĩa cho danh từ hoặc danh từ hoá cụm từ; danh từ trung tâm có thể tỉnh lược khi đã rõ nghĩa.",
+    "pattern": "我的书；卖菜的；这本书是我的。"
+  },
+  "Chinese Serial-Verb Phrases (连谓短语)": {
+    "title": "Cụm liên động từ trong tiếng Trung (连谓短语)",
+    "explain": "Hai hay nhiều động từ đứng liền nhau trong cùng vị ngữ, cùng chia sẻ một chủ ngữ, thường chỉ hành động nối tiếp hoặc mục đích.",
+    "pattern": "去商店买东西；坐车去学校。"
+  },
+  "Chinese Pivotal Phrases (兼语短语)": {
+    "title": "Cụm kiêm ngữ trong tiếng Trung (兼语短语)",
+    "explain": "Một danh từ vừa làm tân ngữ của động từ thứ nhất, vừa làm chủ ngữ của động từ thứ hai.",
+    "pattern": "请他来；叫我去。"
+  },
+  "Chinese Noun Phrases (名词性短语)": {
+    "title": "Cụm danh từ trong tiếng Trung (名词性短语)",
+    "explain": "Cụm có chức năng như danh từ, có thể làm chủ ngữ, tân ngữ hoặc vị ngữ trong câu.",
+    "pattern": "我的书；三本书；黑板上的字。"
+  },
+  "Chinese Verb Phrases (动词性短语)": {
+    "title": "Cụm động từ trong tiếng Trung (动词性短语)",
+    "explain": "Cụm có động từ làm trung tâm, có thể kèm tân ngữ, bổ ngữ hoặc trạng ngữ và giữ chức năng vị ngữ.",
+    "pattern": "去买菜；看过电影；认真地写。"
+  },
+  "Chinese Adjective Phrases (形容词性短语)": {
+    "title": "Cụm tính từ trong tiếng Trung (形容词性短语)",
+    "explain": "Cụm có tính từ làm trung tâm, có thể kèm từ chỉ mức độ hoặc bổ ngữ để miêu tả.",
+    "pattern": "很高兴；红红的；比他高。"
+  },
+  "什么的 for “and things like that”": {
+    "title": "Dùng 什么的 để chỉ “và những thứ tương tự”",
+    "explain": "什么的 đứng sau một danh từ để nói danh sách chưa đầy đủ, nghĩa là “và các thứ đại loại vậy”.",
+    "pattern": "N + 什么的：水果什么的都吃；书什么的都看。"
+  },
+  "还是……吧 for a suggestion or recommendation": {
+    "title": "Dùng 还是……吧 để gợi ý hoặc đề xuất",
+    "explain": "Cấu trúc dùng khi người nói đưa ra lựa chọn được mình ưu tiên, mang sắc thái khuyên nhủ nhẹ nhàng.",
+    "pattern": "还是 + V + 吧：还是回家吧；还是你去吧。"
+  },
+  "要、快要 and 就要……了 for an approaching event": {
+    "title": "Dùng 要、快要 và 就要……了 để nói sự việc sắp xảy ra",
+    "explain": "要, 快要 và 就要 đều chỉ sự việc sắp xảy ra; 就要……了 nhấn mạnh thời điểm rất gần.",
+    "pattern": "要/快要/就要 + V (+ 了)：要下雨了；快要考试了；我就要走了。"
+  },
+  "都……了 to stress that it is already late or the situation has changed": {
+    "title": "Dùng 都……了 để nhấn mạnh đã muộn hoặc tình huống đã thay đổi",
+    "explain": "都……了 nhấn mạnh thời gian đã trễ hoặc mức độ đã đạt tới, thường mang sắc thái ngạc nhiên.",
+    "pattern": "都 + 时间/数量 + 了：都十点了；都三天了。"
+  },
+  "受事主语: making the affected object the subject": {
+    "title": "Chủ ngữ thụ sự: đưa đối tượng chịu tác động lên làm chủ ngữ",
+    "explain": "Đối tượng bị tác động được đặt ở vị trí chủ ngữ; người thực hiện có thể được tỉnh lược hoặc nêu sau 被.",
+    "pattern": "书看完了；作业做完了；饭已经吃了。"
+  },
+  "Noun phrases as predicates in Chinese": {
+    "title": "Cụm danh từ làm vị ngữ trong tiếng Trung",
+    "explain": "Cụm danh từ làm vị ngữ cho ngày tháng, giá cả. Khi nói danh tính thì dùng 是: 他是老师。",
+    "pattern": "今天星期一；这本书十块钱；他是老师。"
+  },
+  "Verb phrases and clauses as Chinese modifiers": {
+    "title": "Cụm động từ và mệnh đề làm định ngữ trong tiếng Trung",
+    "explain": "Cụm động từ hoặc cả mệnh đề có thể đứng trước danh từ và dùng 的 để bổ nghĩa cho danh từ đó.",
+    "pattern": "昨天买的那本书；他说的话；来的人。"
+  },
+  "Result complements: 错、懂、好、会 and 完": {
+    "title": "Bổ ngữ kết quả: 错、懂、好、会 và 完",
+    "explain": "Các bổ ngữ này đặt sau động từ để chỉ kết quả hoặc trạng thái đạt được của hành động.",
+    "pattern": "V + 错/懂/好/会/完：写错了；听懂了；做好了；学会了；看完了。"
+  },
+  "Simple directional complements with 来 and 去": {
+    "title": "Bổ ngữ xu hướng đơn giản với 来 và 去",
+    "explain": "来 chỉ hướng về phía người nói, 去 chỉ hướng đi xa người nói, đứng ngay sau động từ.",
+    "pattern": "V + 来/去：过来、走去、拿来、带去。"
+  },
+  "Directional complements with 上、下、进、出、过 and 回": {
+    "title": "Bổ ngữ xu hướng với 上、下、进、出、过 và 回",
+    "explain": "Các bổ ngữ này chỉ hướng đi lên, xuống, vào, ra, đi qua hoặc trở về sau động từ.",
+    "pattern": "V + 上/下/进/出/过/回：走上楼、走下楼、走进去、走出去、走过去、走回家。"
+  },
+  "Compound Directional Complements: Direction": {
+    "title": "Bổ ngữ xu hướng phức hợp: phương hướng",
+    "explain": "Bổ ngữ phức hợp gồm 上/下/进/出/回 theo sau là 来 hoặc 去, vừa chỉ hướng vừa chỉ quan hệ với người nói.",
+    "pattern": "V + 上/下/进/出/回 + 来/去：走进来、跑出去、带回去。"
+  },
+  "Descriptive Complements with 得": {
+    "title": "Bổ ngữ miêu tả với 得",
+    "explain": "得 nối động từ với bổ ngữ miêu tả cách thức hoặc mức độ hành động diễn ra.",
+    "pattern": "V + 得 + 补语：跑得很快；写得漂亮。"
+  },
+  "Duration Complements: How Long an Action Lasts": {
+    "title": "Bổ ngữ thời lượng: hành động kéo dài bao lâu",
+    "explain": "Thời lượng đứng sau động từ để nói hành động đã kéo dài bao lâu, thường dùng với 了.",
+    "pattern": "V + 了 + 时间段：学了三年；等了十分钟。"
+  },
+  "Adjective + Quantity Phrase: Expressing a Difference": {
+    "title": "Tính từ + cụm số lượng: diễn tả mức khác biệt",
+    "explain": "Đặt cụm số lượng sau tính từ để nói mức chênh lệch giữa hai đối tượng về tuổi, chiều cao, cân nặng hoặc thời gian.",
+    "pattern": "Adj + 数量词：大三岁、重两公斤、早五天。"
+  },
+  "Subject–Predicate Sentences with a Topic-Like Subject": {
+    "title": "Câu chủ-vị với chủ ngữ mang tính chủ đề",
+    "explain": "Danh từ đầu câu đóng vai trò chủ đề và phần sau bình luận về chủ đề đó, có khi chính là một câu chủ-vị.",
+    "pattern": "他身体很好；这本书我看过。"
+  },
+  "Choice Questions with 还是": {
+    "title": "Câu hỏi lựa chọn với 还是",
+    "explain": "还是 nối hai phương án trong câu hỏi để người được hỏi chọn một.",
+    "pattern": "A 还是 B？：喝茶还是喝咖啡？"
+  },
+  "Negative Commands with 别": {
+    "title": "Mệnh lệnh phủ định với 别",
+    "explain": "别 + động từ là cách phủ định trực tiếp mệnh lệnh, tương đương “đừng làm...”.",
+    "pattern": "别 + V：别走！别吃太多。"
+  },
+  "是 Sentences for Identification and Characteristics": {
+    "title": "Câu dùng 是 để nhận diện và nêu đặc điểm",
+    "explain": "是 nối chủ ngữ với danh từ hoặc cụm danh từ để nhận diện người/vật hoặc nêu đặc điểm; phủ định dùng 不是.",
+    "pattern": "是 + N：他是老师；这是我的书。"
+  },
+  "有 for Asking Whether an Amount Reaches a Threshold": {
+    "title": "Dùng 有 để hỏi số lượng có đạt tới mức nhất định không",
+    "explain": "有 đi với số lượng để hỏi hoặc nói số lượng đạt tới một mức nhất định.",
+    "pattern": "有 + 数量：你有多少钱？他有三十岁了。"
+  },
+  "Existential Sentences with 着": {
+    "title": "Câu hiện hữu với 着",
+    "explain": "Cấu trúc 地点 + V + 着 + N nói một sự vật tồn tại ở nơi nào đó trong một trạng thái.",
+    "pattern": "地点 + V + 着 + N：桌上放着一本书；墙上挂着画。"
+  },
+  "Basic comparisons with 比": {
+    "title": "So sánh cơ bản với 比",
+    "explain": "比 được đặt giữa hai đối tượng để nêu đối tượng sau có mức độ cao hơn về tính từ đứng cuối.",
+    "pattern": "A + 比 + B + Adj：今天比昨天冷。"
+  },
+  "Adding a degree or amount to 比 comparisons": {
+    "title": "Thêm mức độ hoặc số lượng vào câu so sánh với 比",
+    "explain": "Sau tính từ trong câu so sánh có thể thêm số lượng hoặc 得多、一点 để nói mức chênh lệch cụ thể.",
+    "pattern": "A 比 B + Adj + 数量/得多/一点：他比我高五厘米；今天冷得多。"
+  },
+  "Comparisons with 有 and 没有": {
+    "title": "So sánh với 有 và 没有",
+    "explain": "有 chỉ mức độ bằng nhau, 没有 chỉ mức độ thấp hơn, thường đi với 那么/这么 + tính từ.",
+    "pattern": "A 有/没有 B 那么 + Adj：我有他那么高；他没有我忙。"
+  },
+  "Comparing actions with 得 and 比": {
+    "title": "So sánh hành động với 得 và 比",
+    "explain": "Khi so sánh cách thực hiện hành động, 比 đứng trước đối tượng so sánh và 得 dẫn bổ ngữ mô tả sau động từ.",
+    "pattern": "A 比 B + V + 得 + 补语：他比我跑得快。"
+  },
+  "Emphasis with 是……的": {
+    "title": "Nhấn mạnh với 是……的",
+    "explain": "Cấu trúc 是……的 nhấn mạnh thời gian, địa điểm, cách thức hoặc người thực hiện của một sự việc đã xảy ra.",
+    "pattern": "是 + 强调成分 + V + 的：我是昨天来的；他是坐飞机来的。"
+  },
+  "兼语 sentences for requests and instructions": {
+    "title": "Câu kiêm ngữ để yêu cầu và chỉ thị",
+    "explain": "Động từ thứ nhất như 请、叫、让 dẫn người được yêu cầu, người này đồng thời làm chủ ngữ của động từ thứ hai.",
+    "pattern": "V1 + N + V2：请他坐下；叫我来。"
+  },
+  "Double objects with 给": {
+    "title": "Câu có hai tân ngữ với 给",
+    "explain": "给 có thể dẫn tân ngữ gián tiếp là người nhận, còn tân ngữ trực tiếp là vật được đưa.",
+    "pattern": "V + 给 + 人 + 物：送给他一本书；给他一本书。"
+  },
+  "Offering a choice with 还是": {
+    "title": "Đưa ra lựa chọn với 还是",
+    "explain": "还是 được dùng để nêu các lựa chọn, có thể kèm 吧 khi người nói nghiêng về một phương án.",
+    "pattern": "还是 + A/B？：你坐火车还是坐飞机？"
+  },
+  "Concession with 虽然……但是……": {
+    "title": "Câu nhượng bộ với 虽然……但是……",
+    "explain": "虽然 nêu điều kiện hoặc sự thật được thừa nhận, 但是 dẫn vế đối lập; hai vế thường đi cùng nhau.",
+    "pattern": "虽然……，但是……：虽然下雨，但是他还是去了。"
+  },
+  "Cause and result with 因为……所以……": {
+    "title": "Câu nhân quả với 因为……所以……",
+    "explain": "因为 nêu nguyên nhân, 所以 nêu kết quả; có thể bỏ một trong hai vế khi nghĩa đã rõ.",
+    "pattern": "因为……，所以……：因为忙，所以没来。"
+  },
+  "一……就……: As Soon As One Event Happens, Another Follows": {
+    "title": "Dùng 一……就……: sự việc này xảy ra thì sự việc kia lập tức theo sau",
+    "explain": "Cấu trúc diễn tả hành động hoặc tình huống thứ hai xảy ra ngay sau khi thứ nhất hoàn thành.",
+    "pattern": "一 + V1，就 + V2：一到家就打电话。"
+  },
+  "Verb + 着 for a Continuing State": {
+    "title": "Động từ + 着 để chỉ trạng thái tiếp tục",
+    "explain": "着 sau động từ chỉ trạng thái hình thành sau hành động và vẫn tiếp tục tồn tại.",
+    "pattern": "V + 着：门开着；坐着；墙上挂着一幅画。"
+  },
+  "Verb + 着 for an Action in Progress": {
+    "title": "Động từ + 着 để chỉ hành động đang diễn ra",
+    "explain": "着 kết hợp với 正 hoặc 在 để nhấn mạnh hành động đang diễn ra tại thời điểm nói.",
+    "pattern": "正/在 + V + 着：他正看着电视；大家吃着饭。"
+  },
+  "过 for Past Experience": {
+    "title": "Dùng 过 để nói kinh nghiệm trong quá khứ",
+    "explain": "过 đặt sau động từ để nói chủ thể đã từng trải qua hành động này trước đây.",
+    "pattern": "V + 过：我看过这部电影。"
+  },
+  "Ordinal Expressions with a Number and Measure Word": {
+    "title": "Cách nói số thứ tự với số từ và lượng từ",
+    "explain": "Số thứ tự được tạo bằng 第 đặt trước số từ và lượng từ.",
+    "pattern": "第 + 数词 + 量词：第一天、第二个、第三次。"
+  },
+  "几 for an Approximate or Small Number": {
+    "title": "Dùng 几 để chỉ số lượng nhỏ hoặc ước lượng",
+    "explain": "几 chỉ một số lượng nhỏ không xác định, thường từ hai đến chín.",
+    "pattern": "几 + 量词 + N：几个人；几天；几本书。"
+  },
+  "数词 + 多 + Measure Word for Approximate Numbers": {
+    "title": "数词 + 多 + lượng từ để chỉ số lượng ước lượng",
+    "explain": "多 đặt giữa số từ và lượng từ để nói số lượng nhiều hơn con số đã nêu nhưng chưa tới đơn vị lớn tiếp theo.",
+    "pattern": "数词 + 多 + 量词：十多个学生；二十多块钱。"
+  },
+  "数词 + Measure Word + 多 for Approximate Amounts": {
+    "title": "数词 + lượng từ + 多 để chỉ số lượng ước lượng",
+    "explain": "多 đặt sau lượng từ để nói hơn một chút so với số lượng hoặc thời điểm được nêu.",
+    "pattern": "数词 + 量词 + 多：十点多；三斤多；两点多钟。"
+  }
+}

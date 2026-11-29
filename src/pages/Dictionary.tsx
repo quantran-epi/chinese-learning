@@ -1,0 +1,42 @@
+import { useMemo, useState } from 'react'
+import { allWords as words } from '../data/all'
+import { useLearner } from '../state/LearnerContext'
+import { speak } from '../engine/speech'
+
+export function Dictionary() {
+  const { state, saveWord, toast } = useLearner()
+  const [q, setQ] = useState('')
+  const [hsk, setHsk] = useState<0 | 1 | 2 | 3 | 4>(0)
+  const results = useMemo(() => {
+    const needle = q.trim().toLowerCase()
+    return words.filter((w) => (hsk === 0 || w.hsk === hsk) && (!needle || w.hanzi.includes(needle) || w.pinyin.toLowerCase().includes(needle) || w.meaning.toLowerCase().includes(needle))).slice(0, 80)
+  }, [q, hsk])
+
+  return (
+    <div className="app stack">
+      <header><div className="muted">Từ điển</div><div className="h1">Tra cứu nhanh</div></header>
+      <input className="card" style={{ width: '100%', minHeight: 48 }} placeholder="Tìm theo chữ, pinyin hoặc nghĩa…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Tìm từ" />
+      <div className="row">
+        {([0, 1, 2, 3, 4] as const).map((lv) => <button key={lv} className={`chip ${hsk === lv ? 'chip-mint' : ''}`} onClick={() => setHsk(lv)}>{lv === 0 ? 'Tất cả' : `HSK ${lv}`}</button>)}
+      </div>
+      <div className="muted">{results.length} kết quả · hiển thị tối đa 80</div>
+      <div className="stack">
+        {results.map((w) => {
+          const saved = state.savedWords.includes(w.id)
+          return <div className="card row" key={w.id} style={{ justifyContent: 'space-between' }}>
+            <div style={{ minWidth: 0 }}>
+              <div className="cn" style={{ fontSize: '1.4rem' }}>{w.hanzi}</div>
+              <div className="word-pinyin">{w.pinyin}</div>
+              <div>{w.meaning}</div>
+            </div>
+            <div style={{ display: 'grid', gap: 6 }}>
+              <span className="chip chip-butter">HSK {w.hsk}</span>
+              <button className="btn btn-ghost" style={{ minHeight: 36 }} onClick={() => { saveWord(w.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') }}>{saved ? '★' : '☆'}</button>
+              <button className="btn btn-ghost" style={{ minHeight: 36 }} onClick={() => { if (state.settings.sound) speak(w.hanzi); else toast('Bật âm thanh để nghe mẫu') }}>▶</button>
+            </div>
+          </div>
+        })}
+      </div>
+    </div>
+  )
+}

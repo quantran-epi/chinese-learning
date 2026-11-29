@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>007 — Phát âm & thanh điệu | Sketch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../themes/default.css">
+<style>
+*{box-sizing:border-box}
+body { background: var(--color-bg); font-family: var(--font-sans); color: var(--color-text); margin:0; padding-top:64px; }
+.phone { background:var(--color-bg); min-height:100vh; max-width:430px; margin:0 auto; padding:16px; box-shadow:var(--shadow-lg); }
+h1,h2,h3,h4,p{margin:0}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;transition:all .15s ease}
+button:hover{filter:brightness(1.06)} button:active{transform:scale(.95)}
+svg{display:block}
+#variant-nav{position:fixed;top:0;left:0;right:0;z-index:9998;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--color-border);padding:8px 12px;display:flex;gap:6px;align-items:center;justify-content:center}
+.variant-tab{font-size:var(--text-xs);font-weight:800;padding:8px 12px;border-radius:var(--radius-full);color:var(--color-text-muted);background:var(--color-bg);white-space:nowrap}
+.variant-tab.active{background:var(--color-primary);color:#fff;box-shadow:var(--shadow-md)}
+#sketch-tools{position:fixed;bottom:12px;right:12px;z-index:9999;font-family:system-ui;font-size:11px;background:rgba(35,32,40,.85);color:#fff;padding:7px 9px;border-radius:10px;opacity:.42;transition:opacity .2s;display:flex;gap:6px;align-items:center;flex-wrap:wrap;max-width:310px}
+#sketch-tools:hover{opacity:1}
+#sketch-tools button,#sketch-tools select{font-size:11px;background:#fff;color:#232028;border:0;border-radius:6px;padding:4px 6px;cursor:pointer}
+#sketch-tools button.active{background:var(--color-primary);color:#fff}
+#sketch-tools label{display:flex;gap:3px;align-items:center;cursor:pointer}
+.status{display:flex;justify-content:space-between;align-items:center;font-size:var(--text-xs);font-weight:800;color:var(--color-text-muted);padding:2px 4px 12px}
+.status .battery{display:inline-flex;gap:3px;align-items:center}
+.status .battery i{display:inline-block;width:3px;height:9px;background:var(--color-text-muted);border-radius:1px}
+.screen-head{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.icon-btn{width:34px;height:34px;border-radius:50%;background:var(--color-surface);box-shadow:var(--shadow-sm);display:grid;place-items:center;font-size:18px}
+.screen-head .titles small{display:block;font-size:var(--text-xs);color:var(--color-text-muted);font-weight:700}
+.screen-head .titles strong{font-size:var(--text-lg)}
+.card{background:var(--color-surface);border-radius:var(--radius-lg);padding:16px;box-shadow:var(--shadow-md);margin-bottom:14px}
+.card.soft{background:var(--color-surface-soft)}.card.mint{background:#eaf8f3}.card.lilac{background:#f2eefa}.card.butter{background:#fff7e5}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:var(--radius-full);padding:11px 18px;font-weight:800;font-size:var(--text-sm);background:var(--color-primary);color:#fff;box-shadow:var(--shadow-md)}
+.btn.mint{background:var(--color-mint);color:#23493f}.btn.ghost{background:var(--color-surface);color:var(--color-text);box-shadow:var(--shadow-sm);border:1px solid var(--color-border)}
+.btn.lilac{background:var(--color-lilac);color:#fff}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none!important}
+.btn-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.muted{color:var(--color-text-muted);font-size:var(--text-sm);font-weight:600}.tiny{font-size:var(--text-xs);color:var(--color-text-muted);font-weight:700}
+.cn{font-family:var(--font-cn)}
+.pill{display:inline-block;border-radius:var(--radius-full);padding:3px 10px;font-size:var(--text-xs);font-weight:800;background:#f6eef1;color:var(--color-primary)}
+.bottom-nav{display:flex;justify-content:space-around;background:var(--color-surface);border-top:1px solid var(--color-border);border-radius:var(--radius-lg) var(--radius-lg) 0 0;padding:10px 4px calc(10px + env(safe-area-inset-bottom));margin:24px -16px -16px;box-shadow:0 -6px 20px rgba(51,50,58,.06)}
+.bottom-nav button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:800;color:var(--color-text-muted);padding:4px 10px;border-radius:12px}
+.bottom-nav button.active{color:var(--color-primary);background:var(--color-surface-soft)}
+.panda{position:relative;width:38px;height:38px;flex:none}
+.panda .ear{position:absolute;top:0;width:13px;height:13px;background:#33323a;border-radius:50%}.panda .ear.l{left:1px}.panda .ear.r{right:1px}
+.panda .face{position:absolute;top:6px;left:3px;width:32px;height:30px;background:#fff;border:2px solid #33323a;border-radius:50%}
+.panda .eye{position:absolute;top:8px;width:7px;height:9px;background:#33323a;border-radius:50%}.panda .eye.l{left:8px}.panda .eye.r{right:8px}
+.panda .nose{position:absolute;top:19px;left:16px;width:6px;height:4px;background:var(--color-primary);border-radius:50%}
+[data-annotation]{position:relative;cursor:help}
+body.show-annotations [data-annotation]:hover::after{content:attr(data-annotation);position:absolute;left:0;bottom:calc(100% + 6px);z-index:50;background:#232028;color:#fff;font-size:10px;font-weight:700;font-family:system-ui;line-height:1.3;white-space:normal;width:max-content;max-width:230px;padding:6px 8px;border-radius:6px;box-shadow:var(--shadow-md);pointer-events:none}
+#toast{position:fixed;left:50%;bottom:76px;transform:translate(-50%,12px);background:#232028;color:#fff;padding:10px 16px;border-radius:var(--radius-full);font-size:var(--text-sm);font-weight:700;z-index:10000;opacity:0;pointer-events:none;transition:all .25s;box-shadow:var(--shadow-lg);max-width:85vw;text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* 007 */
+.tone-card{background:var(--color-surface);border-radius:var(--radius-md);padding:12px;display:flex;align-items:center;gap:12px;margin-bottom:8px;box-shadow:var(--shadow-sm);border:2px solid transparent;cursor:pointer}
+.tone-card.active{border-color:var(--color-primary);background:var(--color-surface-soft);box-shadow:var(--shadow-md)}
+.tone-card .syl{font-size:var(--text-2xl);font-weight:800;min-width:62px}
+.tone-card .info{flex:1}.tone-card .info small{display:block;font-size:var(--text-xs);color:var(--color-text-muted);font-weight:700}
+.tone-card .curve{width:70px;height:30px;flex:none}
+.tone-card.playing .syl{animation:bounce .45s ease}
+@keyframes bounce{50%{transform:translateY(-6px) scale(1.08)}}
+.wave{display:flex;align-items:flex-end;gap:3px;height:56px;justify-content:center;margin:10px 0}
+.wave i{width:5px;border-radius:4px;background:var(--color-mint);height:8px;transition:height .12s}
+.wave.go i{animation:wave 1s ease-in-out infinite alternate}
+.wave.go i:nth-child(2n){animation-delay:.12s}.wave.go i:nth-child(3n){animation-delay:.25s}
+@keyframes wave{from{height:8px}to{height:48px}}
+.q-opt{display:block;width:100%;text-align:left;padding:13px 16px;border-radius:var(--radius-md);background:var(--color-surface);box-shadow:var(--shadow-sm);font-weight:800;font-size:var(--text-base);margin-bottom:8px;border:2px solid transparent}
+.q-opt.correct{border-color:var(--color-success);background:#eaf8f3}.q-opt.wrong{border-color:var(--color-danger);background:#ffeaea}
+.mic{width:84px;height:84px;border-radius:50%;background:var(--color-primary);color:#fff;display:grid;place-items:center;margin:12px auto;box-shadow:var(--shadow-lg);border:6px solid #fff}
+.mic.recording{animation:pulse 1s infinite;background:var(--color-danger)}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(239,111,111,.18)}}
+.result-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--color-border);font-size:var(--text-sm);font-weight:700}
+.result-row:last-child{border-bottom:0}
+</style>
+</head>
+<body>
+<div id="variant-nav">
+  <button class="variant-tab active" data-v="a">A: 4 thanh</button>
+  <button class="variant-tab" data-v="b">B: Nghe phân biệt</button>
+  <button class="variant-tab" data-v="c">C: Nhại lại</button>
+</div>
+<main class="phone">
+<section class="variant" id="variant-a">
+  <div class="status"><span>9:41</span><span class="battery">▮▮▮ <i></i><i></i><i></i></span></div>
+  <div class="screen-head"><button class="icon-btn" data-toast="Quay lại bài học">‹</button><div class="titles"><small>Bài 2 · Phát âm</small><strong data-annotation="Bốn thanh điệu của tiếng Trung">Bốn thanh điệu</strong></div><div class="panda" aria-hidden="true"><span class="ear l"></span><span class="ear r"></span><span class="face"></span><span class="eye l"></span><span class="eye r"></span><span class="nose"></span></div></div>
+  <div class="card lilac" style="text-align:center"><p class="muted">Chạm vào một thanh để nghe và xem đường nét</p><p style="font-size:var(--text-xl);font-weight:800;margin-top:4px">mā · má · mǎ · mà</p></div>
+  <div id="tone-list"></div>
+  <div class="card mint" id="a-feedback" data-annotation="Phản hồi ngay sau khi chạm"><strong id="a-fb-title">Chưa chọn thanh</strong><p class="muted" id="a-fb-text">Chạm vào một thanh ở trên để bắt đầu.</p></div>
+  <div class="btn-row"><button class="btn ghost" id="a-playall">Nghe tất cả</button><button class="btn ghost" data-toast="Đã mở bảng tham khảo thanh điệu">Bảng thanh</button></div>
+  <div class="bottom-nav"><button>▤<span>Học</span></button><button class="active">♫<span>Nghe</span></button><button>✎<span>Viết</span></button><button>☺<span>Của tôi</span></button></div>
+</section>
+
+<section class="variant" id="variant-b" hidden>
+  <div class="status"><span>9:41</span><span class="battery">▮▮▮ <i></i><i></i><i></i></span></div>
+  <div class="screen-head"><button class="icon-btn" data-toast="Quay lại">‹</button><div class="titles"><small>Luyện nghe · Câu 3 / 8</small><strong data-annotation="Cặp tối thiểu: khác nhau ở thanh điệu">Nghe & chọn</strong></div><div class="panda" aria-hidden="true"><span class="ear l"></span><span class="ear r"></span><span class="face"></span><span class="eye l"></span><span class="eye r"></span><span class="nose"></span></div></div>
+  <p class="muted" style="margin-bottom:10px">Bạn nghe thấy âm nào?</p>
+  <div class="card" style="text-align:center">
+    <button class="icon-btn" id="b-play" style="width:52px;height:52px;font-size:22px;background:var(--color-primary);color:#fff" aria-label="Phát âm thanh">►</button>
+    <div class="wave" id="b-wave"></div>
+    <p class="tiny" id="b-playlabel">Chạm để nghe lại · có thể nghe nhiều lần</p>
+  </div>
+  <button class="q-opt" data-ans="mā"><span class="cn">mā</span> <span class="muted">— mẹ</span></button>
+  <button class="q-opt" data-ans="mǎ"><span class="cn">mǎ</span> <span class="muted">— ngựa</span></button>
+  <button class="q-opt" data-ans="mà"><span class="cn">mà</span> <span class="muted">— nhưng</span></button>
+  <div class="card soft" id="b-result" style="display:none"><strong id="b-result-title"></strong><p class="muted" id="b-result-text"></p><button class="btn mint" id="b-next" style="margin-top:8px">Câu tiếp theo</button></div>
+  <div class="bottom-nav"><button>▤<span>Học</span></button><button class="active">♫<span>Nghe</span></button><button>✎<span>Viết</span></button><button>☺<span>Của tôi</span></button></div>
+</section>
+
+<section class="variant" id="variant-c" hidden>
+  <div class="status"><span>9:41</span><span class="battery">▮▮▮ <i></i><i></i><i></i></span></div>
+  <div class="screen-head"><button class="icon-btn" data-toast="Quay lại">‹</button><div class="titles"><small>Nhại lại · hết câu</small><strong data-annotation="Shadowing: nghe rồi nói theo">Nói cùng panda</strong></div><div class="panda" aria-hidden="true"><span class="ear l"></span><span class="ear r"></span><span class="face"></span><span class="eye l"></span><span class="eye r"></span><span class="nose"></span></div></div>
+  <div class="card butter" style="text-align:center"><p class="muted">Câu mẫu</p><p class="cn" style="font-size:var(--text-2xl);font-weight:700">我喜欢喝茶。</p><p class="muted">wǒ xǐhuan hē chá · Tôi thích uống trà</p><button class="btn ghost" id="c-play" style="margin-top:8px;padding:8px 14px">► Nghe mẫu</button></div>
+  <div class="wave" id="c-wave"></div>
+  <button class="mic" id="c-mic" aria-label="Nhấn để ghi âm" data-annotation="Giả lập ghi âm bằng WebAudio">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V22h2v-3.1A7 7 0 0 0 19 12h-2Z"/></svg>
+  </button>
+  <p class="tiny" style="text-align:center" id="c-miclabel">Nhấn để nói · nhấn lại để dừng</p>
+  <div class="card mint" id="c-result" style="display:none">
+    <h3 style="font-size:var(--text-base);margin-bottom:8px">So sánh phát âm</h3>
+    <div class="result-row"><span>Thanh điệu</span><span id="c-tone" style="color:var(--color-success)">3 / 4 đúng</span></div>
+    <div class="result-row"><span>Âm "xǐ"</span><span id="c-syl" style="color:var(--color-butter)">Gần đúng</span></div>
+    <div class="result-row"><span>Độ trôi nhịp</span><span id="c-pace">+0.2s</span></div>
+    <p class="tiny" style="margin-top:10px">Gợi ý: nhấn nhẹ vào "xǐ" rồi kéo dài "chá".</p>
+  </div>
+  <div class="btn-row"><button class="btn lilac" id="c-compare">So sánh phát âm</button><button class="btn ghost" id="c-retry">Thử lại</button></div>
+  <div class="bottom-nav"><button>▤<span>Học</span></button><button class="active">♫<span>Nghe</span></button><button>✎<span>Viết</span></button><button>☺<span>Của tôi</span></button></div>
+</section>
+</main>
+
+<div id="sketch-tools">
+  <label>Theme <select id="theme-switcher"><option value="default">Default</option></select></label>
+  <button data-view="375" class="active">375</button><button data-view="768">768</button><button data-view="full">Full</button>
+  <label><input type="checkbox" id="ann-toggle"> Chú thích</label>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* shared shell */
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1900)}
+function showVariant(v){document.querySelectorAll('.variant').forEach(s=>s.hidden=s.id!=='variant-'+v);document.querySelectorAll('.variant-tab').forEach(b=>b.classList.toggle('active',b.dataset.v===v));}
+document.querySelectorAll('.variant-tab').forEach(b=>b.addEventListener('click',()=>showVariant(b.dataset.v)));
+document.getElementById('theme-switcher').addEventListener('change',e=>{document.querySelector('link[href*=themes]').href='../themes/'+e.target.value+'.css';toast('Đổi theme: '+e.target.value)});
+document.querySelectorAll('#sketch-tools button[data-view]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#sketch-tools button[data-view]').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelector('.phone').style.maxWidth=b.dataset.view==='full'?'100%':b.dataset.view+'px';toast('Khung nhìn: '+b.dataset.view)}));
+document.getElementById('ann-toggle').addEventListener('change',e=>{document.body.classList.toggle('show-annotations',e.target.checked);toast(e.target.checked?'Hiện chú thích':'Ẩn chú thích')});
+document.querySelectorAll('[data-toast]').forEach(el=>el.addEventListener('click',()=>toast(el.dataset.toast)));
+
+/* WebAudio beep synth — no external asset */
+let audioCtx;
+function beep(freq,dur=240,type='sine'){
+ try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(.001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.16,audioCtx.currentTime+.03);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+dur);o.connect(g).connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+dur+.02)}catch(e){}
+}
+function toneBeep(tone){const base=330;const f=[base,base*1.12,base*1.26,base*1.41][tone];beep(f,.32,'triangle');setTimeout(()=>beep(f*1.01,.18,'sine'),120)}
+function fillWave(el,n=22){el.innerHTML=Array.from({length:n},()=>'<i></i>').join('')}
+function waveGo(el,on){el.classList.toggle('go',on)}
+
+/* A — four tones */
+const TONES=[
+ {syl:'mā',num:1,name:'Thanh ngang · cao, đều',mean:'mẹ',curve:'M4 24 L66 24',color:'#ef8fa6'},
+ {syl:'má',num:2,name:'Thanh lên · từ thấp đến cao',mean:'tắc, bí',curve:'M4 26 Q35 24 66 4',color:'#ffd783'},
+ {syl:'mǎ',num:3,name:'Thanh xuống rồi lên',mean:'ngựa',curve:'M4 8 Q34 28 40 24 Q52 10 66 8',color:'#b9a5e3'},
+ {syl:'mà',num:4,name:'Thanh xuống · dứt khoát',mean:'but, nhưng',curve:'M4 4 Q35 6 66 28',color:'#8fd4c1'},
+];
+document.getElementById('tone-list').innerHTML=TONES.map((t,i)=>`<div class="tone-card" data-i="${i}" tabindex="0" role="button"><span class="syl">${t.syl}</span><div class="info"><strong>${t.name}</strong><small>${t.mean} · Thanh ${t.num}</small></div><svg class="curve" viewBox="0 0 70 30"><path d="${t.curve}" fill="none" stroke="${t.color}" stroke-width="3.5" stroke-linecap="round"/></svg></div>`).join('');
+function playTone(i){
+ const t=TONES[i];toneBeep(i);
+ document.querySelectorAll('.tone-card').forEach((c,j)=>{c.classList.toggle('active',j===i);c.classList.toggle('playing',j===i);if(j===i)setTimeout(()=>c.classList.remove('playing'),500)});
+ document.getElementById('a-fb-title').textContent=t.syl+' — '+t.name;
+ document.getElementById('a-fb-text').textContent='Nghĩa: '+t.mean+'. Đặt câu: '+t.syl+' ma? ("Mẹ ở đâu?")';
+}
+document.querySelectorAll('.tone-card').forEach(c=>{c.addEventListener('click',()=>playTone(+c.dataset.i));c.addEventListener('keydown',e=>{if(e.key==='Enter')playTone(+c.dataset.i)})});
+document.getElementById('a-playall').addEventListener('click',()=>{TONES.forEach((_,i)=>setTimeout(()=>playTone(i),i*650));toast('Phát lần lượt 4 thanh')});
+
+/* B — minimal pairs quiz */
+fillWave(document.getElementById('b-wave'),28);
+let bTarget='mǎ',bAnswered=false;
+function playB(){toneBeep(2);waveGo(document.getElementById('b-wave'),true);setTimeout(()=>waveGo(document.getElementById('b-wave'),false),1100);document.getElementById('b-playlabel').textContent='Đang phát: ???? (chạm để nghe lại)'}
+document.getElementById('b-play').addEventListener('click',playB);
+document.querySelectorAll('#variant-b .q-opt').forEach(o=>o.addEventListener('click',()=>{
+ if(bAnswered)return;bAnswered=true;const ok=o.dataset.ans===bTarget;
+ o.classList.add(ok?'correct':'wrong');
+ document.getElementById('b-result').style.display='block';
+ document.getElementById('b-result-title').textContent=ok?'Đúng rồi!':'Chưa đúng';
+ document.getElementById('b-result-text').textContent=ok?'mǎ = ngựa. Thanh 3 xuống rồi lên — nghe giống "mả-ǎ".':'Đáp án là mǎ (ngựa), thanh 3. Nghe lại và so sánh độ cao nhé.';
+ toast(ok?'Chính xác +10 xp':'Thử nghe lại nhé');
+}));
+document.getElementById('b-next').addEventListener('click',()=>{bAnswered=false;document.querySelectorAll('#variant-b .q-opt').forEach(o=>o.classList.remove('correct','wrong'));document.getElementById('b-result').style.display='none';document.getElementById('b-playlabel').textContent='Chạm để nghe lại';bTarget='mā';setTimeout(playB,300);toast('Câu mới: phân biệt mā / mà')});
+
+/* C — shadowing mic */
+fillWave(document.getElementById('c-wave'),30);
+let cRecording=false,cTimer;
+document.getElementById('c-play').addEventListener('click',()=>{beep(392,.4,'triangle');waveGo(document.getElementById('c-wave'),true);setTimeout(()=>waveGo(document.getElementById('c-wave'),false),1000);toast('Nghe mẫu: wǒ xǐhuan hē chá')});
+document.getElementById('c-mic').addEventListener('click',()=>{
+ const m=document.getElementById('c-mic');cRecording=!cRecording;m.classList.toggle('recording',cRecording);waveGo(document.getElementById('c-wave'),cRecording);
+ if(cRecording){document.getElementById('c-miclabel').textContent='Đang ghi âm… nhấn để dừng';let n=0;cTimer=setInterval(()=>{document.getElementById('c-miclabel').textContent='Đang ghi âm… '+(++n)+'s'},1000)}
+ else{clearInterval(cTimer);document.getElementById('c-miclabel').textContent='Đã ghi âm · nhấn "So sánh phát âm"';toast('Đã ghi âm đoạn nói')}
+});
+document.getElementById('c-compare').addEventListener('click',()=>{document.getElementById('c-result').style.display='block';toast('Đã so sánh với câu mẫu')});
+document.getElementById('c-retry').addEventListener('click',()=>{document.getElementById('c-result').style.display='none';document.getElementById('c-miclabel').textContent='Nhấn để nói · nhấn lại để dừng';toast('Sẵn sàng nhại lại')});
+</script>
+</body>
+</html>

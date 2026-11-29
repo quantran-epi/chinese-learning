@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duyệt sketch Hành trình HSK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="themes/default.css">
+<style>
+body{margin:0;background:var(--color-bg);color:var(--color-text);font-family:var(--font-sans);padding:24px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+h1{font-size:2rem;margin:0 0 8px}.lead{color:var(--color-text-muted);max-width:70ch;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:18px;display:grid;gap:10px}
+.card h2{font-size:1.05rem;margin:0}.card p{font-size:.85rem;color:var(--color-text-muted);margin:0}
+.badge{display:inline-block;background:var(--color-surface-soft);border-radius:999px;padding:4px 10px;font-size:.75rem;font-weight:700}
+a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;background:var(--color-primary);color:#33323a;text-decoration:none;font-weight:800}
+a.btn:hover{filter:brightness(.96)}
+iframe{width:100%;height:420px;border:1px solid var(--color-border);border-radius:var(--radius-sm);background:#fff}
+details{margin-top:32px;background:var(--color-surface);border-radius:var(--radius-md);padding:16px}
+summary{font-weight:800;cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:.85rem}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--color-border)}
+code{background:var(--color-surface-soft);padding:2px 6px;border-radius:6px}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Duyệt sketch · Hành trình HSK</h1>
+<p class="lead">15 màn hình × 3 variants. Mở từng thẻ “Mở sketch” để chuyển tab A/B/C, bấm thử nút, đổi viewport 375/768/Full, bật Notes. Chọn variant thắng hoặc ghép ý; tôi sẽ cập nhật <code>winner</code> trong README tương ứng.</p>
+<div class="grid" id="grid"></div>
+<details>
+<summary>Đối chiếu tính năng với tinh hoa app khác</summary>
+<table>
+<thead><tr><th>Nhóm</th><th>Đã sketch</th><th>Đã code</th><th>Cần bổ sung</th></tr></thead>
+<tbody>
+<tr><td>Từ vựng + SRS</td><td>005, 014</td><td>SM-2 rút gọn, due queue</td><td>FSRS, new/learning/review tab, bury, leech</td></tr>
+<tr><td>Viết chữ</td><td>006</td><td>Canvas touch/pointer</td><td>Stroke animation thật (Hanzi Writer), hint after misses</td></tr>
+<tr><td>Phát âm</td><td>007, 010</td><td>Chưa</td><td>ASR chấm thanh điệu dạng formative</td></tr>
+<tr><td>Ngữ pháp</td><td>008</td><td>5 điểm mẫu</td><td>339 điểm HSK 3.0, pattern drills</td></tr>
+<tr><td>Hội thoại</td><td>009</td><td>2 đoạn mẫu</td><td>Role-play theo cấp độ, replay tốc độ chậm</td></tr>
+<tr><td>Đọc</td><td>011, 012</td><td>Đọc ngắn + lookup cơ bản</td><td>Graded reader HSK1-4, audio bản địa</td></tr>
+<tr><td>Tiến độ</td><td>013</td><td>Streak, điểm, lộ trình</td><td>Skill radar, HSK readiness, weak-item list</td></tr>
+<tr><td>Cài đặt</td><td>015</td><td>Toggle, mục tiêu, level</td><td>Offline pack manager, export JSON thật</td></tr>
+</tbody></table>
+<p class="lead" style="margin-top:16px">Lưu ý HSK 3.0: mục tiêu HSK4 là ~2.000 từ, 400 chữ viết. Data hiện tại là seed mẫu, chưa đủ để công bố “đầy đủ HSK4”.</p>
+</details>
+</div>
+<script>
+const items=[
+['001','shell-navigation','Bố cục vỏ app & điều hướng một tay','Tab bar / Thumb dial / Swipe pager'],
+['002','onboarding-level-select','Xác định level không dùng bài test nhàm','Wizard 3 bước / Game nhận mặt chữ / Chat với Panda'],
+['003','home-dashboard','Màn hình chào và hành động tiếp theo','Streak-first / Path map / Missions'],
+['004','lesson-flow','Cảm giác một bài học HSK','Câu hỏi đơn / Carousel loại câu / Journey + celebration'],
+['005','flashcard-srs','Ôn tập bằng thẻ nhớ','Flip card / Swipe stack / Typing recall'],
+['006','handwriting-strokes','Viết chữ bằng tay trên điện thoại','Trace có nét mẫu / 田字格 + thứ tự nét / Vẽ tự do + chấm điểm'],
+['007','pinyin-pronunciation','Học thanh điệu và phát âm','4 thanh / Minimal pairs / Shadow + so sánh'],
+['008','grammar-explainer','Giải thích ngữ pháp cho người Việt','Chunk màu / Công thức A喜欢B / Highlight trong hội thoại'],
+['009','dialogue-conversation','Giao tiếp hằng ngày','Chọn câu trả lời / Transcript / Role-play có timer'],
+['010','listening-practice','Luyện nghe','Play + transcript / Điền chỗ trống / Shadow loop'],
+['011','reading-graded','Đọc theo cấp độ','Tap lookup / Word chips / Quiz sau bài'],
+['012','dictionary-lookup','Tra từ điển','Search + bộ lọc / Word sheet / OCR placeholder'],
+['013','progress-insights','Tiến trình & động lực','Streak calendar / Skill bars / Huy hiệu'],
+['014','vocabulary-collections','Quản lý từ đã lưu','Danh sách HSK / Folder chủ đề / Word detail'],
+['015','settings-profile','Cài đặt & hồ sơ','Settings / Profile edit / Data controls']
+];
+document.getElementById('grid').innerHTML=items.map(([n,slug,title,variants])=>`
+<section class="card">
+<div><span class="badge">Sketch ${n}</span> <strong style="margin-left:6px">${title}</strong></div>
+<p>${variants}</p>
+<a class="btn" href="./${n}-${slug}/index.html" target="_blank">Mở sketch ${n}</a>
+<iframe loading="lazy" src="./${n}-${slug}/index.html" title="Preview ${n}"></iframe>
+</section>`).join('');
+</script>
+</body></html>

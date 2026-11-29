@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>004 · Lesson flow</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../themes/default.css">
+<style>
+
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100% }
+body {
+  --phone-max: 430px;
+  background: var(--color-bg);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  margin: 0;
+  padding-top: 64px;
+  -webkit-font-smoothing: antialiased;
+}
+body.vp-375 { --phone-max: 375px }
+body.vp-768 { --phone-max: 768px }
+body.vp-full { --phone-max: 100vw }
+button, input, select { font: inherit }
+button {
+  cursor: pointer; border: 0; background: none; color: inherit;
+  transition: transform .16s ease, box-shadow .16s ease, background .16s ease, color .16s ease, border-color .16s ease, opacity .16s ease;
+}
+button:hover { transform: translateY(-1px) }
+button:active { transform: translateY(1px) scale(.98) }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid rgba(185,165,227,.55); outline-offset: 2px }
+.cn { font-family: var(--font-cn) }
+.phone {
+  background: var(--color-bg);
+  min-height: 100vh;
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 16px;
+  box-shadow: var(--shadow-lg);
+}
+body.vp-375 .phone { max-width: 375px }
+body.vp-768 .phone { max-width: 768px }
+body.vp-full .phone { max-width: 100% }
+.variant-panel { display: none }
+.variant-panel.is-active { display: block }
+.variant-tabs {
+  position: fixed; inset: 0 0 auto; z-index: 80;
+  background: rgba(255,255,255,.95); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+}
+.variant-tabs-inner { max-width: 430px; margin: 0 auto; padding: 10px 12px; display: flex; align-items: center; gap: 6px }
+.sketch-code { font-size: var(--text-xs); font-weight: 900; color: var(--color-primary); background: var(--color-surface-soft); padding: 6px 8px; border-radius: var(--radius-full); letter-spacing: .04em }
+.variant-tab { flex: 1; min-width: 0; padding: 8px 6px; border-radius: var(--radius-full); background: #f6f2f3; color: var(--color-text-muted); font-size: var(--text-xs); font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.variant-tab:hover { background: #f0e6ea }
+.variant-tab.is-active { background: var(--color-primary); color: #fff; box-shadow: var(--shadow-md) }
+.toolbar {
+  position: fixed; top: 70px; right: max(8px, calc((100vw - var(--phone-max)) / 2 + 8px)); z-index: 70;
+  display: flex; align-items: center; gap: 4px; padding: 5px;
+  background: rgba(255,255,255,.94); border: 1px solid var(--color-border);
+  border-radius: var(--radius-full); box-shadow: var(--shadow-md);
+}
+.toolbar select { border: 0; background: transparent; color: var(--color-text-muted); font-size: 11px; font-weight: 800; padding: 4px 2px 4px 6px; max-width: 82px }
+.toolbar button { border-radius: var(--radius-full); padding: 5px 8px; font-size: 11px; font-weight: 900; color: var(--color-text-muted); background: transparent }
+.toolbar button:hover { background: var(--color-surface-soft); color: var(--color-text) }
+.toolbar button.is-active { background: var(--color-lilac); color: #fff }
+.toast {
+  position: fixed; left: 50%; bottom: 22px; z-index: 120;
+  transform: translate(-50%, 16px); opacity: 0; pointer-events: none;
+  background: #33323a; color: #fff; border-radius: var(--radius-full);
+  padding: 10px 18px; font-size: var(--text-sm); font-weight: 800;
+  box-shadow: var(--shadow-lg); transition: opacity .2s, transform .2s;
+  max-width: min(90vw, 360px); text-align: center;
+}
+.toast.is-visible { opacity: 1; transform: translate(-50%, 0) }
+.screen { min-height: calc(100vh - 32px); display: flex; flex-direction: column }
+.status-bar { display: flex; justify-content: space-between; align-items: center; padding: 32px 6px 10px; font-size: 11px; font-weight: 900; color: var(--color-text-muted) }
+.status-bar .status-icons { display: flex; align-items: center; gap: 5px }
+.app-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 4px 0 14px }
+.brand { display: flex; align-items: center; gap: 9px; font-weight: 900; font-size: var(--text-lg) }
+.brand small { display: block; font-size: var(--text-xs); font-weight: 700; color: var(--color-text-muted) }
+.icon-btn { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--color-surface); border: 1px solid var(--color-border); box-shadow: var(--shadow-sm) }
+.icon-btn:hover { background: var(--color-surface-soft) }
+.panda { position: relative; width: 56px; aspect-ratio: 1; flex: none; border-radius: 50%; background: #fff; border: 2px solid #3a3842; box-shadow: var(--shadow-sm) }
+.panda-ear { position: absolute; top: -11%; width: 31%; aspect-ratio: 1; border-radius: 50%; background: #3a3842 }
+.panda-ear.left { left: -10% } .panda-ear.right { right: -10% }
+.panda-eye { position: absolute; top: 31%; width: 25%; aspect-ratio: 1; border-radius: 50%; background: #3a3842 }
+.panda-eye.left { left: 18% } .panda-eye.right { right: 18% }
+.panda-eye::after { content: ""; position: absolute; top: 22%; left: 28%; width: 30%; aspect-ratio: 1; border-radius: 50%; background: #fff }
+.panda-nose { position: absolute; left: 50%; top: 56%; width: 15%; height: 9%; transform: translateX(-50%); border-radius: 50% 50% 60% 60%; background: var(--color-primary) }
+.panda-cheek { position: absolute; top: 58%; width: 18%; height: 10%; border-radius: 50%; background: #ffd3de; opacity: .85 }
+.panda-cheek.left { left: 5% } .panda-cheek.right { right: 5% }
+.panda-smile { position: absolute; left: 50%; top: 66%; width: 24%; height: 12%; transform: translateX(-50%); border-bottom: 2px solid #3a3842; border-radius: 0 0 50% 50% }
+.panda-lg { width: 96px } .panda-md { width: 70px } .panda-sm { width: 42px }
+.cloud { position: relative; width: 72px; height: 40px; border-radius: 999px; background: #fff; box-shadow: var(--shadow-sm) }
+.cloud::before, .cloud::after { content: ""; position: absolute; background: #fff; border-radius: 50% }
+.cloud::before { width: 38px; height: 38px; left: 10px; top: -18px }
+.cloud::after { width: 30px; height: 30px; right: 8px; top: -12px }
+.card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 16px; box-shadow: var(--shadow-sm) }
+.card + .card { margin-top: 12px }
+.section-title { font-size: var(--text-sm); font-weight: 900; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: .05em; margin: 18px 0 10px }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: var(--radius-full); background: var(--color-surface); border: 1px solid var(--color-border); font-weight: 900; font-size: var(--text-sm); box-shadow: var(--shadow-sm) }
+.btn:hover { background: var(--color-surface-soft) }
+.btn-primary { background: var(--color-primary); color: #fff; border-color: transparent; box-shadow: 0 5px 0 #d96f89 }
+.btn-primary:hover { background: var(--color-primary-hover) }
+.btn-primary:active { box-shadow: 0 2px 0 #d96f89 }
+.btn-mint { background: var(--color-mint); color: #244a40; border-color: transparent; box-shadow: 0 4px 0 #6cb29f }
+.btn-lilac { background: var(--color-lilac); color: #fff; border-color: transparent }
+.btn-butter { background: var(--color-butter); color: #5a4317; border-color: transparent }
+.btn-block { width: 100% }
+.btn[disabled] { opacity: .45; cursor: not-allowed; transform: none; box-shadow: none }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: var(--radius-full); background: var(--color-surface-soft); border: 1px solid var(--color-border); font-size: var(--text-xs); font-weight: 900 }
+.chip:hover { background: #ffe6ec }
+.chip.is-selected, .chip.is-correct { background: var(--color-mint); border-color: var(--color-mint); color: #244a40 }
+.chip.is-wrong { background: #ffe2e2; border-color: var(--color-danger); color: #a43c3c }
+.muted { color: var(--color-text-muted) }
+.tiny { font-size: var(--text-xs) }
+.row { display: flex; align-items: center; gap: 10px }
+.spread { justify-content: space-between }
+.stack { display: flex; flex-direction: column; gap: 10px }
+.quick-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px }
+.quick-action { padding: 12px 6px; border-radius: var(--radius-md); background: var(--color-surface); border: 1px solid var(--color-border); display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: var(--text-xs); font-weight: 900; box-shadow: var(--shadow-sm) }
+.quick-action:hover { background: var(--color-surface-soft) }
+.quick-action svg { width: 22px; height: 22px }
+.vocab-row { display: flex; align-items: center; gap: 12px }
+.vocab-row + .vocab-row { margin-top: 10px }
+.vocab-char { width: 44px; height: 44px; flex: none; border-radius: 14px; background: var(--color-surface-soft); display: grid; place-items: center; font-family: var(--font-cn); font-size: 1.1rem; font-weight: 700 }
+.bottom-nav { position: sticky; bottom: 0; z-index: 20; display: flex; justify-content: space-around; gap: 2px; margin: 18px -16px -16px; padding: 10px 8px calc(12px + env(safe-area-inset-bottom)); background: rgba(255,255,255,.97); border-top: 1px solid var(--color-border); border-radius: 20px 20px 0 0; box-shadow: 0 -6px 20px rgba(51,50,58,.06) }
+.nav-item { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 2px; border-radius: 14px; color: var(--color-text-muted); font-size: 11px; font-weight: 800 }
+.nav-item:hover { background: var(--color-surface-soft); color: var(--color-text) }
+.nav-item.is-active { color: var(--color-primary) }
+.nav-item svg { width: 20px; height: 20px }
+.progress-track { height: 8px; border-radius: 999px; background: #f1e8ea; overflow: hidden }
+.progress-fill { height: 100%; border-radius: 999px; background: var(--color-primary); transition: width .3s ease }
+[data-annotation] { position: relative }
+body.show-annotations [data-annotation] { outline: 1px dashed rgba(185,165,227,.85); outline-offset: 3px }
+body.show-annotations [data-annotation]:hover::after,
+body.show-annotations [data-annotation]:focus-visible::after {
+  content: attr(data-annotation); position: absolute; z-index: 95; left: 50%;
+  bottom: calc(100% + 8px); transform: translateX(-50%); width: max-content; max-width: 220px;
+  white-space: normal; padding: 7px 10px; border-radius: 10px; background: #33323a;
+  color: #fff; font-size: 11px; font-weight: 700; line-height: 1.35;
+  box-shadow: var(--shadow-md); pointer-events: none;
+}
+@media (max-width: 360px) { .variant-tab { font-size: 10px } .sketch-code { display: none } }
+
+
+.lesson-head { display: flex; align-items: center; gap: 10px; margin: 4px 0 14px }
+.lesson-head .progress-track { flex: 1 }
+.lesson-question { text-align: center; padding: 18px 8px 12px }
+.lesson-question .prompt { font-size: var(--text-sm); font-weight: 900; color: var(--color-text-muted) }
+.lesson-question .cn { font-size: var(--text-3xl); font-weight: 700; line-height: 1.3; margin: 8px 0 }
+.lesson-question .pinyin { color: var(--color-primary); font-weight: 900 }
+.answer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px }
+.answer-btn { padding: 14px 10px; border-radius: var(--radius-md); background: var(--color-surface); border: 2px solid var(--color-border); font-weight: 800; font-size: var(--text-sm); box-shadow: 0 4px 0 #e9dde0; text-align: center }
+.answer-btn:hover { background: var(--color-surface-soft) }
+.answer-btn.is-correct { background: var(--color-mint); border-color: transparent; color: #244a40; box-shadow: 0 4px 0 #6cb29f }
+.answer-btn.is-wrong { background: #ffe2e2; border-color: var(--color-danger); color: #a43c3c; box-shadow: 0 4px 0 #e3a2a2 }
+.feedback { display: none; position: fixed; left: 50%; bottom: 0; z-index: 60; transform: translateX(-50%); width: min(430px, 100vw); padding: 16px; border-radius: 22px 22px 0 0; box-shadow: 0 -8px 24px rgba(51,50,58,.12) }
+.feedback.is-visible { display: block }
+.feedback.is-good { background: #e9f8f1; border-top: 2px solid var(--color-success) }
+.feedback.is-bad { background: #fff0f0; border-top: 2px solid var(--color-danger) }
+.feedback strong { display: block; margin-bottom: 4px }
+.feedback .btn { margin-top: 10px; width: 100% }
+.qtabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; margin: 6px 0 14px }
+.qtab { flex: none; padding: 8px 12px; border-radius: 999px; background: #f6f2f3; font-size: var(--text-xs); font-weight: 900; color: var(--color-text-muted) }
+.qtab.is-active { background: var(--color-lilac); color: #fff }
+.qpage { display: none } .qpage.is-active { display: block }
+.arrange-slot { min-height: 60px; border: 2px dashed var(--color-border); border-radius: var(--radius-md); padding: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; background: var(--color-surface-soft) }
+.arrange-token { padding: 8px 12px; border-radius: 12px; background: var(--color-surface); border: 1px solid var(--color-border); box-shadow: var(--shadow-sm); font-weight: 800 }
+.arrange-token:hover { border-color: var(--color-primary) }
+.arrange-token.is-placed { background: var(--color-lilac); color: #fff; border-color: transparent }
+.action-bar { position: sticky; bottom: 0; z-index: 30; display: flex; gap: 10px; margin: 18px -16px -16px; padding: 12px 16px calc(14px + env(safe-area-inset-bottom)); background: rgba(255,255,255,.97); border-top: 1px solid var(--color-border) }
+.action-bar .btn { flex: 1 }
+.journey-steps { display: flex; align-items: center; justify-content: space-between; margin: 10px 0 20px }
+.jstep { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: #f1e8ea; color: var(--color-text-muted); font-size: 11px; font-weight: 900; flex: none }
+.jstep.is-done { background: var(--color-mint); color: #244a40 }
+.jstep.is-current { background: var(--color-primary); color: #fff; box-shadow: var(--shadow-md) }
+.jline { flex: 1; height: 3px; background: #f1e8ea; margin: 0 3px }
+.jline.is-done { background: var(--color-mint) }
+.journey-card { text-align: center; padding: 22px 16px }
+.journey-card .panda { margin: 0 auto 12px }
+.celebrate { display: none; text-align: center; padding: 24px 12px }
+.celebrate.is-active { display: block }
+.celebrate .panda { margin: 0 auto 14px }
+.star-row { display: flex; justify-content: center; gap: 8px; margin: 12px 0 }
+.star { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--color-butter); color: #7a5a19; font-size: 18px; font-weight: 900 }
+
+</style>
+</head>
+<body class="vp-430">
+<nav class="variant-tabs" role="tablist" aria-label="Biến thể 004">
+  <div class="variant-tabs-inner">
+    <span class="sketch-code">004</span>
+<button type="button" class="variant-tab is-active" role="tab" aria-selected="true" aria-controls="panel-a" data-variant="a">A · Lesson screen</button>
+<button type="button" class="variant-tab" role="tab" aria-selected="false" aria-controls="panel-b" data-variant="b">B · Types carousel</button>
+<button type="button" class="variant-tab" role="tab" aria-selected="false" aria-controls="panel-c" data-variant="c">C · Journey sheet</button>
+  </div>
+</nav>
+<div class="toolbar" aria-label="Công cụ xem sketch">
+  <select data-theme-select aria-label="Chủ đề"><option value="default">Default</option></select>
+  <button type="button" data-vp="375" aria-pressed="false" title="Khung 375px">375</button>
+  <button type="button" data-vp="768" aria-pressed="false" title="Khung 768px">768</button>
+  <button type="button" data-vp="full" aria-pressed="false" title="Khung full">Full</button>
+  <button type="button" data-annotation-toggle aria-pressed="false" title="Bật chú thích">Notes</button>
+</div>
+<main class="phone">
+<section class="variant-panel is-active" id="panel-a" data-panel="a" role="tabpanel"><div class="status-bar"><span>9:41</span><span class="status-icons" aria-hidden="true">
+  <svg width="16" height="12" viewBox="0 0 16 12"><rect x="1" y="8" width="2.5" height="3.5" rx="1" fill="currentColor"/><rect x="5" y="5.5" width="2.5" height="6" rx="1" fill="currentColor"/><rect x="9" y="3" width="2.5" height="8.5" rx="1" fill="currentColor"/><rect x="13" y="1" width="2.5" height="10.5" rx="1" fill="currentColor" opacity=".45"/></svg>
+  <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.5a10 10 0 0 1 13 0M4 7a6.5 6.5 0 0 1 8 0M6.5 9.4a3 3 0 0 1 3 0"/></svg>
+  <svg width="20" height="11" viewBox="0 0 20 11"><rect x=".75" y=".75" width="16.5" height="9.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="2.5" y="2.5" width="11" height="6" rx="1" fill="currentColor"/><rect x="18" y="3.5" width="2" height="4" rx="1" fill="currentColor"/></svg>
+</span></div>
+<div class="screen">
+  <div class="lesson-head"><button type="button" class="icon-btn" data-toast="Thoát bài học" aria-label="Thoát">×</button>
+    <div class="progress-track"><div class="progress-fill" id="lessonProgress" style="width:25%"></div></div>
+    <span class="tiny muted" id="lessonCount">1 / 4</span>
+  </div>
+  <div class="lesson-question" data-annotation="Câu hỏi có chữ Hán, pinyin và nghĩa tiếng Việt">
+    <div class="prompt">Chọn nghĩa đúng của từ</div>
+    <div class="cn">你好</div>
+    <div class="pinyin">nǐ hǎo</div>
+    <button type="button" class="btn" style="min-height:36px;padding:6px 12px" data-toast="Phát âm: nǐ hǎo" aria-label="Nghe phát âm"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg> Nghe</button>
+  </div>
+  <div class="answer-grid" id="lessonAnswers">
+    <button type="button" class="answer-btn" data-correct="false" data-toast="Chưa đúng. Gợi ý: nǐ hǎo là lời chào">Cảm ơn</button>
+    <button type="button" class="answer-btn" data-correct="true">Xin chào</button>
+    <button type="button" class="answer-btn" data-correct="false" data-toast="Chưa đúng. Gợi ý: ăn là 吃">Ăn</button>
+    <button type="button" class="answer-btn" data-correct="false" data-toast="Chưa đúng. Gợi ý: học sinh là 学生">Học sinh</button>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <div class="prompt tiny muted">Chọn pinyin đúng cho 谢谢</div>
+    <div class="row" style="flex-wrap:wrap;margin-top:10px" id="pinyinChoices">
+      <button type="button" class="chip" data-correct="false" data-toast="Sai rồi. 谢谢 đọc xièxie">xièxie</button>
+      <button type="button" class="chip" data-correct="false" data-toast="Sai rồi. 谢谢 đọc xièxie">xiěxie</button>
+      <button type="button" class="chip" data-correct="true">xièxie</button>
+    </div>
+  </div>
+</div>
+<div class="feedback" id="lessonFeedback" role="status" aria-live="polite">
+  <div id="feedbackTitle"></div><strong id="feedbackText"></strong>
+  <div class="tiny" id="feedbackSub"></div>
+  <button type="button" class="btn btn-primary" id="feedbackNext">Tiếp tục</button>
+</div>
+</section>
+<section class="variant-panel" id="panel-b" data-panel="b" role="tabpanel"><div class="status-bar"><span>9:41</span><span class="status-icons" aria-hidden="true">
+  <svg width="16" height="12" viewBox="0 0 16 12"><rect x="1" y="8" width="2.5" height="3.5" rx="1" fill="currentColor"/><rect x="5" y="5.5" width="2.5" height="6" rx="1" fill="currentColor"/><rect x="9" y="3" width="2.5" height="8.5" rx="1" fill="currentColor"/><rect x="13" y="1" width="2.5" height="10.5" rx="1" fill="currentColor" opacity=".45"/></svg>
+  <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.5a10 10 0 0 1 13 0M4 7a6.5 6.5 0 0 1 8 0M6.5 9.4a3 3 0 0 1 3 0"/></svg>
+  <svg width="20" height="11" viewBox="0 0 20 11"><rect x=".75" y=".75" width="16.5" height="9.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="2.5" y="2.5" width="11" height="6" rx="1" fill="currentColor"/><rect x="18" y="3.5" width="2" height="4" rx="1" fill="currentColor"/></svg>
+</span></div>
+<div class="screen">
+  <header class="app-header"><div class="brand"><span class="panda panda-sm" aria-hidden="true">
+  <span class="panda-ear left"></span><span class="panda-ear right"></span>
+  <span class="panda-eye left"></span><span class="panda-eye right"></span>
+  <span class="panda-cheek left"></span><span class="panda-cheek right"></span>
+  <span class="panda-nose"></span><span class="panda-smile"></span>
+</span><div>Luyện từ<small>Bài 3 · Ăn uống</small></div></div><span class="chip" id="qCounter">1 / 3</span></header>
+  <div class="qtabs" id="qTabs" role="tablist">
+    <button type="button" class="qtab is-active" data-q="0" role="tab" aria-selected="true">Chọn từ</button>
+    <button type="button" class="qtab" data-q="1" role="tab" aria-selected="false">Gõ pinyin</button>
+    <button type="button" class="qtab" data-q="2" role="tab" aria-selected="false">Sắp xếp</button>
+  </div>
+  <div class="qpage is-active" data-qpage="0">
+    <div class="lesson-question"><div class="prompt">Chạm vào từ "ăn"</div><div class="cn">chī</div></div>
+    <div class="answer-grid">
+      <button type="button" class="answer-btn cn q-answer" data-correct="false">喝</button>
+      <button type="button" class="answer-btn cn q-answer" data-correct="true">吃</button>
+      <button type="button" class="answer-btn cn q-answer" data-correct="false">学</button>
+      <button type="button" class="answer-btn cn q-answer" data-correct="false">好</button>
+    </div>
+  </div>
+  <div class="qpage" data-qpage="1">
+    <div class="lesson-question"><div class="prompt">Gõ pinyin cho từ này</div><div class="cn">学生</div><div class="tiny muted">học sinh</div></div>
+    <input id="pinyinInput" placeholder="Gõ pinyin, ví dụ: xuésheng" aria-label="Pinyin" style="width:100%;padding:14px;border-radius:var(--radius-md);border:2px solid var(--color-border);background:var(--color-surface);font-weight:800">
+    <div class="tiny muted" id="pinyinHint" style="margin-top:8px">Gợi ý: bắt đầu bằng "xué"</div>
+  </div>
+  <div class="qpage" data-qpage="2">
+    <div class="lesson-question"><div class="prompt">Sắp xếp thành câu: Bạn có khỏe không?</div></div>
+    <div class="arrange-slot" id="arrangeSlot" aria-label="Khu vực sắp xếp"></div>
+    <div class="row" style="flex-wrap:wrap;margin-top:14px;justify-content:center" id="arrangeTokens">
+      <button type="button" class="arrange-token cn" data-token="你好" data-order="0">你好</button>
+      <button type="button" class="arrange-token cn" data-token="吗" data-order="2">吗</button>
+      <button type="button" class="arrange-token cn" data-token="？" data-order="3">？</button>
+      <button type="button" class="arrange-token cn" data-token="你" data-order="1">你</button>
+    </div>
+  </div>
+  <div class="tiny muted" id="qFeedback" role="status" aria-live="polite" style="margin-top:14px;min-height:20px"></div>
+</div>
+<div class="action-bar">
+  <button type="button" class="btn" id="qPrev">Trước</button>
+  <button type="button" class="btn btn-primary" id="qNext">Kiểm tra</button>
+</div>
+</section>
+<section class="variant-panel" id="panel-c" data-panel="c" role="tabpanel"><div class="status-bar"><span>9:41</span><span class="status-icons" aria-hidden="true">
+  <svg width="16" height="12" viewBox="0 0 16 12"><rect x="1" y="8" width="2.5" height="3.5" rx="1" fill="currentColor"/><rect x="5" y="5.5" width="2.5" height="6" rx="1" fill="currentColor"/><rect x="9" y="3" width="2.5" height="8.5" rx="1" fill="currentColor"/><rect x="13" y="1" width="2.5" height="10.5" rx="1" fill="currentColor" opacity=".45"/></svg>
+  <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.5a10 10 0 0 1 13 0M4 7a6.5 6.5 0 0 1 8 0M6.5 9.4a3 3 0 0 1 3 0"/></svg>
+  <svg width="20" height="11" viewBox="0 0 20 11"><rect x=".75" y=".75" width="16.5" height="9.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="2.5" y="2.5" width="11" height="6" rx="1" fill="currentColor"/><rect x="18" y="3.5" width="2" height="4" rx="1" fill="currentColor"/></svg>
+</span></div>
+<div class="screen">
+  <header class="app-header"><div class="brand"><span class="panda panda-sm" aria-hidden="true">
+  <span class="panda-ear left"></span><span class="panda-ear right"></span>
+  <span class="panda-eye left"></span><span class="panda-eye right"></span>
+  <span class="panda-cheek left"></span><span class="panda-cheek right"></span>
+  <span class="panda-nose"></span><span class="panda-smile"></span>
+</span><div>Bài 3 · Ăn uống<small>6 bước · HSK1</small></div></div><button type="button" class="icon-btn" data-toast="Tạm dừng bài học" aria-label="Tạm dừng">II</button></header>
+  <div class="journey-steps" id="journeySteps">
+    <span class="jline is-done"></span><span class="jstep is-done">1</span><span class="jline is-done"></span>
+    <span class="jstep is-done">2</span><span class="jline is-done"></span>
+    <span class="jstep is-done">3</span><span class="jline is-done"></span>
+    <span class="jstep is-done">4</span><span class="jline"></span>
+    <span class="jstep is-current">5</span><span class="jline"></span><span class="jstep">6</span>
+  </div>
+  <div id="journeyPlay">
+    <section class="card journey-card" data-annotation="Mỗi bước là một dạng bài khác nhau">
+      <span class="chip">BƯỚC 5 / 6</span>
+      <h3 style="margin:12px 0 4px">Nghe và chọn</h3>
+      <p class="muted">Nghe "chī" rồi chạm vào từ đúng.</p>
+      <button type="button" class="btn btn-lilac" data-toast="Phát âm: chī">{speaker()} Nghe lại</button>
+      <div class="answer-grid" style="margin-top:16px">
+        <button type="button" class="answer-btn cn j-answer" data-correct="false">喝</button>
+        <button type="button" class="answer-btn cn j-answer" data-correct="true">吃</button>
+      </div>
+    </section>
+    <button type="button" class="btn btn-primary btn-block" id="journeyCheck" style="margin-top:14px">Kiểm tra</button>
+  </div>
+  <div class="celebrate" id="celebrate">
+    <div>{panda('panda-lg')}</div>
+    <h2 style="margin:10px 0 4px">Tuyệt vời!</h2>
+    <div class="muted">Bạn đã hoàn thành bài 3 · Ăn uống</div>
+    <div class="star-row"><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+    <div class="cn">吃 chī · ăn</div>
+    <div class="tiny muted" style="margin:6px 0 14px">+15 sao · chuỗi 7 ngày</div>
+    <button type="button" class="btn btn-primary btn-block" data-toast="Tiếp tục bài 4">Bài tiếp theo</button>
+    <button type="button" class="btn btn-block" data-toast="Về trang chủ" style="margin-top:10px">Về trang chủ</button>
+  </div>
+</div>
+</section>
+</main>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>
+
+(function () {
+  const toastEl = document.querySelector('.toast');
+  let timer;
+  function toast(message) {
+    toastEl.textContent = message;
+    toastEl.classList.add('is-visible');
+    clearTimeout(timer);
+    timer = setTimeout(() => toastEl.classList.remove('is-visible'), 2300);
+  }
+  window.toast = toast;
+
+  document.addEventListener('click', function (e) {
+    const el = e.target.closest('[data-toast]');
+    if (el) toast(el.dataset.toast);
+  });
+
+  document.querySelectorAll('.variant-tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.variant-tab').forEach(function (b) {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', String(active));
+      });
+      document.querySelectorAll('.variant-panel').forEach(function (panel) {
+        panel.classList.toggle('is-active', panel.dataset.panel === btn.dataset.variant);
+      });
+    });
+  });
+
+  document.querySelectorAll('[data-vp]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.body.classList.remove('vp-375', 'vp-768', 'vp-full');
+      document.body.classList.add('vp-' + btn.dataset.vp);
+      document.querySelectorAll('[data-vp]').forEach(function (b) {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      toast('Khung nhìn: ' + btn.textContent.trim());
+    });
+  });
+
+  const themeSelect = document.querySelector('[data-theme-select]');
+  themeSelect.addEventListener('change', function () { toast('Hiện chỉ có chủ đề Default'); });
+  themeSelect.addEventListener('click', function () { toast('Chủ đề: Mascot pastel (mặc định)'); });
+
+  const noteToggle = document.querySelector('[data-annotation-toggle]');
+  noteToggle.addEventListener('click', function () {
+    const on = document.body.classList.toggle('show-annotations');
+    noteToggle.classList.toggle('is-active', on);
+    noteToggle.setAttribute('aria-pressed', String(on));
+    toast(on ? 'Chú thích đã bật — di chuột vào vùng có gạch đứt' : 'Chú thích đã tắt');
+  });
+})();
+
+
+// A — feedback states
+const feedback = document.getElementById('lessonFeedback');
+function showFeedback(ok) {
+  feedback.classList.add('is-visible');
+  feedback.classList.toggle('is-good', ok);
+  feedback.classList.toggle('is-bad', !ok);
+  document.getElementById('feedbackTitle').textContent = ok ? 'Chính xác!' : 'Chưa đúng';
+  document.getElementById('feedbackText').textContent = ok ? 'Xin chào · nǐ hǎo' : 'Đáp án đúng: Xin chào';
+  document.getElementById('feedbackSub').textContent = ok ? '+10 sao · chuỗi 7 ngày' : 'Đừng lo, thử lại vào thẻ ôn nhé.';
+  const progress = document.getElementById('lessonProgress');
+  const pct = Math.min(100, parseInt(progress.style.width, 10) + 25);
+  progress.style.width = pct + '%';
+  document.getElementById('lessonCount').textContent = Math.min(4, Math.ceil(pct / 25)) + ' / 4';
+}
+document.querySelectorAll('#lessonAnswers .answer-btn, #pinyinChoices .chip').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    const ok = btn.dataset.correct === 'true';
+    if (btn.closest('#lessonAnswers')) {
+      document.querySelectorAll('#lessonAnswers .answer-btn').forEach(function (b) {
+        b.classList.toggle('is-correct', b === btn && ok);
+        if (b === btn && !ok) b.classList.add('is-wrong');
+      });
+    } else {
+      btn.classList.toggle('is-correct', ok);
+      if (!ok) btn.classList.add('is-wrong');
+    }
+    showFeedback(ok);
+  });
+});
+document.getElementById('feedbackNext').addEventListener('click', function () {
+  feedback.classList.remove('is-visible');
+  document.querySelectorAll('#lessonAnswers .answer-btn, #pinyinChoices .chip').forEach(function (b) { b.classList.remove('is-wrong', 'is-correct'); });
+});
+
+// B — question types carousel
+const qPages = document.querySelectorAll('[data-qpage]');
+const qTabs = document.querySelectorAll('.qtab');
+let qIndex = 0;
+const arranged = [];
+function setQ(i) {
+  qIndex = Math.max(0, Math.min(2, i));
+  qPages.forEach(function (p, idx) { p.classList.toggle('is-active', idx === qIndex); });
+  qTabs.forEach(function (t, idx) { t.classList.toggle('is-active', idx === qIndex); t.setAttribute('aria-selected', String(idx === qIndex)); });
+  document.getElementById('qCounter').textContent = (qIndex + 1) + ' / 3';
+  document.getElementById('qNext').textContent = qIndex === 2 ? 'Hoàn tất' : 'Kiểm tra';
+  document.getElementById('qFeedback').textContent = '';
+}
+qTabs.forEach(function (t) { t.addEventListener('click', function () { setQ(Number(t.dataset.q)); }); });
+document.getElementById('qPrev').addEventListener('click', function () { setQ(qIndex - 1); });
+document.getElementById('qNext').addEventListener('click', function () {
+  const out = document.getElementById('qFeedback');
+  if (qIndex === 0) {
+    const chosen = document.querySelector('.q-answer.is-correct');
+    out.textContent = chosen ? 'Đúng! 吃 chī · ăn · +10 sao' : 'Chọn 吃 (chī · ăn) để tiếp tục.';
+    if (chosen) toast('Chính xác! 吃 chī · ăn');
+  } else if (qIndex === 1) {
+    const val = document.getElementById('pinyinInput').value.trim().toLowerCase();
+    const ok = val === 'xuésheng' || val === 'xuesheng';
+    out.textContent = ok ? 'Đúng! xuésheng · học sinh · +10 sao' : 'Chưa đúng. Gợi ý: xuésheng';
+    document.getElementById('pinyinHint').textContent = ok ? 'Tuyệt vời!' : 'Gợi ý: bắt đầu bằng "xué"';
+    if (ok) toast('Đúng! xuésheng · học sinh');
+  } else {
+    const order = arranged.map(function (t) { return Number(t.dataset.order); });
+    const ok = order.join(',') === '0,1,2,3';
+    out.textContent = ok ? 'Đúng! 你好吗？· Bạn có khỏe không?' : 'Thử lại theo thứ tự: 你好 你 吗 ？';
+    if (ok) toast('Hoàn tất 3 dạng bài!');
+  }
+});
+document.querySelectorAll('.q-answer').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.q-answer').forEach(function (x) { x.classList.toggle('is-correct', x === b && b.dataset.correct === 'true'); x.classList.toggle('is-wrong', x === b && b.dataset.correct === 'false'); });
+  });
+});
+document.querySelectorAll('#arrangeTokens .arrange-token').forEach(function (token) {
+  token.addEventListener('click', function () {
+    const slot = document.getElementById('arrangeSlot');
+    if (token.classList.contains('is-placed')) {
+      token.classList.remove('is-placed'); slot.appendChild(token);
+    } else {
+      token.classList.add('is-placed');
+      slot.appendChild(token);
+    }
+  });
+});
+
+// C — journey sheet + celebration
+document.querySelectorAll('.j-answer').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.j-answer').forEach(function (x) { x.classList.toggle('is-correct', x === b && b.dataset.correct === 'true'); x.classList.toggle('is-wrong', x === b && b.dataset.correct !== 'true'); });
+  });
+});
+document.getElementById('journeyCheck').addEventListener('click', function () {
+  if (!document.querySelector('.j-answer.is-correct')) { toast('Chọn đáp án trước当'); return; }
+  document.getElementById('journeyPlay').style.display = 'none';
+  document.getElementById('celebrate').classList.add('is-active');
+  document.querySelectorAll('.jstep').forEach(function (s) { s.classList.add('is-done'); s.classList.remove('is-current'); });
+  document.querySelectorAll('.jline').forEach(function (l) { l.classList.add('is-done'); });
+  toast('Bài 3 hoàn thành! +15 sao');
+});
+
+</script>
+</body>
+</html>

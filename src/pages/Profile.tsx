@@ -1,0 +1,39 @@
+import { Link } from 'react-router-dom'
+import { Mascot } from '../components/Mascot'
+import { currentStreak } from '../engine/store'
+import { useLearner } from '../state/LearnerContext'
+import { allWords as words } from '../data/all'
+import type { HskLevel } from '../types'
+
+export function Profile() {
+  const { state, level, setting, toast } = useLearner()
+  return (
+    <div className="app stack">
+      <header className="row"><Mascot size={64} /><div><div className="h1">{state.name}</div><div className="muted">Mục tiêu: HSK {state.level ?? '—'} · {state.dailyGoalMinutes} phút/ngày</div></div></header>
+      <div className="row" style={{ alignItems: 'stretch' }}>
+        <div className="card" style={{ flex: 1 }}><div className="h2">🔥 {currentStreak(state.streakDays)}</div><div className="muted">ngày liên tiếp</div></div>
+        <div className="card" style={{ flex: 1 }}><div className="h2">⭐ {state.points}</div><div className="muted">điểm thưởng</div></div>
+      </div>
+      <section className="card stack">
+        <div className="h2">Cấp độ mục tiêu</div>
+        <div className="row">{([1, 2, 3, 4] as HskLevel[]).map((lv) => (
+          <button key={lv} className={`chip ${state.level === lv ? 'chip-mint' : ''}`} onClick={() => { level(lv); toast(`Mục tiêu HSK ${lv}`) }}>HSK {lv}</button>
+        ))}</div>
+      </section>
+      <Link className="btn btn-ghost btn-block" to="/start">Xem lại màn hình chào đầu</Link>
+      <section className="card stack">
+        <div className="h2">Cài đặt</div>
+        {([['sound', 'Âm thanh'], ['pinyinByDefault', 'Hiện pinyin'], ['handwritingHints', 'Mẫu khi viết chữ']] as const).map(([key, label]) => (
+          <label className="row" key={key} style={{ justifyContent: 'space-between' }}>
+            <span>{label}</span>
+            <input type="checkbox" checked={state.settings[key]} onChange={(e) => setting(key, e.target.checked)} />
+          </label>
+        ))}
+      </section>
+      <section className="card stack">
+        <div className="h2">Từ vựng đã lưu</div>
+        <div className="muted">{state.savedWords.length} / {words.length} từ · Lưu trên thiết bị, dùng được offline.</div>
+      </section>
+    </div>
+  )
+}

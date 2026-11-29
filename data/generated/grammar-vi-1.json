@@ -1,0 +1,352 @@
+{
+  "The prefixes 小- and 第-": {
+    "title": "Tiền tố 小- và 第-",
+    "explain": "小- chỉ người hoặc vật nhỏ, cũng dùng để gọi thân mật; 第- tạo số thứ tự.",
+    "pattern": "小 + danh từ: 小王；第 + số: 第一、第二天"
+  },
+  "The suffixes -们 and -边": {
+    "title": "Hậu tố -们 và -边",
+    "explain": "们 biểu thị số nhiều cho người hoặc đại từ nhân xưng; 边 chỉ phía, hướng.",
+    "pattern": "你 + 们: 你们；hướng + 边: 左边、右边"
+  },
+  "Basic Chinese Position Words": {
+    "title": "Từ phương vị cơ bản trong tiếng Trung",
+    "explain": "Các từ phương vị chỉ vị trí như 上 (trên), 下 (dưới), 里 (trong), 外 (ngoài), 前 (trước), 后 (sau).",
+    "pattern": ""
+  },
+  "会 and 能: Ability and Possibility": {
+    "title": "会 và 能: Năng lực và khả năng",
+    "explain": "会 chỉ kỹ năng đã học được; 能 chỉ khả năng hoặc điều kiện cho phép.",
+    "pattern": "会/能 + động từ: 我会说中文；我今天不能去。"
+  },
+  "想 and 要: Want, Intend and Need": {
+    "title": "想 và 要: Muốn, định và cần",
+    "explain": "想 là muốn hoặc định làm; 要 là muốn/cần, mang tính quyết đoán hơn.",
+    "pattern": "想/要 + động từ: 我想喝茶；我要去学校。"
+  },
+  "可以: Permission and Possibility": {
+    "title": "可以: Xin phép và khả năng",
+    "explain": "可以 dùng để xin phép hoặc nói điều gì đó có thể làm được.",
+    "pattern": "可以 + động từ: 我可以进来吗？"
+  },
+  "Chinese Separable Verbs (离合词)": {
+    "title": "Động từ ly hợp trong tiếng Trung (离合词)",
+    "explain": "Động từ ly hợp gồm hai chữ nhưng có thể chèn tân ngữ hoặc 了 vào giữa.",
+    "pattern": "睡觉 → 睡了一个觉；见面 → 见朋友"
+  },
+  "Chinese Question Words and Expressions": {
+    "title": "Từ nghi vấn và câu hỏi trong tiếng Trung",
+    "explain": "Đặt từ nghi vấn tại vị trí cần hỏi, không cần đảo ngữ như trong tiếng Việt.",
+    "pattern": "什么、谁、哪儿、怎么、几: 你叫什么名字？"
+  },
+  "Chinese Personal Pronouns": {
+    "title": "Đại từ nhân xưng trong tiếng Trung",
+    "explain": "Đại từ nhân xưng gồm 我 (tôi), 你 (bạn), 他/她 (anh/cô ấy), 我们, 你们, 他们.",
+    "pattern": ""
+  },
+  "Chinese Demonstratives: 这、那 and 有些": {
+    "title": "Từ chỉ định: 这、那 và 有些",
+    "explain": "这 chỉ người/vật ở gần, 那 chỉ ở xa; 有些 nghĩa là một số.",
+    "pattern": "这/那 + lượng từ + danh từ: 这本书、那个人；有些学生"
+  },
+  "Basic Chinese Numbers": {
+    "title": "Số đếm cơ bản trong tiếng Trung",
+    "explain": "Số cơ bản từ 一 đến 十, rồi 十一, 二十, 一百; dùng 两 thay 一 trước lượng từ.",
+    "pattern": ""
+  },
+  "Common Chinese Noun Measure Words": {
+    "title": "Lượng từ danh từ thường gặp",
+    "explain": "Lượng từ đứng giữa số từ và danh từ; mỗi danh từ thường đi với một lượng từ riêng.",
+    "pattern": "数词 + 量词 + 名词: 一个学生、三本书"
+  },
+  "Using 杯 as a Measure Word": {
+    "title": "Dùng 杯 làm lượng từ",
+    "explain": "杯 là lượng từ cho đồ uống đựng trong ly hoặc cốc.",
+    "pattern": "数词 + 杯 + đồ uống: 一杯茶、两杯咖啡"
+  },
+  "Chinese Time and Age Expressions": {
+    "title": "Cách nói giờ và tuổi trong tiếng Trung",
+    "explain": "Nói giờ dùng 点 (giờ), 分 (phút), 半 (nửa); nói tuổi dùng 岁 sau số tuổi.",
+    "pattern": "现在八点半；我十八岁。"
+  },
+  "Chinese Degree Adverbs: 很, 太 and 有点儿": {
+    "title": "Phó từ mức độ: 很, 太 và 有点儿",
+    "explain": "很 nghĩa là rất và thường đứng trước tính từ; 太 là quá; 有点儿 là hơi.",
+    "pattern": "很/太/有点儿 + tính từ: 很好、太贵、有点儿冷"
+  },
+  "Using 都 to Mean “All”": {
+    "title": "Dùng 都 để nghĩa là “tất cả”",
+    "explain": "Đứng sau chủ ngữ, trước động từ hoặc tính từ, nghĩa là tất cả đều.",
+    "pattern": "主语 + 都 + 动词/形容词: 我们都来了。"
+  },
+  "在 and 正在 for Actions in Progress": {
+    "title": "在 và 正在 cho hành động đang diễn ra",
+    "explain": "在 hoặc 正在 đứng trước động từ để nói hành động đang xảy ra; 正在 nhấn mạnh hơn.",
+    "pattern": "在/正在 + 动词: 我在吃饭；他正在看电视。"
+  },
+  "再 for Doing Something Again": {
+    "title": "再 cho việc làm lại",
+    "explain": "再 đứng trước động từ, chỉ lặp lại hành động hoặc làm thêm một lần nữa.",
+    "pattern": "再 + 动词: 请再说一遍；明天再来。"
+  },
+  "还 and 也 for Adding Information": {
+    "title": "还 và 也 để thêm thông tin",
+    "explain": "也 nghĩa là cũng, chỉ sự giống nhau; 还 nghĩa là còn, thêm vào.",
+    "pattern": "也/还 + 动词: 我也去；我还想喝茶。"
+  },
+  "Chinese Negation: 不, 没有 and 不要": {
+    "title": "Phủ định: 不, 没有 và 不要",
+    "explain": "不 phủ định hành động hoặc đặc tính; 没有 phủ định sự tồn tại/quá khứ; 不要 là đừng hoặc không muốn.",
+    "pattern": "不去；没有钱；不要说话。"
+  },
+  "Using 在 to Mark Time and Place": {
+    "title": "Dùng 在 để đánh dấu thời gian và nơi chốn",
+    "explain": "在 + thời gian hoặc nơi chốn đứng trước động từ để nói hành động xảy ra khi nào, ở đâu.",
+    "pattern": "在 + 时间/地点 + 动词: 我在学校学习；我晚上看电视。"
+  },
+  "和 and 对: Introducing People and Recipients": {
+    "title": "和 và 对: Giới thiệu người và người nhận",
+    "explain": "和 nối người đi cùng; 对 chỉ người hoặc đối tượng nhận tác động của hành động.",
+    "pattern": "我和朋友去；对老师说"
+  },
+  "和 as a Conjunction for Joining Nouns and Phrases": {
+    "title": "和 làm từ nối danh từ và cụm từ",
+    "explain": "和 nối hai danh từ hoặc cụm từ cùng loại, nghĩa là và.",
+    "pattern": "A + 和 + B: 我和你；书和本子"
+  },
+  "的 for Possession and Noun Modification": {
+    "title": "的 cho sở hữu và bổ nghĩa danh từ",
+    "explain": "的 nối định ngữ với danh từ; thường dùng khi định ngữ dài hoặc cần rõ quyền sở hữu.",
+    "pattern": "我的书；漂亮的衣服；我买的书"
+  },
+  "了 to Mark a Completed Event": {
+    "title": "了 đánh dấu sự việc đã hoàn thành",
+    "explain": "了 đứng sau động từ để báo hành động đã xong.",
+    "pattern": "动词 + 了: 我买了一本书。"
+  },
+  "Sentence-Final Particles: 吧, 了, 吗 and 呢": {
+    "title": "Tiểu từ cuối câu: 吧, 了, 吗 và 呢",
+    "explain": "吧 gợi ý hoặc đề nghị; 了 báo thay đổi; 吗 hỏi có/không; 呢 hỏi ngược lại hoặc chỉ tiếp diễn.",
+    "pattern": "好吧！下雨了。你去吗？你呢？"
+  },
+  "喂 as a Call or Attention-Getting Interjection": {
+    "title": "喂 làm từ gọi hoặc thu hút chú ý",
+    "explain": "喂 dùng để gọi người khác hoặc mở đầu cuộc gọi điện thoại.",
+    "pattern": "喂，你是谁？"
+  },
+  "联合短语: Coordinated Chinese Phrases": {
+    "title": "Cụm liên hợp: 联合短语",
+    "explain": "Cụm liên hợp nối các thành phần cùng loại bằng 和, 并 hoặc 或 và đóng vai trò như một cụm.",
+    "pattern": "A + 和/并/或 + B: 我和他；讨论并通过"
+  },
+  "偏正短语: Modifiers and Heads in Chinese Phrases": {
+    "title": "Cụm chính-phụ: 偏正短语",
+    "explain": "Cụm chính-phụ gồm phần bổ nghĩa đứng trước và từ chính đứng sau; thường dùng 的 nếu phần bổ nghĩa dài.",
+    "pattern": "定语 + 的 + 中心语: 我的书；好朋友"
+  },
+  "动宾短语: Verb–Object Phrases in Chinese": {
+    "title": "Cụm động-tân ngữ: 动宾短语",
+    "explain": "Cụm động-tân ngữ gồm động từ và đối tượng chịu tác động của động từ đó.",
+    "pattern": "动词 + 宾语: 看书、吃饭、打球"
+  },
+  "Subject–Predicate Phrases (主谓短语)": {
+    "title": "Cụm chủ-vị ngữ (主谓短语)",
+    "explain": "Cụm chủ-vị ngữ gồm chủ ngữ đứng trước và vị ngữ đứng sau, có thể làm một phần của câu.",
+    "pattern": "主语 + 谓语: 天气好、他来了"
+  },
+  "Quantity Phrases (数量短语)": {
+    "title": "Cụm số-lượng (数量短语)",
+    "explain": "Cụm số-lượng gồm số từ và lượng từ, thường đứng trước danh từ hoặc sau động từ.",
+    "pattern": "一 + 量词: 一个、三本、五分钟"
+  },
+  "Preposition–Object Phrases (介宾短语)": {
+    "title": "Cụm giới-tân ngữ (介宾短语)",
+    "explain": "Cụm giới-tân ngữ gồm giới từ như 在, 从, 给, 对 và tân ngữ, thường làm trạng ngữ.",
+    "pattern": "在 + 地点: 在学校；给 + 人: 给他"
+  },
+  "Locative Phrases (方位短语)": {
+    "title": "Cụm phương vị (方位短语)",
+    "explain": "Cụm phương vị gồm danh từ và từ phương vị, dùng để chỉ nơi chốn.",
+    "pattern": "名词 + 方位词: 桌子上、学校里、门口"
+  },
+  "Nouns and Noun Phrases as Subjects": {
+    "title": "Danh từ và cụm danh từ làm chủ ngữ",
+    "explain": "Danh từ hoặc cụm danh từ có thể đứng đầu câu làm chủ ngữ.",
+    "pattern": "主语 + 谓语: 学生来了；我的朋友在北京。"
+  },
+  "Nominal and Quantity Predicates": {
+    "title": "Vị ngữ danh từ và vị ngữ số lượng",
+    "explain": "Vị ngữ danh từ thường dùng 是; vị ngữ số lượng nói tuổi, giá hoặc số lượng.",
+    "pattern": "他是学生；这本书二十元；我二十岁。"
+  },
+  "Verbal and Adjectival Predicates": {
+    "title": "Vị ngữ động từ và vị ngữ tính từ",
+    "explain": "Động từ hoặc tính từ có thể trực tiếp làm vị ngữ, không cần dùng 是.",
+    "pattern": "他吃饭；天气很好。"
+  },
+  "Nouns and Noun Phrases as Objects": {
+    "title": "Danh từ và cụm danh từ làm tân ngữ",
+    "explain": "Danh từ hoặc cụm danh từ đứng sau động từ để làm tân ngữ.",
+    "pattern": "动词 + 名词: 看书、买东西、喜欢音乐。"
+  },
+  "Attributives: Modifiers Before Nouns": {
+    "title": "Định ngữ: phần bổ nghĩa trước danh từ",
+    "explain": "Định ngữ đứng trước danh từ; nếu dài thì thường thêm 的 phía sau.",
+    "pattern": "定语 + (的) + 名词: 新书、我买的书"
+  },
+  "Adverbials: Time, Place and Manner": {
+    "title": "Trạng ngữ: thời gian, nơi chốn và cách thức",
+    "explain": "Trạng ngữ đứng trước động từ để nói thời gian, nơi chốn hoặc cách thức; cách thức thường dùng 地.",
+    "pattern": "明天去；在学校学习；认真地写"
+  },
+  "Verb + 一下: a brief action or a polite request": {
+    "title": "Động từ + 一下: hành động ngắn hoặc đề nghị lịch sự",
+    "explain": "一下 sau động từ chỉ hành động làm trong chốc lát, cũng dùng để đề nghị nhẹ nhàng.",
+    "pattern": "动词 + 一下: 看一下；请等一下。"
+  },
+  "Subject–predicate sentences with a verb predicate": {
+    "title": "Câu chủ-vị có vị ngữ là động từ",
+    "explain": "Câu chủ-vị có vị ngữ là động từ, có thể kèm tân ngữ và không cần 是.",
+    "pattern": "主语 + 动词 (+ 宾语): 我看书。"
+  },
+  "Subject–predicate sentences with an adjective predicate": {
+    "title": "Câu chủ-vị có vị ngữ là tính từ",
+    "explain": "Tính từ trực tiếp làm vị ngữ, thường đi với 很, 太 nhưng không dùng 是.",
+    "pattern": "主语 + 形容词: 天气很冷。"
+  },
+  "Subject–predicate sentences with a noun predicate": {
+    "title": "Câu chủ-vị có vị ngữ là danh từ",
+    "explain": "Vị ngữ danh từ thường dùng 是 để khẳng định danh tính; phủ định dùng 不是.",
+    "pattern": "主语 + 是 + 名词: 他是老师。"
+  },
+  "Chinese sentences without an explicit subject–predicate structure": {
+    "title": "Câu tiếng Trung không có cấu trúc chủ-vị rõ ràng",
+    "explain": "Một số câu chỉ nói thời tiết, sự kiện hoặc cảm xúc, không tách rõ chủ ngữ và vị ngữ.",
+    "pattern": "下雨了；上课了；好！"
+  },
+  "Chinese declarative sentences": {
+    "title": "Câu trần thuật trong tiếng Trung",
+    "explain": "Câu trần thuật nối thông tin; 了, 呢, 吧 ở cuối báo hoàn thành, tiếp diễn hoặc đề nghị.",
+    "pattern": "我吃饭了；他在家呢。"
+  },
+  "Yes–no questions with 吗": {
+    "title": "Câu hỏi có/không với 吗",
+    "explain": "Thêm 吗 vào cuối câu trần thuật để hỏi có hay không.",
+    "pattern": "陈述句 + 吗: 你去吗？他是学生吗？"
+  },
+  "Wh-questions with question words": {
+    "title": "Câu hỏi nghi vấn với từ nghi vấn",
+    "explain": "Dùng 谁, 什么, 哪儿, 什么时候, 怎么 tại chỗ cần hỏi; không đảo ngữ.",
+    "pattern": "你叫什么？你去哪儿？"
+  },
+  "Affirmative–negative questions in Chinese": {
+    "title": "Câu hỏi khẳng định-phủ định",
+    "explain": "Đặt hình thức khẳng định và phủ định cạnh nhau để hỏi có hay không.",
+    "pattern": "动词 + 不 + 动词: 你去不去？是不是？有没有？"
+  },
+  "Chinese imperative sentences: requests and instructions": {
+    "title": "Câu mệnh lệnh: yêu cầu và chỉ dẫn",
+    "explain": "Dùng 请 để đề nghị lịch sự; 别 hoặc 不要 để cấm đoán.",
+    "pattern": "请 + 动词；不要/别 + 动词: 请坐；别说话。"
+  },
+  "Exclamatory sentences": {
+    "title": "Câu cảm thán",
+    "explain": "Dùng 太...了, 真, 多么 hoặc 啊 ở cuối câu để bộc lộ cảm xúc.",
+    "pattern": "太 + 形容词 + 了: 太好了！真漂亮！"
+  },
+  "The 是 sentence: identity and class membership": {
+    "title": "Câu 是: nhận dạng và phân loại",
+    "explain": "是 nối chủ ngữ với danh từ để nói người hoặc vật là ai, thuộc loại nào.",
+    "pattern": "A + 是 + B: 他是医生；这是书。"
+  },
+  "The 有 sentence: possession": {
+    "title": "Câu 有: sở hữu",
+    "explain": "有 biểu thị có/sở hữu; phủ định dùng 没有.",
+    "pattern": "主语 + 有 + 名词: 我有钱；他没有车。"
+  },
+  "Existence and location with 是": {
+    "title": "Câu vị trí với 在",
+    "explain": "在 đặt trước nơi chốn để nói ai đó đang ở đâu. 是 dùng để nhận diện, không thay cho 在 trong câu vị trí cơ bản.",
+    "pattern": "S + 在 + nơi chốn: 他在教室里。"
+  },
+  "Existence and location with 有": {
+    "title": "Tồn tại và vị trí với 有",
+    "explain": "地点 + 有 + danh từ nói có người hoặc vật tồn tại ở một nơi.",
+    "pattern": "地点 + 有 + 名词: 桌上有一本书；学校里有很多学生。"
+  },
+  "Serial-verb sentences: purpose": {
+    "title": "Câu động từ nối tiếp: mục đích",
+    "explain": "Động từ thứ nhất nêu mục đích của hành động chính, thường là 去 hoặc 来.",
+    "pattern": "去/来 + 动词: 我去商店买东西。"
+  },
+  "Serial-verb sentences: means and method": {
+    "title": "Câu động từ nối tiếp: cách thức và phương pháp",
+    "explain": "Động từ thứ nhất nêu cách thức hoặc công cụ dùng để thực hiện động từ thứ hai.",
+    "pattern": "用 + công cụ + 动词: 用筷子吃饭；坐车去学校。"
+  },
+  "Double-object sentences": {
+    "title": "Câu có hai tân ngữ",
+    "explain": "Động từ như 给, 教, 送, 买 có thể có người nhận đứng trước và vật đứng sau.",
+    "pattern": "动词 + 人 + 物: 给他一本书；教我中文。"
+  },
+  "Compound sentences without linking words": {
+    "title": "Câu ghép không dùng từ nối",
+    "explain": "Hai vế được ghép bằng dấu phẩy; quan hệ được hiểu qua ngữ nghĩa.",
+    "pattern": "他来了，我很高兴。"
+  },
+  "Parallel clauses with 也": {
+    "title": "Các vế song song với 也",
+    "explain": "也 đứng trong vế sau để nói hành động hoặc trạng thái giống vế trước.",
+    "pattern": "也 + 动词/形容词: 我去，他也去。"
+  },
+  "Adding Information with 还": {
+    "title": "Thêm thông tin với 还",
+    "explain": "还 thêm thông tin vào vế sau, nghĩa là còn hoặc cũng.",
+    "pattern": "还 + 动词/形容词: 我会说中文，还会写汉字。"
+  },
+  "Completed Actions with 了": {
+    "title": "Hành động hoàn thành với 了",
+    "explain": "了 sau động từ báo hành động đã xong, thường đi với thời gian cụ thể.",
+    "pattern": "动词 + 了: 昨天我买了一本书。"
+  },
+  "Changes and New Situations with 了": {
+    "title": "Thay đổi và tình huống mới với 了",
+    "explain": "了 cuối câu báo một thay đổi hoặc tình huống mới, thường dịch là rồi.",
+    "pattern": "句末 + 了: 下雨了；我不去了。"
+  },
+  "Ongoing Actions with 在 and 正在": {
+    "title": "Hành động đang diễn ra với 在 và 正在",
+    "explain": "在 hoặc 正在 đứng trước động từ để nói hành động đang xảy ra; 正在 nhấn mạnh hơn.",
+    "pattern": "在/正在 + 动词: 他在睡觉。"
+  },
+  "Ongoing Actions with 在／正在 and 呢": {
+    "title": "Hành động đang diễn ra với 在／正在 và 呢",
+    "explain": "Thêm 呢 vào cuối câu có 在 hoặc 正在 để nhấn mạnh hành động vẫn đang tiếp diễn.",
+    "pattern": "在/正在 + 动词 + 呢: 他在吃饭呢。"
+  },
+  "Using 呢 to Show an Ongoing Action": {
+    "title": "Dùng 呢 để chỉ hành động đang tiếp diễn",
+    "explain": "呢 ở cuối câu gợi trạng thái hoặc hành động đang xảy ra, thường đi với 在.",
+    "pattern": "在 + 动词 + 呢: 我在看电视呢。"
+  },
+  "Saying Prices in Chinese": {
+    "title": "Cách nói giá trong tiếng Trung",
+    "explain": "Giá dùng 元 hoặc 块 (đồng), 角/毛, 分; hỏi giá bằng 多少钱.",
+    "pattern": "多少钱？十元（十块）；三块五。"
+  },
+  "Ordinal Numbers with 第": {
+    "title": "Số thứ tự với 第",
+    "explain": "Thêm 第 trước số để tạo số thứ tự như thứ nhất, thứ hai.",
+    "pattern": "第 + 数词: 第一天；第二次"
+  },
+  "Dates and Days of the Week in Chinese": {
+    "title": "Ngày tháng và ngày trong tuần",
+    "explain": "Năm, tháng, ngày đi theo thứ tự từ lớn đến nhỏ; ngày trong tuần dùng 星期.",
+    "pattern": "2026年11月29日；星期一、星期天"
+  },
+  "Telling the Time in Chinese": {
+    "title": "Cách nói giờ trong tiếng Trung",
+    "explain": "Nói giờ nhỏ trước: 点 là giờ, 分 là phút, 半 là nửa, 刻 là 15 phút.",
+    "pattern": "几点？七点；八点半；九点十五分。"
+  }
+}

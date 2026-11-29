@@ -1,0 +1,482 @@
+{
+  "老 as a Prefix in Chinese Names": {
+    "title": "Tiền tố 老 trong tên tiếng Trung",
+    "explain": "老 đặt trước họ hoặc tên để gọi thân mật, tỏ sự quen biết hoặc tôn trọng, không nhất thiết chỉ người già.",
+    "pattern": "老 + họ/tên: 老王, 老李"
+  },
+  "The Chinese Suffixes 家, 子 and 员": {
+    "title": "Các hậu tố 家, 子 và 员",
+    "explain": "家 chỉ người giỏi hoặc theo một nghề, 子 là hậu tố danh từ thường không mang nghĩa riêng, còn 员 chỉ thành viên hoặc nhân viên.",
+    "pattern": "danh từ + 家/子/员: 画家, 桌子, 服务员"
+  },
+  "Chinese Directional Nouns": {
+    "title": "Danh từ phương hướng trong tiếng Trung",
+    "explain": "Các từ như 东, 西, 南, 北, 上, 下, 里, 外 chỉ hướng hoặc vị trí và thường đứng sau danh từ.",
+    "pattern": "N + 方位词: 桌子上, 学校里"
+  },
+  "Chinese Modal Verbs: 需要, 该, 应该, 愿意 and 得": {
+    "title": "Động từ tình thái: 需要, 该, 应该, 愿意 và 得",
+    "explain": "Các động từ này đứng trước động từ chính để cần, nên, muốn hoặc phải làm gì; 得 ở đây đọc là děi.",
+    "pattern": "S + 需要/该/应该/愿意/得 + V: 我得走了"
+  },
+  "Separable Verbs: 放假、见面、结婚 and 洗澡": {
+    "title": "Động từ tách được: 放假、见面、结婚 và 洗澡",
+    "explain": "Đây là động từ ghép đối tượng, có thể chèn từ ngữ khác vào giữa hai thành phần.",
+    "pattern": "V + O: 见面 → 见了一个面, 洗澡 → 洗了个澡"
+  },
+  "Chinese Separable Verbs: Open, See, Leave and Complete": {
+    "title": "Động từ tách được trong tiếng Trung: Mở, gặp, ra đi và hoàn thành",
+    "explain": "Các động từ như 开门, 见面, 出门, 完成 có thể tách thành phần đối tượng khi có bổ ngữ hoặc từ chỉ số lượng.",
+    "pattern": "开门 → 开了门, 见面 → 见了面, 完成 → 完成了任务"
+  },
+  "怎样: Asking How or What Someone Is Like": {
+    "title": "怎样: Hỏi cách làm hoặc hỏi đặc điểm",
+    "explain": "怎样 dùng để hỏi cách làm thế nào hoặc hỏi người, vật như thế nào, tương tự 怎么样.",
+    "pattern": "S + 怎样? / 怎样 + V?: 你觉得他这个人怎么样？"
+  },
+  "Chinese Question Words for Any or Whoever": {
+    "title": "Từ hỏi chỉ bất kỳ ai hoặc bất cứ điều gì",
+    "explain": "Kết hợp từ hỏi với 都 hoặc 也 để nói bất cứ ai, bất cứ cái gì, không có ngoại lệ.",
+    "pattern": "谁/什么/哪儿 + 都/也: 谁都可以, 什么都行"
+  },
+  "Chinese Question Words for an Unspecified Choice": {
+    "title": "Từ hỏi chỉ lựa chọn không xác định",
+    "explain": "Từ hỏi có thể chỉ người hoặc vật không xác định khi người nói không quan tâm cụ thể là cái nào.",
+    "pattern": "随便 + 疑问词 / 疑问词 + 都行: 随便哪个都可以"
+  },
+  "别人 and 咱们: Other People and We Together": {
+    "title": "别人 và 咱们: Người khác và chúng ta cùng nhau",
+    "explain": "别人 chỉ những người khác, còn 咱们 là chúng ta bao gồm cả người nghe, khác với 我们 có thể không gồm người nghe.",
+    "pattern": "别人 + V; 咱们 + V: 咱们一起走吧"
+  },
+  "别的 and 其他: Other and Additional": {
+    "title": "别的 và 其他: Khác và bổ sung",
+    "explain": "Cả hai đều nghĩa là khác; 别的 thường đứng trước danh từ không cần 的, còn 其他 trang trọng hơn và dùng trước danh từ.",
+    "pattern": "别的 + N / 其他 + N: 别的事, 其他同学"
+  },
+  "Chinese Classifiers and Measure Words": {
+    "title": "Lượng từ và từ đếm trong tiếng Trung",
+    "explain": "Lượng từ đứng giữa số từ hoặc từ chỉ định và danh từ, mỗi danh từ thường có lượng từ riêng.",
+    "pattern": "số/这 + 量词 + N: 三个学生, 这本书"
+  },
+  "Borrowed Measure Words 碗 and 盘": {
+    "title": "Lượng từ mượn 碗 và 盘",
+    "explain": "碗 và 盘 vốn là bát, đĩa nhưng được mượn làm lượng từ để chỉ một phần thức ăn.",
+    "pattern": "一碗饭, 一盘菜"
+  },
+  "Verbal Measure Words 口、回、遍 and 声": {
+    "title": "Lượng từ động tác 口、回、遍 và 声",
+    "explain": "口 đếm ngụm, lời; 回 đếm lần; 遍 đếm lượt làm trọn vẹn; 声 đếm tiếng nói hoặc âm thanh.",
+    "pattern": "V + 一 + 量词: 看一遍, 说一声, 去一回"
+  },
+  "Reduplicated Measure Words 个个 and 张张": {
+    "title": "Lượng từ lặp lại 个个 và 张张",
+    "explain": "Lặp lượng từ mang nghĩa từng cái một hoặc mọi cái đều như vậy.",
+    "pattern": "量词 + 量词: 个个都来了, 张张纸"
+  },
+  "Degree Adverbs for Intensity and Change": {
+    "title": "Phó từ mức độ: tăng cường và thay đổi",
+    "explain": "Các phó từ như 很, 太, 更, 最, 越 thể hiện mức độ cao, so sánh hoặc sự thay đổi.",
+    "pattern": "很/太/更/最 + Adj: 更好, 太贵了"
+  },
+  "Adverbs of Scope and Participation": {
+    "title": "Phó từ phạm vi và mức tham gia",
+    "explain": "都, 也, 只, 全 xác định phạm vi toàn thể, bao gồm hoặc loại trừ của hành động, trạng thái.",
+    "pattern": "都/也/只 + V/Adj: 他们都来了"
+  },
+  "Time Adverbs: 才、马上、先、一会儿、刚、刚刚 and 一直": {
+    "title": "Phó từ thời gian: 才、马上、先、一会儿、刚、刚刚 và 一直",
+    "explain": "Các từ này đứng trước động từ: 才 muộn, 马上 lập tức, 先 trước tiên, 一会儿 một lát nữa, 刚/刚刚 vừa mới, 一直 liên tục.",
+    "pattern": "S + 才/马上/先/刚/一直 + V: 他刚来"
+  },
+  "Frequency Adverbs 总、总是、又 and 常常": {
+    "title": "Phó từ tần suất 总、总是、又 và 常常",
+    "explain": "总 và 总是 là luôn luôn, 常常 là thường xuyên, còn 又 chỉ hành động lặp lại lần nữa.",
+    "pattern": "总(是)/常常/又 + V: 他又来了"
+  },
+  "Simultaneous Actions with 一边……一边……": {
+    "title": "一边……一边……: Làm hai việc cùng lúc",
+    "explain": "Cấu trúc này nối hai hành động xảy ra đồng thời do cùng một chủ thể thực hiện.",
+    "pattern": "一边 + V1, 一边 + V2: 一边听音乐一边写作业"
+  },
+  "Adverbs of Likelihood, Necessity and Degree": {
+    "title": "Phó từ khả năng, cần thiết và mức độ",
+    "explain": "Các từ như 大概, 也许, 可能, 一定 thể hiện phán đoán về khả năng hoặc mức độ chắc chắn.",
+    "pattern": "大概/也许/一定 + V: 他大概来了"
+  },
+  "Adverbs of Attitude, Emphasis and Expectation": {
+    "title": "Phó từ thái độ, nhấn mạnh và kỳ vọng",
+    "explain": "Các từ như 果然, 居然, 偏偏, 简直 thể hiện thái độ của người nói, sự ngạc nhiên hoặc kỳ vọng.",
+    "pattern": "果然/居然/简直 + V/Adj: 他居然来了"
+  },
+  "不必 and 不用: saying something is unnecessary": {
+    "title": "不必 và 不用: Không cần thiết",
+    "explain": "Cả hai đều nghĩa là không cần làm gì; 不必 hơi trang trọng, còn 不用 phổ biến trong khẩu ngữ.",
+    "pattern": "不必/不用 + V: 不用谢"
+  },
+  "为, 向 and 关于: Introducing an object": {
+    "title": "为, 向 và 关于: Giới thiệu đối tượng",
+    "explain": "为 chỉ đối tượng được lợi, 向 chỉ người hoặc hướng được hướng tới, còn 关于 dẫn chủ đề nói về.",
+    "pattern": "为 + N / 向 + N / 关于 + N: 关于这个问题"
+  },
+  "向: Introducing a direction or path": {
+    "title": "向: Giới thiệu hướng hoặc đường đi",
+    "explain": "向 đứng trước từ phương hướng hoặc người nhận để chỉ hướng đi, hướng tác động của hành động.",
+    "pattern": "向 + hướng + V: 向前走"
+  },
+  "为了 and 为: Expressing purpose and cause": {
+    "title": "为了 và 为: Diễn đạt mục đích và nguyên nhân",
+    "explain": "为了 nêu mục đích của hành động, còn 为 thường nêu nguyên nhân hoặc người được lợi.",
+    "pattern": "为了 + N/V, S + V: 为了健康，他每天跑步"
+  },
+  "把 and 被: Object-focused and passive sentences": {
+    "title": "把 và 被: Câu tập trung vào tân ngữ và câu bị động",
+    "explain": "把 đưa tân ngữ trước động từ, thường kèm kết quả như 了/好/完. 被 đưa tân ngữ làm chủ ngữ câu bị động.",
+    "pattern": "S + 把 + O + V; O + 被 + S + V: 我把门打开了 / 门被我打开了"
+  },
+  "根据: Acting on a basis or according to something": {
+    "title": "根据: Hành động dựa trên cơ sở",
+    "explain": "根据 dẫn nguồn thông tin, cơ sở hoặc căn cứ mà hành động dựa theo đó.",
+    "pattern": "根据 + N, S + V: 根据说明书做"
+  },
+  "或 and 或者: Linking alternatives": {
+    "title": "或 và 或者: Liên kết các lựa chọn",
+    "explain": "或者 nối hai lựa chọn trở lên, có thể dùng 或 trong văn viết hoặc trước từ ngắn.",
+    "pattern": "A 或者 B: 茶或者咖啡"
+  },
+  "Linking clauses: Conditions, contrast and sequence": {
+    "title": "Liên kết câu: điều kiện, đối lập và trình tự",
+    "explain": "Các cặp từ như 如果……就, 虽然……但是, 先……再 nối các vế để thể hiện điều kiện, nhượng bộ hoặc trình tự.",
+    "pattern": "如果 A, 就 B; 虽然 A, 但是 B"
+  },
+  "的话: Marking a condition or viewpoint": {
+    "title": "的话: Dấu hiệu điều kiện hoặc góc nhìn",
+    "explain": "的话 đặt sau vế điều kiện, làm rõ giả định hoặc góc nhìn trước khi nêu kết quả.",
+    "pattern": "如果/要是 + A 的话, B: 明天下雨的话，我就不去"
+  },
+  "同位短语: Noun phrases with the same referent": {
+    "title": "同位短语: Cụm danh từ cùng chỉ một đối tượng",
+    "explain": "Hai cụm danh từ đứng cạnh nhau cùng chỉ một người hoặc một vật, thành phần sau giải thích hoặc gọi tên thành phần trước.",
+    "pattern": "N1, N2: 我的朋友，小王"
+  },
+  "Resultative and Degree Complements": {
+    "title": "Bổ ngữ kết quả và bổ ngữ mức độ",
+    "explain": "Bổ ngữ đứng sau động từ hoặc tính từ để nói kết quả đạt được hoặc mức độ của hành động, trạng thái.",
+    "pattern": "V + 得 + Adj/结果: 跑得快, 做好了"
+  },
+  "Reduplicated Measure Phrases": {
+    "title": "Cụm lượng từ lặp lại",
+    "explain": "Lặp cụm số từ và lượng từ để chỉ từng đơn vị một hoặc nhiều đơn vị liên tiếp.",
+    "pattern": "一 + 量词 + 一 + 量词: 一个一个地来"
+  },
+  "The Pattern 不 A 不 B": {
+    "title": "Cấu trúc 不 A 不 B",
+    "explain": "Cấu trúc này phủ định cả hai vế, mang nghĩa không A cũng không B, thường dùng để miêu tả trạng thái trung tính.",
+    "pattern": "不 + A + 不 + B: 不冷不热"
+  },
+  "不一会儿: Before Long": {
+    "title": "不一会儿: Một lát sau",
+    "explain": "不一会儿 chỉ một khoảng thời gian ngắn trôi qua trước khi hành động tiếp theo xảy ra.",
+    "pattern": "不一会儿，S + V: 不一会儿，雨就停了"
+  },
+  "看来: It Seems or It Looks as Though": {
+    "title": "看来: Dường như / có vẻ",
+    "explain": "看来 đặt đầu câu để đưa ra nhận xét suy ra từ tình hình hiện tại.",
+    "pattern": "看来，S + V: 看来他不会来了"
+  },
+  "在……看来: From Someone’s Point of View": {
+    "title": "在……看来: Theo quan điểm của ai",
+    "explain": "在……看来 nêu người hoặc góc nhìn mà nhận xét được đưa ra, nghĩa là theo ai thì.",
+    "pattern": "在 + S + 看来, ...: 在我看来，这事不难"
+  },
+  "越来越: An Increasing Change": {
+    "title": "越来越: Thay đổi tăng dần",
+    "explain": "越来越 đứng trước tính từ hoặc động từ để chỉ mức độ tăng lên theo thời gian.",
+    "pattern": "越来越 + Adj/V: 越来越冷"
+  },
+  "看起来: How Something Appears": {
+    "title": "看起来: Trông có vẻ / xem ra",
+    "explain": "看起来 nối trạng thái nhìn thấy được với phán đoán của người nói, mang nghĩa trông có vẻ.",
+    "pattern": "看起来 + S + V/Adj: 看起来很好吃"
+  },
+  "看上去: How Something Looks or Seems": {
+    "title": "看上去: Nhìn thì có vẻ",
+    "explain": "看上去 giống 看起来 nhưng nhấn mạnh cảm giác thu được qua cái nhìn bên ngoài.",
+    "pattern": "看上去 + Adj: 看上去很累"
+  },
+  "一般来说: Generally Speaking": {
+    "title": "一般来说: Nói chung",
+    "explain": "一般来说 đặt đầu câu để nêu kết luận chung dựa trên trường hợp phổ biến.",
+    "pattern": "一般来说，S + V: 一般来说，他来得很早"
+  },
+  "不怎么样: Not Very Good": {
+    "title": "不怎么样: Không được tốt lắm",
+    "explain": "不怎么样 là cách nói giảm nhẹ để đánh giá người hoặc vật không hay, không tốt lắm.",
+    "pattern": "S + 不怎么样: 这部电影不怎么样"
+  },
+  "除了……以外……还／也／都……: Addition and Exception": {
+    "title": "除了……以外……还／也／都……: Bổ sung và loại trừ",
+    "explain": "Cấu trúc này vừa nêu trường hợp đã biết, vừa thêm trường hợp khác bằng 还, 也 hoặc 都; 都 dùng khi các trường hợp đều giống nhau.",
+    "pattern": "除了 A 以外，还/也/都 B: 除了汉语，我还学日语"
+  },
+  "从……起: Starting from a Point in Time": {
+    "title": "从……起: Bắt đầu từ một thời điểm",
+    "explain": "从……起 nêu thời điểm bắt đầu của hành động, trạng thái hoặc thay đổi.",
+    "pattern": "从 + thời điểm + 起: 从明天起"
+  },
+  "对……来说: From Someone’s Perspective": {
+    "title": "对……来说: Đối với ai / theo ai",
+    "explain": "对……来说 dẫn người hoặc đối tượng mà nhận xét, cảm giác được áp dụng vào đó.",
+    "pattern": "对 + S + 来说, ...: 对我来说很难"
+  },
+  "一……也／都不／没……: Not Even One": {
+    "title": "一……也／都不／没……: Không một ... nào",
+    "explain": "Cấu trúc dùng từ hỏi hoặc lượng từ sau 一 với 也/都 và phủ định để nhấn mạnh hoàn toàn không có.",
+    "pattern": "一 + 量词 + 也/都 + 不/没 + V: 一个人也没有"
+  },
+  "一点儿也不: Not at All": {
+    "title": "一点儿也不: Hoàn toàn không",
+    "explain": "一点儿也不 nhấn mạnh phủ định mạnh, nghĩa là chút nào cũng không.",
+    "pattern": "一点儿也不 + Adj: 一点儿也不累"
+  },
+  "越……越……: The More…, the More…": {
+    "title": "越……越……: Càng... càng...",
+    "explain": "Cấu trúc này nối hai yếu tố cùng tăng hoặc cùng giảm: càng theo vế đầu thì càng theo vế sau.",
+    "pattern": "越 A 越 B: 越多越好"
+  },
+  "以前／以后／前／后: Before and After": {
+    "title": "以前／以后／前／后: Trước và sau",
+    "explain": "以前 và 以后 chỉ thời gian trước hoặc sau một mốc, còn 前 và 后 đứng sau danh từ hoặc thời gian chỉ điểm trước, sau.",
+    "pattern": "V 以前/以后; N 前/后: 吃饭以前, 三点以后"
+  },
+  "X什么（啊）: Rhetorical Question or Dismissal": {
+    "title": "X什么（啊）: Câu hỏi tu từ hoặc phủ nhận",
+    "explain": "Dạng này không hỏi thông tin thật mà phủ nhận hoặc khuyên không nên làm điều gì, mang sắc thái tu từ.",
+    "pattern": "V + 什么（啊）?: 忙什么（啊）！"
+  },
+  "该……了: It Is Time to…": {
+    "title": "该……了: Đến lúc nên...",
+    "explain": "该……了 nói đã đến lúc thích hợp hoặc cần thiết phải làm điều gì.",
+    "pattern": "该 + V + 了: 该睡觉了"
+  },
+  "在……上、下、中: Framing a topic, influence or setting": {
+    "title": "在……上、下、中: Giới thiệu chủ đề, ảnh hưởng hoặc hoàn cảnh",
+    "explain": "在……上 có thể chỉ mặt nào đó của vấn đề, 在……下 chỉ điều kiện hoặc tác động, 在……中 chỉ trong quá trình hoặc phạm vi.",
+    "pattern": "在 + N + 上/下/中: 在老师帮助下"
+  },
+  "Verbs and adjectives as subjects": {
+    "title": "Động từ và tính từ làm chủ ngữ",
+    "explain": "Động từ hoặc tính từ, kể cả cụm của chúng, có thể đứng làm chủ ngữ để nói về một hành động hoặc đặc điểm nói chung.",
+    "pattern": "V/Adj + 是/Adj: 学习汉语不难"
+  },
+  "Subject–predicate phrases as subjects": {
+    "title": "Cụm chủ-vị làm chủ ngữ",
+    "explain": "Một cụm chủ vị hoàn chỉnh có thể làm chủ ngữ của câu, thường đi với 是, 不知道, 很重要.",
+    "pattern": "S + V + 是/Adj: 他来不来还不知道"
+  },
+  "Multiple modifiers before a Chinese noun": {
+    "title": "Nhiều định ngữ trước danh từ",
+    "explain": "Khi có nhiều định ngữ, tiếng Trung thường xếp theo thứ tự sở hữu, từ chỉ định, số từ và lượng từ, rồi đến tính từ trước danh từ.",
+    "pattern": "谁的 + 这 + 一 + 量词 + Adj + 的 + N: 我的一本新书"
+  },
+  "Result complements with 到、住、走 and 上": {
+    "title": "Bổ ngữ kết quả với 到、住、走 và 上",
+    "explain": "到 chỉ đạt tới, 住 chỉ giữ chặt hoặc cố định, 走 chỉ đi khỏi, 上 chỉ đặt lên hoặc chuyển sang trạng thái mới.",
+    "pattern": "V + 到/住/走/上: 看到, 记住, 拿走, 关上"
+  },
+  "Result meanings of 出、起 and 下": {
+    "title": "Ý nghĩa kết quả của 出、起 và 下",
+    "explain": "出 chỉ xuất hiện hoặc làm ra, 起 chỉ nâng lên hoặc bắt đầu, 下 chỉ đi xuống hoặc hoàn tất.",
+    "pattern": "V + 出/起/下: 想出办法, 站起来, 坐下"
+  },
+  "上 and 起来 for the start of an action": {
+    "title": "上 và 起来: Bắt đầu một hành động",
+    "explain": "上 chỉ hành động bước vào trạng thái mới, còn 起来 chỉ hành động bắt đầu và phát triển lên.",
+    "pattern": "V + 上/起来: 聊上了, 笑起来"
+  },
+  "下去 and 下来 for continuation": {
+    "title": "下去 và 下来: Tiếp tục hành động",
+    "explain": "下去 chỉ hành động tiếp tục về sau, còn 下来 chỉ hành động được duy trì đến hiện tại hoặc kết thúc một đoạn.",
+    "pattern": "V + 下去/下来: 说下去, 坚持下来"
+  },
+  "Potential complements with 得 and 不": {
+    "title": "Bổ ngữ năng lực với 得 và 不",
+    "explain": "Đặt 得 hoặc 不 giữa động từ và bổ ngữ kết quả để nói làm được hay không làm được.",
+    "pattern": "V + 得/不 + 结果: 听得懂 / 听不懂"
+  },
+  "Degree complement with 得很": {
+    "title": "Bổ ngữ mức độ với 得很",
+    "explain": "得很 đứng sau tính từ hoặc động từ để nhấn mạnh mức độ rất cao.",
+    "pattern": "Adj/V + 得很: 好得很"
+  },
+  "Expressing a high degree with 极了 and 坏了": {
+    "title": "Diễn đạt mức độ cao với 极了 và 坏了",
+    "explain": "极了 chỉ cực kỳ, 坏了 nhấn mạnh mức độ quá lớn, thường mang sắc thái tiêu cực hoặc cảm giác mệt, sợ.",
+    "pattern": "Adj + 极了/坏了: 好极了, 累坏了"
+  },
+  "Stating how much time has elapsed": {
+    "title": "Nói về khoảng thời gian đã trôi qua",
+    "explain": "Dùng 了 sau động từ hoặc cuối câu kèm số lượng thời gian để nói hành động đã kéo dài bao lâu tính đến hiện tại.",
+    "pattern": "V + 了 + thời gian + 了: 我等了三个小时了"
+  },
+  "Asking questions with 怎样": {
+    "title": "Hỏi câu hỏi bằng 怎样",
+    "explain": "怎样 dùng để hỏi cách thức thực hiện hoặc hỏi chất lượng, tương tự 怎么样 khi đặt cuối câu.",
+    "pattern": "怎样 + V? / S + 怎样?: 怎样去？"
+  },
+  "Emphasising with 不是……吗？": {
+    "title": "Nhấn mạnh bằng 不是……吗？",
+    "explain": "Câu hỏi tu từ này giả định điều gì đó là đúng và mong người nghe xác nhận, không phải hỏi thông tin mới.",
+    "pattern": "不是 + S + V/Adj + 吗?: 你不是认识他吗？"
+  },
+  "把 sentences for placing or moving objects": {
+    "title": "Câu 把: đặt hoặc di chuyển vật",
+    "explain": "把 đưa vật bị tác động lên trước động từ, sau đó nói hành động đặt, đứng, mang hoặc di chuyển vật đến đâu.",
+    "pattern": "S + 把 + O + 放/搬到 + nơi: 把书放在桌上"
+  },
+  "把 sentences for giving, sending and lending": {
+    "title": "Câu 把: cho, gửi và cho mượn",
+    "explain": "Cấu trúc 把 dùng để nói vật được chuyển giao cho ai bằng các động từ 给, 送, 借.",
+    "pattern": "S + 把 + O + 给/送/借 + S: 把书给他"
+  },
+  "把 sentences with complements": {
+    "title": "Câu 把 có bổ ngữ",
+    "explain": "Trong câu 把, động từ thường không đứng trơ trọi mà cần bổ ngữ kết quả, xu hướng, mức độ hoặc đối tượng.",
+    "pattern": "S + 把 + O + V + 结果/趋向: 把门关上了"
+  },
+  "被 sentences with an agent": {
+    "title": "Câu 被 có tác nhân",
+    "explain": "被 đưa vật chịu tác động làm chủ ngữ và nêu rõ người hoặc lực gây ra hành động sau 被.",
+    "pattern": "O + 被 + S + V: 门被风打开了"
+  },
+  "被 sentences without a stated agent": {
+    "title": "Câu 被 không nêu tác nhân",
+    "explain": "Khi người gây ra hành động không quan trọng hoặc không biết, có thể bỏ tác nhân sau 被.",
+    "pattern": "O + 被 + V: 门被打开了"
+  },
+  "Using 着 for a simultaneous action": {
+    "title": "Dùng 着 cho hành động đồng thời",
+    "explain": "着 sau động từ chỉ trạng thái đang duy trì, thường làm bối cảnh cho hành động chính khác xảy ra cùng lúc.",
+    "pattern": "V + 着 + V: 坐着看电视"
+  },
+  "Comparisons with 更 and 还": {
+    "title": "So sánh với 更 và 还",
+    "explain": "更 nghĩa là hơn nữa, 还 trong so sánh cũng chỉ mức cao hơn hoặc vẫn còn hơn so với đối tượng khác.",
+    "pattern": "A 比 B + 更/还 + Adj: 他比我更高"
+  },
+  "Saying Two Things Are the Same with 跟……一样": {
+    "title": "Nói hai thứ giống nhau bằng 跟……一样",
+    "explain": "跟……一样 dùng để nói hai người hoặc hai vật giống nhau về một đặc điểm nào đó.",
+    "pattern": "A + 跟 + B + 一样 + Adj: 我跟她一样高"
+  },
+  "Comparing Equal Qualities with 跟……一样": {
+    "title": "So sánh đặc điểm bằng nhau với 跟……一样",
+    "explain": "Cấu trúc này so sánh mức độ của một phẩm chất hoặc cách hành động giữa hai đối tượng, thường kèm tính từ hoặc bổ ngữ.",
+    "pattern": "A + 跟 + B + 一样 + Adj/V 得...: 他跑得跟我一样快"
+  },
+  "Negative Comparisons with 不比": {
+    "title": "So sánh phủ định với 不比",
+    "explain": "A 不比 B Adj nghĩa là A không hơn B về đặc điểm đó, thường ngụ ý hai bên bằng nhau hoặc thua hơn.",
+    "pattern": "A + 不比 + B + Adj: 我不比他高"
+  },
+  "Comparing How Much or When an Action Happens": {
+    "title": "So sánh mức độ hoặc thời điểm xảy ra hành động",
+    "explain": "So sánh hành động bằng cấu trúc 比 kèm bổ ngữ mức độ, hoặc các từ 早, 晚, 多, 少 để nói mức độ, thời điểm.",
+    "pattern": "A 比 B + V 得 + Adj / 早/晚: 他比我来得早"
+  },
+  "Introducing Something That Appears or Arrives": {
+    "title": "Giới thiệu sự vật xuất hiện hoặc đến",
+    "explain": "Dùng 来了, 出现了 với lượng từ để đưa người hoặc vật mới xuất hiện, đi tới nơi nói đến.",
+    "pattern": "那边 + 来了/出现了 + N: 那边来了一个人"
+  },
+  "Describing Someone or Something Disappearing": {
+    "title": "Miêu tả người hoặc vật biến mất",
+    "explain": "Dùng 走了, 不见了 hoặc 消失了 để nói người, vật rời đi hoặc không còn thấy nữa.",
+    "pattern": "S + 不见了/走了: 钥匙不见了"
+  },
+  "Using 是……的 to Emphasise a View or Attitude": {
+    "title": "Dùng 是……的 để nhấn mạnh quan điểm hoặc thái độ",
+    "explain": "Câu chẻ 是……的 nhấn mạnh thời gian, địa điểm, cách thức hoặc người liên quan đến hành động đã xảy ra.",
+    "pattern": "是 + focus + V + 的: 我是昨天来的"
+  },
+  "重动句: Repeating the Verb to Add a Complement": {
+    "title": "重动句: Lặp động từ để thêm bổ ngữ",
+    "explain": "Động từ được lặp lại: lần đầu kèm tân ngữ, lần sau kèm bổ ngữ để nhấn mạnh kết quả hoặc mức độ.",
+    "pattern": "V + O, V + 补语: 他看电视看得很晚"
+  },
+  "Sequencing Actions with 先……再 or 然后": {
+    "title": "Trình tự hành động với 先……再 hoặc 然后",
+    "explain": "先 nêu việc làm trước, 再 hoặc 然后 nêu việc làm tiếp theo.",
+    "pattern": "先 A, 再/然后 B: 先洗手再吃饭"
+  },
+  "Either … or …": {
+    "title": "Hoặc ... hoặc ...",
+    "explain": "Các cặp như 或者……或者, 或是……或是 nối các lựa chọn, có thể chọn một trong số đó.",
+    "pattern": "或者 A, 或者 B: 或者喝茶，或者喝咖啡"
+  },
+  "Sometimes …, sometimes …": {
+    "title": "Đôi khi ..., đôi khi ...",
+    "explain": "有时候……有时候…… dùng để nói hai trạng thái hoặc hành động xen kẽ theo thời gian.",
+    "pattern": "有时候 A，有时候 B: 有时候下雨，有时候晴"
+  },
+  "Both … and …": {
+    "title": "Vừa ... vừa ... / cả ... lẫn ...",
+    "explain": "又……又…… hoặc 既……又…… nối hai đặc điểm, hai hành động cùng tồn tại ở một đối tượng.",
+    "pattern": "又 A 又 B: 又高又大"
+  },
+  "Do … while doing …": {
+    "title": "Làm ... trong khi làm ...",
+    "explain": "一边……一边…… nối hành động chính với hành động xảy ra đồng thời.",
+    "pattern": "一边 A，一边 B: 一边走路一边打电话"
+  },
+  "Not only … but also …": {
+    "title": "Không những ... mà còn ...",
+    "explain": "不但……而且…… nêu vế thứ nhất rồi thêm vế thứ hai mạnh hơn hoặc bất ngờ hơn.",
+    "pattern": "不但 A，而且 B: 不但会汉语，而且会英语"
+  },
+  "Although …, but …": {
+    "title": "Mặc dù ..., nhưng ...",
+    "explain": "虽然……但是…… nêu một nhượng bộ rồi chuyển sang kết quả trái ngược, tiếng Trung thường dùng cả hai từ.",
+    "pattern": "虽然 A，但是 B: 虽然累，但是很开心"
+  },
+  "If …, then …": {
+    "title": "Nếu ..., thì ...",
+    "explain": "如果……就…… nêu điều kiện giả định ở vế đầu và kết quả tương ứng ở vế sau.",
+    "pattern": "如果 A，就 B: 如果下雨，我就不去"
+  },
+  "If …, then … with 的话": {
+    "title": "Nếu ..., thì ... với 的话",
+    "explain": "的话 đặt sau vế điều kiện để thay cho 如果, đặc biệt khi điều kiện đã được biết hoặc vừa được nêu.",
+    "pattern": "A 的话，就 B: 明天下雨的话，我就不去"
+  },
+  "Only if …, then …": {
+    "title": "Chỉ khi ..., mới ...",
+    "explain": "只有……才…… nêu điều kiện bắt buộc, thiếu điều đó thì kết quả không xảy ra.",
+    "pattern": "只有 A，才 B: 只有努力，才能成功"
+  },
+  "As long as …, then …": {
+    "title": "Chỉ cần ..., thì ...",
+    "explain": "只要……就…… nêu điều kiện đủ: chỉ cần điều đó xảy ra là kết quả sẽ theo sau.",
+    "pattern": "只要 A，就 B: 只要你来，我就高兴"
+  },
+  "Expressing purpose with 为了……，……": {
+    "title": "Diễn đạt mục đích với 为了……，……",
+    "explain": "为了 dẫn mục đích của hành động, thường đứng đầu câu trước chủ ngữ hoặc trước động từ.",
+    "pattern": "为了 A, S + V: 为了考试，他天天学习"
+  },
+  "Compressed clauses with 了……就……": {
+    "title": "Câu nén với 了……就……",
+    "explain": "了……就…… nối hai hành động liền nhau: hành động thứ nhất vừa xong thì hành động thứ hai lập tức xảy ra.",
+    "pattern": "V + 了 + 就 + V: 吃了饭就去"
+  },
+  "Using 大概 for Approximate Numbers": {
+    "title": "Dùng 大概 cho con số ước lượng",
+    "explain": "大概 đứng trước số từ để nói con số chỉ là ước tính, không chính xác tuyệt đối.",
+    "pattern": "大概 + số + 量词: 大概二十个人"
+  },
+  "Approximate Numbers with Adjacent Numerals": {
+    "title": "Số ước lượng bằng hai chữ số kề nhau",
+    "explain": "Đặt hai chữ số liên tiếp trước lượng từ để chỉ một số lượng không xác định trong khoảng đó.",
+    "pattern": "数字 + 数字 + 量词: 两三个苹果"
+  }
+}

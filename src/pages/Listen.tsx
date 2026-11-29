@@ -1,0 +1,44 @@
+import { useState } from 'react'
+import { allWords as words } from '../data/all'
+import { useLearner } from '../state/LearnerContext'
+import { speak as say } from '../engine/speech'
+
+const sample = words.filter((w) => w.hsk <= 2).slice(0, 12)
+
+export function Listen() {
+  const { state, setting, rate, toast } = useLearner()
+  const [index, setIndex] = useState(0)
+  const [show, setShow] = useState(false)
+  const [picked, setPicked] = useState<string | null>(null)
+  const word = sample[index % sample.length]
+  const others = sample.filter((w) => w.id !== word.id).slice((index * 3) % 9, (index * 3) % 9 + 2)
+
+  function speak() {
+    if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }
+    if (!say(word.hanzi, 0.8)) { toast('Thiết bị này không hỗ trợ phát âm tiếng Trung'); return }
+  }
+
+  return (
+    <div className="app stack">
+      <header><div className="muted">Luyện nghe</div><div className="h1">Nghe rồi chọn nghĩa</div></header>
+      <section className="card stack">
+        <div className="row" style={{ justifyContent: 'space-between' }}>
+          <span className="chip chip-mint">HSK {word.hsk}</span>
+          <span className="muted">{index + 1}/{sample.length}</span>
+        </div>
+        <button className="btn" onClick={speak}>▶ Phát âm</button>
+        <button className="btn btn-ghost" onClick={() => setShow(!show)}>{show ? 'Ẩn' : 'Hiện'} phiên âm</button>
+        {show && <div className="card-soft"><div className="cn">{word.hanzi}</div><div className="word-pinyin">{word.pinyin}</div></div>}
+        <div className="stack">
+          {[word.meaning, ...others.map((w) => w.meaning)].sort().map((m) => (
+            <button key={m} className={`answer ${picked ? (m === word.meaning ? 'correct' : m === picked ? 'wrong' : '') : ''}`}
+              onClick={() => { if (picked) return; setPicked(m); rate(word.id, m === word.meaning ? 'good' : 'again') }}>{m}</button>
+          ))}
+        </div>
+        {picked && <button className="btn btn-block" onClick={() => { setPicked(null); setShow(false); setIndex((index + 1) % sample.length) }}>Câu tiếp</button>}
+        {state.settings.sound === false && <div className="muted">Âm thanh đang tắt. Bật trong phần Tôi.</div>}
+        <button className="btn btn-ghost" onClick={() => setting('sound', !state.settings.sound)}>Âm thanh: {state.settings.sound ? 'bật' : 'tắt'}</button>
+      </section>
+    </div>
+  )
+}

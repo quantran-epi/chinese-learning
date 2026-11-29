@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>014 · Bộ sưu tập từ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../themes/default.css">
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{background:var(--color-bg);font-family:var(--font-sans);color:var(--color-text);margin:0;padding-top:64px}
+button,input,select{font:inherit}button{cursor:pointer;border:0;background:none;color:inherit}[hidden]{display:none!important}
+.phone{background:var(--color-bg);min-height:100vh;max-width:430px;margin:0 auto;padding:16px;box-shadow:var(--shadow-lg);position:relative}
+.phone.wide-768{max-width:768px}.phone.wide-full{max-width:100%}
+.variant{display:none}.variant.active{display:block}
+.variant-tabs{position:fixed;top:0;left:0;right:0;z-index:70;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--color-border);display:flex;justify-content:center;gap:6px;padding:10px 16px;box-shadow:var(--shadow-sm)}
+.variant-tabs .tab{max-width:150px;padding:8px 12px;border-radius:var(--radius-full);background:var(--color-surface-soft);color:var(--color-text-muted);font-size:var(--text-xs);font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:.16s}
+.variant-tabs .tab:hover{color:var(--color-text);transform:translateY(-1px)}.variant-tabs .tab:active{transform:scale(.96)}
+.variant-tabs .tab.active{background:var(--color-primary);color:#fff;box-shadow:var(--shadow-md)}
+.status{display:flex;justify-content:space-between;align-items:center;font-size:var(--text-xs);font-weight:900;color:var(--color-text-muted);padding:2px 4px 12px}.status .icons{display:flex;gap:5px;align-items:center}
+.screen-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.icon-btn{width:38px;height:38px;border-radius:var(--radius-full);background:var(--color-surface);box-shadow:var(--shadow-sm);display:grid;place-items:center;transition:.16s;flex:none}
+.icon-btn:hover{background:var(--color-surface-soft);transform:translateY(-1px)}.icon-btn:active{transform:scale(.92)}
+h1{font-size:var(--text-xl);margin:0;font-weight:900;letter-spacing:-.02em}h2{font-size:var(--text-base);margin:0 0 8px;font-weight:900}h3{font-size:var(--text-sm);margin:0;font-weight:900}
+p{margin:0 0 10px;line-height:1.65}.muted{color:var(--color-text-muted)}.tiny{font-size:var(--text-xs)}
+.card{background:var(--color-surface);border-radius:var(--radius-lg);padding:16px;box-shadow:var(--shadow-md);margin-bottom:14px}
+.card.pink{background:var(--color-surface-soft)}.card.mint{background:#eaf8f3}.card.lilac{background:#f1ecfb}.card.butter{background:#fff5e0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:var(--radius-full);background:var(--color-surface);box-shadow:var(--shadow-sm);font-weight:900;font-size:var(--text-sm);transition:.16s}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow-md)}.btn:active{transform:scale(.96)}
+.btn.primary{background:var(--color-primary);color:#fff}.btn.primary:hover{background:var(--color-primary-hover)}
+.btn.mint{background:var(--color-mint);color:#23483e}.btn.ghost{background:transparent;box-shadow:none;border:1px solid var(--color-border)}.btn.wide{width:100%}
+.chip{padding:7px 12px;border-radius:var(--radius-full);background:var(--color-surface);border:1px solid var(--color-border);font-size:var(--text-xs);font-weight:800;transition:.16s;white-space:nowrap}
+.chip:hover{border-color:var(--color-primary);color:var(--color-primary-hover)}.chip:active{transform:scale(.95)}
+.chip.on{background:var(--color-primary);border-color:var(--color-primary);color:#fff}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.cn{font-family:var(--font-cn)}.pinyin{color:var(--color-primary-hover);font-size:var(--text-xs);font-weight:800}
+.bottom-nav{position:sticky;bottom:0;margin:18px -16px -16px;padding:10px 16px max(10px,env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--color-border);display:flex;justify-content:space-around;z-index:20;border-radius:var(--radius-lg) var(--radius-lg) 0 0}
+.bottom-nav button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:.66rem;font-weight:800;color:var(--color-text-muted);min-width:56px;padding:4px;border-radius:12px;transition:.16s}
+.bottom-nav button:hover{color:var(--color-primary-hover);background:var(--color-surface-soft)}.bottom-nav button:active{transform:scale(.92)}.bottom-nav button.on{color:var(--color-primary-hover)}
+.toolbar{position:fixed;right:12px;bottom:12px;z-index:90;display:flex;gap:6px;padding:6px;background:rgba(255,255,255,.94);border:1px solid var(--color-border);border-radius:var(--radius-full);box-shadow:var(--shadow-lg);backdrop-filter:blur(10px)}
+.toolbar button{min-width:34px;height:34px;border-radius:var(--radius-full);padding:0 8px;font-size:var(--text-xs);font-weight:900;display:grid;place-items:center;transition:.16s}
+.toolbar button:hover{background:var(--color-surface-soft)}.toolbar button:active{transform:scale(.9)}.toolbar button.on{background:var(--color-primary);color:#fff}
+.theme-menu{position:fixed;right:12px;bottom:58px;z-index:91;background:#fff;border:1px solid var(--color-border);border-radius:var(--radius-md);box-shadow:var(--shadow-lg);padding:8px;min-width:150px}
+.theme-menu button{display:block;width:100%;text-align:left;padding:8px 10px;border-radius:10px;font-size:var(--text-xs);font-weight:800}.theme-menu button:hover{background:var(--color-surface-soft)}
+.toast{position:fixed;left:50%;bottom:70px;transform:translate(-50%,14px);z-index:100;background:#33323a;color:#fff;border-radius:var(--radius-full);padding:10px 18px;font-size:var(--text-sm);font-weight:800;opacity:0;pointer-events:none;transition:.22s;box-shadow:var(--shadow-lg);max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+[data-annotation]{position:relative}
+body.show-annotations [data-annotation]:hover::after,body.show-annotations [data-annotation]:focus-visible::after{content:attr(data-annotation);position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);width:max-content;max-width:220px;background:#33323a;color:#fff;font-family:var(--font-sans);font-size:.7rem;font-weight:700;line-height:1.35;padding:7px 10px;border-radius:10px;z-index:60;box-shadow:var(--shadow-md);pointer-events:none;white-space:normal}
+/* sketch-specific */
+.mini-search{display:flex;align-items:center;gap:8px;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-full);padding:9px 14px;box-shadow:var(--shadow-sm)}
+.mini-search input{flex:1;border:0;outline:0;background:transparent;font-size:var(--text-sm);min-width:0}
+.mini-search:focus-within{border-color:var(--color-primary)}
+.group-head{display:flex;align-items:center;justify-content:space-between;margin:16px 0 8px}
+.word-row{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--color-border);border-radius:10px;transition:.15s;cursor:pointer}
+.word-row:hover{background:var(--color-surface-soft);padding-left:8px}.word-row:last-child{border-bottom:0}.word-row:active{transform:scale(.99)}
+.word-face{width:42px;height:42px;border-radius:var(--radius-sm);background:var(--color-surface-soft);display:grid;place-items:center;font-family:var(--font-cn);font-size:1.25rem;font-weight:700;flex:none}
+.folder{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px;border-radius:var(--radius-md);transition:.16s;background:var(--color-surface)}
+.folder:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}.folder:active{transform:scale(.98)}
+.folder .cover{width:58px;height:58px;border-radius:var(--radius-md);display:grid;place-items:center;flex:none;box-shadow:var(--shadow-sm)}
+.flashcard{perspective:900px;cursor:pointer}
+.flash-inner{transition:transform .4s;transform-style:preserve-3d;position:relative;min-height:210px}
+.flashcard.flipped .flash-inner{transform:rotateY(180deg)}
+.flash-face{position:absolute;inset:0;backface-visibility:hidden;background:var(--color-surface);border-radius:var(--radius-lg);box-shadow:var(--shadow-md);padding:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.flash-face.back{transform:rotateY(180deg);background:var(--color-surface-soft)}
+.flashcard{height:210px}
+</style>
+</head>
+<body>
+<nav class="variant-tabs" aria-label="Biến thể thiết kế">
+  <button class="tab active" data-variant="a">A · Danh sách</button>
+  <button class="tab" data-variant="b">B · Thư mục</button>
+  <button class="tab" data-variant="c">C · Ô lại</button>
+</nav>
+
+<main class="phone" id="phone">
+
+<!-- ============ VARIANT A ============ -->
+<section class="variant active" id="variant-a">
+  <div class="status"><span>9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11"><path d="M1 4a9 9 0 0 1 13 0M3.5 6.5a5.5 5.5 0 0 1 8 0M6 9a2 2 0 0 1 3 0" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg><svg width="16" height="11" viewBox="0 0 16 11"><rect x="1" y="1" width="12" height="9" rx="2.5" stroke="currentColor" stroke-width="1.4" fill="none"/><rect x="2.6" y="2.6" width="8" height="5.8" rx="1" fill="currentColor"/></svg></span></div>
+  <header class="screen-head"><div style="flex:1"><div class="tiny muted">TỪ ĐÃ LƯU</div><h1>Bộ từ vựng</h1></div><button class="icon-btn" data-toast="Tạo thư mục mới" aria-label="Thêm"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 3v12M3 9h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></header>
+  <div class="mini-search" data-annotation="Tìm theo chữ Hán, pinyin hoặc nghĩa tiếng Việt">
+    <svg width="17" height="17" viewBox="0 0 18 18"><circle cx="8" cy="8" r="5" stroke="var(--color-text-muted)" stroke-width="1.8" fill="none"/><path d="m12 12 4 4" stroke="var(--color-text-muted)" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <input id="vocabSearch" type="search" placeholder="Tìm trong từ đã lưu…" aria-label="Tìm từ đã lưu">
+  </div>
+  <div class="chips" id="filterChips" style="margin-top:12px">
+    <button class="chip on" data-filter="all">Tất cả · 16</button><button class="chip" data-filter="HSK1">HSK1 · 6</button><button class="chip" data-filter="HSK2">HSK2 · 7</button><button class="chip" data-filter="HSK3">HSK3 · 3</button><button class="chip" data-filter="due">Cần ôn · 4</button>
+  </div>
+  <div id="wordGroups">
+    <div class="group-head" data-group="HSK1"><h2 style="margin:0">HSK1</h2><span class="tiny muted">6 từ</span></div>
+    <div class="card" style="padding:6px 14px">
+      <div class="word-row" data-cn="苹果" data-py="píngguǒ" data-mean="quả táo" data-level="HSK1" data-due="1"><div class="word-face">苹</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">苹果</div><div class="pinyin">píngguǒ</div><div class="tiny muted">quả táo</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="朋友" data-py="péngyou" data-mean="bạn bè" data-level="HSK1" data-due="1"><div class="word-face">朋</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">朋友</div><div class="pinyin">péngyou</div><div class="tiny muted">bạn bè</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="谢谢" data-py="xièxie" data-mean="cảm ơn" data-level="HSK1"><div class="word-face">谢</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">谢谢</div><div class="pinyin">xièxie</div><div class="tiny muted">cảm ơn</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="你好" data-py="nǐ hǎo" data-mean="xin chào" data-level="HSK1"><div class="word-face">你</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">你好</div><div class="pinyin">nǐ hǎo</div><div class="tiny muted">xin chào</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="咖啡" data-py="kāfēi" data-mean="cà phê" data-level="HSK1"><div class="word-face">咖</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">咖啡</div><div class="pinyin">kāfēi</div><div class="tiny muted">cà phê</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="水" data-py="shuǐ" data-mean="nước" data-level="HSK1"><div class="word-face">水</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">水</div><div class="pinyin">shuǐ</div><div class="tiny muted">nước</div></div><span class="chip" data-detail>Chi tiết</span></div>
+    </div>
+    <div class="group-head" data-group="HSK2"><h2 style="margin:0">HSK2</h2><span class="tiny muted">7 từ</span></div>
+    <div class="card" style="padding:6px 14px">
+      <div class="word-row" data-cn="公园" data-py="gōngyuán" data-mean="công viên" data-level="HSK2" data-due="1"><div class="word-face">公</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">公园</div><div class="pinyin">gōngyuán</div><div class="tiny muted">công viên</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="开心" data-py="kāixīn" data-mean="vui, hạnh phúc" data-level="HSK2"><div class="word-face">开</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">开心</div><div class="pinyin">kāixīn</div><div class="tiny muted">vui, hạnh phúc</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="朋友" data-py="péngyou" data-mean="bạn bè" data-level="HSK2" data-due="1"><div class="word-face">友</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">朋友</div><div class="pinyin">péngyou</div><div class="tiny muted">bạn bè</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="喝茶" data-py="hē chá" data-mean="uống trà" data-level="HSK2"><div class="word-face">茶</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">喝茶</div><div class="pinyin">hē chá</div><div class="tiny muted">uống trà</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="学习" data-py="xuéxí" data-mean="học tập" data-level="HSK2"><div class="word-face">学</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">学习</div><div class="pinyin">xuéxí</div><div class="tiny muted">học tập</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="早上" data-py="zǎoshang" data-mean="buổi sáng" data-level="HSK2" data-due="1"><div class="word-face">早</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">早上</div><div class="pinyin">zǎoshang</div><div class="tiny muted">buổi sáng</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="车站" data-py="chēzhàn" data-mean="bến xe" data-level="HSK2"><div class="word-face">车</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">车站</div><div class="pinyin">chēzhàn</div><div class="tiny muted">bến xe</div></div><span class="chip" data-detail>Chi tiết</span></div>
+    </div>
+    <div class="group-head" data-group="HSK3"><h2 style="margin:0">HSK3</h2><span class="tiny muted">3 từ</span></div>
+    <div class="card" style="padding:6px 14px">
+      <div class="word-row" data-cn="机场" data-py="jīchǎng" data-mean="sân bay" data-level="HSK3"><div class="word-face">机</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">机场</div><div class="pinyin">jīchǎng</div><div class="tiny muted">sân bay</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="附近" data-py="fùjìn" data-mean="gần đây" data-level="HSK3"><div class="word-face">附</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">附近</div><div class="pinyin">fùjìn</div><div class="tiny muted">gần đây</div></div><span class="chip" data-detail>Chi tiết</span></div>
+      <div class="word-row" data-cn="行李" data-py="xíngli" data-mean="hành lý" data-level="HSK3"><div class="word-face">李</div><div style="flex:1"><div style="font-weight:900;font-family:var(--font-cn)">行李</div><div class="pinyin">xíngli</div><div class="tiny muted">hành lý</div></div><span class="chip" data-detail>Chi tiết</span></div>
+    </div>
+  </div>
+  <div class="tiny muted" id="emptyState" hidden style="text-align:center;padding:20px">Không có từ nào khớp. Thử tìm “trà” hoặc “机场”.</div>
+  <nav class="bottom-nav" aria-label="Điều hướng"><button data-toast="Trang chủ"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 9 10 3l7 6v8h-5v-5H8v5H3V9Z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>Home</button><button data-toast="Học"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 16 8 10l3 3 6-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Học</button><button class="on"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="13" rx="3" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M7 4v13" stroke="currentColor" stroke-width="1.6"/></svg>Từ</button><button data-toast="Hồ sơ"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3.2" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M4 17c0-3.3 2.7-5 6-5s6 1.7 6 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>Mine</button></nav>
+</section>
+
+<!-- ============ VARIANT B ============ -->
+<section class="variant" id="variant-b">
+  <div class="status"><span>9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11"><path d="M1 4a9 9 0 0 1 13 0M3.5 6.5a5.5 5.5 0 0 1 8 0M6 9a2 2 0 0 1 3 0" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg><svg width="16" height="11" viewBox="0 0 16 11"><rect x="1" y="1" width="12" height="9" rx="2.5" stroke="currentColor" stroke-width="1.4" fill="none"/><rect x="2.6" y="2.6" width="8" height="5.8" rx="1" fill="currentColor"/></svg></span></div>
+  <header class="screen-head"><div style="flex:1"><div class="tiny muted">SẮP XẾP THEO CHỦ ĐỀ</div><h1>Thư mục của tôi</h1></div><button class="icon-btn" data-toast="Tạo thư mục mới"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 3v12M3 9h12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></header>
+  <div class="card pink" style="display:flex;align-items:center;gap:12px"><div style="font-size:var(--text-2xl);font-weight:900;color:var(--color-primary-hover)">3</div><div style="flex:1" class="tiny"><b>thư mục · 16 từ</b><div class="muted">Gom từ theo tình huống thực tế.</div></div><button class="chip" id="sortBtn">Theo tên</button></div>
+  <div id="folderList" style="display:flex;flex-direction:column;gap:12px">
+    <button class="folder" data-folder="Food" data-count="6" data-annotation="Thư mục chủ đề Ăn uống">
+      <span class="cover" style="background:#ffe2ea;color:var(--color-primary-hover);font-family:var(--font-cn);font-size:1.5rem;font-weight:700">食</span>
+      <span style="flex:1;text-align:left"><span style="display:block;font-weight:900">Food · Ăn uống</span><span class="tiny muted">苹果, 咖啡, 茶, 米饭, 面条, 水</span></span>
+      <span class="chip on">6 từ</span>
+    </button>
+    <button class="folder" data-folder="Travel" data-count="5" data-annotation="Thư mục chủ đề Du lịch">
+      <span class="cover" style="background:#eaf8f3;color:var(--color-success);font-family:var(--font-cn);font-size:1.5rem;font-weight:700">行</span>
+      <span style="flex:1;text-align:left"><span style="display:block;font-weight:900">Travel · Du lịch</span><span class="tiny muted">机场, 车站, 行李, 附近, 地图</span></span>
+      <span class="chip on">5 từ</span>
+    </button>
+    <button class="folder" data-folder="Family" data-count="5" data-annotation="Thư mục chủ đề Gia đình">
+      <span class="cover" style="background:#f1ecfb;color:var(--color-lilac);font-family:var(--font-cn);font-size:1.5rem;font-weight:700">家</span>
+      <span style="flex:1;text-align:left"><span style="display:block;font-weight:900">Family · Gia đình</span><span class="tiny muted">朋友, 家人, 妈妈, 爸爸, 孩子</span></span>
+      <span class="chip on">5 từ</span>
+    </button>
+  </div>
+  <div class="card lilac" style="margin-top:16px"><h2>Gợi ý cho bạn</h2><div class="tiny muted">Từ bạn đã lưu hôm nay có thể xếp vào “Food” và “Family”.</div><button class="btn ghost" style="margin-top:10px" data-toast="Gợi ý thư mục đã được áp dụng">Áp dụng gợi ý</button></div>
+  <nav class="bottom-nav" aria-label="Điều hướng"><button data-toast="Trang chủ"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 9 10 3l7 6v8h-5v-5H8v5H3V9Z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>Home</button><button data-toast="Học"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 16 8 10l3 3 6-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Học</button><button class="on"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="13" rx="3" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M7 4v13" stroke="currentColor" stroke-width="1.6"/></svg>Từ</button><button data-toast="Hồ sơ"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3.2" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M4 17c0-3.3 2.7-5 6-5s6 1.7 6 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>Mine</button></nav>
+</section>
+
+<!-- ============ VARIANT C ============ -->
+<section class="variant" id="variant-c">
+  <div class="status"><span>9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11"><path d="M1 4a9 9 0 0 1 13 0M3.5 6.5a5.5 5.5 0 0 1 8 0M6 9a2 2 0 0 1 3 0" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg><svg width="16" height="11" viewBox="0 0 16 11"><rect x="1" y="1" width="12" height="9" rx="2.5" stroke="currentColor" stroke-width="1.4" fill="none"/><rect x="2.6" y="2.6" width="8" height="5.8" rx="1" fill="currentColor"/></svg></span></div>
+  <header class="screen-head"><button class="icon-btn" data-toast="Quay lại danh sách"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M11 3 5 9l6 6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></button><div style="flex:1;text-align:center"><div class="tiny muted">ÔN LẠI · HSK2</div><h1>Thẻ từ</h1></div><span class="chip">4 / 12</span></header>
+  <div class="progress-track" style="margin-bottom:16px"><div class="progress-fill" id="practiceBar" style="width:33%"></div></div>
+  <div class="flashcard" id="flashcard" data-annotation="Chạm thẻ để lật mặt, xem nghĩa và ví dụ">
+    <div class="flash-inner">
+      <div class="flash-face"><div class="tiny muted">TỪ CẦN ÔN</div><div class="cn" style="font-size:3rem;font-weight:700;margin:6px 0">公园</div><div class="pinyin" style="font-size:var(--text-base)">gōngyuán</div><div class="tiny muted" style="margin-top:16px">Chạm để lật thẻ</div></div>
+      <div class="flash-face back"><div class="tiny muted">NGHĨA</div><div style="font-size:var(--text-xl);font-weight:900;margin:4px 0">công viên</div><div class="cn" style="font-weight:700;margin-top:8px">星期六我们去公园。</div><div class="pinyin">xīngqīliù wǒmen qù gōngyuán.</div><div class="tiny muted" style="margin-top:4px">Thứ Bảy chúng tôi đi công viên.</div></div>
+    </div>
+  </div>
+  <div style="display:flex;gap:10px;margin:14px 0">
+    <button class="btn ghost" style="flex:1" id="hardBtn">Chưa thuộc</button>
+    <button class="btn mint" style="flex:1" id="goodBtn">Thuộc rồi</button>
+  </div>
+  <div class="card butter"><div class="tiny muted">CÂU VÍ DỤ KHÁC</div><div class="cn" style="font-weight:700;margin-top:4px">公园里有很多人。</div><div class="pinyin">Gōngyuán lǐ yǒu hěn duō rén.</div><div class="tiny muted" style="margin-top:4px">Trong công viên có rất nhiều người.</div><button class="chip" id="exampleAudio" style="margin-top:10px">Nghe câu này</button></div>
+  <button class="btn primary wide" id="reviewBtn" data-annotation="Đưa từ này vào vòng lặp ôn tập ngày mai">Ôn lại ngày mai</button>
+  <nav class="bottom-nav" aria-label="Điều hướng"><button data-toast="Trang chủ"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 9 10 3l7 6v8h-5v-5H8v5H3V9Z" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round"/></svg>Home</button><button data-toast="Học"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 16 8 10l3 3 6-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Học</button><button class="on"><svg width="20" height="20" viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="13" rx="3" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M7 4v13" stroke="currentColor" stroke-width="1.6"/></svg>Từ</button><button data-toast="Hồ sơ"><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3.2" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M4 17c0-3.3 2.7-5 6-5s6 1.7 6 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>Mine</button></nav>
+</section>
+</main>
+
+<aside class="toolbar" aria-label="Công cụ xem sketch">
+  <button id="themeBtn" title="Chủ đề" aria-label="Chủ đề"><svg width="16" height="16" viewBox="0 0 18 18"><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M9 2a7 7 0 0 0 0 14Z" fill="currentColor"/></svg></button>
+  <button data-view="375" title="375px" aria-label="Viewport 375">375</button>
+  <button data-view="768" title="768px" aria-label="Viewport 768">768</button>
+  <button data-view="full" title="Full" aria-label="Viewport đầy" style="font-size:.68rem">Full</button>
+  <button id="annotBtn" title="Chú thích" aria-label="Chú thích" data-annotation="Bật ghi chú thiết kế, rồi di chuột vào vùng có ghi chú">A</button>
+</aside>
+<div class="theme-menu" id="themeMenu" hidden><div class="tiny muted" style="padding:4px 10px 6px">CHỦ ĐỀ</div><button id="themeDefault">Mặc định · default</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(window.__tt);window.__tt=setTimeout(()=>t.classList.remove('show'),1900)}
+$$('.variant-tabs .tab').forEach(b=>b.addEventListener('click',()=>{$$('.variant-tabs .tab').forEach(x=>x.classList.toggle('active',x===b));$$('.variant').forEach(v=>v.classList.toggle('active',v.id==='variant-'+b.dataset.variant));window.scrollTo({top:0,behavior:'smooth'})}));
+$$('[data-toast]').forEach(b=>b.addEventListener('click',()=>toast(b.dataset.toast)));
+$$('[data-view]').forEach(b=>b.addEventListener('click',()=>{const p=$('#phone');p.classList.remove('wide-768','wide-full');if(b.dataset.view!=='375')p.classList.add(b.dataset.view==='768'?'wide-768':'wide-full');$$('[data-view]').forEach(x=>x.classList.toggle('on',x===b));toast('Chiều rộng: '+b.dataset.view+'px')}));
+$('#themeBtn').addEventListener('click',()=>{const m=$('#themeMenu');m.hidden=!m.hidden});
+$('#themeDefault').addEventListener('click',()=>{document.documentElement.dataset.theme='default';$('#themeMenu').hidden=true;toast('Chủ đề: mặc định')});
+$('#annotBtn').addEventListener('click',()=>{const on=document.body.classList.toggle('show-annotations');$('#annotBtn').classList.toggle('on',on);toast(on?'Ghi chú thiết kế: bật':'Ghi chú thiết kế: tắt')});
+
+/* A: search + level chips */
+function openDetail(w){$$('.tab').forEach(x=>x.classList.toggle('active',x.dataset.variant==='c'));$$('.variant').forEach(v=>v.classList.toggle('active',v.id==='variant-c'));window.scrollTo({top:0,behavior:'smooth'});toast('Mở thẻ ôn: '+w)}
+$('#wordGroups').addEventListener('click',e=>{const row=e.target.closest('.word-row');if(row&&!row.hidden)openDetail(row.dataset.cn)});
+let activeFilter='all';
+function applyFilter(){const q=$('#vocabSearch').value.trim().toLowerCase();let visible=0;$$('#wordGroups .word-row:not([hidden])').forEach(r=>{if(r.dataset.cn===' Challenge')return;const matchText=!q||r.dataset.cn.toLowerCase().includes(q)||r.dataset.py.toLowerCase().includes(q)||r.dataset.mean.toLowerCase().includes(q);const matchFilter=activeFilter==='all'||(activeFilter==='due'?!!r.dataset.due:r.dataset.level===activeFilter);const show=matchText&&matchFilter;r.style.display=show?'flex':'none';if(show)visible++});$$('#wordGroups .group-head').forEach(h=>{const cards=[...h.nextElementSibling.querySelectorAll('.word-row')].filter(r=>r.style.display!=='none');h.style.display=cards.length?'flex':'none';h.nextElementSibling.style.display=cards.length?'':'none'});$('#emptyState').hidden=visible>0}
+$('#vocabSearch').addEventListener('input',applyFilter);
+$('#filterChips').addEventListener('click',e=>{const c=e.target.closest('[data-filter]');if(!c)return;activeFilter=c.dataset.filter;$$('#filterChips .chip').forEach(x=>x.classList.toggle('on',x===c));applyFilter();toast('Lọc: '+c.textContent)});
+
+/* B: folders */
+$('#folderList').addEventListener('click',e=>{const f=e.target.closest('.folder');if(f)toast('Mở thư mục '+f.dataset.folder+' · '+f.dataset.count+' từ')});
+$('#sortBtn').addEventListener('click',e=>{const list=$('#folderList'),asc=e.currentTarget.textContent==='Theo tên';[...list.children].sort((a,b)=>(asc?1:-1)*a.dataset.folder.localeCompare(b.dataset.folder)).forEach(x=>list.appendChild(x));e.currentTarget.textContent=asc?'Theo số từ':'Theo tên';toast('Sắp xếp: '+(asc?'theo tên':'theo số từ'))});
+
+/* C: flashcard */
+$('#flashcard').addEventListener('click',()=>{$('#flashcard').classList.toggle('flipped')});
+let shown=4;
+$('#hardBtn').addEventListener('click',()=>{shown=Math.min(12,shown+1);toast('Sẽ ôn lại sớm hơn · tiến độ '+shown+'/12');$('#practiceBar').style.width=(shown/12*100)+'%'});
+$('#goodBtn').addEventListener('click',()=>{shown=Math.min(12,shown+1);$('#practiceBar').style.width=(shown/12*100)+'%';toast('Đã ghi nhớ · tiến độ '+shown+'/12')});
+$('#exampleAudio').addEventListener('click',()=>toast('Gōngyuán lǐ yǒu hěn duō rén.'));
+$('#reviewBtn').addEventListener('click',()=>toast('公园 đã được lên lịch ôn ngày mai'));
+</script>
+</body>
+</html>

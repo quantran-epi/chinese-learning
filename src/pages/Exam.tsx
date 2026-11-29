@@ -1,0 +1,64 @@
+import { useEffect, useMemo, useState } from 'react'
+import { allWords as words } from '../data/all'
+import { useLearner } from '../state/LearnerContext'
+
+export function Exam() {
+  const { toast } = useLearner()
+  const questions = useMemo(() => {
+    const pool = words.filter((w) => w.hsk === 4)
+    return Array.from({ length: 10 }, (_, i) => {
+      const w = pool[i * 17 % pool.length]
+      const others = pool.filter((x) => x.id !== w.id).slice((i * 11) % 20, (i * 11) % 20 + 3).map((x) => x.meaning)
+      return { word: w, options: [w.meaning, ...others].sort() }
+    })
+  }, [])
+  const [index, setIndex] = useState(0)
+  const [picked, setPicked] = useState<string | null>(null)
+  const [score, setScore] = useState(0)
+  const [left, setLeft] = useState(120)
+  const [done, setDone] = useState(false)
+  const q = questions[index]
+
+  useEffect(() => {
+    if (done) return
+    const timer = setInterval(() => setLeft((s) => { if (s <= 1) { setDone(true); return 0 } return s - 1 }), 1000)
+    return () => clearInterval(timer)
+  }, [done])
+
+  function choose(option: string) {
+    if (picked) return
+    setPicked(option)
+    if (option === q.word.meaning) setScore((s) => s + 1)
+  }
+  function next() {
+    if (index + 1 >= questions.length) { setDone(true); return }
+    setIndex(index + 1); setPicked(null)
+  }
+
+  return (
+    <div className="app stack">
+      <header className="row" style={{ justifyContent: 'space-between' }}>
+        <div><div className="muted">Thi thử</div><div className="h1">HSK4 · 10 câu</div></div>
+        <span className="chip chip-butter">{Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</span>
+      </header>
+      {done ? (
+        <section className="card stack" style={{ textAlign: 'center' }}>
+          <div className="h2">Kết thúc</div>
+          <div className="word-hanzi">{score}/{questions.length}</div>
+          <div className="muted">Đây là bản luyện từ vựng, chưa thay thế đề thi HSK4 chính thức.</div>
+          <button className="btn btn-block" onClick={() => { setIndex(0); setScore(0); setPicked(null); setLeft(120); setDone(false); toast('Bắt đầu lại') }}>Thử lại</button>
+        </section>
+      ) : (
+        <section className="card stack">
+          <div className="progress"><i style={{ width: `${(index / questions.length) * 100}%` }} /></div>
+          <div className="cn" style={{ fontSize: '2rem' }}>{q.word.hanzi}</div>
+          <div className="word-pinyin">{q.word.pinyin}</div>
+          <div className="stack">{q.options.map((o) => (
+            <button key={o} className={`answer ${picked ? (o === q.word.meaning ? 'correct' : o === picked ? 'wrong' : '') : ''}`} onClick={() => choose(o)}>{o}</button>
+          ))}</div>
+          {picked && <button className="btn btn-block" onClick={next}>{index + 1 === questions.length ? 'Xem kết quả' : 'Câu tiếp'}</button>}
+        </section>
+      )}
+    </div>
+  )
+}

@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>005 · Flashcard & SRS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../themes/default.css">
+<style>
+
+* { box-sizing: border-box }
+html { -webkit-text-size-adjust: 100% }
+body {
+  --phone-max: 430px;
+  background: var(--color-bg);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  margin: 0;
+  padding-top: 64px;
+  -webkit-font-smoothing: antialiased;
+}
+body.vp-375 { --phone-max: 375px }
+body.vp-768 { --phone-max: 768px }
+body.vp-full { --phone-max: 100vw }
+button, input, select { font: inherit }
+button {
+  cursor: pointer; border: 0; background: none; color: inherit;
+  transition: transform .16s ease, box-shadow .16s ease, background .16s ease, color .16s ease, border-color .16s ease, opacity .16s ease;
+}
+button:hover { transform: translateY(-1px) }
+button:active { transform: translateY(1px) scale(.98) }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid rgba(185,165,227,.55); outline-offset: 2px }
+.cn { font-family: var(--font-cn) }
+.phone {
+  background: var(--color-bg);
+  min-height: 100vh;
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 16px;
+  box-shadow: var(--shadow-lg);
+}
+body.vp-375 .phone { max-width: 375px }
+body.vp-768 .phone { max-width: 768px }
+body.vp-full .phone { max-width: 100% }
+.variant-panel { display: none }
+.variant-panel.is-active { display: block }
+.variant-tabs {
+  position: fixed; inset: 0 0 auto; z-index: 80;
+  background: rgba(255,255,255,.95); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+}
+.variant-tabs-inner { max-width: 430px; margin: 0 auto; padding: 10px 12px; display: flex; align-items: center; gap: 6px }
+.sketch-code { font-size: var(--text-xs); font-weight: 900; color: var(--color-primary); background: var(--color-surface-soft); padding: 6px 8px; border-radius: var(--radius-full); letter-spacing: .04em }
+.variant-tab { flex: 1; min-width: 0; padding: 8px 6px; border-radius: var(--radius-full); background: #f6f2f3; color: var(--color-text-muted); font-size: var(--text-xs); font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.variant-tab:hover { background: #f0e6ea }
+.variant-tab.is-active { background: var(--color-primary); color: #fff; box-shadow: var(--shadow-md) }
+.toolbar {
+  position: fixed; top: 70px; right: max(8px, calc((100vw - var(--phone-max)) / 2 + 8px)); z-index: 70;
+  display: flex; align-items: center; gap: 4px; padding: 5px;
+  background: rgba(255,255,255,.94); border: 1px solid var(--color-border);
+  border-radius: var(--radius-full); box-shadow: var(--shadow-md);
+}
+.toolbar select { border: 0; background: transparent; color: var(--color-text-muted); font-size: 11px; font-weight: 800; padding: 4px 2px 4px 6px; max-width: 82px }
+.toolbar button { border-radius: var(--radius-full); padding: 5px 8px; font-size: 11px; font-weight: 900; color: var(--color-text-muted); background: transparent }
+.toolbar button:hover { background: var(--color-surface-soft); color: var(--color-text) }
+.toolbar button.is-active { background: var(--color-lilac); color: #fff }
+.toast {
+  position: fixed; left: 50%; bottom: 22px; z-index: 120;
+  transform: translate(-50%, 16px); opacity: 0; pointer-events: none;
+  background: #33323a; color: #fff; border-radius: var(--radius-full);
+  padding: 10px 18px; font-size: var(--text-sm); font-weight: 800;
+  box-shadow: var(--shadow-lg); transition: opacity .2s, transform .2s;
+  max-width: min(90vw, 360px); text-align: center;
+}
+.toast.is-visible { opacity: 1; transform: translate(-50%, 0) }
+.screen { min-height: calc(100vh - 32px); display: flex; flex-direction: column }
+.status-bar { display: flex; justify-content: space-between; align-items: center; padding: 32px 6px 10px; font-size: 11px; font-weight: 900; color: var(--color-text-muted) }
+.status-bar .status-icons { display: flex; align-items: center; gap: 5px }
+.app-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 4px 0 14px }
+.brand { display: flex; align-items: center; gap: 9px; font-weight: 900; font-size: var(--text-lg) }
+.brand small { display: block; font-size: var(--text-xs); font-weight: 700; color: var(--color-text-muted) }
+.icon-btn { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--color-surface); border: 1px solid var(--color-border); box-shadow: var(--shadow-sm) }
+.icon-btn:hover { background: var(--color-surface-soft) }
+.panda { position: relative; width: 56px; aspect-ratio: 1; flex: none; border-radius: 50%; background: #fff; border: 2px solid #3a3842; box-shadow: var(--shadow-sm) }
+.panda-ear { position: absolute; top: -11%; width: 31%; aspect-ratio: 1; border-radius: 50%; background: #3a3842 }
+.panda-ear.left { left: -10% } .panda-ear.right { right: -10% }
+.panda-eye { position: absolute; top: 31%; width: 25%; aspect-ratio: 1; border-radius: 50%; background: #3a3842 }
+.panda-eye.left { left: 18% } .panda-eye.right { right: 18% }
+.panda-eye::after { content: ""; position: absolute; top: 22%; left: 28%; width: 30%; aspect-ratio: 1; border-radius: 50%; background: #fff }
+.panda-nose { position: absolute; left: 50%; top: 56%; width: 15%; height: 9%; transform: translateX(-50%); border-radius: 50% 50% 60% 60%; background: var(--color-primary) }
+.panda-cheek { position: absolute; top: 58%; width: 18%; height: 10%; border-radius: 50%; background: #ffd3de; opacity: .85 }
+.panda-cheek.left { left: 5% } .panda-cheek.right { right: 5% }
+.panda-smile { position: absolute; left: 50%; top: 66%; width: 24%; height: 12%; transform: translateX(-50%); border-bottom: 2px solid #3a3842; border-radius: 0 0 50% 50% }
+.panda-lg { width: 96px } .panda-md { width: 70px } .panda-sm { width: 42px }
+.cloud { position: relative; width: 72px; height: 40px; border-radius: 999px; background: #fff; box-shadow: var(--shadow-sm) }
+.cloud::before, .cloud::after { content: ""; position: absolute; background: #fff; border-radius: 50% }
+.cloud::before { width: 38px; height: 38px; left: 10px; top: -18px }
+.cloud::after { width: 30px; height: 30px; right: 8px; top: -12px }
+.card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 16px; box-shadow: var(--shadow-sm) }
+.card + .card { margin-top: 12px }
+.section-title { font-size: var(--text-sm); font-weight: 900; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: .05em; margin: 18px 0 10px }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: var(--radius-full); background: var(--color-surface); border: 1px solid var(--color-border); font-weight: 900; font-size: var(--text-sm); box-shadow: var(--shadow-sm) }
+.btn:hover { background: var(--color-surface-soft) }
+.btn-primary { background: var(--color-primary); color: #fff; border-color: transparent; box-shadow: 0 5px 0 #d96f89 }
+.btn-primary:hover { background: var(--color-primary-hover) }
+.btn-primary:active { box-shadow: 0 2px 0 #d96f89 }
+.btn-mint { background: var(--color-mint); color: #244a40; border-color: transparent; box-shadow: 0 4px 0 #6cb29f }
+.btn-lilac { background: var(--color-lilac); color: #fff; border-color: transparent }
+.btn-butter { background: var(--color-butter); color: #5a4317; border-color: transparent }
+.btn-block { width: 100% }
+.btn[disabled] { opacity: .45; cursor: not-allowed; transform: none; box-shadow: none }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: var(--radius-full); background: var(--color-surface-soft); border: 1px solid var(--color-border); font-size: var(--text-xs); font-weight: 900 }
+.chip:hover { background: #ffe6ec }
+.chip.is-selected, .chip.is-correct { background: var(--color-mint); border-color: var(--color-mint); color: #244a40 }
+.chip.is-wrong { background: #ffe2e2; border-color: var(--color-danger); color: #a43c3c }
+.muted { color: var(--color-text-muted) }
+.tiny { font-size: var(--text-xs) }
+.row { display: flex; align-items: center; gap: 10px }
+.spread { justify-content: space-between }
+.stack { display: flex; flex-direction: column; gap: 10px }
+.quick-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px }
+.quick-action { padding: 12px 6px; border-radius: var(--radius-md); background: var(--color-surface); border: 1px solid var(--color-border); display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: var(--text-xs); font-weight: 900; box-shadow: var(--shadow-sm) }
+.quick-action:hover { background: var(--color-surface-soft) }
+.quick-action svg { width: 22px; height: 22px }
+.vocab-row { display: flex; align-items: center; gap: 12px }
+.vocab-row + .vocab-row { margin-top: 10px }
+.vocab-char { width: 44px; height: 44px; flex: none; border-radius: 14px; background: var(--color-surface-soft); display: grid; place-items: center; font-family: var(--font-cn); font-size: 1.1rem; font-weight: 700 }
+.bottom-nav { position: sticky; bottom: 0; z-index: 20; display: flex; justify-content: space-around; gap: 2px; margin: 18px -16px -16px; padding: 10px 8px calc(12px + env(safe-area-inset-bottom)); background: rgba(255,255,255,.97); border-top: 1px solid var(--color-border); border-radius: 20px 20px 0 0; box-shadow: 0 -6px 20px rgba(51,50,58,.06) }
+.nav-item { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 2px; border-radius: 14px; color: var(--color-text-muted); font-size: 11px; font-weight: 800 }
+.nav-item:hover { background: var(--color-surface-soft); color: var(--color-text) }
+.nav-item.is-active { color: var(--color-primary) }
+.nav-item svg { width: 20px; height: 20px }
+.progress-track { height: 8px; border-radius: 999px; background: #f1e8ea; overflow: hidden }
+.progress-fill { height: 100%; border-radius: 999px; background: var(--color-primary); transition: width .3s ease }
+[data-annotation] { position: relative }
+body.show-annotations [data-annotation] { outline: 1px dashed rgba(185,165,227,.85); outline-offset: 3px }
+body.show-annotations [data-annotation]:hover::after,
+body.show-annotations [data-annotation]:focus-visible::after {
+  content: attr(data-annotation); position: absolute; z-index: 95; left: 50%;
+  bottom: calc(100% + 8px); transform: translateX(-50%); width: max-content; max-width: 220px;
+  white-space: normal; padding: 7px 10px; border-radius: 10px; background: #33323a;
+  color: #fff; font-size: 11px; font-weight: 700; line-height: 1.35;
+  box-shadow: var(--shadow-md); pointer-events: none;
+}
+@media (max-width: 360px) { .variant-tab { font-size: 10px } .sketch-code { display: none } }
+
+
+.deck-area { position: relative; min-height: 380px; perspective: 1000px }
+.flashcard { position: absolute; inset: 0; border-radius: var(--radius-lg); cursor: pointer; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.2,.8,.3,1), opacity .25s, box-shadow .25s; box-shadow: var(--shadow-md); }
+.flashcard:hover { box-shadow: var(--shadow-lg) }
+.flashcard.is-flipped { transform: rotateY(180deg) }
+.flash-face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: var(--radius-lg); border: 1px solid var(--color-border); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center; background: var(--color-surface) }
+.flash-face.back { transform: rotateY(180deg); background: var(--color-surface-soft) }
+.flash-face .cn { font-size: var(--text-3xl); font-weight: 700; line-height: 1.3 }
+.flash-face .pinyin { color: var(--color-primary); font-weight: 900; margin-top: 6px }
+.flash-face .meaning { font-size: var(--text-lg); font-weight: 900; margin-top: 10px }
+.flash-hint { position: absolute; bottom: 16px; font-size: var(--text-xs); color: var(--color-text-muted) }
+.srs-buttons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px }
+.srs-btn { padding: 12px 6px; border-radius: var(--radius-md); font-weight: 900; font-size: var(--text-sm); box-shadow: var(--shadow-sm) }
+.srs-btn small { display: block; font-size: 10px; font-weight: 700; opacity: .75; margin-top: 3px }
+.srs-btn.again { background: #ffe2e2; color: #a43c3c }
+.srs-btn.good { background: var(--color-mint); color: #244a40 }
+.srs-btn.easy { background: var(--color-lilac); color: #fff }
+.stack-card { position: absolute; inset: 0; border-radius: var(--radius-lg); background: var(--color-surface); border: 1px solid var(--color-border); box-shadow: var(--shadow-md); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; transition: transform .22s ease, opacity .22s ease; touch-action: none; user-select: none }
+.stack-card .cn { font-size: var(--text-3xl); font-weight: 700 }
+.stack-card .pinyin { color: var(--color-primary); font-weight: 900 }
+.stack-card .meaning { font-size: var(--text-lg); font-weight: 900; margin-top: 8px }
+.stack-card.is-dragging { transition: none; cursor: grabbing }
+.stack-card.gone-right { transform: translateX(130%) rotate(18deg) !important; opacity: 0 }
+.stack-card.gone-left { transform: translateX(-130%) rotate(-18deg) !important; opacity: 0 }
+.interval-row { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin: 14px 0 6px }
+.swipe-hint { position: absolute; top: 14px; left: 0; right: 0; display: flex; justify-content: space-between; font-size: 10px; font-weight: 900; color: var(--color-text-muted); opacity: .7 }
+.recall-input { width: 100%; padding: 14px 16px; border-radius: var(--radius-md); border: 2px solid var(--color-border); background: var(--color-surface); font-weight: 800; text-align: center; font-size: var(--text-lg) }
+.recall-input.is-correct { border-color: var(--color-success); background: #e9f8f1 }
+.recall-input.is-wrong { border-color: var(--color-danger); background: #fff0f0 }
+
+</style>
+</head>
+<body class="vp-430">
+<nav class="variant-tabs" role="tablist" aria-label="Biến thể 005">
+  <div class="variant-tabs-inner">
+    <span class="sketch-code">005</span>
+<button type="button" class="variant-tab is-active" role="tab" aria-selected="true" aria-controls="panel-a" data-variant="a">A · Flip card</button>
+<button type="button" class="variant-tab" role="tab" aria-selected="false" aria-controls="panel-b" data-variant="b">B · Swipe stack</button>
+<button type="button" class="variant-tab" role="tab" aria-selected="false" aria-controls="panel-c" data-variant="c">C · Typing recall</button>
+  </div>
+</nav>
+<div class="toolbar" aria-label="Công cụ xem sketch">
+  <select data-theme-select aria-label="Chủ đề"><option value="default">Default</option></select>
+  <button type="button" data-vp="375" aria-pressed="false" title="Khung 375px">375</button>
+  <button type="button" data-vp="768" aria-pressed="false" title="Khung 768px">768</button>
+  <button type="button" data-vp="full" aria-pressed="false" title="Khung full">Full</button>
+  <button type="button" data-annotation-toggle aria-pressed="false" title="Bật chú thích">Notes</button>
+</div>
+<main class="phone">
+<section class="variant-panel is-active" id="panel-a" data-panel="a" role="tabpanel"><div class="status-bar"><span>9:41</span><span class="status-icons" aria-hidden="true">
+  <svg width="16" height="12" viewBox="0 0 16 12"><rect x="1" y="8" width="2.5" height="3.5" rx="1" fill="currentColor"/><rect x="5" y="5.5" width="2.5" height="6" rx="1" fill="currentColor"/><rect x="9" y="3" width="2.5" height="8.5" rx="1" fill="currentColor"/><rect x="13" y="1" width="2.5" height="10.5" rx="1" fill="currentColor" opacity=".45"/></svg>
+  <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.5a10 10 0 0 1 13 0M4 7a6.5 6.5 0 0 1 8 0M6.5 9.4a3 3 0 0 1 3 0"/></svg>
+  <svg width="20" height="11" viewBox="0 0 20 11"><rect x=".75" y=".75" width="16.5" height="9.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="2.5" y="2.5" width="11" height="6" rx="1" fill="currentColor"/><rect x="18" y="3.5" width="2" height="4" rx="1" fill="currentColor"/></svg>
+</span></div>
+<div class="screen">
+  <header class="app-header"><div class="brand"><span class="panda panda-sm" aria-hidden="true">
+  <span class="panda-ear left"></span><span class="panda-ear right"></span>
+  <span class="panda-eye left"></span><span class="panda-eye right"></span>
+  <span class="panda-cheek left"></span><span class="panda-cheek right"></span>
+  <span class="panda-nose"></span><span class="panda-smile"></span>
+</span><div>Ôn hôm nay<small>12 thẻ đến hạn</small></div></div><span class="chip" id="flipCount">1 / 5</span></header>
+  <div class="progress-track" data-annotation="Tiến độ phiên ôn"><div class="progress-fill" id="flipProgress" style="width:0%"></div></div>
+  <div class="deck-area" id="flipDeck" data-annotation="Chạm thẻ để lật; pinyin và nghĩa ẩn đến khi lật">
+    <div class="flashcard" id="flipCard" role="button" tabindex="0" aria-label="Lật thẻ">
+      <div class="flash-face front"><span class="cn cn">你好</span><div class="flash-hint">Chạm để lật thẻ</div></div>
+      <div class="flash-face back"><span class="cn">你好</span><div class="pinyin">nǐ hǎo</div><div class="meaning">xin chào</div>{audio_btn('flipAudio', 'Phát âm: nǐ hǎo')}<div class="flash-hint">Chạm để lật lại</div></div>
+    </div>
+  </div>
+  <div class="srs-buttons" id="srsButtons">
+    <button type="button" class="srs-btn again" data-grade="again" data-toast="Thẻ sẽ quay lại trong 1 phút">Lại<small>1 phút</small></button>
+    <button type="button" class="srs-btn good" data-grade="good" data-toast="Thẻ sẽ quay lại trong 1 ngày">Tốt<small>1 ngày</small></button>
+    <button type="button" class="srs-btn easy" data-grade="easy" data-toast="Thẻ sẽ quay lại trong 4 ngày">Dễ<small>4 ngày</small></button>
+  </div>
+  <div class="tiny muted" style="text-align:center;margin-top:10px">Chưa lật thẻ? Chạm vào giữa thẻ để xem nghĩa.</div>
+</div>
+</section>
+<section class="variant-panel" id="panel-b" data-panel="b" role="tabpanel"><div class="status-bar"><span>9:41</span><span class="status-icons" aria-hidden="true">
+  <svg width="16" height="12" viewBox="0 0 16 12"><rect x="1" y="8" width="2.5" height="3.5" rx="1" fill="currentColor"/><rect x="5" y="5.5" width="2.5" height="6" rx="1" fill="currentColor"/><rect x="9" y="3" width="2.5" height="8.5" rx="1" fill="currentColor"/><rect x="13" y="1" width="2.5" height="10.5" rx="1" fill="currentColor" opacity=".45"/></svg>
+  <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.5a10 10 0 0 1 13 0M4 7a6.5 6.5 0 0 1 8 0M6.5 9.4a3 3 0 0 1 3 0"/></svg>
+  <svg width="20" height="11" viewBox="0 0 20 11"><rect x=".75" y=".75" width="16.5" height="9.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="2.5" y="2.5" width="11" height="6" rx="1" fill="currentColor"/><rect x="18" y="3.5" width="2" height="4" rx="1" fill="currentColor"/></svg>
+</span></div>
+<div class="screen">
+  <header class="app-header"><div class="brand"><span class="panda panda-sm" aria-hidden="true">
+  <span class="panda-ear left"></span><span class="panda-ear right"></span>
+  <span class="panda-eye left"></span><span class="panda-eye right"></span>
+  <span class="panda-cheek left"></span><span class="panda-cheek right"></span>
+  <span class="panda-nose"></span><span class="panda-smile"></span>
+</span><div>Xếp thẻ<small>Vuốt sang hai bên</small></div></div><span class="chip" id="stackCount">1 / 5</span></header>
+  <p class="muted tiny" style="margin:4px 0 12px">Vuốt trái: chưa biết · Vuốt phải: đã biết. Chạm để lật pinyin.</p>
+  <div class="deck-area" id="stackDeck" data-annotation="Stack thẻ hỗ trợ kéo bằng chuột và chạm bằng ngón tay"></div>
+  <div class="interval-row">
+    <button type="button" class="chip" data-toast="Lại sau 10 phút">Lại · 10p</button>
+    <button type="button" class="chip" data-toast="Tốt · 1 ngày">Tốt · 1d</button>
+    <button type="button" class="chip" data-toast="Dễ · 4 ngày">Dễ · 4d</button>
+  </div>
+  <div class="row spread" style="margin-top:14px">
+    <button type="button" class="btn" id="stackUndo">Hoàn tác</button>
+    <button type="button" class="btn btn-primary" id="stackFlip">Lật thẻ</button>
+  </div>
+</div>
+</section>
+<section class="variant-panel" id="panel-c" data-panel="c" role="tabpanel"><div class="status-bar"><span>9:41</span><span class="status-icons" aria-hidden="true">
+  <svg width="16" height="12" viewBox="0 0 16 12"><rect x="1" y="8" width="2.5" height="3.5" rx="1" fill="currentColor"/><rect x="5" y="5.5" width="2.5" height="6" rx="1" fill="currentColor"/><rect x="9" y="3" width="2.5" height="8.5" rx="1" fill="currentColor"/><rect x="13" y="1" width="2.5" height="10.5" rx="1" fill="currentColor" opacity=".45"/></svg>
+  <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.5 4.5a10 10 0 0 1 13 0M4 7a6.5 6.5 0 0 1 8 0M6.5 9.4a3 3 0 0 1 3 0"/></svg>
+  <svg width="20" height="11" viewBox="0 0 20 11"><rect x=".75" y=".75" width="16.5" height="9.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="2.5" y="2.5" width="11" height="6" rx="1" fill="currentColor"/><rect x="18" y="3.5" width="2" height="4" rx="1" fill="currentColor"/></svg>
+</span></div>
+<div class="screen">
+  <header class="app-header"><div class="brand"><span class="panda panda-sm" aria-hidden="true">
+  <span class="panda-ear left"></span><span class="panda-ear right"></span>
+  <span class="panda-eye left"></span><span class="panda-eye right"></span>
+  <span class="panda-cheek left"></span><span class="panda-cheek right"></span>
+  <span class="panda-nose"></span><span class="panda-smile"></span>
+</span><div>Nhớ lại<small>Gõ pinyin từ nghĩa</small></div></div><span class="chip">HSK1</span></header>
+  <div class="progress-track" data-annotation="Tiến độ phiên gõ"><div class="progress-fill" id="recallProgress" style="width:20%"></div></div>
+  <section class="card" style="text-align:center;margin-top:18px">
+    <div class="prompt tiny muted">Nghĩa tiếng Việt</div>
+    <div style="font-size:var(--text-xl);font-weight:900;margin:8px 0">xin chào</div>
+    <div class="cn muted">你好</div>
+    <div class="row" style="justify-content:center;margin-top:12px">{audio_btn('recallAudio', 'Phát âm: nǐ hǎo')}<button type="button" class="btn" style="min-height:38px" data-toast="Phát âm chậm: nǐ hǎo">Nghe chậm</button></div>
+  </section>
+  <form id="recallForm" style="margin-top:16px">
+    <label class="tiny muted" for="recallInput" style="display:block;margin-bottom:6px;font-weight:900">Gõ pinyin có dấu thanh</label>
+    <input class="recall-input" id="recallInput" autocomplete="off" placeholder="nǐ hǎo" aria-label="Pinyin">
+    <button type="submit" class="btn btn-primary btn-block" style="margin-top:12px">Kiểm tra</button>
+  </form>
+  <div id="recallFeedback" role="status" aria-live="polite" style="min-height:70px;margin-top:12px;text-align:center"></div>
+  <div class="section-title">Gợi ý thanh điệu</div>
+  <div class="row" style="flex-wrap:wrap">
+    <button type="button" class="chip" data-tone="ā">ā · thanh 1</button>
+    <button type="button" class="chip" data-tone="á">á · thanh 2</button>
+    <button type="button" class="chip" data-tone="ǎ">ǎ · thanh 3</button>
+    <button type="button" class="chip" data-tone="à">à · thanh 4</button>
+  </div>
+</div>
+</section>
+</main>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>
+
+(function () {
+  const toastEl = document.querySelector('.toast');
+  let timer;
+  function toast(message) {
+    toastEl.textContent = message;
+    toastEl.classList.add('is-visible');
+    clearTimeout(timer);
+    timer = setTimeout(() => toastEl.classList.remove('is-visible'), 2300);
+  }
+  window.toast = toast;
+
+  document.addEventListener('click', function (e) {
+    const el = e.target.closest('[data-toast]');
+    if (el) toast(el.dataset.toast);
+  });
+
+  document.querySelectorAll('.variant-tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.variant-tab').forEach(function (b) {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', String(active));
+      });
+      document.querySelectorAll('.variant-panel').forEach(function (panel) {
+        panel.classList.toggle('is-active', panel.dataset.panel === btn.dataset.variant);
+      });
+    });
+  });
+
+  document.querySelectorAll('[data-vp]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.body.classList.remove('vp-375', 'vp-768', 'vp-full');
+      document.body.classList.add('vp-' + btn.dataset.vp);
+      document.querySelectorAll('[data-vp]').forEach(function (b) {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      toast('Khung nhìn: ' + btn.textContent.trim());
+    });
+  });
+
+  const themeSelect = document.querySelector('[data-theme-select]');
+  themeSelect.addEventListener('change', function () { toast('Hiện chỉ có chủ đề Default'); });
+  themeSelect.addEventListener('click', function () { toast('Chủ đề: Mascot pastel (mặc định)'); });
+
+  const noteToggle = document.querySelector('[data-annotation-toggle]');
+  noteToggle.addEventListener('click', function () {
+    const on = document.body.classList.toggle('show-annotations');
+    noteToggle.classList.toggle('is-active', on);
+    noteToggle.setAttribute('aria-pressed', String(on));
+    toast(on ? 'Chú thích đã bật — di chuột vào vùng có gạch đứt' : 'Chú thích đã tắt');
+  });
+})();
+
+
+// A — flip card with SRS grading
+const flipCard = document.getElementById('flipCard');
+function toggleFlip() { flipCard.classList.toggle('is-flipped'); }
+flipCard.addEventListener('click', toggleFlip);
+flipCard.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleFlip(); } });
+let flipIndex = 0;
+const flipCards = [
+  { cn: '你好', pinyin: 'nǐ hǎo', vi: 'xin chào' },
+  { cn: '谢谢', pinyin: 'xièxie', vi: 'cảm ơn' },
+  { cn: '吃', pinyin: 'chī', vi: 'ăn' },
+  { cn: '学生', pinyin: 'xuésheng', vi: 'học sinh' },
+  { cn: '你好吗？', pinyin: 'Nǐ hǎo ma?', vi: 'Bạn có khỏe không?' }
+];
+document.querySelectorAll('#srsButtons [data-grade]').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    if (!flipCard.classList.contains('is-flipped')) { toast('Lật thẻ để xem nghĩa trước khi đánh giá'); return; }
+    flipIndex++;
+    if (flipIndex >= flipCards.length) { flipIndex = 0; toast('Đã xong vòng ôn. Bắt đầu vòng mới!'); }
+    const w = flipCards[flipIndex];
+    document.getElementById('flipCount').textContent = (flipIndex + 1) + ' / 5';
+    document.getElementById('flipProgress').style.width = (flipIndex * 20) + '%';
+    flipCard.classList.remove('is-flipped');
+    flipCard.querySelector('.front .cn').textContent = w.cn;
+    flipCard.querySelector('.back .cn').textContent = w.cn;
+    flipCard.querySelector('.back .pinyin').textContent = w.pinyin;
+    flipCard.querySelector('.back .meaning').textContent = w.vi;
+    document.getElementById('flipAudio').dataset.toast = 'Phát âm: ' + w.pinyin;
+    document.getElementById('flipCount').textContent = (flipIndex + 1) + ' / 5';
+    document.getElementById('flipProgress').style.width = (flipIndex * 20) + '%';
+    toast('Đã xếp thẻ · ' + btn.dataset.grade.toUpperCase());
+  });
+});
+
+// B — drag / touch swipe stack
+const stackDeck = document.getElementById('stackDeck');
+const stackWords = [
+  { cn: '你好', pinyin: 'nǐ hǎo', vi: 'xin chào' },
+  { cn: '谢谢', pinyin: 'xièxie', vi: 'cảm ơn' },
+  { cn: '吃', pinyin: 'chī', vi: 'ăn' },
+  { cn: '学生', pinyin: 'xuésheng', vi: 'học sinh' },
+  { cn: '你好吗？', pinyin: 'Nǐ hǎo ma?', vi: 'Bạn có khỏe không?' }
+];
+let stackIndex = 0;
+const history = [];
+function renderStack() {
+  stackDeck.innerHTML = '';
+  if (stackIndex >= stackWords.length) {
+    const done = document.createElement('div');
+    done.className = 'stack-card';
+    done.innerHTML = '<div style="font-size:var(--text-xl);font-weight:900">Xong rồi!</div><div class="tiny muted">5 thẻ đã được xếp hôm nay</div><button type="button" class="btn btn-primary" style="margin-top:14px" id="stackReset">Ôn lại</button>';
+    stackDeck.appendChild(done);
+    document.getElementById('stackReset').addEventListener('click', function () { stackIndex = 0; history.length = 0; renderStack(); });
+    document.getElementById('stackCount').textContent = '5 / 5';
+    return;
+  }
+  for (let i = 2; i >= 0; i--) {
+    const idx = stackIndex + i;
+    if (idx >= stackWords.length) continue;
+    const w = stackWords[idx];
+    const card = document.createElement('div');
+    card.className = 'stack-card';
+    card.style.zIndex = String(3 - i);
+    card.style.transform = 'translateY(' + (i * 9) + 'px) scale(' + (1 - i * .035) + ')';
+    card.style.opacity = i === 0 ? '1' : String(.72 - i * .12);
+    if (i > 0) { card.innerHTML = '<span class="cn">' + w.cn + '</span>'; card.style.pointerEvents = 'none'; stackDeck.appendChild(card); continue; }
+    card.innerHTML = '<div class="swipe-hint"><span>← chưa biết</span><span>đã biết →</span></div><span class="cn">' + w.cn + '</span><div class="pinyin">' + w.pinyin + '</div><div class="meaning">' + w.vi + '</div><div class="flash-hint">Kéo thẻ hoặc chạm để lật</div>';
+    attachDrag(card, w);
+    stackDeck.appendChild(card);
+  }
+  document.getElementById('stackCount').textContent = (stackIndex + 1) + ' / 5';
+}
+function attachDrag(card, w) {
+  let startX = null, moved = 0;
+  card.addEventListener('click', function () { if (moved < 8) toast('Pinyin: ' + w.pinyin + ' · ' + w.vi); moved = 0; });
+  function start(x) { startX = x; moved = 0; card.classList.add('is-dragging'); }
+  function move(x) {
+    if (startX === null) return;
+    moved = Math.abs(x - startX);
+    card.style.transform = 'translateX(' + (x - startX) + 'px) rotate(' + ((x - startX) / 18) + 'deg)';
+  }
+  function end(x) {
+    if (startX === null) return;
+    const dx = x - startX; startX = null; card.classList.remove('is-dragging');
+    if (Math.abs(dx) > 85) {
+      const right = dx > 0;
+      card.classList.add(right ? 'gone-right' : 'gone-left');
+      history.push(stackIndex);
+      stackIndex++;
+      toast(right ? 'Đã biết · 1 ngày' : 'Chưa biết · 10 phút');
+      setTimeout(renderStack, 240);
+    } else { card.style.transform = 'translateY(0) scale(1)'; }
+  }
+  card.addEventListener('mousedown', function (e) { start(e.clientX); });
+  window.addEventListener('mousemove', function (e) { if (card.isConnected) move(e.clientX); });
+  window.addEventListener('mouseup', function (e) { if (card.isConnected) end(e.clientX); });
+  card.addEventListener('touchstart', function (e) { start(e.touches[0].clientX); }, { passive: true });
+  card.addEventListener('touchmove', function (e) { move(e.touches[0].clientX); }, { passive: true });
+  card.addEventListener('touchend', function (e) { end(e.changedTouches[0].clientX); }, { passive: true });
+}
+document.getElementById('stackFlip').addEventListener('click', function () {
+  const w = stackWords[stackIndex];
+  if (w) toast(w.cn + ' · ' + w.pinyin + ' · ' + w.vi);
+});
+document.getElementById('stackUndo').addEventListener('click', function () {
+  if (!history.length) { toast('Không có thẻ để hoàn tác'); return; }
+  stackIndex = history.pop(); renderStack(); toast('Đã hoàn tác thẻ trước');
+});
+renderStack();
+
+// C — typing recall
+const recallAnswers = [
+  { word: '你好', pinyin: ['nǐ hǎo', 'nihao', 'ni hao'] },
+  { word: '谢谢', pinyin: ['xièxie', 'xiexie'] },
+  { word: '吃', pinyin: ['chī', 'chi'] },
+  { word: '学生', pinyin: ['xuésheng', 'xuesheng'] },
+  { word: '你好吗？', pinyin: ['nǐ hǎo ma', 'nihao ma', 'nǐhǎoma'] }
+];
+let recallIndex = 0;
+document.getElementById('recallForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  const input = document.getElementById('recallInput');
+  const out = document.getElementById('recallFeedback');
+  const val = input.value.trim().toLowerCase();
+  if (!val) { out.textContent = 'Gõ pinyin để kiểm tra.'; return; }
+  const ok = recallAnswers[recallIndex].pinyin.includes(val);
+  input.classList.toggle('is-correct', ok);
+  input.classList.toggle('is-wrong', !ok);
+  out.innerHTML = ok
+    ? '<strong style="color:var(--color-success)">Chính xác!</strong><div class="tiny muted">' + recallAnswers[recallIndex].word + ' · +10 sao</div>'
+    : '<strong style="color:var(--color-danger)">Chưa đúng</strong><div class="tiny muted">Đáp án: ' + (recallAnswers[recallIndex].pinyin[0]) + '</div>';
+  toast(ok ? 'Đúng! +10 sao' : 'Thử lại: ' + recallAnswers[recallIndex].pinyin[0]);
+  if (ok) {
+    recallIndex = (recallIndex + 1) % recallAnswers.length;
+    document.getElementById('recallProgress').style.width = ((recallIndex + 1) * 20) + '%';
+    setTimeout(function () {
+      input.value = ''; input.classList.remove('is-correct', 'is-wrong'); out.textContent = '';
+      const w = recallAnswers[recallIndex];
+      document.querySelector('#recallForm').previousElementSibling.querySelector('.cn').textContent = w.word;
+      document.getElementById('recallAudio').dataset.toast = 'Phát âm: ' + w.pinyin[0];
+    }, 1200);
+  }
+});
+document.querySelectorAll('[data-tone]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    const input = document.getElementById('recallInput');
+    input.value += b.dataset.tone; input.focus();
+    toast('Đã thêm thanh ' + b.dataset.tone);
+  });
+});
+
+</script>
+</body>
+</html>
