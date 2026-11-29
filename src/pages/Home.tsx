@@ -10,9 +10,8 @@ import { allWords } from '../data/all'
 export function Home() {
   const { state } = useLearner()
   const due = Object.values(state.srs).filter((c) => c.due <= Date.now()).length
-  const doneLevels = lessons.filter((l) => state.completedLessons.includes(l.id)).map((l) => l.hsk)
-  const unlocked = Math.min(7, Math.max(1, ...doneLevels.map((lv) => lv + 1)))
-  const next = lessons.find((l) => l.hsk === unlocked && !state.completedLessons.includes(l.id))
+  const target = state.level ?? 1
+  const next = lessons.find((l) => l.hsk <= target && !state.completedLessons.includes(l.id))
     ?? lessons.find((l) => !state.completedLessons.includes(l.id)) ?? lessons[0]
   return (
     <div className="app stack">

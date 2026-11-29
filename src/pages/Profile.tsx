@@ -12,7 +12,7 @@ export function Profile() {
   const { state, level, setting, toast } = useLearner()
   return (
     <div className="app stack">
-      <header className="row"><Mascot size={64} /><div><div className="h1">{state.name}</div><div className="muted">Mục tiêu: {state.level ? hskLabel(state.level) : '—'} · {state.dailyGoalMinutes} phút/ngày</div></div></header>
+      <header className="row"><Mascot size={64} /><div><div className="h1">{state.name}</div><div className="muted">Mục tiêu: {state.level ? hskLabel(state.level) : '—'}</div></div></header>
       <div className="row" style={{ alignItems: 'stretch' }}>
         <div className="card" style={{ flex: 1 }}><div className="h2">🔥 {currentStreak(state.streakDays)}</div><div className="muted">ngày liên tiếp</div></div>
         <div className="card" style={{ flex: 1 }}><div className="h2">⭐ {state.points}</div><div className="muted">điểm thưởng</div></div>

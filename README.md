@@ -27,7 +27,7 @@ npm run preview
 - **Tiến độ:** streak ngày liên tiếp (local date), độ chính xác, kỹ năng, mức sẵn sàng HSK.
 - **Thi thử:** 10 câu theo cấp đang học, có timer, chấm điểm, thử lại.
 - **Lộ trình chứng chỉ:** tổng quan HSK1-9, số từ/ngữ pháp/bài, kỹ năng, tiến độ từng cấp; bài tuần tự chỉ là gợi ý, học tự do; tra cứu, nghe, xem cách viết, luyện viết và ôn toàn bộ từ vựng của từng cấp; danh sách ngữ pháp đầy đủ của từng cấp.
-- **Cài đặt:** mục tiêu ngày, âm thanh, tốc độ đọc, pinyin, mẫu viết chữ; đổi 4 theme giao diện, lưu offline, áp dụng trước khi render.
+- **Cài đặt:** âm thanh, tốc độ đọc, pinyin, mẫu viết chữ; đổi 4 theme giao diện, lưu offline, áp dụng trước khi render.
 - **Chất lượng:** error boundary, hydrate state trước khi render, debounced persistence, lazy-load pages, font self-hosted, manifest/icons PWA.
 
 ## Dữ liệu

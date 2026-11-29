@@ -19,10 +19,11 @@ export function Exam() {
   const questions = useMemo(() => {
     const pool = words.filter((w) => w.hsk === level)
     const meanings = [...new Set(pool.map((w) => w.meaning))]
-    return Array.from({ length: 10 }, (_, i) => {
-      const w = pool[(i * 17 + retry * 3) % pool.length]
-      const others = uniqueMeanings(meanings, w.meaning, i * 11 + retry, 3)
-      return { word: w, options: [w.meaning, ...others].sort() }
+    return Array.from({ length: Math.min(10, meanings.length) }, (_, i) => {
+      const meaning = meanings[(i * 7 + retry * 11) % meanings.length]
+      const w = pool.find((x) => x.meaning === meaning)!
+      const others = uniqueMeanings(meanings, meaning, i * 11 + retry, 3)
+      return { word: w, options: [meaning, ...others].sort() }
     })
   }, [level, retry])
   const [index, setIndex] = useState(0)

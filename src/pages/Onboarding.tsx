@@ -6,7 +6,7 @@ import { hskLabel, hskLevels, type HskLevel } from '../types'
 
 export function Onboarding() {
   const navigate = useNavigate()
-  const { state, level, dailyGoal, toast } = useLearner()
+  const { level } = useLearner()
   const [step, setStep] = useState(0)
   const pick = (lv: HskLevel) => { level(lv); setStep(2) }
   return (
@@ -28,13 +28,9 @@ export function Onboarding() {
         <button className="btn btn-ghost" onClick={() => pick(1)}>Chưa biết gì — bắt đầu từ HSK1</button>
       </>}
       {step === 2 && <>
-        <div className="h1">Mỗi ngày bao lâu?</div>
-        <div className="row" style={{ flexWrap: 'wrap', justifyContent: 'center' }}>
-          {[5, 10, 20].map((min) => (
-            <button key={min} className="btn btn-ghost" onClick={() => { dailyGoal(min); toast(`Mục tiêu ${min} phút/ngày`); navigate('/') }}>{min} phút</button>
-          ))}
-        </div>
-        <div className="muted">Đang ôn {state.level ? hskLabel(state.level) : 'HSK 1'} · dữ liệu lưu offline.</div>
+        <div className="h1">Sẵn sàng chưa?</div>
+        <div className="muted">Bài học ngắn, ôn tập lưu offline trên thiết bị. Bắt đầu khi bạn sẵn sàng.</div>
+        <button className="btn btn-block" onClick={() => navigate('/')}>Bắt đầu học</button>
       </>}
     </div>
   )

@@ -78,7 +78,13 @@ const wordFixes: Record<string, string> = {
   '主宰|zhǔzǎi': 'chủ tể; làm chủ',
   '纵然|zòngrán': 'dù; dù cho',
   '空|kòng': 'chỗ trống; rảnh rỗi',
-  '地方|dìfāng': 'địa phương; khu vực'
+  '地方|dìfāng': 'địa phương; khu vực',
+  '谁|shéi': 'ai? người nào? (đọc shéi)',
+  '谁|shuí': 'ai? người nào? (đọc shuí)',
+  '熟|shóu': 'chín; quen (đọc shóu)',
+  '熟|shú': 'chín; quen (đọc shú)',
+  '花|huā': 'hoa; bông hoa; chi tiêu',
+  '面|miàn': 'mặt; bề mặt; phương diện'
 }
 const stripPos = (s: string) => s.replace(/^(?:(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw)(?:\s*,\s*(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw))*):\s*/i, '')
 // ponytail: source pinyin differs from curated tone marks for a few words; normalized compare avoids adding silent homograph copies.
@@ -147,11 +153,16 @@ const lessons: { id: string; title: string; hsk: HskLevel; grammarIds: string[];
 const distractors = [...new Set(out.map((w) => w.meaning))]
 
 function pickDistinct(pool: string[], excluded: string[], offset: number, count: number): string[] {
-  const candidates = pool.filter((s) => !excluded.includes(s))
+  // ponytail: avoid options that merely repeat part of the answer; partial senses would mark correct answers wrong.
+  const overlap = (a: string, b: string) => {
+    const x = a.toLowerCase(); const y = b.toLowerCase()
+    return x === y || x.includes(y) || y.includes(x)
+  }
+  const candidates = pool.filter((s) => !excluded.some((e) => overlap(s, e)))
   const picked: string[] = []
   for (let k = 0; k < candidates.length && picked.length < count; k++) {
     const item = candidates[(offset + k) % candidates.length]
-    if (!picked.includes(item)) picked.push(item)
+    if (!picked.some((p) => overlap(p, item))) picked.push(item)
   }
   return picked
 }
