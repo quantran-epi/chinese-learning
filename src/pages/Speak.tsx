@@ -1,3 +1,4 @@
+import { hskLabel } from '../types'
 import { useState } from 'react'
 import { allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
@@ -34,7 +35,7 @@ export function Speak() {
     <div className="app stack">
       <header><div className="muted">Luyện nói</div><div className="h1">Nhắc lại và so sánh</div></header>
       <section className="card stack" style={{ textAlign: 'center' }}>
-        <div className="chip chip-butter">HSK {word.hsk}</div>
+        <div className="chip chip-butter">{hskLabel(word.hsk)}</div>
         <div className="word-hanzi cn">{word.hanzi}</div>
         <div className="word-pinyin">{word.pinyin}</div>
         <div>{word.meaning}</div>

@@ -68,6 +68,9 @@ canvas.write-pad { width: 100%; height: 280px; border: 2px dashed var(--border);
 .stroke-step strong { font-size: var(--text-sm) }
 .stroke-step small { font-size: var(--text-xs) }
 .stroke-num { flex: none; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: var(--butter); font-weight: 800 }
+.stroke-num.done { background: var(--mint) }
+a.stroke-step { text-decoration: none; color: var(--text) }
+a.stroke-step:hover { background: var(--surface-soft) }
 @media (min-width: 900px) {
   .app { max-width: 1180px; margin-left: 0; padding-left: 272px; padding-right: 32px; padding-top: 28px }
   .nav { display: none }

@@ -2,6 +2,7 @@ import { StrictMode, Suspense, lazy } from 'react'
 import { createRoot } from 'react-dom/client'
 import { HashRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { BottomNav, SideNav } from './components/BottomNav'
+import { Certificates } from './pages/Certificates'
 import { ErrorBoundary } from './components/ErrorBoundary'
 import { Home } from './pages/Home'
 import { Lesson } from './pages/Lesson'
@@ -33,6 +34,7 @@ function App() {
             <Route path="/start" element={<Onboarding />} />
             <Route path="/lesson/:id" element={<Lesson />} />
             <Route path="/" element={<><Home /><BottomNav /></>} />
+            <Route path="/certificates" element={<><Certificates /><BottomNav /></>} />
             <Route path="/review" element={<><Review /><BottomNav /></>} />
             <Route path="/write" element={<><Write /><BottomNav /></>} />
             <Route path="/listen" element={<><Listen /><BottomNav /></>} />

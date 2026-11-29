@@ -2,6 +2,7 @@ import { NavLink } from 'react-router-dom'
 
 export const navItems = [
   { to: '/', label: 'Học', icon: '◇' },
+  { to: '/certificates', label: 'Chứng chỉ', icon: '◈' },
   { to: '/review', label: 'Ôn', icon: '↻' },
   { to: '/write', label: 'Viết', icon: '✎' },
   { to: '/listen', label: 'Nghe', icon: '♪' },
@@ -13,7 +14,7 @@ export const navItems = [
   { to: '/profile', label: 'Tôi', icon: '☺' }
 ]
 
-const primary = navItems.filter((i) => ['/', '/review', '/write', '/read', '/profile'].includes(i.to))
+const primary = navItems.filter((i) => ['/', '/certificates', '/review', '/write', '/profile'].includes(i.to))
 
 export function BottomNav() {
   return (

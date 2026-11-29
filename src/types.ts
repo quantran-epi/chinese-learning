@@ -1,4 +1,7 @@
-export type HskLevel = 1 | 2 | 3 | 4
+// Level 7 represents the joint HSK 7-9 band; the official source does not split its word list.
+export type HskLevel = 1 | 2 | 3 | 4 | 5 | 6 | 7
+export const hskLevels: HskLevel[] = [1, 2, 3, 4, 5, 6, 7]
+export const hskLabel = (level: HskLevel | 0) => level === 0 ? 'Tất cả' : level === 7 ? 'HSK 7-9' : `HSK ${level}`
 
 export interface Word {
   id: string

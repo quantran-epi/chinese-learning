@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Mascot } from '../components/Mascot'
 import { useLearner } from '../state/LearnerContext'
-import type { HskLevel } from '../types'
+import { hskLabel, hskLevels, type HskLevel } from '../types'
 
 export function Onboarding() {
   const navigate = useNavigate()
@@ -14,15 +14,15 @@ export function Onboarding() {
       <Mascot size={96} mood="cheer" />
       {step === 0 && <>
         <div className="h1">Chào! Mình là Panda 🐼</div>
-        <div className="muted">Mình sẽ cùng bạn đi từ chữ đầu tiên đến HSK4. Mỗi ngày chỉ cần vài phút.</div>
+        <div className="muted">Mình sẽ cùng bạn đi từ chữ đầu tiên đến HSK7-9. Mỗi ngày chỉ cần vài phút.</div>
         <button className="btn btn-block" onClick={() => setStep(1)}>Bắt đầu</button>
       </>}
       {step === 1 && <>
         <div className="h1">Bạn đang ở đâu?</div>
         <div className="muted">Chọn mức bạn muốn bắt đầu. Có thể đổi sau.</div>
         <div className="row" style={{ flexWrap: 'wrap', justifyContent: 'center' }}>
-          {([1, 2, 3, 4] as HskLevel[]).map((lv) => (
-            <button key={lv} className="btn btn-ghost" onClick={() => pick(lv)}>HSK {lv}</button>
+          {hskLevels.map((lv) => (
+            <button key={lv} className="btn btn-ghost" onClick={() => pick(lv)}>{hskLabel(lv)}</button>
           ))}
         </div>
         <button className="btn btn-ghost" onClick={() => pick(1)}>Chưa biết gì — bắt đầu từ HSK1</button>

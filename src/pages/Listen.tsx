@@ -1,3 +1,4 @@
+import { hskLabel } from '../types'
 import { useState } from 'react'
 import { allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
@@ -24,7 +25,7 @@ export function Listen() {
       <header><div className="muted">Luyện nghe</div><div className="h1">Nghe rồi chọn nghĩa</div></header>
       <section className="card stack">
         <div className="row" style={{ justifyContent: 'space-between' }}>
-          <span className="chip chip-mint">HSK {word.hsk}</span>
+          <span className="chip chip-mint">{hskLabel(word.hsk)}</span>
           <span className="muted">{index + 1}/{sample.length}</span>
         </div>
         <SpeedPicker />

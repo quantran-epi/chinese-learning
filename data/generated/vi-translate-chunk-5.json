@@ -1,0 +1,10558 @@
+[
+  {
+    "k": "两口子|liǎngkǒuzi",
+    "h": "两口子",
+    "p": "liǎngkǒuzi",
+    "m": "Couple / Husband and wife",
+    "lv": "7-9"
+  },
+  {
+    "k": "两栖|liǎngqī",
+    "h": "两栖",
+    "p": "liǎngqī",
+    "m": "Amphibious",
+    "lv": "7-9"
+  },
+  {
+    "k": "两手|liǎngshǒu",
+    "h": "两手",
+    "p": "liǎngshǒu",
+    "m": "two hands",
+    "lv": "7-9"
+  },
+  {
+    "k": "两下子|liǎngxiàzi",
+    "h": "两下子",
+    "p": "liǎngxiàzi",
+    "m": "a few tricks of the trade",
+    "lv": "7-9"
+  },
+  {
+    "k": "两翼|liǎngyì",
+    "h": "两翼",
+    "p": "liǎngyì",
+    "m": "two wings",
+    "lv": "7-9"
+  },
+  {
+    "k": "亮点|liàngdiǎn",
+    "h": "亮点",
+    "p": "liàngdiǎn",
+    "m": "Bright spot",
+    "lv": "7-9"
+  },
+  {
+    "k": "量化|liànghuà",
+    "h": "量化",
+    "p": "liànghuà",
+    "m": "quantify",
+    "lv": "7-9"
+  },
+  {
+    "k": "谅解|liàngjiě",
+    "h": "谅解",
+    "p": "liàngjiě",
+    "m": "understand; make allowance for",
+    "lv": "7-9"
+  },
+  {
+    "k": "亮丽|liànglì",
+    "h": "亮丽",
+    "p": "liànglì",
+    "m": "Beautiful",
+    "lv": "7-9"
+  },
+  {
+    "k": "亮相|liàngxiàng",
+    "h": "亮相",
+    "p": "liàngxiàng",
+    "m": "Appear",
+    "lv": "7-9"
+  },
+  {
+    "k": "潦草|liáocǎo",
+    "h": "潦草",
+    "p": "liáocǎo",
+    "m": "careless / sloppy",
+    "lv": "7-9"
+  },
+  {
+    "k": "疗法|liáofǎ",
+    "h": "疗法",
+    "p": "liáofǎ",
+    "m": "therapy / treatment",
+    "lv": "7-9"
+  },
+  {
+    "k": "辽阔|liáokuò",
+    "h": "辽阔",
+    "p": "liáokuò",
+    "m": "vast; extensive",
+    "lv": "7-9"
+  },
+  {
+    "k": "寥寥无几|liáoliáo-wújǐ",
+    "h": "寥寥无几",
+    "p": "liáoliáo-wújǐ",
+    "m": "very few / scarce",
+    "lv": "7-9"
+  },
+  {
+    "k": "疗效|liáoxiào",
+    "h": "疗效",
+    "p": "liáoxiào",
+    "m": "therapeutic effect",
+    "lv": "7-9"
+  },
+  {
+    "k": "疗养|liáoyǎng",
+    "h": "疗养",
+    "p": "liáoyǎng",
+    "m": "recuperate",
+    "lv": "7-9"
+  },
+  {
+    "k": "了结|liǎojié",
+    "h": "了结",
+    "p": "liǎojié",
+    "m": "Conclude",
+    "lv": "7-9"
+  },
+  {
+    "k": "料理|liàolǐ",
+    "h": "料理",
+    "p": "liàolǐ",
+    "m": "handle; manage; deal with",
+    "lv": "7-9"
+  },
+  {
+    "k": "咧嘴|liězuǐ",
+    "h": "咧嘴",
+    "p": "liězuǐ",
+    "m": "Grin / smile broadly",
+    "lv": "7-9"
+  },
+  {
+    "k": "裂|liè",
+    "h": "裂",
+    "p": "liè",
+    "m": "crack",
+    "lv": "7-9"
+  },
+  {
+    "k": "裂缝|lièfèng",
+    "h": "裂缝",
+    "p": "lièfèng",
+    "m": "Crevice",
+    "lv": "7-9"
+  },
+  {
+    "k": "裂痕|lièhén",
+    "h": "裂痕",
+    "p": "lièhén",
+    "m": "Crack",
+    "lv": "7-9"
+  },
+  {
+    "k": "列举|lièjǔ",
+    "h": "列举",
+    "p": "lièjǔ",
+    "m": "list; enumerate",
+    "lv": "7-9"
+  },
+  {
+    "k": "猎人|lièrén",
+    "h": "猎人",
+    "p": "lièrén",
+    "m": "hunter",
+    "lv": "7-9"
+  },
+  {
+    "k": "烈日|lièrì",
+    "h": "烈日",
+    "p": "lièrì",
+    "m": "scorching sun",
+    "lv": "7-9"
+  },
+  {
+    "k": "劣势|lièshì",
+    "h": "劣势",
+    "p": "lièshì",
+    "m": "Disadvantage / inferiority",
+    "lv": "7-9"
+  },
+  {
+    "k": "烈士|lièshì",
+    "h": "烈士",
+    "p": "lièshì",
+    "m": "martyr / hero",
+    "lv": "7-9"
+  },
+  {
+    "k": "猎物|lièwù",
+    "h": "猎物",
+    "p": "lièwù",
+    "m": "prey",
+    "lv": "7-9"
+  },
+  {
+    "k": "劣质|lièzhì",
+    "h": "劣质",
+    "p": "lièzhì",
+    "m": "Poor quality / inferior",
+    "lv": "7-9"
+  },
+  {
+    "k": "拎|līn",
+    "h": "拎",
+    "p": "līn",
+    "m": "Lift / Carry (by hand)",
+    "lv": "7-9"
+  },
+  {
+    "k": "临|lín",
+    "h": "临",
+    "p": "lín",
+    "m": "Approach / Be on the brink of",
+    "lv": "7-9"
+  },
+  {
+    "k": "临床|línchuáng",
+    "h": "临床",
+    "p": "línchuáng",
+    "m": "clinical",
+    "lv": "7-9"
+  },
+  {
+    "k": "临街|línjiē",
+    "h": "临街",
+    "p": "línjiē",
+    "m": "Face the street",
+    "lv": "7-9"
+  },
+  {
+    "k": "临近|línjìn",
+    "h": "临近",
+    "p": "línjìn",
+    "m": "Near",
+    "lv": "7-9"
+  },
+  {
+    "k": "吝啬|lìnsè",
+    "h": "吝啬",
+    "p": "lìnsè",
+    "m": "stingy; miserly; mean",
+    "lv": "7-9"
+  },
+  {
+    "k": "灵|líng",
+    "h": "灵",
+    "p": "líng",
+    "m": "Spiritual / Quick-witted / Effective",
+    "lv": "7-9"
+  },
+  {
+    "k": "灵感|línggǎn",
+    "h": "灵感",
+    "p": "línggǎn",
+    "m": "inspiration",
+    "lv": "7-9"
+  },
+  {
+    "k": "灵魂|línghún",
+    "h": "灵魂",
+    "p": "línghún",
+    "m": "soul; spirit",
+    "lv": "7-9"
+  },
+  {
+    "k": "灵机一动|língjī-yídòng",
+    "h": "灵机一动",
+    "p": "língjī-yídòng",
+    "m": "suddenly have an idea",
+    "lv": "7-9"
+  },
+  {
+    "k": "零件|língjiàn",
+    "h": "零件",
+    "p": "língjiàn",
+    "m": "part; element; component",
+    "lv": "7-9"
+  },
+  {
+    "k": "灵敏|língmǐn",
+    "h": "灵敏",
+    "p": "língmǐn",
+    "m": "sensitive; keen; agile",
+    "lv": "7-9"
+  },
+  {
+    "k": "灵巧|língqiǎo",
+    "h": "灵巧",
+    "p": "língqiǎo",
+    "m": "clever / nimble",
+    "lv": "7-9"
+  },
+  {
+    "k": "零售|língshòu",
+    "h": "零售",
+    "p": "língshòu",
+    "m": "Retail",
+    "lv": "7-9"
+  },
+  {
+    "k": "零碎|língsuì",
+    "h": "零碎",
+    "p": "língsuì",
+    "m": "fragmented ; odds and ends",
+    "lv": "7-9"
+  },
+  {
+    "k": "聆听|língtīng",
+    "h": "聆听",
+    "p": "língtīng",
+    "m": "listen",
+    "lv": "7-9"
+  },
+  {
+    "k": "灵通|língtōng",
+    "h": "灵通",
+    "p": "língtōng",
+    "m": "well-informed / knowledgeable",
+    "lv": "7-9"
+  },
+  {
+    "k": "零星|língxīng",
+    "h": "零星",
+    "p": "língxīng",
+    "m": "scattered; occasional",
+    "lv": "7-9"
+  },
+  {
+    "k": "领队|lǐngduì",
+    "h": "领队",
+    "p": "lǐngduì",
+    "m": "Lead a group / Team leader",
+    "lv": "7-9"
+  },
+  {
+    "k": "领会|lǐnghuì",
+    "h": "领会",
+    "p": "lǐnghuì",
+    "m": "understand; comprehend; grasp",
+    "lv": "7-9"
+  },
+  {
+    "k": "领军|lǐngjūn",
+    "h": "领军",
+    "p": "lǐngjūn",
+    "m": "Lead the troops",
+    "lv": "7-9"
+  },
+  {
+    "k": "领略|lǐnglüè",
+    "h": "领略",
+    "p": "lǐnglüè",
+    "m": "Appreciate / Understand",
+    "lv": "7-9"
+  },
+  {
+    "k": "领事|lǐngshì",
+    "h": "领事",
+    "p": "lǐngshì",
+    "m": "Consul",
+    "lv": "7-9"
+  },
+  {
+    "k": "领事馆|lǐngshìguǎn",
+    "h": "领事馆",
+    "p": "lǐngshìguǎn",
+    "m": "consulate",
+    "lv": "7-9"
+  },
+  {
+    "k": "领土|lǐngtǔ",
+    "h": "领土",
+    "p": "lǐngtǔ",
+    "m": "territory",
+    "lv": "7-9"
+  },
+  {
+    "k": "领悟|lǐngwù",
+    "h": "领悟",
+    "p": "lǐngwù",
+    "m": "comprehend; grasp; understand",
+    "lv": "7-9"
+  },
+  {
+    "k": "领袖|lǐngxiù",
+    "h": "领袖",
+    "p": "lǐngxiù",
+    "m": "leader",
+    "lv": "7-9"
+  },
+  {
+    "k": "领养|lǐngyǎng",
+    "h": "领养",
+    "p": "lǐngyǎng",
+    "m": "Adopt / Foster",
+    "lv": "7-9"
+  },
+  {
+    "k": "溜|liū",
+    "h": "溜",
+    "p": "liū",
+    "m": "slip away",
+    "lv": "7-9"
+  },
+  {
+    "k": "溜达|liūda",
+    "h": "溜达",
+    "p": "liūda",
+    "m": "stroll / saunter",
+    "lv": "7-9"
+  },
+  {
+    "k": "流畅|liúchàng",
+    "h": "流畅",
+    "p": "liúchàng",
+    "m": "smooth / fluent",
+    "lv": "7-9"
+  },
+  {
+    "k": "流浪|liúlàng",
+    "h": "流浪",
+    "p": "liúlàng",
+    "m": "roam about; lead a vagrant life",
+    "lv": "7-9"
+  },
+  {
+    "k": "留恋|liúliàn",
+    "h": "留恋",
+    "p": "liúliàn",
+    "m": "be reluctant to leave",
+    "lv": "7-9"
+  },
+  {
+    "k": "流露|liúlù",
+    "h": "流露",
+    "p": "liúlù",
+    "m": "reveal; betray; show unintentionally",
+    "lv": "7-9"
+  },
+  {
+    "k": "流氓|liúmáng",
+    "h": "流氓",
+    "p": "liúmáng",
+    "m": "rogue; hoodlum; ruffian",
+    "lv": "7-9"
+  },
+  {
+    "k": "留念|liúniàn",
+    "h": "留念",
+    "p": "liúniàn",
+    "m": "accept as a souvenir",
+    "lv": "7-9"
+  },
+  {
+    "k": "流派|liúpài",
+    "h": "流派",
+    "p": "liúpài",
+    "m": "school / genre",
+    "lv": "7-9"
+  },
+  {
+    "k": "留神|liúshén",
+    "h": "留神",
+    "p": "liúshén",
+    "m": "be careful",
+    "lv": "7-9"
+  },
+  {
+    "k": "流失|liúshī",
+    "h": "流失",
+    "p": "liúshī",
+    "m": "loss / erosion",
+    "lv": "7-9"
+  },
+  {
+    "k": "流逝|liúshì",
+    "h": "流逝",
+    "p": "liúshì",
+    "m": "pass",
+    "lv": "7-9"
+  },
+  {
+    "k": "流水|liúshuǐ",
+    "h": "流水",
+    "p": "liúshuǐ",
+    "m": "running water",
+    "lv": "7-9"
+  },
+  {
+    "k": "流淌|liútǎng",
+    "h": "流淌",
+    "p": "liútǎng",
+    "m": "flow / trickle",
+    "lv": "7-9"
+  },
+  {
+    "k": "流向|liúxiàng",
+    "h": "流向",
+    "p": "liúxiàng",
+    "m": "flow direction",
+    "lv": "7-9"
+  },
+  {
+    "k": "留心|liúxīn",
+    "h": "留心",
+    "p": "liúxīn",
+    "m": "pay attention / take care",
+    "lv": "7-9"
+  },
+  {
+    "k": "流血|liúxuè",
+    "h": "流血",
+    "p": "liúxuè",
+    "m": "shed blood",
+    "lv": "7-9"
+  },
+  {
+    "k": "留意|liúyì",
+    "h": "留意",
+    "p": "liúyì",
+    "m": "take note / be mindful",
+    "lv": "7-9"
+  },
+  {
+    "k": "流域|liúyù",
+    "h": "流域",
+    "p": "liúyù",
+    "m": "drainage area",
+    "lv": "7-9"
+  },
+  {
+    "k": "流转|liúzhuǎn",
+    "h": "流转",
+    "p": "liúzhuǎn",
+    "m": "circulate / flow",
+    "lv": "7-9"
+  },
+  {
+    "k": "柳树|liǔshù",
+    "h": "柳树",
+    "p": "liǔshù",
+    "m": "Willow tree",
+    "lv": "7-9"
+  },
+  {
+    "k": "遛|liù",
+    "h": "遛",
+    "p": "liù",
+    "m": "stroll",
+    "lv": "7-9"
+  },
+  {
+    "k": "聋|lóng",
+    "h": "聋",
+    "p": "lóng",
+    "m": "Deaf",
+    "lv": "7-9"
+  },
+  {
+    "k": "龙头|lóngtóu",
+    "h": "龙头",
+    "p": "lóngtóu",
+    "m": "leading position /faucet",
+    "lv": "7-9"
+  },
+  {
+    "k": "隆重|lóngzhòng",
+    "h": "隆重",
+    "p": "lóngzhòng",
+    "m": "grand; solemn; ceremonious",
+    "lv": "7-9"
+  },
+  {
+    "k": "笼子|lóngzi",
+    "h": "笼子",
+    "p": "lóngzi",
+    "m": "cage / coop",
+    "lv": "7-9"
+  },
+  {
+    "k": "垄断|lǒngduàn",
+    "h": "垄断",
+    "p": "lǒngduàn",
+    "m": "monopolise; forestall",
+    "lv": "7-9"
+  },
+  {
+    "k": "笼统|lǒngtǒng",
+    "h": "笼统",
+    "p": "lǒngtǒng",
+    "m": "rough / general / generalization",
+    "lv": "7-9"
+  },
+  {
+    "k": "笼罩|lǒngzhào",
+    "h": "笼罩",
+    "p": "lǒngzhào",
+    "m": "envelop; shroud",
+    "lv": "7-9"
+  },
+  {
+    "k": "搂|lǒu",
+    "h": "搂",
+    "p": "lǒu",
+    "m": "gather up; rake together; hold up",
+    "lv": "7-9"
+  },
+  {
+    "k": "露面|lòumiàn",
+    "h": "露面",
+    "p": "lòumiàn",
+    "m": "Appear in public / Show one's face",
+    "lv": "7-9"
+  },
+  {
+    "k": "炉子|lúzi",
+    "h": "炉子",
+    "p": "lúzi",
+    "m": "stove / furnace",
+    "lv": "7-9"
+  },
+  {
+    "k": "鲁莽|lǔmǎng",
+    "h": "鲁莽",
+    "p": "lǔmǎng",
+    "m": "Reckless / Rash",
+    "lv": "7-9"
+  },
+  {
+    "k": "卤味|lǔwèi",
+    "h": "卤味",
+    "p": "lǔwèi",
+    "m": "Salted food / preserved food",
+    "lv": "7-9"
+  },
+  {
+    "k": "鹿|lù",
+    "h": "鹿",
+    "p": "lù",
+    "m": "Deer",
+    "lv": "7-9"
+  },
+  {
+    "k": "路段|lùduàn",
+    "h": "路段",
+    "p": "lùduàn",
+    "m": "Section of road",
+    "lv": "7-9"
+  },
+  {
+    "k": "路径|lùjìng",
+    "h": "路径",
+    "p": "lùjìng",
+    "m": "path",
+    "lv": "7-9"
+  },
+  {
+    "k": "陆军|lùjūn",
+    "h": "陆军",
+    "p": "lùjūn",
+    "m": "army",
+    "lv": "7-9"
+  },
+  {
+    "k": "露天|lùtiān",
+    "h": "露天",
+    "p": "lùtiān",
+    "m": "Open-air / Outdoors",
+    "lv": "7-9"
+  },
+  {
+    "k": "路途|lùtú",
+    "h": "路途",
+    "p": "lùtú",
+    "m": "Journey",
+    "lv": "7-9"
+  },
+  {
+    "k": "露营|lùyíng",
+    "h": "露营",
+    "p": "lùyíng",
+    "m": "camp",
+    "lv": "7-9"
+  },
+  {
+    "k": "路子|lùzi",
+    "h": "路子",
+    "p": "lùzi",
+    "m": "Way",
+    "lv": "7-9"
+  },
+  {
+    "k": "孪生|luánshēng",
+    "h": "孪生",
+    "p": "luánshēng",
+    "m": "Twins",
+    "lv": "7-9"
+  },
+  {
+    "k": "卵|luǎn",
+    "h": "卵",
+    "p": "luǎn",
+    "m": "Egg",
+    "lv": "7-9"
+  },
+  {
+    "k": "乱七八糟|luànqībāzāo",
+    "h": "乱七八糟",
+    "p": "luànqībāzāo",
+    "m": "in a mess / chaotic",
+    "lv": "7-9"
+  },
+  {
+    "k": "抡|lūn",
+    "h": "抡",
+    "p": "lūn",
+    "m": "Swing / Brandish / Fling",
+    "lv": "7-9"
+  },
+  {
+    "k": "轮换|lúnhuàn",
+    "h": "轮换",
+    "p": "lúnhuàn",
+    "m": "Rotation",
+    "lv": "7-9"
+  },
+  {
+    "k": "轮廓|lúnkuò",
+    "h": "轮廓",
+    "p": "lúnkuò",
+    "m": "outline; contour profile",
+    "lv": "7-9"
+  },
+  {
+    "k": "伦理|lúnlǐ",
+    "h": "伦理",
+    "p": "lúnlǐ",
+    "m": "Ethics",
+    "lv": "7-9"
+  },
+  {
+    "k": "轮胎|lúntāi",
+    "h": "轮胎",
+    "p": "lúntāi",
+    "m": "tyre",
+    "lv": "7-9"
+  },
+  {
+    "k": "论述|lùnshù",
+    "h": "论述",
+    "p": "lùnshù",
+    "m": "Elaborate",
+    "lv": "7-9"
+  },
+  {
+    "k": "论证|lùnzhèng",
+    "h": "论证",
+    "p": "lùnzhèng",
+    "m": "demonstration; proof",
+    "lv": "7-9"
+  },
+  {
+    "k": "啰唆|luōsuo",
+    "h": "啰唆",
+    "p": "luōsuo",
+    "m": "talkative; long-winded; fussy",
+    "lv": "7-9"
+  },
+  {
+    "k": "萝卜|luóbo",
+    "h": "萝卜",
+    "p": "luóbo",
+    "m": "Radish",
+    "lv": "7-9"
+  },
+  {
+    "k": "螺丝|luósī",
+    "h": "螺丝",
+    "p": "luósī",
+    "m": "Screw",
+    "lv": "7-9"
+  },
+  {
+    "k": "裸|luǒ",
+    "h": "裸",
+    "p": "luǒ",
+    "m": "To strip / Naked",
+    "lv": "7-9"
+  },
+  {
+    "k": "裸露|luǒlù",
+    "h": "裸露",
+    "p": "luǒlù",
+    "m": "Exposed",
+    "lv": "7-9"
+  },
+  {
+    "k": "裸体|luǒtǐ",
+    "h": "裸体",
+    "p": "luǒtǐ",
+    "m": "be naked ; nudity",
+    "lv": "7-9"
+  },
+  {
+    "k": "落差|luòchā",
+    "h": "落差",
+    "p": "luòchā",
+    "m": "Discrepancy",
+    "lv": "7-9"
+  },
+  {
+    "k": "落成|luòchéng",
+    "h": "落成",
+    "p": "luòchéng",
+    "m": "completion",
+    "lv": "7-9"
+  },
+  {
+    "k": "落户|luòhù",
+    "h": "落户",
+    "p": "luòhù",
+    "m": "Settle down",
+    "lv": "7-9"
+  },
+  {
+    "k": "落实|luòshí",
+    "h": "落实",
+    "p": "luòshí",
+    "m": "practicable; workable",
+    "lv": "7-9"
+  },
+  {
+    "k": "络绎不绝|luòyì-bùjué",
+    "h": "络绎不绝",
+    "p": "luòyì-bùjué",
+    "m": "come and go in a continuous stream",
+    "lv": "7-9"
+  },
+  {
+    "k": "屡|lǚ",
+    "h": "屡",
+    "p": "lǚ",
+    "m": "Repeatedly / Again and again",
+    "lv": "7-9"
+  },
+  {
+    "k": "缕|lǚ",
+    "h": "缕",
+    "p": "lǚ",
+    "m": "Strand / Thread",
+    "lv": "7-9"
+  },
+  {
+    "k": "屡次|lǚcì",
+    "h": "屡次",
+    "p": "lǚcì",
+    "m": "time and again; repeatedly",
+    "lv": "7-9"
+  },
+  {
+    "k": "屡屡|lǚlǚ",
+    "h": "屡屡",
+    "p": "lǚlǚ",
+    "m": "repeatedly",
+    "lv": "7-9"
+  },
+  {
+    "k": "绿地|lǜdì",
+    "h": "绿地",
+    "p": "lǜdì",
+    "m": "Green space",
+    "lv": "7-9"
+  },
+  {
+    "k": "绿洲|lǜzhōu",
+    "h": "绿洲",
+    "p": "lǜzhōu",
+    "m": "oasis",
+    "lv": "7-9"
+  },
+  {
+    "k": "略|lüè",
+    "h": "略",
+    "p": "lüè",
+    "m": "To omit / Roughly",
+    "lv": "7-9"
+  },
+  {
+    "k": "掠夺|lüèduó",
+    "h": "掠夺",
+    "p": "lüèduó",
+    "m": "plunder; rob; pillage",
+    "lv": "7-9"
+  },
+  {
+    "k": "略微|lüèwēi",
+    "h": "略微",
+    "p": "lüèwēi",
+    "m": "slightly / a bit",
+    "lv": "7-9"
+  },
+  {
+    "k": "麻|má",
+    "h": "麻",
+    "p": "má",
+    "m": "hemp; fibre",
+    "lv": "7-9"
+  },
+  {
+    "k": "麻痹|mábì",
+    "h": "麻痹",
+    "p": "mábì",
+    "m": "paralysis; palsy",
+    "lv": "7-9"
+  },
+  {
+    "k": "麻将|májiàng",
+    "h": "麻将",
+    "p": "májiàng",
+    "m": "Mahjong",
+    "lv": "7-9"
+  },
+  {
+    "k": "麻辣|málà",
+    "h": "麻辣",
+    "p": "málà",
+    "m": "Numbingly spicy / Numbingly hot",
+    "lv": "7-9"
+  },
+  {
+    "k": "麻木|mámù",
+    "h": "麻木",
+    "p": "mámù",
+    "m": "numb",
+    "lv": "7-9"
+  },
+  {
+    "k": "麻醉|mázuì",
+    "h": "麻醉",
+    "p": "mázuì",
+    "m": "anaesthesia; narcosis",
+    "lv": "7-9"
+  },
+  {
+    "k": "码|mǎ",
+    "h": "码",
+    "p": "mǎ",
+    "m": "to number; to code",
+    "lv": "7-9"
+  },
+  {
+    "k": "马后炮|mǎhòupào",
+    "h": "马后炮",
+    "p": "mǎhòupào",
+    "m": "Monday-morning quarterbacking; hindsight criticism",
+    "lv": "7-9"
+  },
+  {
+    "k": "马力|mǎlì",
+    "h": "马力",
+    "p": "mǎlì",
+    "m": "Horsepower",
+    "lv": "7-9"
+  },
+  {
+    "k": "马桶|mǎtǒng",
+    "h": "马桶",
+    "p": "mǎtǒng",
+    "m": "Toilet",
+    "lv": "7-9"
+  },
+  {
+    "k": "埋藏|máicáng",
+    "h": "埋藏",
+    "p": "máicáng",
+    "m": "Bury / conceal",
+    "lv": "7-9"
+  },
+  {
+    "k": "埋伏|máifú",
+    "h": "埋伏",
+    "p": "máifú",
+    "m": "ambush; lie in wait",
+    "lv": "7-9"
+  },
+  {
+    "k": "埋没|máimò",
+    "h": "埋没",
+    "p": "máimò",
+    "m": "bury; cover up",
+    "lv": "7-9"
+  },
+  {
+    "k": "埋头苦干|máitóu-kǔgàn",
+    "h": "埋头苦干",
+    "p": "máitóu-kǔgàn",
+    "m": "work hard without pause",
+    "lv": "7-9"
+  },
+  {
+    "k": "埋葬|máizàng",
+    "h": "埋葬",
+    "p": "máizàng",
+    "m": "bury",
+    "lv": "7-9"
+  },
+  {
+    "k": "脉搏|màibó",
+    "h": "脉搏",
+    "p": "màibó",
+    "m": "pulse",
+    "lv": "7-9"
+  },
+  {
+    "k": "脉络|màiluò",
+    "h": "脉络",
+    "p": "màiluò",
+    "m": "Vein",
+    "lv": "7-9"
+  },
+  {
+    "k": "瞒|mán",
+    "h": "瞒",
+    "p": "mán",
+    "m": "To deceive / To hide the truth",
+    "lv": "7-9"
+  },
+  {
+    "k": "埋怨|mányuàn",
+    "h": "埋怨",
+    "p": "mányuàn",
+    "m": "complain; blame; grumble",
+    "lv": "7-9"
+  },
+  {
+    "k": "满怀|mǎnhuái",
+    "h": "满怀",
+    "p": "mǎnhuái",
+    "m": "full of / brimming with",
+    "lv": "7-9"
+  },
+  {
+    "k": "漫|màn",
+    "h": "漫",
+    "p": "màn",
+    "m": "Overflow / Flood / Spill",
+    "lv": "7-9"
+  },
+  {
+    "k": "慢性|mànxìng",
+    "h": "慢性",
+    "p": "mànxìng",
+    "m": "slow in taking effect; chronic",
+    "lv": "7-9"
+  },
+  {
+    "k": "蔓延|mànyán",
+    "h": "蔓延",
+    "p": "mànyán",
+    "m": "spread; stretch; extend",
+    "lv": "7-9"
+  },
+  {
+    "k": "漫游|mànyóu",
+    "h": "漫游",
+    "p": "mànyóu",
+    "m": "roam / wander",
+    "lv": "7-9"
+  },
+  {
+    "k": "忙活|mánghuo",
+    "h": "忙活",
+    "p": "mánghuo",
+    "m": "Keep busy / Be occupied with work",
+    "lv": "7-9"
+  },
+  {
+    "k": "忙乱|mángluàn",
+    "h": "忙乱",
+    "p": "mángluàn",
+    "m": "Chaotic / Bustling",
+    "lv": "7-9"
+  },
+  {
+    "k": "茫茫|mángmáng",
+    "h": "茫茫",
+    "p": "mángmáng",
+    "m": "boundless; vast",
+    "lv": "7-9"
+  },
+  {
+    "k": "盲目|mángmù",
+    "h": "盲目",
+    "p": "mángmù",
+    "m": "blind",
+    "lv": "7-9"
+  },
+  {
+    "k": "茫然|mángrán",
+    "h": "茫然",
+    "p": "mángrán",
+    "m": "ignorant; vacant; in the dark",
+    "lv": "7-9"
+  },
+  {
+    "k": "矛头|máotóu",
+    "h": "矛头",
+    "p": "máotóu",
+    "m": "spearhead / point of attack",
+    "lv": "7-9"
+  },
+  {
+    "k": "冒充|màochōng",
+    "h": "冒充",
+    "p": "màochōng",
+    "m": "to impersonate; to pass oneself or something off as",
+    "lv": "7-9"
+  },
+  {
+    "k": "冒犯|màofàn",
+    "h": "冒犯",
+    "p": "màofàn",
+    "m": "to offend",
+    "lv": "7-9"
+  },
+  {
+    "k": "冒昧|màomèi",
+    "h": "冒昧",
+    "p": "màomèi",
+    "m": "Bold",
+    "lv": "7-9"
+  },
+  {
+    "k": "茂密|màomì",
+    "h": "茂密",
+    "p": "màomì",
+    "m": "Dense",
+    "lv": "7-9"
+  },
+  {
+    "k": "茂盛|màoshèng",
+    "h": "茂盛",
+    "p": "màoshèng",
+    "m": "luxuriant; flourishing; exuberant",
+    "lv": "7-9"
+  },
+  {
+    "k": "枚|méi",
+    "h": "枚",
+    "p": "méi",
+    "m": "trunk; horse whip; gag",
+    "lv": "7-9"
+  },
+  {
+    "k": "媒介|méijiè",
+    "h": "媒介",
+    "p": "méijiè",
+    "m": "intermediary; medium; vehicle",
+    "lv": "7-9"
+  },
+  {
+    "k": "没劲|méijìn",
+    "h": "没劲",
+    "p": "méijìn",
+    "m": "dull / uninspiring",
+    "lv": "7-9"
+  },
+  {
+    "k": "眉开眼笑|méikāi-yǎnxiào",
+    "h": "眉开眼笑",
+    "p": "méikāi-yǎnxiào",
+    "m": "to beam with joy; to be all smiles",
+    "lv": "7-9"
+  },
+  {
+    "k": "煤气|méiqì",
+    "h": "煤气",
+    "p": "méiqì",
+    "m": "gas",
+    "lv": "7-9"
+  },
+  {
+    "k": "煤炭|méitàn",
+    "h": "煤炭",
+    "p": "méitàn",
+    "m": "coal",
+    "lv": "7-9"
+  },
+  {
+    "k": "没完没了|méiwán-méiliǎo",
+    "h": "没完没了",
+    "p": "méiwán-méiliǎo",
+    "m": "Never-ending / Endlessly",
+    "lv": "7-9"
+  },
+  {
+    "k": "没辙|méizhé",
+    "h": "没辙",
+    "p": "méizhé",
+    "m": "at a loss / no way out",
+    "lv": "7-9"
+  },
+  {
+    "k": "没准儿|méizhǔnr",
+    "h": "没准儿",
+    "p": "méizhǔnr",
+    "m": "Maybe / Perhaps",
+    "lv": "7-9"
+  },
+  {
+    "k": "美德|měidé",
+    "h": "美德",
+    "p": "měidé",
+    "m": "Virtue",
+    "lv": "7-9"
+  },
+  {
+    "k": "美化|měihuà",
+    "h": "美化",
+    "p": "měihuà",
+    "m": "Beautify",
+    "lv": "7-9"
+  },
+  {
+    "k": "美满|měimǎn",
+    "h": "美满",
+    "p": "měimǎn",
+    "m": "happy; satisfied; blissful",
+    "lv": "7-9"
+  },
+  {
+    "k": "美妙|měimiào",
+    "h": "美妙",
+    "p": "měimiào",
+    "m": "beautiful; splendid; wonderful",
+    "lv": "7-9"
+  },
+  {
+    "k": "美容|měiróng",
+    "h": "美容",
+    "p": "měiróng",
+    "m": "beautify",
+    "lv": "7-9"
+  },
+  {
+    "k": "美学|měixué",
+    "h": "美学",
+    "p": "měixué",
+    "m": "aesthetics",
+    "lv": "7-9"
+  },
+  {
+    "k": "美誉|měiyù",
+    "h": "美誉",
+    "p": "měiyù",
+    "m": "good reputation",
+    "lv": "7-9"
+  },
+  {
+    "k": "美中不足|měizhōng-bùzú",
+    "h": "美中不足",
+    "p": "měizhōng-bùzú",
+    "m": "The only flaw / The only downside",
+    "lv": "7-9"
+  },
+  {
+    "k": "美滋滋|měizīzī",
+    "h": "美滋滋",
+    "p": "měizīzī",
+    "m": "Overjoyed / Very happy",
+    "lv": "7-9"
+  },
+  {
+    "k": "闷|mēn",
+    "h": "闷",
+    "p": "mēn",
+    "m": "Stuffy / Bored",
+    "lv": "7-9"
+  },
+  {
+    "k": "闷热|mēnrè",
+    "h": "闷热",
+    "p": "mēnrè",
+    "m": "muggy",
+    "lv": "7-9"
+  },
+  {
+    "k": "门槛|ménkǎn",
+    "h": "门槛",
+    "p": "ménkǎn",
+    "m": "Threshold / Doorstep",
+    "lv": "7-9"
+  },
+  {
+    "k": "门路|ménlu",
+    "h": "门路",
+    "p": "ménlu",
+    "m": "Channel / Approach",
+    "lv": "7-9"
+  },
+  {
+    "k": "闷|mèn",
+    "h": "闷",
+    "p": "mèn",
+    "m": "Stuffy / Boring",
+    "lv": "7-9"
+  },
+  {
+    "k": "蒙|mēng",
+    "h": "蒙",
+    "p": "mēng",
+    "m": "to bluff; to fool",
+    "lv": "7-9"
+  },
+  {
+    "k": "蒙|méng",
+    "h": "蒙",
+    "p": "méng",
+    "m": "cover",
+    "lv": "7-9"
+  },
+  {
+    "k": "萌发|méngfā",
+    "h": "萌发",
+    "p": "méngfā",
+    "m": "Sprout",
+    "lv": "7-9"
+  },
+  {
+    "k": "朦胧|ménglóng",
+    "h": "朦胧",
+    "p": "ménglóng",
+    "m": "Dim / hazy",
+    "lv": "7-9"
+  },
+  {
+    "k": "萌芽|méngyá",
+    "h": "萌芽",
+    "p": "méngyá",
+    "m": "sprout; shoot; bud",
+    "lv": "7-9"
+  },
+  {
+    "k": "盟友|méngyǒu",
+    "h": "盟友",
+    "p": "méngyǒu",
+    "m": "ally / comrade",
+    "lv": "7-9"
+  },
+  {
+    "k": "猛|měng",
+    "h": "猛",
+    "p": "měng",
+    "m": "fierce",
+    "lv": "7-9"
+  },
+  {
+    "k": "猛烈|měngliè",
+    "h": "猛烈",
+    "p": "měngliè",
+    "m": "fierce; violent; vigorous",
+    "lv": "7-9"
+  },
+  {
+    "k": "猛然|měngrán",
+    "h": "猛然",
+    "p": "měngrán",
+    "m": "suddenly / abruptly",
+    "lv": "7-9"
+  },
+  {
+    "k": "梦幻|mènghuàn",
+    "h": "梦幻",
+    "p": "mènghuàn",
+    "m": "Dreamlike / fantastical",
+    "lv": "7-9"
+  },
+  {
+    "k": "梦寐以求|mèngmèiyǐqiú",
+    "h": "梦寐以求",
+    "p": "mèngmèiyǐqiú",
+    "m": "dream of",
+    "lv": "7-9"
+  },
+  {
+    "k": "眯|mī",
+    "h": "眯",
+    "p": "mī",
+    "m": "get into one's eyes",
+    "lv": "7-9"
+  },
+  {
+    "k": "谜|mí",
+    "h": "谜",
+    "p": "mí",
+    "m": "Riddle / Puzzle",
+    "lv": "7-9"
+  },
+  {
+    "k": "谜底|mídǐ",
+    "h": "谜底",
+    "p": "mídǐ",
+    "m": "Answer to a riddle",
+    "lv": "7-9"
+  },
+  {
+    "k": "迷惑|míhuò",
+    "h": "迷惑",
+    "p": "míhuò",
+    "m": "puzzle; confuse; perplex",
+    "lv": "7-9"
+  },
+  {
+    "k": "迷恋|míliàn",
+    "h": "迷恋",
+    "p": "míliàn",
+    "m": "Infatuated",
+    "lv": "7-9"
+  },
+  {
+    "k": "弥漫|mímàn",
+    "h": "弥漫",
+    "p": "mímàn",
+    "m": "suffuse; pervade; fill the air",
+    "lv": "7-9"
+  },
+  {
+    "k": "迷失|míshī",
+    "h": "迷失",
+    "p": "míshī",
+    "m": "Lost",
+    "lv": "7-9"
+  },
+  {
+    "k": "谜团|mítuán",
+    "h": "谜团",
+    "p": "mítuán",
+    "m": "Puzzle",
+    "lv": "7-9"
+  },
+  {
+    "k": "迷信|míxìn",
+    "h": "迷信",
+    "p": "míxìn",
+    "m": "superstition",
+    "lv": "7-9"
+  },
+  {
+    "k": "谜语|míyǔ",
+    "h": "谜语",
+    "p": "míyǔ",
+    "m": "riddle; conundrum",
+    "lv": "7-9"
+  },
+  {
+    "k": "密布|mìbù",
+    "h": "密布",
+    "p": "mìbù",
+    "m": "cover",
+    "lv": "7-9"
+  },
+  {
+    "k": "秘方|mìfāng",
+    "h": "秘方",
+    "p": "mìfāng",
+    "m": "secret recipe / secret method",
+    "lv": "7-9"
+  },
+  {
+    "k": "密封|mìfēng",
+    "h": "密封",
+    "p": "mìfēng",
+    "m": "seal (eg. airtight; hermetically)",
+    "lv": "7-9"
+  },
+  {
+    "k": "秘诀|mìjué",
+    "h": "秘诀",
+    "p": "mìjué",
+    "m": "secret / key to success",
+    "lv": "7-9"
+  },
+  {
+    "k": "蜜月|mìyuè",
+    "h": "蜜月",
+    "p": "mìyuè",
+    "m": "Honeymoon",
+    "lv": "7-9"
+  },
+  {
+    "k": "棉花|miánhuā",
+    "h": "棉花",
+    "p": "miánhuā",
+    "m": "cotton",
+    "lv": "7-9"
+  },
+  {
+    "k": "免不了|miǎnbuliǎo",
+    "h": "免不了",
+    "p": "miǎnbuliǎo",
+    "m": "Inevitable / Can't escape",
+    "lv": "7-9"
+  },
+  {
+    "k": "免除|miǎnchú",
+    "h": "免除",
+    "p": "miǎnchú",
+    "m": "Exempt",
+    "lv": "7-9"
+  },
+  {
+    "k": "免得|miǎnde",
+    "h": "免得",
+    "p": "miǎnde",
+    "m": "so as not to; so as to avoid",
+    "lv": "7-9"
+  },
+  {
+    "k": "缅怀|miǎnhuái",
+    "h": "缅怀",
+    "p": "miǎnhuái",
+    "m": "Recollect",
+    "lv": "7-9"
+  },
+  {
+    "k": "勉励|miǎnlì",
+    "h": "勉励",
+    "p": "miǎnlì",
+    "m": "encourage",
+    "lv": "7-9"
+  },
+  {
+    "k": "腼腆|miǎntiǎn",
+    "h": "腼腆",
+    "p": "miǎntiǎn",
+    "m": "shy",
+    "lv": "7-9"
+  },
+  {
+    "k": "免职|miǎnzhí",
+    "h": "免职",
+    "p": "miǎnzhí",
+    "m": "Dismiss from office",
+    "lv": "7-9"
+  },
+  {
+    "k": "面红耳赤|miànhóng-ěrchì",
+    "h": "面红耳赤",
+    "p": "miànhóng-ěrchì",
+    "m": "Blush / Turn red with embarrassment",
+    "lv": "7-9"
+  },
+  {
+    "k": "面孔|miànkǒng",
+    "h": "面孔",
+    "p": "miànkǒng",
+    "m": "face",
+    "lv": "7-9"
+  },
+  {
+    "k": "面貌|miànmào",
+    "h": "面貌",
+    "p": "miànmào",
+    "m": "face; features; looks",
+    "lv": "7-9"
+  },
+  {
+    "k": "面面俱到|miànmiàn-jùdào",
+    "h": "面面俱到",
+    "p": "miànmiàn-jùdào",
+    "m": "Covering all aspects / Comprehensive",
+    "lv": "7-9"
+  },
+  {
+    "k": "面目全非|miànmù-quánfēi",
+    "h": "面目全非",
+    "p": "miànmù-quánfēi",
+    "m": "completely changed; unrecognisable",
+    "lv": "7-9"
+  },
+  {
+    "k": "苗|miáo",
+    "h": "苗",
+    "p": "miáo",
+    "m": "Seedling",
+    "lv": "7-9"
+  },
+  {
+    "k": "苗条|miáotiao",
+    "h": "苗条",
+    "p": "miáotiao",
+    "m": "slender; slim",
+    "lv": "7-9"
+  },
+  {
+    "k": "苗头|miáotou",
+    "h": "苗头",
+    "p": "miáotou",
+    "m": "Sign",
+    "lv": "7-9"
+  },
+  {
+    "k": "瞄准|miáozhǔn",
+    "h": "瞄准",
+    "p": "miáozhǔn",
+    "m": "to aim (a weapon at a target)",
+    "lv": "7-9"
+  },
+  {
+    "k": "藐视|miǎoshì",
+    "h": "藐视",
+    "p": "miǎoshì",
+    "m": "look down on",
+    "lv": "7-9"
+  },
+  {
+    "k": "渺小|miǎoxiǎo",
+    "h": "渺小",
+    "p": "miǎoxiǎo",
+    "m": "tiny; negligible; insignificant",
+    "lv": "7-9"
+  },
+  {
+    "k": "庙|miào",
+    "h": "庙",
+    "p": "miào",
+    "m": "Temple / Shrine",
+    "lv": "7-9"
+  },
+  {
+    "k": "庙会|miàohuì",
+    "h": "庙会",
+    "p": "miàohuì",
+    "m": "Temple fair / Temple festival",
+    "lv": "7-9"
+  },
+  {
+    "k": "灭绝|mièjué",
+    "h": "灭绝",
+    "p": "mièjué",
+    "m": "extinction / die out",
+    "lv": "7-9"
+  },
+  {
+    "k": "蔑视|mièshì",
+    "h": "蔑视",
+    "p": "mièshì",
+    "m": "despise; show contempt for; scorn",
+    "lv": "7-9"
+  },
+  {
+    "k": "灭亡|mièwáng",
+    "h": "灭亡",
+    "p": "mièwáng",
+    "m": "to perish; to be destroyed",
+    "lv": "7-9"
+  },
+  {
+    "k": "民办|mínbàn",
+    "h": "民办",
+    "p": "mínbàn",
+    "m": "Run by the people / non-governmental",
+    "lv": "7-9"
+  },
+  {
+    "k": "民居|mínjū",
+    "h": "民居",
+    "p": "mínjū",
+    "m": "residence",
+    "lv": "7-9"
+  },
+  {
+    "k": "民生|mínshēng",
+    "h": "民生",
+    "p": "mínshēng",
+    "m": "livelihood",
+    "lv": "7-9"
+  },
+  {
+    "k": "民事|mínshì",
+    "h": "民事",
+    "p": "mínshì",
+    "m": "civil",
+    "lv": "7-9"
+  },
+  {
+    "k": "民意|mínyì",
+    "h": "民意",
+    "p": "mínyì",
+    "m": "public opinion",
+    "lv": "7-9"
+  },
+  {
+    "k": "民营|mínyíng",
+    "h": "民营",
+    "p": "mínyíng",
+    "m": "private",
+    "lv": "7-9"
+  },
+  {
+    "k": "民用|mínyòng",
+    "h": "民用",
+    "p": "mínyòng",
+    "m": "Civilian use / for civilian use",
+    "lv": "7-9"
+  },
+  {
+    "k": "敏捷|mǐnjié",
+    "h": "敏捷",
+    "p": "mǐnjié",
+    "m": "quick; nimble; agile",
+    "lv": "7-9"
+  },
+  {
+    "k": "敏锐|mǐnruì",
+    "h": "敏锐",
+    "p": "mǐnruì",
+    "m": "sharp; acute; keen",
+    "lv": "7-9"
+  },
+  {
+    "k": "鸣|míng",
+    "h": "鸣",
+    "p": "míng",
+    "m": "sing /chirp",
+    "lv": "7-9"
+  },
+  {
+    "k": "名次|míngcì",
+    "h": "名次",
+    "p": "míngcì",
+    "m": "placing; rank",
+    "lv": "7-9"
+  },
+  {
+    "k": "名副其实|míngfùqíshí",
+    "h": "名副其实",
+    "p": "míngfùqíshí",
+    "m": "worthy of the name; true to its reputation",
+    "lv": "7-9"
+  },
+  {
+    "k": "名贵|míngguì",
+    "h": "名贵",
+    "p": "míngguì",
+    "m": "Valuable / precious",
+    "lv": "7-9"
+  },
+  {
+    "k": "铭记|míngjì",
+    "h": "铭记",
+    "p": "míngjì",
+    "m": "Bear in mind / Remember",
+    "lv": "7-9"
+  },
+  {
+    "k": "明朗|mínglǎng",
+    "h": "明朗",
+    "p": "mínglǎng",
+    "m": "Bright / clear",
+    "lv": "7-9"
+  },
+  {
+    "k": "名利|mínglì",
+    "h": "名利",
+    "p": "mínglì",
+    "m": "fame and fortune",
+    "lv": "7-9"
+  },
+  {
+    "k": "明媚|míngmèi",
+    "h": "明媚",
+    "p": "míngmèi",
+    "m": "Bright and beautiful / charming",
+    "lv": "7-9"
+  },
+  {
+    "k": "名声|míngshēng",
+    "h": "名声",
+    "p": "míngshēng",
+    "m": "Reputation / fame",
+    "lv": "7-9"
+  },
+  {
+    "k": "名言|míngyán",
+    "h": "名言",
+    "p": "míngyán",
+    "m": "Famous saying / proverb",
+    "lv": "7-9"
+  },
+  {
+    "k": "名义|míngyì",
+    "h": "名义",
+    "p": "míngyì",
+    "m": "name",
+    "lv": "7-9"
+  },
+  {
+    "k": "名誉|míngyù",
+    "h": "名誉",
+    "p": "míngyù",
+    "m": "fame; reputation; honorary",
+    "lv": "7-9"
+  },
+  {
+    "k": "明智|míngzhì",
+    "h": "明智",
+    "p": "míngzhì",
+    "m": "sensible",
+    "lv": "7-9"
+  },
+  {
+    "k": "名著|míngzhù",
+    "h": "名著",
+    "p": "míngzhù",
+    "m": "Famous work / classic",
+    "lv": "7-9"
+  },
+  {
+    "k": "摸索|mōsuǒ",
+    "h": "摸索",
+    "p": "mōsuǒ",
+    "m": "to explore; to feel one's way",
+    "lv": "7-9"
+  },
+  {
+    "k": "磨|mó",
+    "h": "磨",
+    "p": "mó",
+    "m": "grind",
+    "lv": "7-9"
+  },
+  {
+    "k": "膜|mó",
+    "h": "膜",
+    "p": "mó",
+    "m": "membrane; film; thin coating",
+    "lv": "7-9"
+  },
+  {
+    "k": "摩擦|mócā",
+    "h": "摩擦",
+    "p": "mócā",
+    "m": "rub; chafe; friction",
+    "lv": "7-9"
+  },
+  {
+    "k": "魔法|mófǎ",
+    "h": "魔法",
+    "p": "mófǎ",
+    "m": "magic",
+    "lv": "7-9"
+  },
+  {
+    "k": "模范|mófàn",
+    "h": "模范",
+    "p": "mófàn",
+    "m": "model; exemplary",
+    "lv": "7-9"
+  },
+  {
+    "k": "蘑菇|mógu",
+    "h": "蘑菇",
+    "p": "mógu",
+    "m": "Mushroom",
+    "lv": "7-9"
+  },
+  {
+    "k": "魔鬼|móguǐ",
+    "h": "魔鬼",
+    "p": "móguǐ",
+    "m": "devil; demon; monster",
+    "lv": "7-9"
+  },
+  {
+    "k": "磨合|móhé",
+    "h": "磨合",
+    "p": "móhé",
+    "m": "grinding-in",
+    "lv": "7-9"
+  },
+  {
+    "k": "魔力|mólì",
+    "h": "魔力",
+    "p": "mólì",
+    "m": "charm",
+    "lv": "7-9"
+  },
+  {
+    "k": "磨炼|móliàn",
+    "h": "磨炼",
+    "p": "móliàn",
+    "m": "temper",
+    "lv": "7-9"
+  },
+  {
+    "k": "磨难|mónàn",
+    "h": "磨难",
+    "p": "mónàn",
+    "m": "tribulation / hardship",
+    "lv": "7-9"
+  },
+  {
+    "k": "魔术|móshù",
+    "h": "魔术",
+    "p": "móshù",
+    "m": "magic",
+    "lv": "7-9"
+  },
+  {
+    "k": "磨损|mósǔn",
+    "h": "磨损",
+    "p": "mósǔn",
+    "m": "wear / abrasion",
+    "lv": "7-9"
+  },
+  {
+    "k": "抹|mǒ",
+    "h": "抹",
+    "p": "mǒ",
+    "m": "Wipe / Smear / Spread",
+    "lv": "7-9"
+  },
+  {
+    "k": "抹杀|mǒshā",
+    "h": "抹杀",
+    "p": "mǒshā",
+    "m": "blot out; obliterate; write off",
+    "lv": "7-9"
+  },
+  {
+    "k": "墨|mò",
+    "h": "墨",
+    "p": "mò",
+    "m": "Ink / Chinese ink",
+    "lv": "7-9"
+  },
+  {
+    "k": "莫大|mòdà",
+    "h": "莫大",
+    "p": "mòdà",
+    "m": "greatest",
+    "lv": "7-9"
+  },
+  {
+    "k": "莫非|mòfēi",
+    "h": "莫非",
+    "p": "mòfēi",
+    "m": "Could it be that",
+    "lv": "7-9"
+  },
+  {
+    "k": "茉莉|mòlì",
+    "h": "茉莉",
+    "p": "mòlì",
+    "m": "jasmine",
+    "lv": "7-9"
+  },
+  {
+    "k": "没落|mòluò",
+    "h": "没落",
+    "p": "mòluò",
+    "m": "decline / downfall",
+    "lv": "7-9"
+  },
+  {
+    "k": "莫名其妙|mòmíngqímiào",
+    "h": "莫名其妙",
+    "p": "mòmíngqímiào",
+    "m": "be baffled; be in a fog",
+    "lv": "7-9"
+  },
+  {
+    "k": "默默无闻|mòmò-wúwén",
+    "h": "默默无闻",
+    "p": "mòmò-wúwén",
+    "m": "Obscure / Unknown",
+    "lv": "7-9"
+  },
+  {
+    "k": "默契|mòqì",
+    "h": "默契",
+    "p": "mòqì",
+    "m": "Understanding / Tacit agreement",
+    "lv": "7-9"
+  },
+  {
+    "k": "漠然|mòrán",
+    "h": "漠然",
+    "p": "mòrán",
+    "m": "indifferent / apathetic",
+    "lv": "7-9"
+  },
+  {
+    "k": "末日|mòrì",
+    "h": "末日",
+    "p": "mòrì",
+    "m": "Doomsday / the end of the world",
+    "lv": "7-9"
+  },
+  {
+    "k": "没收|mòshōu",
+    "h": "没收",
+    "p": "mòshōu",
+    "m": "confiscate",
+    "lv": "7-9"
+  },
+  {
+    "k": "墨水|mòshuǐ",
+    "h": "墨水",
+    "p": "mòshuǐ",
+    "m": "ink",
+    "lv": "7-9"
+  },
+  {
+    "k": "谋害|móuhài",
+    "h": "谋害",
+    "p": "móuhài",
+    "m": "Plot to harm",
+    "lv": "7-9"
+  },
+  {
+    "k": "谋划|móuhuà",
+    "h": "谋划",
+    "p": "móuhuà",
+    "m": "plan",
+    "lv": "7-9"
+  },
+  {
+    "k": "谋求|móuqiú",
+    "h": "谋求",
+    "p": "móuqiú",
+    "m": "seek; strive for",
+    "lv": "7-9"
+  },
+  {
+    "k": "谋取|móuqǔ",
+    "h": "谋取",
+    "p": "móuqǔ",
+    "m": "seek",
+    "lv": "7-9"
+  },
+  {
+    "k": "谋生|móushēng",
+    "h": "谋生",
+    "p": "móushēng",
+    "m": "Make a living",
+    "lv": "7-9"
+  },
+  {
+    "k": "亩|mǔ",
+    "h": "亩",
+    "p": "mǔ",
+    "m": "mu (a unit of area)",
+    "lv": "7-9"
+  },
+  {
+    "k": "牡丹|mǔdan",
+    "h": "牡丹",
+    "p": "mǔdan",
+    "m": "peony",
+    "lv": "7-9"
+  },
+  {
+    "k": "拇指|mǔzhǐ",
+    "h": "拇指",
+    "p": "mǔzhǐ",
+    "m": "thumb",
+    "lv": "7-9"
+  },
+  {
+    "k": "墓|mù",
+    "h": "墓",
+    "p": "mù",
+    "m": "tomb",
+    "lv": "7-9"
+  },
+  {
+    "k": "幕|mù",
+    "h": "幕",
+    "p": "mù",
+    "m": "Curtain / Screen / Tent",
+    "lv": "7-9"
+  },
+  {
+    "k": "墓碑|mùbēi",
+    "h": "墓碑",
+    "p": "mùbēi",
+    "m": "Tombstone / gravestone",
+    "lv": "7-9"
+  },
+  {
+    "k": "目不转睛|mùbùzhuǎnjīng",
+    "h": "目不转睛",
+    "p": "mùbùzhuǎnjīng",
+    "m": "Staring fixedly / With eyes fixed",
+    "lv": "7-9"
+  },
+  {
+    "k": "牧场|mùchǎng",
+    "h": "牧场",
+    "p": "mùchǎng",
+    "m": "pasture / ranch",
+    "lv": "7-9"
+  },
+  {
+    "k": "目瞪口呆|mùdèng-kǒudāi",
+    "h": "目瞪口呆",
+    "p": "mùdèng-kǒudāi",
+    "m": "be stunned and speechless",
+    "lv": "7-9"
+  },
+  {
+    "k": "墓地|mùdì",
+    "h": "墓地",
+    "p": "mùdì",
+    "m": "Cemetery / graveyard",
+    "lv": "7-9"
+  },
+  {
+    "k": "目睹|mùdǔ",
+    "h": "目睹",
+    "p": "mùdǔ",
+    "m": "see with one's own eyes; witness",
+    "lv": "7-9"
+  },
+  {
+    "k": "幕后|mùhòu",
+    "h": "幕后",
+    "p": "mùhòu",
+    "m": "Behind the scenes",
+    "lv": "7-9"
+  },
+  {
+    "k": "木匠|mùjiàng",
+    "h": "木匠",
+    "p": "mùjiàng",
+    "m": "Carpenter / woodworker",
+    "lv": "7-9"
+  },
+  {
+    "k": "募捐|mùjuān",
+    "h": "募捐",
+    "p": "mùjuān",
+    "m": "Fundraising / solicit contributions",
+    "lv": "7-9"
+  },
+  {
+    "k": "牧民|mùmín",
+    "h": "牧民",
+    "p": "mùmín",
+    "m": "herdsmen / pastoralists",
+    "lv": "7-9"
+  },
+  {
+    "k": "木偶|mù’ǒu",
+    "h": "木偶",
+    "p": "mù’ǒu",
+    "m": "Puppet",
+    "lv": "7-9"
+  },
+  {
+    "k": "沐浴|mùyù",
+    "h": "沐浴",
+    "p": "mùyù",
+    "m": "have a bath",
+    "lv": "7-9"
+  },
+  {
+    "k": "目中无人|mùzhōng-wúrén",
+    "h": "目中无人",
+    "p": "mùzhōng-wúrén",
+    "m": "to look down on everyone; haughty",
+    "lv": "7-9"
+  },
+  {
+    "k": "拿手|náshǒu",
+    "h": "拿手",
+    "p": "náshǒu",
+    "m": "adept; expert; good at",
+    "lv": "7-9"
+  },
+  {
+    "k": "呐喊|nàhǎn",
+    "h": "呐喊",
+    "p": "nàhǎn",
+    "m": "Shout / yell",
+    "lv": "7-9"
+  },
+  {
+    "k": "纳闷儿|nàmènr",
+    "h": "纳闷儿",
+    "p": "nàmènr",
+    "m": "feel puzzled; wonder",
+    "lv": "7-9"
+  },
+  {
+    "k": "纳入|nàrù",
+    "h": "纳入",
+    "p": "nàrù",
+    "m": "include / incorporate",
+    "lv": "7-9"
+  },
+  {
+    "k": "纳税|nàshuì",
+    "h": "纳税",
+    "p": "nàshuì",
+    "m": "pay taxes / tax payment",
+    "lv": "7-9"
+  },
+  {
+    "k": "纳税人|nàshuìrén",
+    "h": "纳税人",
+    "p": "nàshuìrén",
+    "m": "Taxpayer",
+    "lv": "7-9"
+  },
+  {
+    "k": "乃|nǎi",
+    "h": "乃",
+    "p": "nǎi",
+    "m": "Then / But / Therefore",
+    "lv": "7-9"
+  },
+  {
+    "k": "奶酪|nǎilào",
+    "h": "奶酪",
+    "p": "nǎilào",
+    "m": "cheese",
+    "lv": "7-9"
+  },
+  {
+    "k": "乃至|nǎizhì",
+    "h": "乃至",
+    "p": "nǎizhì",
+    "m": "To even",
+    "lv": "7-9"
+  },
+  {
+    "k": "耐|nài",
+    "h": "耐",
+    "p": "nài",
+    "m": "To endure / To bear",
+    "lv": "7-9"
+  },
+  {
+    "k": "耐人寻味|nàirénxúnwèi",
+    "h": "耐人寻味",
+    "p": "nàirénxúnwèi",
+    "m": "Thought-provoking / Intriguing",
+    "lv": "7-9"
+  },
+  {
+    "k": "耐用|nàiyòng",
+    "h": "耐用",
+    "p": "nàiyòng",
+    "m": "durable; stand wear and tear",
+    "lv": "7-9"
+  },
+  {
+    "k": "难处|nánchù",
+    "h": "难处",
+    "p": "nánchù",
+    "m": "Difficulty / Dilemma",
+    "lv": "7-9"
+  },
+  {
+    "k": "难得一见|nándé yí jiàn",
+    "h": "难得一见",
+    "p": "nándé yí jiàn",
+    "m": "Rare / Hard to come by",
+    "lv": "7-9"
+  },
+  {
+    "k": "男方|nánfāng",
+    "h": "男方",
+    "p": "nánfāng",
+    "m": "the man",
+    "lv": "7-9"
+  },
+  {
+    "k": "南瓜|nánguā",
+    "h": "南瓜",
+    "p": "nánguā",
+    "m": "Pumpkin",
+    "lv": "7-9"
+  },
+  {
+    "k": "难怪|nánguài",
+    "h": "难怪",
+    "p": "nánguài",
+    "m": "no wonder",
+    "lv": "7-9"
+  },
+  {
+    "k": "难关|nánguān",
+    "h": "难关",
+    "p": "nánguān",
+    "m": "Difficulty / Crisis",
+    "lv": "7-9"
+  },
+  {
+    "k": "难堪|nánkān",
+    "h": "难堪",
+    "p": "nánkān",
+    "m": "intolerable; unbearable",
+    "lv": "7-9"
+  },
+  {
+    "k": "难能可贵|nánnéng-kěguì",
+    "h": "难能可贵",
+    "p": "nánnéng-kěguì",
+    "m": "admirable; especially commendable",
+    "lv": "7-9"
+  },
+  {
+    "k": "难为情|nánwéiqíng",
+    "h": "难为情",
+    "p": "nánwéiqíng",
+    "m": "Embarrassed / Awkward",
+    "lv": "7-9"
+  },
+  {
+    "k": "难以置信|nányǐ-zhìxìn",
+    "h": "难以置信",
+    "p": "nányǐ-zhìxìn",
+    "m": "Hard to believe / Unbelievable",
+    "lv": "7-9"
+  },
+  {
+    "k": "南辕北辙|nányuán-běizhé",
+    "h": "南辕北辙",
+    "p": "nányuán-běizhé",
+    "m": "to act in a way that defeats one’s purpose",
+    "lv": "7-9"
+  },
+  {
+    "k": "挠|náo",
+    "h": "挠",
+    "p": "náo",
+    "m": "Scratch / Itch / Disturb",
+    "lv": "7-9"
+  },
+  {
+    "k": "脑海|nǎohǎi",
+    "h": "脑海",
+    "p": "nǎohǎi",
+    "m": "Mind",
+    "lv": "7-9"
+  },
+  {
+    "k": "恼火|nǎohuǒ",
+    "h": "恼火",
+    "p": "nǎohuǒ",
+    "m": "annoyed; irritated; vexed",
+    "lv": "7-9"
+  },
+  {
+    "k": "恼羞成怒|nǎoxiū-chéngnù",
+    "h": "恼羞成怒",
+    "p": "nǎoxiū-chéngnù",
+    "m": "to fly into a rage out of embarrassment",
+    "lv": "7-9"
+  },
+  {
+    "k": "闹事|nàoshì",
+    "h": "闹事",
+    "p": "nàoshì",
+    "m": "Cause trouble / Disturbance",
+    "lv": "7-9"
+  },
+  {
+    "k": "内存|nèicún",
+    "h": "内存",
+    "p": "nèicún",
+    "m": "Internal memory",
+    "lv": "7-9"
+  },
+  {
+    "k": "内地|nèidì",
+    "h": "内地",
+    "p": "nèidì",
+    "m": "inland",
+    "lv": "7-9"
+  },
+  {
+    "k": "内行|nèiháng",
+    "h": "内行",
+    "p": "nèiháng",
+    "m": "Knowledgeable",
+    "lv": "7-9"
+  },
+  {
+    "k": "内幕|nèimù",
+    "h": "内幕",
+    "p": "nèimù",
+    "m": "inside story; behind-the-scenes details",
+    "lv": "7-9"
+  },
+  {
+    "k": "内向|nèixiàng",
+    "h": "内向",
+    "p": "nèixiàng",
+    "m": "Introverted",
+    "lv": "7-9"
+  },
+  {
+    "k": "内需|nèixū",
+    "h": "内需",
+    "p": "nèixū",
+    "m": "Domestic demand",
+    "lv": "7-9"
+  },
+  {
+    "k": "内在|nèizài",
+    "h": "内在",
+    "p": "nèizài",
+    "m": "inherent; intrinsic",
+    "lv": "7-9"
+  },
+  {
+    "k": "内脏|nèizàng",
+    "h": "内脏",
+    "p": "nèizàng",
+    "m": "internal organs",
+    "lv": "7-9"
+  },
+  {
+    "k": "嫩|nèn",
+    "h": "嫩",
+    "p": "nèn",
+    "m": "tender; delicate; underdone",
+    "lv": "7-9"
+  },
+  {
+    "k": "能耗|nénghào",
+    "h": "能耗",
+    "p": "nénghào",
+    "m": "Energy consumption",
+    "lv": "7-9"
+  },
+  {
+    "k": "能耐|néngnai",
+    "h": "能耐",
+    "p": "néngnai",
+    "m": "Ability / Capability",
+    "lv": "7-9"
+  },
+  {
+    "k": "能人|néngrén",
+    "h": "能人",
+    "p": "néngrén",
+    "m": "Talented person",
+    "lv": "7-9"
+  },
+  {
+    "k": "泥泞|nínìng",
+    "h": "泥泞",
+    "p": "nínìng",
+    "m": "muddy",
+    "lv": "7-9"
+  },
+  {
+    "k": "泥潭|nítán",
+    "h": "泥潭",
+    "p": "nítán",
+    "m": "quagmire / mire",
+    "lv": "7-9"
+  },
+  {
+    "k": "泥土|nítǔ",
+    "h": "泥土",
+    "p": "nítǔ",
+    "m": "soil / earth",
+    "lv": "7-9"
+  },
+  {
+    "k": "拟|nǐ",
+    "h": "拟",
+    "p": "nǐ",
+    "m": "Plan / Draft / Intend",
+    "lv": "7-9"
+  },
+  {
+    "k": "拟定|nǐdìng",
+    "h": "拟定",
+    "p": "nǐdìng",
+    "m": "draft; draw up; work out",
+    "lv": "7-9"
+  },
+  {
+    "k": "逆|nì",
+    "h": "逆",
+    "p": "nì",
+    "m": "To go against / Opposite",
+    "lv": "7-9"
+  },
+  {
+    "k": "逆境|nìjìng",
+    "h": "逆境",
+    "p": "nìjìng",
+    "m": "adversity",
+    "lv": "7-9"
+  },
+  {
+    "k": "匿名|nìmíng",
+    "h": "匿名",
+    "p": "nìmíng",
+    "m": "Anonymous / anonymity",
+    "lv": "7-9"
+  },
+  {
+    "k": "溺水|nìshuǐ",
+    "h": "溺水",
+    "p": "nìshuǐ",
+    "m": "drown",
+    "lv": "7-9"
+  },
+  {
+    "k": "逆行|nìxíng",
+    "h": "逆行",
+    "p": "nìxíng",
+    "m": "go against one-way traffic",
+    "lv": "7-9"
+  },
+  {
+    "k": "黏|nián",
+    "h": "黏",
+    "p": "nián",
+    "m": "Sticky / Adhesive",
+    "lv": "7-9"
+  },
+  {
+    "k": "年报|niánbào",
+    "h": "年报",
+    "p": "niánbào",
+    "m": "annual report",
+    "lv": "7-9"
+  },
+  {
+    "k": "年画|niánhuà",
+    "h": "年画",
+    "p": "niánhuà",
+    "m": "New Year picture; traditional Chinese New Year painting",
+    "lv": "7-9"
+  },
+  {
+    "k": "年均|niánjūn",
+    "h": "年均",
+    "p": "niánjūn",
+    "m": "average annually",
+    "lv": "7-9"
+  },
+  {
+    "k": "年轮|niánlún",
+    "h": "年轮",
+    "p": "niánlún",
+    "m": "annual ring",
+    "lv": "7-9"
+  },
+  {
+    "k": "年迈|niánmài",
+    "h": "年迈",
+    "p": "niánmài",
+    "m": "Advanced in years / Aging",
+    "lv": "7-9"
+  },
+  {
+    "k": "年限|niánxiàn",
+    "h": "年限",
+    "p": "niánxiàn",
+    "m": "Time limit / Term",
+    "lv": "7-9"
+  },
+  {
+    "k": "年薪|niánxīn",
+    "h": "年薪",
+    "p": "niánxīn",
+    "m": "Annual salary",
+    "lv": "7-9"
+  },
+  {
+    "k": "撵|niǎn",
+    "h": "撵",
+    "p": "niǎn",
+    "m": "drive away",
+    "lv": "7-9"
+  },
+  {
+    "k": "念念不忘|niànniàn-búwàng",
+    "h": "念念不忘",
+    "p": "niànniàn-búwàng",
+    "m": "never forget; keep thinking of",
+    "lv": "7-9"
+  },
+  {
+    "k": "念头|niàntou",
+    "h": "念头",
+    "p": "niàntou",
+    "m": "Thought / Idea",
+    "lv": "7-9"
+  },
+  {
+    "k": "娘|niáng",
+    "h": "娘",
+    "p": "niáng",
+    "m": "Mother / Young lady",
+    "lv": "7-9"
+  },
+  {
+    "k": "酿造|niàngzào",
+    "h": "酿造",
+    "p": "niàngzào",
+    "m": "Brew / Ferment",
+    "lv": "7-9"
+  },
+  {
+    "k": "鸟巢|niǎocháo",
+    "h": "鸟巢",
+    "p": "niǎocháo",
+    "m": "Bird's nest",
+    "lv": "7-9"
+  },
+  {
+    "k": "尿|niào",
+    "h": "尿",
+    "p": "niào",
+    "m": "Urine",
+    "lv": "7-9"
+  },
+  {
+    "k": "捏|niē",
+    "h": "捏",
+    "p": "niē",
+    "m": "hold between the fingers; pinch",
+    "lv": "7-9"
+  },
+  {
+    "k": "拧|níng",
+    "h": "拧",
+    "p": "níng",
+    "m": "twist; wring; tweak",
+    "lv": "7-9"
+  },
+  {
+    "k": "凝固|nínggù",
+    "h": "凝固",
+    "p": "nínggù",
+    "m": "solidify",
+    "lv": "7-9"
+  },
+  {
+    "k": "凝结|níngjié",
+    "h": "凝结",
+    "p": "níngjié",
+    "m": "condense",
+    "lv": "7-9"
+  },
+  {
+    "k": "宁静|níngjìng",
+    "h": "宁静",
+    "p": "níngjìng",
+    "m": "peaceful",
+    "lv": "7-9"
+  },
+  {
+    "k": "凝聚|níngjù",
+    "h": "凝聚",
+    "p": "níngjù",
+    "m": "condense; coagulate; accumulate",
+    "lv": "7-9"
+  },
+  {
+    "k": "凝视|níngshì",
+    "h": "凝视",
+    "p": "níngshì",
+    "m": "stare; gaze fixedly",
+    "lv": "7-9"
+  },
+  {
+    "k": "拧|nǐng",
+    "h": "拧",
+    "p": "nǐng",
+    "m": "twist; screw; turn",
+    "lv": "7-9"
+  },
+  {
+    "k": "宁可|nìngkě",
+    "h": "宁可",
+    "p": "nìngkě",
+    "m": "would rather; better",
+    "lv": "7-9"
+  },
+  {
+    "k": "宁愿|nìngyuàn",
+    "h": "宁愿",
+    "p": "nìngyuàn",
+    "m": "would rather; better",
+    "lv": "7-9"
+  },
+  {
+    "k": "纽带|niǔdài",
+    "h": "纽带",
+    "p": "niǔdài",
+    "m": "tie / bond",
+    "lv": "7-9"
+  },
+  {
+    "k": "纽扣|niǔkòu",
+    "h": "纽扣",
+    "p": "niǔkòu",
+    "m": "button / buckle",
+    "lv": "7-9"
+  },
+  {
+    "k": "扭曲|niǔqū",
+    "h": "扭曲",
+    "p": "niǔqū",
+    "m": "Distort / Twist",
+    "lv": "7-9"
+  },
+  {
+    "k": "扭头|niǔtóu",
+    "h": "扭头",
+    "p": "niǔtóu",
+    "m": "Turn one's head / Turn around",
+    "lv": "7-9"
+  },
+  {
+    "k": "扭转|niǔzhuǎn",
+    "h": "扭转",
+    "p": "niǔzhuǎn",
+    "m": "turn round; reverse",
+    "lv": "7-9"
+  },
+  {
+    "k": "农场|nóngchǎng",
+    "h": "农场",
+    "p": "nóngchǎng",
+    "m": "Farm",
+    "lv": "7-9"
+  },
+  {
+    "k": "农历|nónglì",
+    "h": "农历",
+    "p": "nónglì",
+    "m": "traditional Chinese calendar",
+    "lv": "7-9"
+  },
+  {
+    "k": "农民工|nóngmíngōng",
+    "h": "农民工",
+    "p": "nóngmíngōng",
+    "m": "Migrant worker",
+    "lv": "7-9"
+  },
+  {
+    "k": "浓缩|nóngsuō",
+    "h": "浓缩",
+    "p": "nóngsuō",
+    "m": "concentrate / condense",
+    "lv": "7-9"
+  },
+  {
+    "k": "浓郁|nóngyù",
+    "h": "浓郁",
+    "p": "nóngyù",
+    "m": "rich / strong",
+    "lv": "7-9"
+  },
+  {
+    "k": "浓重|nóngzhòng",
+    "h": "浓重",
+    "p": "nóngzhòng",
+    "m": "heavy / dense",
+    "lv": "7-9"
+  },
+  {
+    "k": "弄虚作假|nòngxū-zuòjiǎ",
+    "h": "弄虚作假",
+    "p": "nòngxū-zuòjiǎ",
+    "m": "deceive by false appearances; engage in fraud",
+    "lv": "7-9"
+  },
+  {
+    "k": "奴隶|núlì",
+    "h": "奴隶",
+    "p": "núlì",
+    "m": "slave",
+    "lv": "7-9"
+  },
+  {
+    "k": "暖烘烘|nuǎnhōnghōng",
+    "h": "暖烘烘",
+    "p": "nuǎnhōnghōng",
+    "m": "Warm",
+    "lv": "7-9"
+  },
+  {
+    "k": "挪|nuó",
+    "h": "挪",
+    "p": "nuó",
+    "m": "move; shift",
+    "lv": "7-9"
+  },
+  {
+    "k": "诺言|nuòyán",
+    "h": "诺言",
+    "p": "nuòyán",
+    "m": "Promise",
+    "lv": "7-9"
+  },
+  {
+    "k": "女方|nǚfāng",
+    "h": "女方",
+    "p": "nǚfāng",
+    "m": "the woman",
+    "lv": "7-9"
+  },
+  {
+    "k": "女婿|nǚxu",
+    "h": "女婿",
+    "p": "nǚxu",
+    "m": "Son-in-law",
+    "lv": "7-9"
+  },
+  {
+    "k": "虐待|nüèdài",
+    "h": "虐待",
+    "p": "nüèdài",
+    "m": "maltreat; ill-treat; tyrannise",
+    "lv": "7-9"
+  },
+  {
+    "k": "殴打|ōudǎ",
+    "h": "殴打",
+    "p": "ōudǎ",
+    "m": "beat up; hit",
+    "lv": "7-9"
+  },
+  {
+    "k": "呕吐|ǒutù",
+    "h": "呕吐",
+    "p": "ǒutù",
+    "m": "vomit; throw up; retch",
+    "lv": "7-9"
+  },
+  {
+    "k": "趴|pā",
+    "h": "趴",
+    "p": "pā",
+    "m": "lie on one's stomach",
+    "lv": "7-9"
+  },
+  {
+    "k": "拍板|pāibǎn",
+    "h": "拍板",
+    "p": "pāibǎn",
+    "m": "Bang the gavel / Reach an agreement",
+    "lv": "7-9"
+  },
+  {
+    "k": "拍卖|pāimài",
+    "h": "拍卖",
+    "p": "pāimài",
+    "m": "Auction / Sell at auction",
+    "lv": "7-9"
+  },
+  {
+    "k": "排查|páichá",
+    "h": "排查",
+    "p": "páichá",
+    "m": "investigate",
+    "lv": "7-9"
+  },
+  {
+    "k": "排斥|páichì",
+    "h": "排斥",
+    "p": "páichì",
+    "m": "repel; exclude; eject",
+    "lv": "7-9"
+  },
+  {
+    "k": "排行榜|páihángbǎng",
+    "h": "排行榜",
+    "p": "páihángbǎng",
+    "m": "ranking",
+    "lv": "7-9"
+  },
+  {
+    "k": "徘徊|páihuái",
+    "h": "徘徊",
+    "p": "páihuái",
+    "m": "pace up and down; linger; hesitate",
+    "lv": "7-9"
+  },
+  {
+    "k": "牌照|páizhào",
+    "h": "牌照",
+    "p": "páizhào",
+    "m": "license plate / permit",
+    "lv": "7-9"
+  },
+  {
+    "k": "派别|pàibié",
+    "h": "派别",
+    "p": "pàibié",
+    "m": "faction; category",
+    "lv": "7-9"
+  },
+  {
+    "k": "派遣|pàiqiǎn",
+    "h": "派遣",
+    "p": "pàiqiǎn",
+    "m": "send someone on mission; dispatch",
+    "lv": "7-9"
+  },
+  {
+    "k": "攀|pān",
+    "h": "攀",
+    "p": "pān",
+    "m": "Climb / Scale",
+    "lv": "7-9"
+  },
+  {
+    "k": "攀登|pāndēng",
+    "h": "攀登",
+    "p": "pāndēng",
+    "m": "climb; clamber; scale",
+    "lv": "7-9"
+  },
+  {
+    "k": "攀升|pānshēng",
+    "h": "攀升",
+    "p": "pānshēng",
+    "m": "Climb / Ascend",
+    "lv": "7-9"
+  },
+  {
+    "k": "盘算|pánsuan",
+    "h": "盘算",
+    "p": "pánsuan",
+    "m": "calculate / reckon",
+    "lv": "7-9"
+  },
+  {
+    "k": "盘旋|pánxuán",
+    "h": "盘旋",
+    "p": "pánxuán",
+    "m": "circle (around); spiral",
+    "lv": "7-9"
+  },
+  {
+    "k": "判|pàn",
+    "h": "判",
+    "p": "pàn",
+    "m": "judge",
+    "lv": "7-9"
+  },
+  {
+    "k": "盼|pàn",
+    "h": "盼",
+    "p": "pàn",
+    "m": "To hope for / To expect",
+    "lv": "7-9"
+  },
+  {
+    "k": "判处|pànchǔ",
+    "h": "判处",
+    "p": "pànchǔ",
+    "m": "Sentence / adjudicate",
+    "lv": "7-9"
+  },
+  {
+    "k": "判定|pàndìng",
+    "h": "判定",
+    "p": "pàndìng",
+    "m": "Determine / judgment",
+    "lv": "7-9"
+  },
+  {
+    "k": "判决|pànjué",
+    "h": "判决",
+    "p": "pànjué",
+    "m": "court decision; judgment",
+    "lv": "7-9"
+  },
+  {
+    "k": "叛逆|pànnì",
+    "h": "叛逆",
+    "p": "pànnì",
+    "m": "Rebel / rebellion",
+    "lv": "7-9"
+  },
+  {
+    "k": "旁人|pángrén",
+    "h": "旁人",
+    "p": "pángrén",
+    "m": "others",
+    "lv": "7-9"
+  },
+  {
+    "k": "螃蟹|pángxiè",
+    "h": "螃蟹",
+    "p": "pángxiè",
+    "m": "crab",
+    "lv": "7-9"
+  },
+  {
+    "k": "胖乎乎|pànghūhū",
+    "h": "胖乎乎",
+    "p": "pànghūhū",
+    "m": "chubby",
+    "lv": "7-9"
+  },
+  {
+    "k": "抛弃|pāoqì",
+    "h": "抛弃",
+    "p": "pāoqì",
+    "m": "throw away; abandon; forsake",
+    "lv": "7-9"
+  },
+  {
+    "k": "刨|páo",
+    "h": "刨",
+    "p": "páo",
+    "m": "Plane / Shave / Grind",
+    "lv": "7-9"
+  },
+  {
+    "k": "跑龙套|pǎo lóngtào",
+    "h": "跑龙套",
+    "p": "pǎo lóngtào",
+    "m": "Play a minor role / Be an extra",
+    "lv": "7-9"
+  },
+  {
+    "k": "炮|pào",
+    "h": "炮",
+    "p": "pào",
+    "m": "cannon",
+    "lv": "7-9"
+  },
+  {
+    "k": "泡沫|pàomò",
+    "h": "泡沫",
+    "p": "pàomò",
+    "m": "foam; froth",
+    "lv": "7-9"
+  },
+  {
+    "k": "胚胎|pēitāi",
+    "h": "胚胎",
+    "p": "pēitāi",
+    "m": "Embryo",
+    "lv": "7-9"
+  },
+  {
+    "k": "佩戴|pèidài",
+    "h": "佩戴",
+    "p": "pèidài",
+    "m": "wear",
+    "lv": "7-9"
+  },
+  {
+    "k": "配方|pèifāng",
+    "h": "配方",
+    "p": "pèifāng",
+    "m": "formulate ; formula",
+    "lv": "7-9"
+  },
+  {
+    "k": "配件|pèijiàn",
+    "h": "配件",
+    "p": "pèijiàn",
+    "m": "Spare parts / Accessories",
+    "lv": "7-9"
+  },
+  {
+    "k": "配角|pèijué",
+    "h": "配角",
+    "p": "pèijué",
+    "m": "supporting role",
+    "lv": "7-9"
+  },
+  {
+    "k": "配偶|pèi’ǒu",
+    "h": "配偶",
+    "p": "pèi’ǒu",
+    "m": "spouse; partner; mate",
+    "lv": "7-9"
+  },
+  {
+    "k": "配音|pèiyīn",
+    "h": "配音",
+    "p": "pèiyīn",
+    "m": "Dubbing / Voice-over",
+    "lv": "7-9"
+  },
+  {
+    "k": "配置|pèizhì",
+    "h": "配置",
+    "p": "pèizhì",
+    "m": "configure",
+    "lv": "7-9"
+  },
+  {
+    "k": "喷泉|pēnquán",
+    "h": "喷泉",
+    "p": "pēnquán",
+    "m": "Fountain",
+    "lv": "7-9"
+  },
+  {
+    "k": "盆地|péndì",
+    "h": "盆地",
+    "p": "péndì",
+    "m": "basin; saucer; bowl",
+    "lv": "7-9"
+  },
+  {
+    "k": "抨击|pēngjī",
+    "h": "抨击",
+    "p": "pēngjī",
+    "m": "Criticize / Attack verbally",
+    "lv": "7-9"
+  },
+  {
+    "k": "烹饪|pēngrèn",
+    "h": "烹饪",
+    "p": "pēngrèn",
+    "m": "cooking; culinary art",
+    "lv": "7-9"
+  },
+  {
+    "k": "烹调|pēngtiáo",
+    "h": "烹调",
+    "p": "pēngtiáo",
+    "m": "cooking / culinary",
+    "lv": "7-9"
+  },
+  {
+    "k": "棚|péng",
+    "h": "棚",
+    "p": "péng",
+    "m": "shed",
+    "lv": "7-9"
+  },
+  {
+    "k": "蓬勃|péngbó",
+    "h": "蓬勃",
+    "p": "péngbó",
+    "m": "Vigorous",
+    "lv": "7-9"
+  },
+  {
+    "k": "鹏程万里|péngchéng-wànlǐ",
+    "h": "鹏程万里",
+    "p": "péngchéng-wànlǐ",
+    "m": "to have a brilliant future; boundless prospects",
+    "lv": "7-9"
+  },
+  {
+    "k": "澎湃|péngpài",
+    "h": "澎湃",
+    "p": "péngpài",
+    "m": "surging",
+    "lv": "7-9"
+  },
+  {
+    "k": "膨胀|péngzhàng",
+    "h": "膨胀",
+    "p": "péngzhàng",
+    "m": "Expand",
+    "lv": "7-9"
+  },
+  {
+    "k": "捧场|pěngchǎng",
+    "h": "捧场",
+    "p": "pěngchǎng",
+    "m": "Applaud / Flatter",
+    "lv": "7-9"
+  },
+  {
+    "k": "碰钉子|pèng dīngzi",
+    "h": "碰钉子",
+    "p": "pèng dīngzi",
+    "m": "Run into obstacles / Hit a snag",
+    "lv": "7-9"
+  },
+  {
+    "k": "碰巧|pèngqiǎo",
+    "h": "碰巧",
+    "p": "pèngqiǎo",
+    "m": "happen to / by chance",
+    "lv": "7-9"
+  },
+  {
+    "k": "劈|pī",
+    "h": "劈",
+    "p": "pī",
+    "m": "split; chop; cleave",
+    "lv": "7-9"
+  },
+  {
+    "k": "批发|pīfā",
+    "h": "批发",
+    "p": "pīfā",
+    "m": "to sell wholesale; wholesale",
+    "lv": "7-9"
+  },
+  {
+    "k": "披露|pīlù",
+    "h": "披露",
+    "p": "pīlù",
+    "m": "Disclose / Reveal",
+    "lv": "7-9"
+  },
+  {
+    "k": "批判|pīpàn",
+    "h": "批判",
+    "p": "pīpàn",
+    "m": "criticise; repudiate; critique",
+    "lv": "7-9"
+  },
+  {
+    "k": "脾|pí",
+    "h": "脾",
+    "p": "pí",
+    "m": "Spleen",
+    "lv": "7-9"
+  },
+  {
+    "k": "疲惫|píbèi",
+    "h": "疲惫",
+    "p": "píbèi",
+    "m": "tired out; weary; exhausted",
+    "lv": "7-9"
+  },
+  {
+    "k": "皮革|pígé",
+    "h": "皮革",
+    "p": "pígé",
+    "m": "leather; hide",
+    "lv": "7-9"
+  },
+  {
+    "k": "疲倦|píjuàn",
+    "h": "疲倦",
+    "p": "píjuàn",
+    "m": "tired; weary; fatigued",
+    "lv": "7-9"
+  },
+  {
+    "k": "匹配|pǐpèi",
+    "h": "匹配",
+    "p": "pǐpèi",
+    "m": "Match / pair up",
+    "lv": "7-9"
+  },
+  {
+    "k": "屁股|pìgu",
+    "h": "屁股",
+    "p": "pìgu",
+    "m": "buttocks; bottom; behind",
+    "lv": "7-9"
+  },
+  {
+    "k": "僻静|pìjìng",
+    "h": "僻静",
+    "p": "pìjìng",
+    "m": "Secluded",
+    "lv": "7-9"
+  },
+  {
+    "k": "媲美|pìměi",
+    "h": "媲美",
+    "p": "pìměi",
+    "m": "Comparable",
+    "lv": "7-9"
+  },
+  {
+    "k": "譬如|pìrú",
+    "h": "譬如",
+    "p": "pìrú",
+    "m": "for example; for instance; such as",
+    "lv": "7-9"
+  },
+  {
+    "k": "偏|piān",
+    "h": "偏",
+    "p": "piān",
+    "m": "biased ; deviate . partially",
+    "lv": "7-9"
+  },
+  {
+    "k": "偏爱|piān’ài",
+    "h": "偏爱",
+    "p": "piān’ài",
+    "m": "prefer",
+    "lv": "7-9"
+  },
+  {
+    "k": "偏差|piānchā",
+    "h": "偏差",
+    "p": "piānchā",
+    "m": "deviation; offset; deflection",
+    "lv": "7-9"
+  },
+  {
+    "k": "篇幅|piānfú",
+    "h": "篇幅",
+    "p": "piānfú",
+    "m": "length (of a written work) / extent",
+    "lv": "7-9"
+  },
+  {
+    "k": "偏见|piānjiàn",
+    "h": "偏见",
+    "p": "piānjiàn",
+    "m": "prejudice; bias",
+    "lv": "7-9"
+  },
+  {
+    "k": "偏离|piānlí",
+    "h": "偏离",
+    "p": "piānlí",
+    "m": "deviate",
+    "lv": "7-9"
+  },
+  {
+    "k": "偏旁|piānpáng",
+    "h": "偏旁",
+    "p": "piānpáng",
+    "m": "radical",
+    "lv": "7-9"
+  },
+  {
+    "k": "偏僻|piānpì",
+    "h": "偏僻",
+    "p": "piānpì",
+    "m": "remote; out-of-the-way; far-off",
+    "lv": "7-9"
+  },
+  {
+    "k": "偏偏|piānpiān",
+    "h": "偏偏",
+    "p": "piānpiān",
+    "m": "deliberately; just; only",
+    "lv": "7-9"
+  },
+  {
+    "k": "偏向|piānxiàng",
+    "h": "偏向",
+    "p": "piānxiàng",
+    "m": "Bias towards",
+    "lv": "7-9"
+  },
+  {
+    "k": "偏远|piānyuǎn",
+    "h": "偏远",
+    "p": "piānyuǎn",
+    "m": "Remote",
+    "lv": "7-9"
+  },
+  {
+    "k": "片子|piānzi",
+    "h": "片子",
+    "p": "piānzi",
+    "m": "film / movie",
+    "lv": "7-9"
+  },
+  {
+    "k": "片段|piànduàn",
+    "h": "片段",
+    "p": "piànduàn",
+    "m": "segment / fragment",
+    "lv": "7-9"
+  },
+  {
+    "k": "漂泊|piāobó",
+    "h": "漂泊",
+    "p": "piāobó",
+    "m": "wander",
+    "lv": "7-9"
+  },
+  {
+    "k": "漂浮|piāofú",
+    "h": "漂浮",
+    "p": "piāofú",
+    "m": "float; superficial",
+    "lv": "7-9"
+  },
+  {
+    "k": "飘浮|piāofú",
+    "h": "飘浮",
+    "p": "piāofú",
+    "m": "float",
+    "lv": "7-9"
+  },
+  {
+    "k": "漂流|piāoliú",
+    "h": "漂流",
+    "p": "piāoliú",
+    "m": "drift",
+    "lv": "7-9"
+  },
+  {
+    "k": "飘扬|piāoyáng",
+    "h": "飘扬",
+    "p": "piāoyáng",
+    "m": "wave; flutter; fly",
+    "lv": "7-9"
+  },
+  {
+    "k": "票房|piàofáng",
+    "h": "票房",
+    "p": "piàofáng",
+    "m": "box office",
+    "lv": "7-9"
+  },
+  {
+    "k": "撇|piě",
+    "h": "撇",
+    "p": "piě",
+    "m": "to throw",
+    "lv": "7-9"
+  },
+  {
+    "k": "拼搏|pīnbó",
+    "h": "拼搏",
+    "p": "pīnbó",
+    "m": "go all out in work; combat",
+    "lv": "7-9"
+  },
+  {
+    "k": "拼接|pīnjiē",
+    "h": "拼接",
+    "p": "pīnjiē",
+    "m": "piece together",
+    "lv": "7-9"
+  },
+  {
+    "k": "拼命|pīnmìng",
+    "h": "拼命",
+    "p": "pīnmìng",
+    "m": "risk one's life; desperately",
+    "lv": "7-9"
+  },
+  {
+    "k": "贫乏|pínfá",
+    "h": "贫乏",
+    "p": "pínfá",
+    "m": "poor; meagre",
+    "lv": "7-9"
+  },
+  {
+    "k": "频频|pínpín",
+    "h": "频频",
+    "p": "pínpín",
+    "m": "Repeatedly / Frequently",
+    "lv": "7-9"
+  },
+  {
+    "k": "贫穷|pínqióng",
+    "h": "贫穷",
+    "p": "pínqióng",
+    "m": "Poor",
+    "lv": "7-9"
+  },
+  {
+    "k": "品德|pǐndé",
+    "h": "品德",
+    "p": "pǐndé",
+    "m": "moral character; morality",
+    "lv": "7-9"
+  },
+  {
+    "k": "品位|pǐnwèi",
+    "h": "品位",
+    "p": "pǐnwèi",
+    "m": "Taste / standard of quality",
+    "lv": "7-9"
+  },
+  {
+    "k": "品味|pǐnwèi",
+    "h": "品味",
+    "p": "pǐnwèi",
+    "m": "taste",
+    "lv": "7-9"
+  },
+  {
+    "k": "品行|pǐnxíng",
+    "h": "品行",
+    "p": "pǐnxíng",
+    "m": "Conduct / behavior",
+    "lv": "7-9"
+  },
+  {
+    "k": "聘|pìn",
+    "h": "聘",
+    "p": "pìn",
+    "m": "To employ / To engage",
+    "lv": "7-9"
+  },
+  {
+    "k": "聘任|pìnrèn",
+    "h": "聘任",
+    "p": "pìnrèn",
+    "m": "Appoint",
+    "lv": "7-9"
+  },
+  {
+    "k": "聘用|pìnyòng",
+    "h": "聘用",
+    "p": "pìnyòng",
+    "m": "Employ",
+    "lv": "7-9"
+  },
+  {
+    "k": "屏蔽|píngbì",
+    "h": "屏蔽",
+    "p": "píngbì",
+    "m": "block",
+    "lv": "7-9"
+  },
+  {
+    "k": "平淡|píngdàn",
+    "h": "平淡",
+    "p": "píngdàn",
+    "m": "Plain / Insipid",
+    "lv": "7-9"
+  },
+  {
+    "k": "评定|píngdìng",
+    "h": "评定",
+    "p": "píngdìng",
+    "m": "Evaluate",
+    "lv": "7-9"
+  },
+  {
+    "k": "平房|píngfáng",
+    "h": "平房",
+    "p": "píngfáng",
+    "m": "bungalow",
+    "lv": "7-9"
+  },
+  {
+    "k": "平和|pínghé",
+    "h": "平和",
+    "p": "pínghé",
+    "m": "Peaceful / Harmonious",
+    "lv": "7-9"
+  },
+  {
+    "k": "平价|píngjià",
+    "h": "平价",
+    "p": "píngjià",
+    "m": "Fair price",
+    "lv": "7-9"
+  },
+  {
+    "k": "瓶颈|píngjǐng",
+    "h": "瓶颈",
+    "p": "píngjǐng",
+    "m": "bottleneck",
+    "lv": "7-9"
+  },
+  {
+    "k": "平面|píngmiàn",
+    "h": "平面",
+    "p": "píngmiàn",
+    "m": "plane; flat surface",
+    "lv": "7-9"
+  },
+  {
+    "k": "评判|píngpàn",
+    "h": "评判",
+    "p": "píngpàn",
+    "m": "Judge",
+    "lv": "7-9"
+  },
+  {
+    "k": "平日|píngrì",
+    "h": "平日",
+    "p": "píngrì",
+    "m": "Usual days / Ordinary days",
+    "lv": "7-9"
+  },
+  {
+    "k": "评审|píngshěn",
+    "h": "评审",
+    "p": "píngshěn",
+    "m": "Review",
+    "lv": "7-9"
+  },
+  {
+    "k": "萍水相逢|píngshuǐ-xiāngféng",
+    "h": "萍水相逢",
+    "p": "píngshuǐ-xiāngféng",
+    "m": "Chance encounter / Meet by chance",
+    "lv": "7-9"
+  },
+  {
+    "k": "平坦|píngtǎn",
+    "h": "平坦",
+    "p": "píngtǎn",
+    "m": "even; smooth; level",
+    "lv": "7-9"
+  },
+  {
+    "k": "评委|píngwěi",
+    "h": "评委",
+    "p": "píngwěi",
+    "m": "Judge",
+    "lv": "7-9"
+  },
+  {
+    "k": "平稳|píngwěn",
+    "h": "平稳",
+    "p": "píngwěn",
+    "m": "stable",
+    "lv": "7-9"
+  },
+  {
+    "k": "平息|píngxī",
+    "h": "平息",
+    "p": "píngxī",
+    "m": "Quell / Calm down",
+    "lv": "7-9"
+  },
+  {
+    "k": "平行|píngxíng",
+    "h": "平行",
+    "p": "píngxíng",
+    "m": "parallel; on an equal footing",
+    "lv": "7-9"
+  },
+  {
+    "k": "平庸|píngyōng",
+    "h": "平庸",
+    "p": "píngyōng",
+    "m": "mediocre, common place",
+    "lv": "7-9"
+  },
+  {
+    "k": "平原|píngyuán",
+    "h": "平原",
+    "p": "píngyuán",
+    "m": "plain; flatlands",
+    "lv": "7-9"
+  },
+  {
+    "k": "屏障|píngzhàng",
+    "h": "屏障",
+    "p": "píngzhàng",
+    "m": "protective screen",
+    "lv": "7-9"
+  },
+  {
+    "k": "凭证|píngzhèng",
+    "h": "凭证",
+    "p": "píngzhèng",
+    "m": "Evidence",
+    "lv": "7-9"
+  },
+  {
+    "k": "颇|pō",
+    "h": "颇",
+    "p": "pō",
+    "m": "inclined to one side; oblique; quite",
+    "lv": "7-9"
+  },
+  {
+    "k": "泼冷水|pō lěngshuǐ",
+    "h": "泼冷水",
+    "p": "pō lěngshuǐ",
+    "m": "Pour cold water / Dampen enthusiasm",
+    "lv": "7-9"
+  },
+  {
+    "k": "破案|pò’àn",
+    "h": "破案",
+    "p": "pò’àn",
+    "m": "solve a case",
+    "lv": "7-9"
+  },
+  {
+    "k": "迫不及待|pòbùjídài",
+    "h": "迫不及待",
+    "p": "pòbùjídài",
+    "m": "unable to wait; impatient to",
+    "lv": "7-9"
+  },
+  {
+    "k": "破除|pòchú",
+    "h": "破除",
+    "p": "pòchú",
+    "m": "eliminate / abolish",
+    "lv": "7-9"
+  },
+  {
+    "k": "迫害|pòhài",
+    "h": "迫害",
+    "p": "pòhài",
+    "m": "persecute; oppress cruelly",
+    "lv": "7-9"
+  },
+  {
+    "k": "破解|pòjiě",
+    "h": "破解",
+    "p": "pòjiě",
+    "m": "crack / decipher / solve / decode",
+    "lv": "7-9"
+  },
+  {
+    "k": "破旧|pòjiù",
+    "h": "破旧",
+    "p": "pòjiù",
+    "m": "dilapidated / old / run-down",
+    "lv": "7-9"
+  },
+  {
+    "k": "破例|pòlì",
+    "h": "破例",
+    "p": "pòlì",
+    "m": "break a rule; make an exception",
+    "lv": "7-9"
+  },
+  {
+    "k": "魄力|pòlì",
+    "h": "魄力",
+    "p": "pòlì",
+    "m": "daring; courage",
+    "lv": "7-9"
+  },
+  {
+    "k": "破裂|pòliè",
+    "h": "破裂",
+    "p": "pòliè",
+    "m": "rupture / break / break / split",
+    "lv": "7-9"
+  },
+  {
+    "k": "破灭|pòmiè",
+    "h": "破灭",
+    "p": "pòmiè",
+    "m": "shatter / collapse / be shattered",
+    "lv": "7-9"
+  },
+  {
+    "k": "迫使|pòshǐ",
+    "h": "迫使",
+    "p": "pòshǐ",
+    "m": "Force",
+    "lv": "7-9"
+  },
+  {
+    "k": "破碎|pòsuì",
+    "h": "破碎",
+    "p": "pòsuì",
+    "m": "break / shatter",
+    "lv": "7-9"
+  },
+  {
+    "k": "扑克|pūkè",
+    "h": "扑克",
+    "p": "pūkè",
+    "m": "Poker (card game)",
+    "lv": "7-9"
+  },
+  {
+    "k": "铺路|pūlù",
+    "h": "铺路",
+    "p": "pūlù",
+    "m": "Pave the way",
+    "lv": "7-9"
+  },
+  {
+    "k": "扑面而来|pūmiàn’érlái",
+    "h": "扑面而来",
+    "p": "pūmiàn’érlái",
+    "m": "come rushing at one; come straight at one’s face",
+    "lv": "7-9"
+  },
+  {
+    "k": "菩萨|púsà",
+    "h": "菩萨",
+    "p": "púsà",
+    "m": "Bodhisattva",
+    "lv": "7-9"
+  },
+  {
+    "k": "谱|pǔ",
+    "h": "谱",
+    "p": "pǔ",
+    "m": "Spectrum / Chart / Genealogy",
+    "lv": "7-9"
+  },
+  {
+    "k": "朴实|pǔshí",
+    "h": "朴实",
+    "p": "pǔshí",
+    "m": "simple; plain",
+    "lv": "7-9"
+  },
+  {
+    "k": "瀑布|pùbù",
+    "h": "瀑布",
+    "p": "pùbù",
+    "m": "waterfall; falls",
+    "lv": "7-9"
+  },
+  {
+    "k": "沏|qī",
+    "h": "沏",
+    "p": "qī",
+    "m": "Brew / Infuse",
+    "lv": "7-9"
+  },
+  {
+    "k": "漆|qī",
+    "h": "漆",
+    "p": "qī",
+    "m": "Lacquer / Paint",
+    "lv": "7-9"
+  },
+  {
+    "k": "欺负|qīfu",
+    "h": "欺负",
+    "p": "qīfu",
+    "m": "browbeat; take advantage of; pick on",
+    "lv": "7-9"
+  },
+  {
+    "k": "漆黑|qīhēi",
+    "h": "漆黑",
+    "p": "qīhēi",
+    "m": "pitch-black",
+    "lv": "7-9"
+  },
+  {
+    "k": "凄凉|qīliáng",
+    "h": "凄凉",
+    "p": "qīliáng",
+    "m": "dreary; desolate; gloomy and forlorn",
+    "lv": "7-9"
+  },
+  {
+    "k": "期盼|qīpàn",
+    "h": "期盼",
+    "p": "qīpàn",
+    "m": "To look forward to / to hope for",
+    "lv": "7-9"
+  },
+  {
+    "k": "蹊跷|qīqiao",
+    "h": "蹊跷",
+    "p": "qīqiao",
+    "m": "suspicious; odd",
+    "lv": "7-9"
+  },
+  {
+    "k": "欺诈|qīzhà",
+    "h": "欺诈",
+    "p": "qīzhà",
+    "m": "To deceive / to defraud",
+    "lv": "7-9"
+  },
+  {
+    "k": "七嘴八舌|qīzuǐ-bāshé",
+    "h": "七嘴八舌",
+    "p": "qīzuǐ-bāshé",
+    "m": "everyone talking at once; noisy discussion",
+    "lv": "7-9"
+  },
+  {
+    "k": "祈祷|qídǎo",
+    "h": "祈祷",
+    "p": "qídǎo",
+    "m": "pray / prayer",
+    "lv": "7-9"
+  },
+  {
+    "k": "奇观|qíguān",
+    "h": "奇观",
+    "p": "qíguān",
+    "m": "wonder",
+    "lv": "7-9"
+  },
+  {
+    "k": "奇妙|qímiào",
+    "h": "奇妙",
+    "p": "qímiào",
+    "m": "marvellous; wonderful; intriguing",
+    "lv": "7-9"
+  },
+  {
+    "k": "旗袍|qípáo",
+    "h": "旗袍",
+    "p": "qípáo",
+    "m": "qipao; cheongsam",
+    "lv": "7-9"
+  },
+  {
+    "k": "崎岖|qíqū",
+    "h": "崎岖",
+    "p": "qíqū",
+    "m": "rough",
+    "lv": "7-9"
+  },
+  {
+    "k": "歧视|qíshì",
+    "h": "歧视",
+    "p": "qíshì",
+    "m": "discriminate against",
+    "lv": "7-9"
+  },
+  {
+    "k": "奇特|qítè",
+    "h": "奇特",
+    "p": "qítè",
+    "m": "Unique / peculiar",
+    "lv": "7-9"
+  },
+  {
+    "k": "齐心协力|qíxīn-xiélì",
+    "h": "齐心协力",
+    "p": "qíxīn-xiélì",
+    "m": "make a concerted effort",
+    "lv": "7-9"
+  },
+  {
+    "k": "旗帜|qízhì",
+    "h": "旗帜",
+    "p": "qízhì",
+    "m": "banner; flag; colours",
+    "lv": "7-9"
+  },
+  {
+    "k": "起步|qǐbù",
+    "h": "起步",
+    "p": "qǐbù",
+    "m": "Start",
+    "lv": "7-9"
+  },
+  {
+    "k": "起草|qǐcǎo",
+    "h": "起草",
+    "p": "qǐcǎo",
+    "m": "draft; draw up; write out",
+    "lv": "7-9"
+  },
+  {
+    "k": "启程|qǐchéng",
+    "h": "启程",
+    "p": "qǐchéng",
+    "m": "set out; start on a journey",
+    "lv": "7-9"
+  },
+  {
+    "k": "起程|qǐchéng",
+    "h": "起程",
+    "p": "qǐchéng",
+    "m": "Set off",
+    "lv": "7-9"
+  },
+  {
+    "k": "启迪|qǐdí",
+    "h": "启迪",
+    "p": "qǐdí",
+    "m": "Enlighten / inspire",
+    "lv": "7-9"
+  },
+  {
+    "k": "起伏|qǐfú",
+    "h": "起伏",
+    "p": "qǐfú",
+    "m": "rise and fall",
+    "lv": "7-9"
+  },
+  {
+    "k": "乞丐|qǐgài",
+    "h": "乞丐",
+    "p": "qǐgài",
+    "m": "beggar",
+    "lv": "7-9"
+  },
+  {
+    "k": "起哄|qǐhòng",
+    "h": "起哄",
+    "p": "qǐhòng",
+    "m": "gather together to stir up trouble",
+    "lv": "7-9"
+  },
+  {
+    "k": "起劲|qǐjìn",
+    "h": "起劲",
+    "p": "qǐjìn",
+    "m": "Energetic",
+    "lv": "7-9"
+  },
+  {
+    "k": "起码|qǐmǎ",
+    "h": "起码",
+    "p": "qǐmǎ",
+    "m": "elementary; rudimentary",
+    "lv": "7-9"
+  },
+  {
+    "k": "启蒙|qǐméng",
+    "h": "启蒙",
+    "p": "qǐméng",
+    "m": "enlightened",
+    "lv": "7-9"
+  },
+  {
+    "k": "起跑线|qǐpǎoxiàn",
+    "h": "起跑线",
+    "p": "qǐpǎoxiàn",
+    "m": "Starting line / Starting point",
+    "lv": "7-9"
+  },
+  {
+    "k": "乞求|qǐqiú",
+    "h": "乞求",
+    "p": "qǐqiú",
+    "m": "Beg",
+    "lv": "7-9"
+  },
+  {
+    "k": "起诉|qǐsù",
+    "h": "起诉",
+    "p": "qǐsù",
+    "m": "sue",
+    "lv": "7-9"
+  },
+  {
+    "k": "乞讨|qǐtǎo",
+    "h": "乞讨",
+    "p": "qǐtǎo",
+    "m": "Beg",
+    "lv": "7-9"
+  },
+  {
+    "k": "企图|qǐtú",
+    "h": "企图",
+    "p": "qǐtú",
+    "m": "attempt; seek; try",
+    "lv": "7-9"
+  },
+  {
+    "k": "启用|qǐyòng",
+    "h": "启用",
+    "p": "qǐyòng",
+    "m": "launch",
+    "lv": "7-9"
+  },
+  {
+    "k": "岂有此理|qǐyǒucǐlǐ",
+    "h": "岂有此理",
+    "p": "qǐyǒucǐlǐ",
+    "m": "there is no such a rule; absurd",
+    "lv": "7-9"
+  },
+  {
+    "k": "器材|qìcái",
+    "h": "器材",
+    "p": "qìcái",
+    "m": "equipment; material; apparatus",
+    "lv": "7-9"
+  },
+  {
+    "k": "气愤|qìfèn",
+    "h": "气愤",
+    "p": "qìfèn",
+    "m": "Indignant / angry",
+    "lv": "7-9"
+  },
+  {
+    "k": "器官|qìguān",
+    "h": "器官",
+    "p": "qìguān",
+    "m": "organ; apparatus",
+    "lv": "7-9"
+  },
+  {
+    "k": "气管|qìguǎn",
+    "h": "气管",
+    "p": "qìguǎn",
+    "m": "Trachea / windpipe",
+    "lv": "7-9"
+  },
+  {
+    "k": "契机|qìjī",
+    "h": "契机",
+    "p": "qìjī",
+    "m": "Opportunity / turning point",
+    "lv": "7-9"
+  },
+  {
+    "k": "迄今|qìjīn",
+    "h": "迄今",
+    "p": "qìjīn",
+    "m": "Up to now",
+    "lv": "7-9"
+  },
+  {
+    "k": "器具|qìjù",
+    "h": "器具",
+    "p": "qìjù",
+    "m": "utensil",
+    "lv": "7-9"
+  },
+  {
+    "k": "气流|qìliú",
+    "h": "气流",
+    "p": "qìliú",
+    "m": "airflow",
+    "lv": "7-9"
+  },
+  {
+    "k": "气馁|qìněi",
+    "h": "气馁",
+    "p": "qìněi",
+    "m": "Disheartened / discouraged",
+    "lv": "7-9"
+  },
+  {
+    "k": "气派|qìpài",
+    "h": "气派",
+    "p": "qìpài",
+    "m": "Demeanor / style",
+    "lv": "7-9"
+  },
+  {
+    "k": "气泡|qìpào",
+    "h": "气泡",
+    "p": "qìpào",
+    "m": "Air bubble / gas bubble",
+    "lv": "7-9"
+  },
+  {
+    "k": "气魄|qìpò",
+    "h": "气魄",
+    "p": "qìpò",
+    "m": "boldness of vision; daring; courage",
+    "lv": "7-9"
+  },
+  {
+    "k": "弃权|qìquán",
+    "h": "弃权",
+    "p": "qìquán",
+    "m": "abstain",
+    "lv": "7-9"
+  },
+  {
+    "k": "气色|qìsè",
+    "h": "气色",
+    "p": "qìsè",
+    "m": "complexion; colour",
+    "lv": "7-9"
+  },
+  {
+    "k": "气势|qìshì",
+    "h": "气势",
+    "p": "qìshì",
+    "m": "momentum; imposing manner",
+    "lv": "7-9"
+  },
+  {
+    "k": "气息|qìxī",
+    "h": "气息",
+    "p": "qìxī",
+    "m": "Breath / atmosphere",
+    "lv": "7-9"
+  },
+  {
+    "k": "气象|qìxiàng",
+    "h": "气象",
+    "p": "qìxiàng",
+    "m": "meteorology; atmosphere",
+    "lv": "7-9"
+  },
+  {
+    "k": "器械|qìxiè",
+    "h": "器械",
+    "p": "qìxiè",
+    "m": "Instrument / appliance",
+    "lv": "7-9"
+  },
+  {
+    "k": "气压|qìyā",
+    "h": "气压",
+    "p": "qìyā",
+    "m": "atmospheric pressure; gas pressure",
+    "lv": "7-9"
+  },
+  {
+    "k": "契约|qìyuē",
+    "h": "契约",
+    "p": "qìyuē",
+    "m": "Contract / agreement",
+    "lv": "7-9"
+  },
+  {
+    "k": "器重|qìzhòng",
+    "h": "器重",
+    "p": "qìzhòng",
+    "m": "think highly of",
+    "lv": "7-9"
+  },
+  {
+    "k": "掐|qiā",
+    "h": "掐",
+    "p": "qiā",
+    "m": "pinch; nip; clutch",
+    "lv": "7-9"
+  },
+  {
+    "k": "卡|qiǎ",
+    "h": "卡",
+    "p": "qiǎ",
+    "m": "Card / Block / Jam",
+    "lv": "7-9"
+  },
+  {
+    "k": "恰到好处|qiàdào-hǎochù",
+    "h": "恰到好处",
+    "p": "qiàdào-hǎochù",
+    "m": "just right; exactly appropriate",
+    "lv": "7-9"
+  },
+  {
+    "k": "恰巧|qiàqiǎo",
+    "h": "恰巧",
+    "p": "qiàqiǎo",
+    "m": "fortunately; as chance would have it",
+    "lv": "7-9"
+  },
+  {
+    "k": "恰如其分|qiàrú-qífèn",
+    "h": "恰如其分",
+    "p": "qiàrú-qífèn",
+    "m": "Appropriately",
+    "lv": "7-9"
+  },
+  {
+    "k": "洽谈|qiàtán",
+    "h": "洽谈",
+    "p": "qiàtán",
+    "m": "hold talks; negotiate",
+    "lv": "7-9"
+  },
+  {
+    "k": "迁|qiān",
+    "h": "迁",
+    "p": "qiān",
+    "m": "To move / To shift / To transfer",
+    "lv": "7-9"
+  },
+  {
+    "k": "千变万化|qiānbiàn-wànhuà",
+    "h": "千变万化",
+    "p": "qiānbiàn-wànhuà",
+    "m": "ever-changing / myriad changes",
+    "lv": "7-9"
+  },
+  {
+    "k": "牵扯|qiānchě",
+    "h": "牵扯",
+    "p": "qiānchě",
+    "m": "involve; implicate; drag into",
+    "lv": "7-9"
+  },
+  {
+    "k": "千方百计|qiānfāng-bǎijì",
+    "h": "千方百计",
+    "p": "qiānfāng-bǎijì",
+    "m": "make every effort",
+    "lv": "7-9"
+  },
+  {
+    "k": "牵挂|qiānguà",
+    "h": "牵挂",
+    "p": "qiānguà",
+    "m": "worry about / be concerned about",
+    "lv": "7-9"
+  },
+  {
+    "k": "迁就|qiānjiù",
+    "h": "迁就",
+    "p": "qiānjiù",
+    "m": "yield to; give in to",
+    "lv": "7-9"
+  },
+  {
+    "k": "千军万马|qiānjūn-wànmǎ",
+    "h": "千军万马",
+    "p": "qiānjūn-wànmǎ",
+    "m": "a formidable army",
+    "lv": "7-9"
+  },
+  {
+    "k": "千钧一发|qiānjūn-yífà",
+    "h": "千钧一发",
+    "p": "qiānjūn-yífà",
+    "m": "at a critical juncture",
+    "lv": "7-9"
+  },
+  {
+    "k": "牵涉|qiānshè",
+    "h": "牵涉",
+    "p": "qiānshè",
+    "m": "involve / implicate",
+    "lv": "7-9"
+  },
+  {
+    "k": "签署|qiānshǔ",
+    "h": "签署",
+    "p": "qiānshǔ",
+    "m": "sign (an agreement)",
+    "lv": "7-9"
+  },
+  {
+    "k": "牵头|qiāntóu",
+    "h": "牵头",
+    "p": "qiāntóu",
+    "m": "take the lead / head",
+    "lv": "7-9"
+  },
+  {
+    "k": "迁徙|qiānxǐ",
+    "h": "迁徙",
+    "p": "qiānxǐ",
+    "m": "move; migrate",
+    "lv": "7-9"
+  },
+  {
+    "k": "谦逊|qiānxùn",
+    "h": "谦逊",
+    "p": "qiānxùn",
+    "m": "modest; unassuming",
+    "lv": "7-9"
+  },
+  {
+    "k": "迁移|qiānyí",
+    "h": "迁移",
+    "p": "qiānyí",
+    "m": "Migrate",
+    "lv": "7-9"
+  },
+  {
+    "k": "签约|qiānyuē",
+    "h": "签约",
+    "p": "qiānyuē",
+    "m": "sign a contract",
+    "lv": "7-9"
+  },
+  {
+    "k": "牵制|qiānzhì",
+    "h": "牵制",
+    "p": "qiānzhì",
+    "m": "pin down; tie up",
+    "lv": "7-9"
+  },
+  {
+    "k": "千姿百态|qiānzī-bǎitài",
+    "h": "千姿百态",
+    "p": "qiānzī-bǎitài",
+    "m": "various forms",
+    "lv": "7-9"
+  },
+  {
+    "k": "前辈|qiánbèi",
+    "h": "前辈",
+    "p": "qiánbèi",
+    "m": "Senior / elder",
+    "lv": "7-9"
+  },
+  {
+    "k": "钱财|qiáncái",
+    "h": "钱财",
+    "p": "qiáncái",
+    "m": "Money / Wealth",
+    "lv": "7-9"
+  },
+  {
+    "k": "前程|qiánchéng",
+    "h": "前程",
+    "p": "qiánchéng",
+    "m": "future",
+    "lv": "7-9"
+  },
+  {
+    "k": "虔诚|qiánchéng",
+    "h": "虔诚",
+    "p": "qiánchéng",
+    "m": "Devout",
+    "lv": "7-9"
+  },
+  {
+    "k": "潜伏|qiánfú",
+    "h": "潜伏",
+    "p": "qiánfú",
+    "m": "lurk",
+    "lv": "7-9"
+  },
+  {
+    "k": "前赴后继|qiánfù-hòujì",
+    "h": "前赴后继",
+    "p": "qiánfù-hòujì",
+    "m": "advance in succession",
+    "lv": "7-9"
+  },
+  {
+    "k": "潜能|qiánnéng",
+    "h": "潜能",
+    "p": "qiánnéng",
+    "m": "potential / capability",
+    "lv": "7-9"
+  },
+  {
+    "k": "前任|qiánrèn",
+    "h": "前任",
+    "p": "qiánrèn",
+    "m": "Former position holder / predecessor",
+    "lv": "7-9"
+  },
+  {
+    "k": "潜入|qiánrù",
+    "h": "潜入",
+    "p": "qiánrù",
+    "m": "sneak into",
+    "lv": "7-9"
+  },
+  {
+    "k": "潜水|qiánshuǐ",
+    "h": "潜水",
+    "p": "qiánshuǐ",
+    "m": "go under water; dive; ground water",
+    "lv": "7-9"
+  },
+  {
+    "k": "前所未有|qiánsuǒwèiyǒu",
+    "h": "前所未有",
+    "p": "qiánsuǒwèiyǒu",
+    "m": "unprecedented / never before",
+    "lv": "7-9"
+  },
+  {
+    "k": "前台|qiántái",
+    "h": "前台",
+    "p": "qiántái",
+    "m": "Front desk / reception",
+    "lv": "7-9"
+  },
+  {
+    "k": "潜艇|qiántǐng",
+    "h": "潜艇",
+    "p": "qiántǐng",
+    "m": "submarine",
+    "lv": "7-9"
+  },
+  {
+    "k": "前无古人|qiánwúgǔrén",
+    "h": "前无古人",
+    "p": "qiánwúgǔrén",
+    "m": "unprecedented / no predecessors",
+    "lv": "7-9"
+  },
+  {
+    "k": "前夕|qiánxī",
+    "h": "前夕",
+    "p": "qiánxī",
+    "m": "Eve / the day before",
+    "lv": "7-9"
+  },
+  {
+    "k": "前线|qiánxiàn",
+    "h": "前线",
+    "p": "qiánxiàn",
+    "m": "Frontline / battlefront",
+    "lv": "7-9"
+  },
+  {
+    "k": "潜心|qiánxīn",
+    "h": "潜心",
+    "p": "qiánxīn",
+    "m": "concentrate on",
+    "lv": "7-9"
+  },
+  {
+    "k": "前沿|qiányán",
+    "h": "前沿",
+    "p": "qiányán",
+    "m": "Forefront / cutting edge",
+    "lv": "7-9"
+  },
+  {
+    "k": "潜移默化|qiányí-mòhuà",
+    "h": "潜移默化",
+    "p": "qiányí-mòhuà",
+    "m": "exert a subtle, lasting influence",
+    "lv": "7-9"
+  },
+  {
+    "k": "潜在|qiánzài",
+    "h": "潜在",
+    "p": "qiánzài",
+    "m": "potential / latent",
+    "lv": "7-9"
+  },
+  {
+    "k": "浅显|qiǎnxiǎn",
+    "h": "浅显",
+    "p": "qiǎnxiǎn",
+    "m": "simple",
+    "lv": "7-9"
+  },
+  {
+    "k": "谴责|qiǎnzé",
+    "h": "谴责",
+    "p": "qiǎnzé",
+    "m": "condemn; blame; denounce",
+    "lv": "7-9"
+  },
+  {
+    "k": "欠缺|qiànquē",
+    "h": "欠缺",
+    "p": "qiànquē",
+    "m": "Deficiency / lack",
+    "lv": "7-9"
+  },
+  {
+    "k": "欠条|qiàntiáo",
+    "h": "欠条",
+    "p": "qiàntiáo",
+    "m": "IOU / promissory note",
+    "lv": "7-9"
+  },
+  {
+    "k": "歉意|qiànyì",
+    "h": "歉意",
+    "p": "qiànyì",
+    "m": "Apology / regret",
+    "lv": "7-9"
+  },
+  {
+    "k": "呛|qiāng",
+    "h": "呛",
+    "p": "qiāng",
+    "m": "to choke on food or drink",
+    "lv": "7-9"
+  },
+  {
+    "k": "腔|qiāng",
+    "h": "腔",
+    "p": "qiāng",
+    "m": "Cavity / Hollow",
+    "lv": "7-9"
+  },
+  {
+    "k": "枪毙|qiāngbì",
+    "h": "枪毙",
+    "p": "qiāngbì",
+    "m": "To execute by shooting",
+    "lv": "7-9"
+  },
+  {
+    "k": "强盗|qiángdào",
+    "h": "强盗",
+    "p": "qiángdào",
+    "m": "robber",
+    "lv": "7-9"
+  },
+  {
+    "k": "强加|qiángjiā",
+    "h": "强加",
+    "p": "qiángjiā",
+    "m": "Impose / Enforce",
+    "lv": "7-9"
+  },
+  {
+    "k": "强劲|qiángjìng",
+    "h": "强劲",
+    "p": "qiángjìng",
+    "m": "strong; powerful",
+    "lv": "7-9"
+  },
+  {
+    "k": "强势|qiángshì",
+    "h": "强势",
+    "p": "qiángshì",
+    "m": "dominance",
+    "lv": "7-9"
+  },
+  {
+    "k": "强项|qiángxiàng",
+    "h": "强项",
+    "p": "qiángxiàng",
+    "m": "Strong point / Forte",
+    "lv": "7-9"
+  },
+  {
+    "k": "强行|qiángxíng",
+    "h": "强行",
+    "p": "qiángxíng",
+    "m": "By force / Coercively",
+    "lv": "7-9"
+  },
+  {
+    "k": "强硬|qiángyìng",
+    "h": "强硬",
+    "p": "qiángyìng",
+    "m": "Tough / Unyielding",
+    "lv": "7-9"
+  },
+  {
+    "k": "强占|qiángzhàn",
+    "h": "强占",
+    "p": "qiángzhàn",
+    "m": "Seize / Occupy forcibly",
+    "lv": "7-9"
+  },
+  {
+    "k": "强制|qiángzhì",
+    "h": "强制",
+    "p": "qiángzhì",
+    "m": "force; compel; coerce",
+    "lv": "7-9"
+  },
+  {
+    "k": "抢夺|qiǎngduó",
+    "h": "抢夺",
+    "p": "qiǎngduó",
+    "m": "Snatch / Seize",
+    "lv": "7-9"
+  },
+  {
+    "k": "抢劫|qiǎngjié",
+    "h": "抢劫",
+    "p": "qiǎngjié",
+    "m": "to rob; to commit robbery",
+    "lv": "7-9"
+  },
+  {
+    "k": "抢眼|qiǎngyǎn",
+    "h": "抢眼",
+    "p": "qiǎngyǎn",
+    "m": "Eye-catching / Conspicuous",
+    "lv": "7-9"
+  },
+  {
+    "k": "呛|qiàng",
+    "h": "呛",
+    "p": "qiàng",
+    "m": "to choke; to irritate the throat",
+    "lv": "7-9"
+  },
+  {
+    "k": "敲诈|qiāozhà",
+    "h": "敲诈",
+    "p": "qiāozhà",
+    "m": "To blackmail / to extort",
+    "lv": "7-9"
+  },
+  {
+    "k": "憔悴|qiáocuì",
+    "h": "憔悴",
+    "p": "qiáocuì",
+    "m": "haggard",
+    "lv": "7-9"
+  },
+  {
+    "k": "巧合|qiǎohé",
+    "h": "巧合",
+    "p": "qiǎohé",
+    "m": "Coincidence / Accidental",
+    "lv": "7-9"
+  },
+  {
+    "k": "撬|qiào",
+    "h": "撬",
+    "p": "qiào",
+    "m": "Pry / Lever",
+    "lv": "7-9"
+  },
+  {
+    "k": "翘|qiào",
+    "h": "翘",
+    "p": "qiào",
+    "m": "stick up; bend upwards; curl up",
+    "lv": "7-9"
+  },
+  {
+    "k": "窍门|qiàomén",
+    "h": "窍门",
+    "p": "qiàomén",
+    "m": "a trick",
+    "lv": "7-9"
+  },
+  {
+    "k": "切除|qiēchú",
+    "h": "切除",
+    "p": "qiēchú",
+    "m": "Excise",
+    "lv": "7-9"
+  },
+  {
+    "k": "切磋|qiēcuō",
+    "h": "切磋",
+    "p": "qiēcuō",
+    "m": "learn from each other",
+    "lv": "7-9"
+  },
+  {
+    "k": "切割|qiēgē",
+    "h": "切割",
+    "p": "qiēgē",
+    "m": "Cut",
+    "lv": "7-9"
+  },
+  {
+    "k": "切换|qiēhuàn",
+    "h": "切换",
+    "p": "qiēhuàn",
+    "m": "switch",
+    "lv": "7-9"
+  },
+  {
+    "k": "且|qiě",
+    "h": "且",
+    "p": "qiě",
+    "m": "Moreover / Also / Yet",
+    "lv": "7-9"
+  },
+  {
+    "k": "锲而不舍|qiè’érbùshě",
+    "h": "锲而不舍",
+    "p": "qiè’érbùshě",
+    "m": "persevere; keep working at it",
+    "lv": "7-9"
+  },
+  {
+    "k": "切忌|qièjì",
+    "h": "切忌",
+    "p": "qièjì",
+    "m": "avoid",
+    "lv": "7-9"
+  },
+  {
+    "k": "切记|qièjì",
+    "h": "切记",
+    "p": "qièjì",
+    "m": "keep in mind",
+    "lv": "7-9"
+  },
+  {
+    "k": "窃取|qièqǔ",
+    "h": "窃取",
+    "p": "qièqǔ",
+    "m": "steal / pilfer",
+    "lv": "7-9"
+  },
+  {
+    "k": "切身|qièshēn",
+    "h": "切身",
+    "p": "qièshēn",
+    "m": "Personal",
+    "lv": "7-9"
+  },
+  {
+    "k": "惬意|qièyì",
+    "h": "惬意",
+    "p": "qièyì",
+    "m": "comfortable",
+    "lv": "7-9"
+  },
+  {
+    "k": "侵犯|qīnfàn",
+    "h": "侵犯",
+    "p": "qīnfàn",
+    "m": "encroach on; infringe upon",
+    "lv": "7-9"
+  },
+  {
+    "k": "侵害|qīnhài",
+    "h": "侵害",
+    "p": "qīnhài",
+    "m": "Infringe upon",
+    "lv": "7-9"
+  },
+  {
+    "k": "亲和力|qīnhélì",
+    "h": "亲和力",
+    "p": "qīnhélì",
+    "m": "Affinity / Compatibility",
+    "lv": "7-9"
+  },
+  {
+    "k": "亲近|qīnjìn",
+    "h": "亲近",
+    "p": "qīnjìn",
+    "m": "Close",
+    "lv": "7-9"
+  },
+  {
+    "k": "侵略|qīnlüè",
+    "h": "侵略",
+    "p": "qīnlüè",
+    "m": "invade; aggress",
+    "lv": "7-9"
+  },
+  {
+    "k": "钦佩|qīnpèi",
+    "h": "钦佩",
+    "p": "qīnpèi",
+    "m": "admire; respect; think highly of",
+    "lv": "7-9"
+  },
+  {
+    "k": "侵权|qīnquán",
+    "h": "侵权",
+    "p": "qīnquán",
+    "m": "Infringement",
+    "lv": "7-9"
+  },
+  {
+    "k": "亲热|qīnrè",
+    "h": "亲热",
+    "p": "qīnrè",
+    "m": "warm; affectionate",
+    "lv": "7-9"
+  },
+  {
+    "k": "亲身|qīnshēn",
+    "h": "亲身",
+    "p": "qīnshēn",
+    "m": "Personally",
+    "lv": "7-9"
+  },
+  {
+    "k": "亲生|qīnshēng",
+    "h": "亲生",
+    "p": "qīnshēng",
+    "m": "Biological",
+    "lv": "7-9"
+  },
+  {
+    "k": "亲手|qīnshǒu",
+    "h": "亲手",
+    "p": "qīnshǒu",
+    "m": "Personally",
+    "lv": "7-9"
+  },
+  {
+    "k": "亲眼|qīnyǎn",
+    "h": "亲眼",
+    "p": "qīnyǎn",
+    "m": "with one's own eyes",
+    "lv": "7-9"
+  },
+  {
+    "k": "侵占|qīnzhàn",
+    "h": "侵占",
+    "p": "qīnzhàn",
+    "m": "Encroach on",
+    "lv": "7-9"
+  },
+  {
+    "k": "勤工俭学|qíngōng-jiǎnxué",
+    "h": "勤工俭学",
+    "p": "qíngōng-jiǎnxué",
+    "m": "work-study; earn money to support one's studies",
+    "lv": "7-9"
+  },
+  {
+    "k": "勤俭|qínjiǎn",
+    "h": "勤俭",
+    "p": "qínjiǎn",
+    "m": "hardworking and thrifty",
+    "lv": "7-9"
+  },
+  {
+    "k": "勤快|qínkuai",
+    "h": "勤快",
+    "p": "qínkuai",
+    "m": "Diligent and quick / industrious",
+    "lv": "7-9"
+  },
+  {
+    "k": "琴棋书画|qín-qí-shū-huà",
+    "h": "琴棋书画",
+    "p": "qín-qí-shū-huà",
+    "m": "the traditional arts of music, chess, calligraphy and painting",
+    "lv": "7-9"
+  },
+  {
+    "k": "寝室|qǐnshì",
+    "h": "寝室",
+    "p": "qǐnshì",
+    "m": "Dormitory / Bedroom",
+    "lv": "7-9"
+  },
+  {
+    "k": "清澈|qīngchè",
+    "h": "清澈",
+    "p": "qīngchè",
+    "m": "clear; limpid",
+    "lv": "7-9"
+  },
+  {
+    "k": "清除|qīngchú",
+    "h": "清除",
+    "p": "qīngchú",
+    "m": "clean up; purge; reset",
+    "lv": "7-9"
+  },
+  {
+    "k": "清脆|qīngcuì",
+    "h": "清脆",
+    "p": "qīngcuì",
+    "m": "crisp / crunchy",
+    "lv": "7-9"
+  },
+  {
+    "k": "清单|qīngdān",
+    "h": "清单",
+    "p": "qīngdān",
+    "m": "list / inventory",
+    "lv": "7-9"
+  },
+  {
+    "k": "倾倒|qīngdǎo",
+    "h": "倾倒",
+    "p": "qīngdǎo",
+    "m": "dump",
+    "lv": "7-9"
+  },
+  {
+    "k": "轻而易举|qīng’éryìjǔ",
+    "h": "轻而易举",
+    "p": "qīng’éryìjǔ",
+    "m": "Easy / Effortless",
+    "lv": "7-9"
+  },
+  {
+    "k": "倾家荡产|qīngjiā-dàngchǎn",
+    "h": "倾家荡产",
+    "p": "qīngjiā-dàngchǎn",
+    "m": "lose everything / be ruined",
+    "lv": "7-9"
+  },
+  {
+    "k": "清静|qīngjìng",
+    "h": "清静",
+    "p": "qīngjìng",
+    "m": "quiet / silent",
+    "lv": "7-9"
+  },
+  {
+    "k": "青睐|qīnglài",
+    "h": "青睐",
+    "p": "qīnglài",
+    "m": "favor",
+    "lv": "7-9"
+  },
+  {
+    "k": "清凉|qīngliáng",
+    "h": "清凉",
+    "p": "qīngliáng",
+    "m": "cool / refreshing",
+    "lv": "7-9"
+  },
+  {
+    "k": "轻蔑|qīngmiè",
+    "h": "轻蔑",
+    "p": "qīngmiè",
+    "m": "Disdain",
+    "lv": "7-9"
+  },
+  {
+    "k": "轻视|qīngshì",
+    "h": "轻视",
+    "p": "qīngshì",
+    "m": "despise; look down on",
+    "lv": "7-9"
+  },
+  {
+    "k": "倾诉|qīngsù",
+    "h": "倾诉",
+    "p": "qīngsù",
+    "m": "Pour out",
+    "lv": "7-9"
+  },
+  {
+    "k": "青铜器|qīngtóngqì",
+    "h": "青铜器",
+    "p": "qīngtóngqì",
+    "m": "bronze ware",
+    "lv": "7-9"
+  },
+  {
+    "k": "轻微|qīngwēi",
+    "h": "轻微",
+    "p": "qīngwēi",
+    "m": "Slight",
+    "lv": "7-9"
+  },
+  {
+    "k": "倾销|qīngxiāo",
+    "h": "倾销",
+    "p": "qīngxiāo",
+    "m": "Dumping",
+    "lv": "7-9"
+  },
+  {
+    "k": "倾斜|qīngxié",
+    "h": "倾斜",
+    "p": "qīngxié",
+    "m": "bias; tilt; lean",
+    "lv": "7-9"
+  },
+  {
+    "k": "清新|qīngxīn",
+    "h": "清新",
+    "p": "qīngxīn",
+    "m": "fresh / refreshing",
+    "lv": "7-9"
+  },
+  {
+    "k": "轻型|qīngxíng",
+    "h": "轻型",
+    "p": "qīngxíng",
+    "m": "Light type",
+    "lv": "7-9"
+  },
+  {
+    "k": "情报|qíngbào",
+    "h": "情报",
+    "p": "qíngbào",
+    "m": "intelligence; information",
+    "lv": "7-9"
+  },
+  {
+    "k": "情不自禁|qíngbúzìjīn",
+    "h": "情不自禁",
+    "p": "qíngbúzìjīn",
+    "m": "unable to restrain oneself",
+    "lv": "7-9"
+  },
+  {
+    "k": "情调|qíngdiào",
+    "h": "情调",
+    "p": "qíngdiào",
+    "m": "Sentiment / Atmosphere",
+    "lv": "7-9"
+  },
+  {
+    "k": "情怀|qínghuái",
+    "h": "情怀",
+    "p": "qínghuái",
+    "m": "Feelings / Sentiments",
+    "lv": "7-9"
+  },
+  {
+    "k": "情结|qíngjié",
+    "h": "情结",
+    "p": "qíngjié",
+    "m": "Emotion / Sentiment",
+    "lv": "7-9"
+  },
+  {
+    "k": "情境|qíngjìng",
+    "h": "情境",
+    "p": "qíngjìng",
+    "m": "context",
+    "lv": "7-9"
+  },
+  {
+    "k": "情理|qínglǐ",
+    "h": "情理",
+    "p": "qínglǐ",
+    "m": "reason; sense",
+    "lv": "7-9"
+  },
+  {
+    "k": "情侣|qínglǚ",
+    "h": "情侣",
+    "p": "qínglǚ",
+    "m": "Couple / Lovers",
+    "lv": "7-9"
+  },
+  {
+    "k": "情人|qíngrén",
+    "h": "情人",
+    "p": "qíngrén",
+    "m": "Lover / Sweetheart",
+    "lv": "7-9"
+  },
+  {
+    "k": "情商|qíngshāng",
+    "h": "情商",
+    "p": "qíngshāng",
+    "m": "emotional intelligence",
+    "lv": "7-9"
+  },
+  {
+    "k": "情谊|qíngyì",
+    "h": "情谊",
+    "p": "qíngyì",
+    "m": "Friendship / Affection",
+    "lv": "7-9"
+  },
+  {
+    "k": "情愿|qíngyuàn",
+    "h": "情愿",
+    "p": "qíngyuàn",
+    "m": "Be willing to / Preferably",
+    "lv": "7-9"
+  },
+  {
+    "k": "请柬|qǐngjiǎn",
+    "h": "请柬",
+    "p": "qǐngjiǎn",
+    "m": "invitation card",
+    "lv": "7-9"
+  },
+  {
+    "k": "请示|qǐngshì",
+    "h": "请示",
+    "p": "qǐngshì",
+    "m": "request/ask for instructions",
+    "lv": "7-9"
+  },
+  {
+    "k": "请帖|qǐngtiě",
+    "h": "请帖",
+    "p": "qǐngtiě",
+    "m": "invitation (card)",
+    "lv": "7-9"
+  },
+  {
+    "k": "庆典|qìngdiǎn",
+    "h": "庆典",
+    "p": "qìngdiǎn",
+    "m": "Celebration / Ceremony",
+    "lv": "7-9"
+  },
+  {
+    "k": "庆贺|qìnghè",
+    "h": "庆贺",
+    "p": "qìnghè",
+    "m": "Congratulate / Celebrate",
+    "lv": "7-9"
+  },
+  {
+    "k": "庆幸|qìngxìng",
+    "h": "庆幸",
+    "p": "qìngxìng",
+    "m": "feel fortunate; be thankful",
+    "lv": "7-9"
+  },
+  {
+    "k": "丘陵|qiūlíng",
+    "h": "丘陵",
+    "p": "qiūlíng",
+    "m": "hills",
+    "lv": "7-9"
+  },
+  {
+    "k": "囚犯|qiúfàn",
+    "h": "囚犯",
+    "p": "qiúfàn",
+    "m": "Prisoner / convict",
+    "lv": "7-9"
+  },
+  {
+    "k": "求同存异|qiútóng-cúnyì",
+    "h": "求同存异",
+    "p": "qiútóng-cúnyì",
+    "m": "seek common ground while reserving differences",
+    "lv": "7-9"
+  },
+  {
+    "k": "求学|qiúxué",
+    "h": "求学",
+    "p": "qiúxué",
+    "m": "To seek knowledge / to study",
+    "lv": "7-9"
+  },
+  {
+    "k": "求医|qiúyī",
+    "h": "求医",
+    "p": "qiúyī",
+    "m": "To seek medical treatment",
+    "lv": "7-9"
+  },
+  {
+    "k": "求证|qiúzhèng",
+    "h": "求证",
+    "p": "qiúzhèng",
+    "m": "To seek evidence / to verify",
+    "lv": "7-9"
+  },
+  {
+    "k": "驱动|qūdòng",
+    "h": "驱动",
+    "p": "qūdòng",
+    "m": "Drive / Propel",
+    "lv": "7-9"
+  },
+  {
+    "k": "屈服|qūfú",
+    "h": "屈服",
+    "p": "qūfú",
+    "m": "surrender; yield",
+    "lv": "7-9"
+  },
+  {
+    "k": "区间|qūjiān",
+    "h": "区间",
+    "p": "qūjiān",
+    "m": "range",
+    "lv": "7-9"
+  },
+  {
+    "k": "区区|qūqū",
+    "h": "区区",
+    "p": "qūqū",
+    "m": "minor",
+    "lv": "7-9"
+  },
+  {
+    "k": "曲线|qūxiàn",
+    "h": "曲线",
+    "p": "qūxiàn",
+    "m": "Curve / arc",
+    "lv": "7-9"
+  },
+  {
+    "k": "趋于|qūyú",
+    "h": "趋于",
+    "p": "qūyú",
+    "m": "Tend to",
+    "lv": "7-9"
+  },
+  {
+    "k": "曲折|qūzhé",
+    "h": "曲折",
+    "p": "qūzhé",
+    "m": "circuitous; intricate; tortuous",
+    "lv": "7-9"
+  },
+  {
+    "k": "驱逐|qūzhú",
+    "h": "驱逐",
+    "p": "qūzhú",
+    "m": "drive out; expel; banish",
+    "lv": "7-9"
+  },
+  {
+    "k": "取材|qǔcái",
+    "h": "取材",
+    "p": "qǔcái",
+    "m": "draw materials from",
+    "lv": "7-9"
+  },
+  {
+    "k": "取缔|qǔdì",
+    "h": "取缔",
+    "p": "qǔdì",
+    "m": "ban; prohibit; forbid",
+    "lv": "7-9"
+  },
+  {
+    "k": "取而代之|qǔ’érdàizhī",
+    "h": "取而代之",
+    "p": "qǔ’érdàizhī",
+    "m": "replace / substitute",
+    "lv": "7-9"
+  },
+  {
+    "k": "取经|qǔjīng",
+    "h": "取经",
+    "p": "qǔjīng",
+    "m": "journey to obtain Buddhist scriptures",
+    "lv": "7-9"
+  },
+  {
+    "k": "取决|qǔjué",
+    "h": "取决",
+    "p": "qǔjué",
+    "m": "depend on",
+    "lv": "7-9"
+  },
+  {
+    "k": "取暖|qǔnuǎn",
+    "h": "取暖",
+    "p": "qǔnuǎn",
+    "m": "Keep warm / warm oneself",
+    "lv": "7-9"
+  },
+  {
+    "k": "取胜|qǔshèng",
+    "h": "取胜",
+    "p": "qǔshèng",
+    "m": "Win / be victorious",
+    "lv": "7-9"
+  },
+  {
+    "k": "取笑|qǔxiào",
+    "h": "取笑",
+    "p": "qǔxiào",
+    "m": "Tease / make fun of",
+    "lv": "7-9"
+  },
+  {
+    "k": "曲艺|qǔyì",
+    "h": "曲艺",
+    "p": "qǔyì",
+    "m": "Chinese folk art forms",
+    "lv": "7-9"
+  },
+  {
+    "k": "去除|qùchú",
+    "h": "去除",
+    "p": "qùchú",
+    "m": "Remove / eliminate",
+    "lv": "7-9"
+  },
+  {
+    "k": "去处|qùchù",
+    "h": "去处",
+    "p": "qùchù",
+    "m": "Place to go / destination",
+    "lv": "7-9"
+  },
+  {
+    "k": "去向|qùxiàng",
+    "h": "去向",
+    "p": "qùxiàng",
+    "m": "Whereabouts / destination",
+    "lv": "7-9"
+  },
+  {
+    "k": "圈套|quāntào",
+    "h": "圈套",
+    "p": "quāntào",
+    "m": "snare; trap",
+    "lv": "7-9"
+  },
+  {
+    "k": "圈子|quānzi",
+    "h": "圈子",
+    "p": "quānzi",
+    "m": "Circle / group",
+    "lv": "7-9"
+  },
+  {
+    "k": "拳|quán",
+    "h": "拳",
+    "p": "quán",
+    "m": "Fist / Boxing",
+    "lv": "7-9"
+  },
+  {
+    "k": "全方位|quánfāngwèi",
+    "h": "全方位",
+    "p": "quánfāngwèi",
+    "m": "All-round / Comprehensive",
+    "lv": "7-9"
+  },
+  {
+    "k": "权衡|quánhéng",
+    "h": "权衡",
+    "p": "quánhéng",
+    "m": "judge; weigh and consider",
+    "lv": "7-9"
+  },
+  {
+    "k": "拳击|quánjī",
+    "h": "拳击",
+    "p": "quánjī",
+    "m": "boxing",
+    "lv": "7-9"
+  },
+  {
+    "k": "全局|quánjú",
+    "h": "全局",
+    "p": "quánjú",
+    "m": "situation as a whole",
+    "lv": "7-9"
+  },
+  {
+    "k": "全力以赴|quánlìyǐfù",
+    "h": "全力以赴",
+    "p": "quánlìyǐfù",
+    "m": "devote every effort to",
+    "lv": "7-9"
+  },
+  {
+    "k": "全能|quánnéng",
+    "h": "全能",
+    "p": "quánnéng",
+    "m": "Omnipotent",
+    "lv": "7-9"
+  },
+  {
+    "k": "全身心|quánshēnxīn",
+    "h": "全身心",
+    "p": "quánshēnxīn",
+    "m": "wholeheartedly",
+    "lv": "7-9"
+  },
+  {
+    "k": "诠释|quánshì",
+    "h": "诠释",
+    "p": "quánshì",
+    "m": "interpret",
+    "lv": "7-9"
+  },
+  {
+    "k": "拳头|quántóu",
+    "h": "拳头",
+    "p": "quántóu",
+    "m": "fist",
+    "lv": "7-9"
+  },
+  {
+    "k": "权威|quánwēi",
+    "h": "权威",
+    "p": "quánwēi",
+    "m": "authority",
+    "lv": "7-9"
+  },
+  {
+    "k": "权限|quánxiàn",
+    "h": "权限",
+    "p": "quánxiàn",
+    "m": "authority",
+    "lv": "7-9"
+  },
+  {
+    "k": "全心全意|quánxīn-quányì",
+    "h": "全心全意",
+    "p": "quánxīn-quányì",
+    "m": "wholeheartedly; with all one’s heart",
+    "lv": "7-9"
+  },
+  {
+    "k": "权益|quányì",
+    "h": "权益",
+    "p": "quányì",
+    "m": "Rights and interests",
+    "lv": "7-9"
+  },
+  {
+    "k": "劝告|quàngào",
+    "h": "劝告",
+    "p": "quàngào",
+    "m": "Advise / counsel",
+    "lv": "7-9"
+  },
+  {
+    "k": "劝说|quànshuō",
+    "h": "劝说",
+    "p": "quànshuō",
+    "m": "Persuade / convince",
+    "lv": "7-9"
+  },
+  {
+    "k": "劝阻|quànzǔ",
+    "h": "劝阻",
+    "p": "quànzǔ",
+    "m": "Dissuade / discourage",
+    "lv": "7-9"
+  },
+  {
+    "k": "缺口|quēkǒu",
+    "h": "缺口",
+    "p": "quēkǒu",
+    "m": "breach; gap; loophole",
+    "lv": "7-9"
+  },
+  {
+    "k": "缺失|quēshī",
+    "h": "缺失",
+    "p": "quēshī",
+    "m": "Deficiency / Lack",
+    "lv": "7-9"
+  },
+  {
+    "k": "缺席|quēxí",
+    "h": "缺席",
+    "p": "quēxí",
+    "m": "absent",
+    "lv": "7-9"
+  },
+  {
+    "k": "瘸|qué",
+    "h": "瘸",
+    "p": "qué",
+    "m": "be lame; limp",
+    "lv": "7-9"
+  },
+  {
+    "k": "确切|quèqiè",
+    "h": "确切",
+    "p": "quèqiè",
+    "m": "definite; exact; precise",
+    "lv": "7-9"
+  },
+  {
+    "k": "确信|quèxìn",
+    "h": "确信",
+    "p": "quèxìn",
+    "m": "be firmly convinced; be sure",
+    "lv": "7-9"
+  },
+  {
+    "k": "确凿|quèzáo",
+    "h": "确凿",
+    "p": "quèzáo",
+    "m": "definite / irrefutable",
+    "lv": "7-9"
+  },
+  {
+    "k": "确诊|quèzhěn",
+    "h": "确诊",
+    "p": "quèzhěn",
+    "m": "confirm a diagnosis",
+    "lv": "7-9"
+  },
+  {
+    "k": "燃放|ránfàng",
+    "h": "燃放",
+    "p": "ránfàng",
+    "m": "set off (fireworks) / detonate",
+    "lv": "7-9"
+  },
+  {
+    "k": "燃气|ránqì",
+    "h": "燃气",
+    "p": "ránqì",
+    "m": "natural gas",
+    "lv": "7-9"
+  },
+  {
+    "k": "燃油|rányóu",
+    "h": "燃油",
+    "p": "rányóu",
+    "m": "fuel oil",
+    "lv": "7-9"
+  },
+  {
+    "k": "嚷|rǎng",
+    "h": "嚷",
+    "p": "rǎng",
+    "m": "to shout; blurt out; make a noise",
+    "lv": "7-9"
+  },
+  {
+    "k": "让步|ràngbù",
+    "h": "让步",
+    "p": "ràngbù",
+    "m": "to concede; compromise",
+    "lv": "7-9"
+  },
+  {
+    "k": "饶|ráo",
+    "h": "饶",
+    "p": "ráo",
+    "m": "To spare / To forgive",
+    "lv": "7-9"
+  },
+  {
+    "k": "饶恕|ráoshù",
+    "h": "饶恕",
+    "p": "ráoshù",
+    "m": "forgive; pardon; excuse",
+    "lv": "7-9"
+  },
+  {
+    "k": "扰乱|rǎoluàn",
+    "h": "扰乱",
+    "p": "rǎoluàn",
+    "m": "harass; disturb; cause havoc",
+    "lv": "7-9"
+  },
+  {
+    "k": "绕行|ràoxíng",
+    "h": "绕行",
+    "p": "ràoxíng",
+    "m": "detour / bypass",
+    "lv": "7-9"
+  },
+  {
+    "k": "绕远儿|ràoyuǎnr",
+    "h": "绕远儿",
+    "p": "ràoyuǎnr",
+    "m": "to take a longer route; out of the way",
+    "lv": "7-9"
+  },
+  {
+    "k": "惹|rě",
+    "h": "惹",
+    "p": "rě",
+    "m": "Provoke / Irritate",
+    "lv": "7-9"
+  },
+  {
+    "k": "热潮|rècháo",
+    "h": "热潮",
+    "p": "rècháo",
+    "m": "upsurge / tide of fervor",
+    "lv": "7-9"
+  },
+  {
+    "k": "热带|rèdài",
+    "h": "热带",
+    "p": "rèdài",
+    "m": "tropical",
+    "lv": "7-9"
+  },
+  {
+    "k": "热泪盈眶|rèlèi-yíngkuàng",
+    "h": "热泪盈眶",
+    "p": "rèlèi-yíngkuàng",
+    "m": "tears welled up in one's eyes",
+    "lv": "7-9"
+  },
+  {
+    "k": "热腾腾|rèténgténg",
+    "h": "热腾腾",
+    "p": "rèténgténg",
+    "m": "Steaming hot / Boiling hot",
+    "lv": "7-9"
+  },
+  {
+    "k": "热销|rèxiāo",
+    "h": "热销",
+    "p": "rèxiāo",
+    "m": "sell well",
+    "lv": "7-9"
+  },
+  {
+    "k": "热衷|rèzhōng",
+    "h": "热衷",
+    "p": "rèzhōng",
+    "m": "to be fond of / keen on",
+    "lv": "7-9"
+  },
+  {
+    "k": "仁慈|réncí",
+    "h": "仁慈",
+    "p": "réncí",
+    "m": "benevolent; merciful; kind",
+    "lv": "7-9"
+  },
+  {
+    "k": "人次|réncì",
+    "h": "人次",
+    "p": "réncì",
+    "m": "Person-time",
+    "lv": "7-9"
+  },
+  {
+    "k": "人道|réndào",
+    "h": "人道",
+    "p": "réndào",
+    "m": "humanity; human sympathy",
+    "lv": "7-9"
+  },
+  {
+    "k": "人格|réngé",
+    "h": "人格",
+    "p": "réngé",
+    "m": "personality; character",
+    "lv": "7-9"
+  },
+  {
+    "k": "人间|rénjiān",
+    "h": "人间",
+    "p": "rénjiān",
+    "m": "the (human) world",
+    "lv": "7-9"
+  },
+  {
+    "k": "人品|rénpǐn",
+    "h": "人品",
+    "p": "rénpǐn",
+    "m": "Character",
+    "lv": "7-9"
+  },
+  {
+    "k": "人气|rénqì",
+    "h": "人气",
+    "p": "rénqì",
+    "m": "Popularity",
+    "lv": "7-9"
+  },
+  {
+    "k": "人情|rénqíng",
+    "h": "人情",
+    "p": "rénqíng",
+    "m": "Human feelings",
+    "lv": "7-9"
+  },
+  {
+    "k": "人权|rénquán",
+    "h": "人权",
+    "p": "rénquán",
+    "m": "human rights",
+    "lv": "7-9"
+  },
+  {
+    "k": "人身|rénshēn",
+    "h": "人身",
+    "p": "rénshēn",
+    "m": "Personal",
+    "lv": "7-9"
+  },
+  {
+    "k": "人手|rénshǒu",
+    "h": "人手",
+    "p": "rénshǒu",
+    "m": "Manpower",
+    "lv": "7-9"
+  },
+  {
+    "k": "人文|rénwén",
+    "h": "人文",
+    "p": "rénwén",
+    "m": "Humanities",
+    "lv": "7-9"
+  },
+  {
+    "k": "人性|rénxìng",
+    "h": "人性",
+    "p": "rénxìng",
+    "m": "human feelings; reason",
+    "lv": "7-9"
+  },
+  {
+    "k": "人选|rénxuǎn",
+    "h": "人选",
+    "p": "rénxuǎn",
+    "m": "Candidate",
+    "lv": "7-9"
+  },
+  {
+    "k": "人缘儿|rényuánr",
+    "h": "人缘儿",
+    "p": "rényuánr",
+    "m": "Personal connections / Popularity",
+    "lv": "7-9"
+  },
+  {
+    "k": "人造|rénzào",
+    "h": "人造",
+    "p": "rénzào",
+    "m": "Artificial",
+    "lv": "7-9"
+  },
+  {
+    "k": "人质|rénzhì",
+    "h": "人质",
+    "p": "rénzhì",
+    "m": "hostage",
+    "lv": "7-9"
+  },
+  {
+    "k": "忍耐|rěnnài",
+    "h": "忍耐",
+    "p": "rěnnài",
+    "m": "be patient; endure",
+    "lv": "7-9"
+  },
+  {
+    "k": "忍心|rěnxīn",
+    "h": "忍心",
+    "p": "rěnxīn",
+    "m": "have the heart to; bear to",
+    "lv": "7-9"
+  },
+  {
+    "k": "任|rèn",
+    "h": "任",
+    "p": "rèn",
+    "m": "appoint ; no matter",
+    "lv": "7-9"
+  },
+  {
+    "k": "任命|rènmìng",
+    "h": "任命",
+    "p": "rènmìng",
+    "m": "appoint; commission; designate",
+    "lv": "7-9"
+  },
+  {
+    "k": "任期|rènqī",
+    "h": "任期",
+    "p": "rènqī",
+    "m": "Term of office",
+    "lv": "7-9"
+  },
+  {
+    "k": "任性|rènxìng",
+    "h": "任性",
+    "p": "rènxìng",
+    "m": "capricious; willful",
+    "lv": "7-9"
+  },
+  {
+    "k": "韧性|rènxìng",
+    "h": "韧性",
+    "p": "rènxìng",
+    "m": "Tenacity / Toughness",
+    "lv": "7-9"
+  },
+  {
+    "k": "任意|rènyì",
+    "h": "任意",
+    "p": "rènyì",
+    "m": "wantonly; wilfully",
+    "lv": "7-9"
+  },
+  {
+    "k": "认证|rènzhèng",
+    "h": "认证",
+    "p": "rènzhèng",
+    "m": "Authenticate",
+    "lv": "7-9"
+  },
+  {
+    "k": "任职|rènzhí",
+    "h": "任职",
+    "p": "rènzhí",
+    "m": "Serve as",
+    "lv": "7-9"
+  },
+  {
+    "k": "任重道远|rènzhòng-dàoyuǎn",
+    "h": "任重道远",
+    "p": "rènzhòng-dàoyuǎn",
+    "m": "a heavy responsibility and a long road ahead",
+    "lv": "7-9"
+  },
+  {
+    "k": "日程|rìchéng",
+    "h": "日程",
+    "p": "rìchéng",
+    "m": "schedule; agenda",
+    "lv": "7-9"
+  },
+  {
+    "k": "日复一日|rìfùyírì",
+    "h": "日复一日",
+    "p": "rìfùyírì",
+    "m": "day after day / day in and day out",
+    "lv": "7-9"
+  },
+  {
+    "k": "日趋|rìqū",
+    "h": "日趋",
+    "p": "rìqū",
+    "m": "Increasingly / day by day",
+    "lv": "7-9"
+  },
+  {
+    "k": "日新月异|rìxīn-yuèyì",
+    "h": "日新月异",
+    "p": "rìxīn-yuèyì",
+    "m": "changing rapidly",
+    "lv": "7-9"
+  },
+  {
+    "k": "融|róng",
+    "h": "融",
+    "p": "róng",
+    "m": "To melt / Fuse",
+    "lv": "7-9"
+  },
+  {
+    "k": "容光焕发|róngguāng-huànfā",
+    "h": "容光焕发",
+    "p": "róngguāng-huànfā",
+    "m": "radiant and full of energy",
+    "lv": "7-9"
+  },
+  {
+    "k": "荣获|rónghuò",
+    "h": "荣获",
+    "p": "rónghuò",
+    "m": "Be awarded",
+    "lv": "7-9"
+  },
+  {
+    "k": "溶解|róngjiě",
+    "h": "溶解",
+    "p": "róngjiě",
+    "m": "dissolve; solution",
+    "lv": "7-9"
+  },
+  {
+    "k": "容貌|róngmào",
+    "h": "容貌",
+    "p": "róngmào",
+    "m": "appearance; looks",
+    "lv": "7-9"
+  },
+  {
+    "k": "容纳|róngnà",
+    "h": "容纳",
+    "p": "róngnà",
+    "m": "hold; contain; accommodate",
+    "lv": "7-9"
+  },
+  {
+    "k": "容器|róngqì",
+    "h": "容器",
+    "p": "róngqì",
+    "m": "container; holder; pack",
+    "lv": "7-9"
+  },
+  {
+    "k": "融洽|róngqià",
+    "h": "融洽",
+    "p": "róngqià",
+    "m": "harmonious; on friendly terms",
+    "lv": "7-9"
+  },
+  {
+    "k": "容忍|róngrěn",
+    "h": "容忍",
+    "p": "róngrěn",
+    "m": "tolerate; put up with",
+    "lv": "7-9"
+  },
+  {
+    "k": "荣幸|róngxìng",
+    "h": "荣幸",
+    "p": "róngxìng",
+    "m": "honoured",
+    "lv": "7-9"
+  },
+  {
+    "k": "容许|róngxǔ",
+    "h": "容许",
+    "p": "róngxǔ",
+    "m": "Permit / Allow",
+    "lv": "7-9"
+  },
+  {
+    "k": "容颜|róngyán",
+    "h": "容颜",
+    "p": "róngyán",
+    "m": "Appearance / Looks",
+    "lv": "7-9"
+  },
+  {
+    "k": "荣耀|róngyào",
+    "h": "荣耀",
+    "p": "róngyào",
+    "m": "glorious",
+    "lv": "7-9"
+  },
+  {
+    "k": "融资|róngzī",
+    "h": "融资",
+    "p": "róngzī",
+    "m": "finance ; financing",
+    "lv": "7-9"
+  },
+  {
+    "k": "冗长|rǒngcháng",
+    "h": "冗长",
+    "p": "rǒngcháng",
+    "m": "Lengthy",
+    "lv": "7-9"
+  },
+  {
+    "k": "揉|róu",
+    "h": "揉",
+    "p": "róu",
+    "m": "rub",
+    "lv": "7-9"
+  },
+  {
+    "k": "柔和|róuhé",
+    "h": "柔和",
+    "p": "róuhé",
+    "m": "soft; gentle; mild",
+    "lv": "7-9"
+  },
+  {
+    "k": "如痴如醉|rúchī-rúzuì",
+    "h": "如痴如醉",
+    "p": "rúchī-rúzuì",
+    "m": "be obsessed with",
+    "lv": "7-9"
+  },
+  {
+    "k": "如期|rúqī",
+    "h": "如期",
+    "p": "rúqī",
+    "m": "as scheduled",
+    "lv": "7-9"
+  },
+  {
+    "k": "如实|rúshí",
+    "h": "如实",
+    "p": "rúshí",
+    "m": "Truthfully / as it is",
+    "lv": "7-9"
+  },
+  {
+    "k": "如一|rúyī",
+    "h": "如一",
+    "p": "rúyī",
+    "m": "remain the same",
+    "lv": "7-9"
+  },
+  {
+    "k": "如意|rúyì",
+    "h": "如意",
+    "p": "rúyì",
+    "m": "As one wishes / satisfactory",
+    "lv": "7-9"
+  },
+  {
+    "k": "如愿以偿|rúyuànyǐcháng",
+    "h": "如愿以偿",
+    "p": "rúyuànyǐcháng",
+    "m": "get one’s wish; have a wish fulfilled",
+    "lv": "7-9"
+  },
+  {
+    "k": "乳制品|rǔzhìpǐn",
+    "h": "乳制品",
+    "p": "rǔzhìpǐn",
+    "m": "dairy product",
+    "lv": "7-9"
+  },
+  {
+    "k": "入场|rùchǎng",
+    "h": "入场",
+    "p": "rùchǎng",
+    "m": "Enter a venue",
+    "lv": "7-9"
+  },
+  {
+    "k": "入场券|rùchǎngquàn",
+    "h": "入场券",
+    "p": "rùchǎngquàn",
+    "m": "Admission ticket",
+    "lv": "7-9"
+  },
+  {
+    "k": "入侵|rùqīn",
+    "h": "入侵",
+    "p": "rùqīn",
+    "m": "Invade",
+    "lv": "7-9"
+  },
+  {
+    "k": "入手|rùshǒu",
+    "h": "入手",
+    "p": "rùshǒu",
+    "m": "Get started",
+    "lv": "7-9"
+  },
+  {
+    "k": "软弱|ruǎnruò",
+    "h": "软弱",
+    "p": "ruǎnruò",
+    "m": "Weak",
+    "lv": "7-9"
+  },
+  {
+    "k": "软实力|ruǎnshílì",
+    "h": "软实力",
+    "p": "ruǎnshílì",
+    "m": "Soft power",
+    "lv": "7-9"
+  },
+  {
+    "k": "瑞雪|ruìxuě",
+    "h": "瑞雪",
+    "p": "ruìxuě",
+    "m": "snowfall / auspicious snow",
+    "lv": "7-9"
+  },
+  {
+    "k": "润|rùn",
+    "h": "润",
+    "p": "rùn",
+    "m": "Moist / Moisturize / Smooth",
+    "lv": "7-9"
+  },
+  {
+    "k": "若|ruò",
+    "h": "若",
+    "p": "ruò",
+    "m": "if",
+    "lv": "7-9"
+  },
+  {
+    "k": "若干|ruògān",
+    "h": "若干",
+    "p": "ruògān",
+    "m": "a certain number or amount",
+    "lv": "7-9"
+  },
+  {
+    "k": "弱势|ruòshì",
+    "h": "弱势",
+    "p": "ruòshì",
+    "m": "Weak position / Weakness",
+    "lv": "7-9"
+  },
+  {
+    "k": "若是|ruòshì",
+    "h": "若是",
+    "p": "ruòshì",
+    "m": "if",
+    "lv": "7-9"
+  },
+  {
+    "k": "弱项|ruòxiàng",
+    "h": "弱项",
+    "p": "ruòxiàng",
+    "m": "weakness",
+    "lv": "7-9"
+  },
+  {
+    "k": "撒|sā",
+    "h": "撒",
+    "p": "sā",
+    "m": "to let go, to release one's grip",
+    "lv": "7-9"
+  },
+  {
+    "k": "撒谎|sāhuǎng",
+    "h": "撒谎",
+    "p": "sāhuǎng",
+    "m": "tell a lie; make up a story",
+    "lv": "7-9"
+  },
+  {
+    "k": "赛|sài",
+    "h": "赛",
+    "p": "sài",
+    "m": "compete",
+    "lv": "7-9"
+  },
+  {
+    "k": "赛车|sàichē",
+    "h": "赛车",
+    "p": "sàichē",
+    "m": "Race car",
+    "lv": "7-9"
+  },
+  {
+    "k": "赛季|sàijì",
+    "h": "赛季",
+    "p": "sàijì",
+    "m": "season",
+    "lv": "7-9"
+  },
+  {
+    "k": "赛跑|sàipǎo",
+    "h": "赛跑",
+    "p": "sàipǎo",
+    "m": "Race",
+    "lv": "7-9"
+  },
+  {
+    "k": "三番五次|sānfān-wǔcì",
+    "h": "三番五次",
+    "p": "sānfān-wǔcì",
+    "m": "Repeatedly / Over and over again",
+    "lv": "7-9"
+  },
+  {
+    "k": "三角|sānjiǎo",
+    "h": "三角",
+    "p": "sānjiǎo",
+    "m": "Triangle / triangular",
+    "lv": "7-9"
+  },
+  {
+    "k": "三维|sānwéi",
+    "h": "三维",
+    "p": "sānwéi",
+    "m": "Three-dimensional",
+    "lv": "7-9"
+  },
+  {
+    "k": "散布|sànbù",
+    "h": "散布",
+    "p": "sànbù",
+    "m": "go for a walk",
+    "lv": "7-9"
+  },
+  {
+    "k": "散落|sànluò",
+    "h": "散落",
+    "p": "sànluò",
+    "m": "scatter",
+    "lv": "7-9"
+  },
+  {
+    "k": "桑拿|sāngná",
+    "h": "桑拿",
+    "p": "sāngná",
+    "m": "Sauna",
+    "lv": "7-9"
+  },
+  {
+    "k": "嗓音|sǎngyīn",
+    "h": "嗓音",
+    "p": "sǎngyīn",
+    "m": "voice",
+    "lv": "7-9"
+  },
+  {
+    "k": "丧生|sàngshēng",
+    "h": "丧生",
+    "p": "sàngshēng",
+    "m": "Die",
+    "lv": "7-9"
+  },
+  {
+    "k": "骚乱|sāoluàn",
+    "h": "骚乱",
+    "p": "sāoluàn",
+    "m": "Riot / Turmoil",
+    "lv": "7-9"
+  },
+  {
+    "k": "骚扰|sāorǎo",
+    "h": "骚扰",
+    "p": "sāorǎo",
+    "m": "to disturb",
+    "lv": "7-9"
+  },
+  {
+    "k": "扫除|sǎochú",
+    "h": "扫除",
+    "p": "sǎochú",
+    "m": "Sweep away / Eliminate",
+    "lv": "7-9"
+  },
+  {
+    "k": "扫墓|sǎomù",
+    "h": "扫墓",
+    "p": "sǎomù",
+    "m": "Sweep tombs / Visit graves",
+    "lv": "7-9"
+  },
+  {
+    "k": "扫兴|sǎoxìng",
+    "h": "扫兴",
+    "p": "sǎoxìng",
+    "m": "Disappointment / Ruin the fun",
+    "lv": "7-9"
+  },
+  {
+    "k": "嫂子|sǎozi",
+    "h": "嫂子",
+    "p": "sǎozi",
+    "m": "sister-in-law [elder brother's wife]",
+    "lv": "7-9"
+  },
+  {
+    "k": "扫帚|sàozhou",
+    "h": "扫帚",
+    "p": "sàozhou",
+    "m": "broom",
+    "lv": "7-9"
+  },
+  {
+    "k": "僧人|sēngrén",
+    "h": "僧人",
+    "p": "sēngrén",
+    "m": "Monk",
+    "lv": "7-9"
+  },
+  {
+    "k": "纱|shā",
+    "h": "纱",
+    "p": "shā",
+    "m": "Gauze / Muslin",
+    "lv": "7-9"
+  },
+  {
+    "k": "杀毒|shādú",
+    "h": "杀毒",
+    "p": "shādú",
+    "m": "kill viruses",
+    "lv": "7-9"
+  },
+  {
+    "k": "杀害|shāhài",
+    "h": "杀害",
+    "p": "shāhài",
+    "m": "To kill / to murder",
+    "lv": "7-9"
+  },
+  {
+    "k": "沙龙|shālóng",
+    "h": "沙龙",
+    "p": "shālóng",
+    "m": "salon / gathering",
+    "lv": "7-9"
+  },
+  {
+    "k": "杀手|shāshǒu",
+    "h": "杀手",
+    "p": "shāshǒu",
+    "m": "Killer / assassin",
+    "lv": "7-9"
+  },
+  {
+    "k": "沙滩|shātān",
+    "h": "沙滩",
+    "p": "shātān",
+    "m": "beach",
+    "lv": "7-9"
+  },
+  {
+    "k": "傻瓜|shǎguā",
+    "h": "傻瓜",
+    "p": "shǎguā",
+    "m": "Fool",
+    "lv": "7-9"
+  },
+  {
+    "k": "筛|shāi",
+    "h": "筛",
+    "p": "shāi",
+    "m": "To sift / To sieve",
+    "lv": "7-9"
+  },
+  {
+    "k": "筛查|shāichá",
+    "h": "筛查",
+    "p": "shāichá",
+    "m": "screen",
+    "lv": "7-9"
+  },
+  {
+    "k": "山川|shānchuān",
+    "h": "山川",
+    "p": "shānchuān",
+    "m": "Mountains and rivers / Scenery",
+    "lv": "7-9"
+  },
+  {
+    "k": "煽动|shāndòng",
+    "h": "煽动",
+    "p": "shāndòng",
+    "m": "incite / instigate",
+    "lv": "7-9"
+  },
+  {
+    "k": "山谷|shāngǔ",
+    "h": "山谷",
+    "p": "shāngǔ",
+    "m": "valley",
+    "lv": "7-9"
+  },
+  {
+    "k": "山岭|shānlǐng",
+    "h": "山岭",
+    "p": "shānlǐng",
+    "m": "Mountain ridge / Mountain peak",
+    "lv": "7-9"
+  },
+  {
+    "k": "山脉|shānmài",
+    "h": "山脉",
+    "p": "shānmài",
+    "m": "mountain range",
+    "lv": "7-9"
+  },
+  {
+    "k": "山寨|shānzhài",
+    "h": "山寨",
+    "p": "shānzhài",
+    "m": "mountain stronghold; counterfeit or imitation (attributive)",
+    "lv": "7-9"
+  },
+  {
+    "k": "闪烁|shǎnshuò",
+    "h": "闪烁",
+    "p": "shǎnshuò",
+    "m": "twinkle; glimmer; glisten",
+    "lv": "7-9"
+  },
+  {
+    "k": "善|shàn",
+    "h": "善",
+    "p": "shàn",
+    "m": "Good / Kind / Benevolent",
+    "lv": "7-9"
+  },
+  {
+    "k": "膳食|shànshí",
+    "h": "膳食",
+    "p": "shànshí",
+    "m": "Diet",
+    "lv": "7-9"
+  },
+  {
+    "k": "赡养|shànyǎng",
+    "h": "赡养",
+    "p": "shànyǎng",
+    "m": "Support",
+    "lv": "7-9"
+  },
+  {
+    "k": "善意|shànyì",
+    "h": "善意",
+    "p": "shànyì",
+    "m": "Goodwill / good intentions",
+    "lv": "7-9"
+  },
+  {
+    "k": "擅自|shànzì",
+    "h": "擅自",
+    "p": "shànzì",
+    "m": "without authorisation",
+    "lv": "7-9"
+  },
+  {
+    "k": "伤残|shāngcán",
+    "h": "伤残",
+    "p": "shāngcán",
+    "m": "Disabled",
+    "lv": "7-9"
+  },
+  {
+    "k": "商贩|shāngfàn",
+    "h": "商贩",
+    "p": "shāngfàn",
+    "m": "Peddler / vendor",
+    "lv": "7-9"
+  },
+  {
+    "k": "伤感|shānggǎn",
+    "h": "伤感",
+    "p": "shānggǎn",
+    "m": "Sentimental",
+    "lv": "7-9"
+  },
+  {
+    "k": "商贾|shānggǔ",
+    "h": "商贾",
+    "p": "shānggǔ",
+    "m": "Merchants / traders",
+    "lv": "7-9"
+  },
+  {
+    "k": "伤痕|shānghén",
+    "h": "伤痕",
+    "p": "shānghén",
+    "m": "Scar",
+    "lv": "7-9"
+  },
+  {
+    "k": "商机|shāngjī",
+    "h": "商机",
+    "p": "shāngjī",
+    "m": "business opportunity",
+    "lv": "7-9"
+  },
+  {
+    "k": "伤脑筋|shāng nǎojīn",
+    "h": "伤脑筋",
+    "p": "shāng nǎojīn",
+    "m": "be a headache",
+    "lv": "7-9"
+  },
+  {
+    "k": "伤势|shāngshì",
+    "h": "伤势",
+    "p": "shāngshì",
+    "m": "Injury",
+    "lv": "7-9"
+  },
+  {
+    "k": "商讨|shāngtǎo",
+    "h": "商讨",
+    "p": "shāngtǎo",
+    "m": "Discuss / negotiate",
+    "lv": "7-9"
+  },
+  {
+    "k": "商议|shāngyì",
+    "h": "商议",
+    "p": "shāngyì",
+    "m": "negotiate",
+    "lv": "7-9"
+  },
+  {
+    "k": "商用|shāngyòng",
+    "h": "商用",
+    "p": "shāngyòng",
+    "m": "commercial",
+    "lv": "7-9"
+  },
+  {
+    "k": "赏识|shǎngshí",
+    "h": "赏识",
+    "p": "shǎngshí",
+    "m": "appreciate",
+    "lv": "7-9"
+  },
+  {
+    "k": "尚|shàng",
+    "h": "尚",
+    "p": "shàng",
+    "m": "Still / Yet / Moreover",
+    "lv": "7-9"
+  },
+  {
+    "k": "上半场|shàngbànchǎng",
+    "h": "上半场",
+    "p": "shàngbànchǎng",
+    "m": "first half",
+    "lv": "7-9"
+  },
+  {
+    "k": "上报|shàngbào",
+    "h": "上报",
+    "p": "shàngbào",
+    "m": "Report / submit",
+    "lv": "7-9"
+  },
+  {
+    "k": "上层|shàngcéng",
+    "h": "上层",
+    "p": "shàngcéng",
+    "m": "upper class",
+    "lv": "7-9"
+  },
+  {
+    "k": "上场|shàngchǎng",
+    "h": "上场",
+    "p": "shàngchǎng",
+    "m": "Enter the field",
+    "lv": "7-9"
+  },
+  {
+    "k": "上岗|shànggǎng",
+    "h": "上岗",
+    "p": "shànggǎng",
+    "m": "Take up a post",
+    "lv": "7-9"
+  },
+  {
+    "k": "上火|shànghuǒ",
+    "h": "上火",
+    "p": "shànghuǒ",
+    "m": "Get angry",
+    "lv": "7-9"
+  },
+  {
+    "k": "上空|shàngkōng",
+    "h": "上空",
+    "p": "shàngkōng",
+    "m": "Sky / overhead",
+    "lv": "7-9"
+  },
+  {
+    "k": "尚且|shàngqiě",
+    "h": "尚且",
+    "p": "shàngqiě",
+    "m": "[with negative] not even, let alone",
+    "lv": "7-9"
+  },
+  {
+    "k": "上任|shàngrèn",
+    "h": "上任",
+    "p": "shàngrèn",
+    "m": "take up office; assume a post",
+    "lv": "7-9"
+  },
+  {
+    "k": "上司|shàngsi",
+    "h": "上司",
+    "p": "shàngsi",
+    "m": "Superior / boss",
+    "lv": "7-9"
+  },
+  {
+    "k": "上诉|shàngsù",
+    "h": "上诉",
+    "p": "shàngsù",
+    "m": "Appeal",
+    "lv": "7-9"
+  },
+  {
+    "k": "上调|shàngtiáo",
+    "h": "上调",
+    "p": "shàngtiáo",
+    "m": "Increase / raise",
+    "lv": "7-9"
+  },
+  {
+    "k": "尚未|shàngwèi",
+    "h": "尚未",
+    "p": "shàngwèi",
+    "m": "Not yet",
+    "lv": "7-9"
+  },
+  {
+    "k": "上限|shàngxiàn",
+    "h": "上限",
+    "p": "shàngxiàn",
+    "m": "Upper limit",
+    "lv": "7-9"
+  },
+  {
+    "k": "上行|shàngxíng",
+    "h": "上行",
+    "p": "shàngxíng",
+    "m": "ascend",
+    "lv": "7-9"
+  },
+  {
+    "k": "上演|shàngyǎn",
+    "h": "上演",
+    "p": "shàngyǎn",
+    "m": "stage",
+    "lv": "7-9"
+  },
+  {
+    "k": "上瘾|shàngyǐn",
+    "h": "上瘾",
+    "p": "shàngyǐn",
+    "m": "to be addicted (to something)",
+    "lv": "7-9"
+  },
+  {
+    "k": "上映|shàngyìng",
+    "h": "上映",
+    "p": "shàngyìng",
+    "m": "Screen / premiere",
+    "lv": "7-9"
+  },
+  {
+    "k": "上游|shàngyóu",
+    "h": "上游",
+    "p": "shàngyóu",
+    "m": "upper reaches; upstream",
+    "lv": "7-9"
+  },
+  {
+    "k": "捎|shāo",
+    "h": "捎",
+    "p": "shāo",
+    "m": "drive backwards; back",
+    "lv": "7-9"
+  },
+  {
+    "k": "稍后|shāohòu",
+    "h": "稍后",
+    "p": "shāohòu",
+    "m": "later on",
+    "lv": "7-9"
+  },
+  {
+    "k": "烧毁|shāohuǐ",
+    "h": "烧毁",
+    "p": "shāohuǐ",
+    "m": "burn down / destroy by fire",
+    "lv": "7-9"
+  },
+  {
+    "k": "稍稍|shāoshāo",
+    "h": "稍稍",
+    "p": "shāoshāo",
+    "m": "a little bit / slightly",
+    "lv": "7-9"
+  },
+  {
+    "k": "少不了|shǎobuliǎo",
+    "h": "少不了",
+    "p": "shǎobuliǎo",
+    "m": "Inevitable / Can't do without",
+    "lv": "7-9"
+  },
+  {
+    "k": "哨|shào",
+    "h": "哨",
+    "p": "shào",
+    "m": "sentry; whistle; chirp",
+    "lv": "7-9"
+  },
+  {
+    "k": "少女|shàonǚ",
+    "h": "少女",
+    "p": "shàonǚ",
+    "m": "Young girl / Maiden",
+    "lv": "7-9"
+  },
+  {
+    "k": "奢侈|shēchǐ",
+    "h": "奢侈",
+    "p": "shēchǐ",
+    "m": "luxurious; extravagant",
+    "lv": "7-9"
+  },
+  {
+    "k": "奢望|shēwàng",
+    "h": "奢望",
+    "p": "shēwàng",
+    "m": "Cherished hopes / extravagant hopes",
+    "lv": "7-9"
+  },
+  {
+    "k": "折|shé",
+    "h": "折",
+    "p": "shé",
+    "m": "to break, to incur a loss",
+    "lv": "7-9"
+  },
+  {
+    "k": "设|shè",
+    "h": "设",
+    "p": "shè",
+    "m": "To set up / To establish",
+    "lv": "7-9"
+  },
+  {
+    "k": "设定|shèdìng",
+    "h": "设定",
+    "p": "shèdìng",
+    "m": "Set",
+    "lv": "7-9"
+  },
+  {
+    "k": "设法|shèfǎ",
+    "h": "设法",
+    "p": "shèfǎ",
+    "m": "Try to",
+    "lv": "7-9"
+  },
+  {
+    "k": "社会主义|shèhuì zhǔyì",
+    "h": "社会主义",
+    "p": "shèhuì zhǔyì",
+    "m": "Socialism / Socialist",
+    "lv": "7-9"
+  },
+  {
+    "k": "社交|shèjiāo",
+    "h": "社交",
+    "p": "shèjiāo",
+    "m": "socialize / social interaction",
+    "lv": "7-9"
+  },
+  {
+    "k": "涉猎|shèliè",
+    "h": "涉猎",
+    "p": "shèliè",
+    "m": "dabble in",
+    "lv": "7-9"
+  },
+  {
+    "k": "社团|shètuán",
+    "h": "社团",
+    "p": "shètuán",
+    "m": "organization / association",
+    "lv": "7-9"
+  },
+  {
+    "k": "涉嫌|shèxián",
+    "h": "涉嫌",
+    "p": "shèxián",
+    "m": "be suspected of",
+    "lv": "7-9"
+  },
+  {
+    "k": "深奥|shēn’ào",
+    "h": "深奥",
+    "p": "shēn’ào",
+    "m": "depth; abstruse; profound",
+    "lv": "7-9"
+  },
+  {
+    "k": "申办|shēnbàn",
+    "h": "申办",
+    "p": "shēnbàn",
+    "m": "apply for / bid for",
+    "lv": "7-9"
+  },
+  {
+    "k": "申报|shēnbào",
+    "h": "申报",
+    "p": "shēnbào",
+    "m": "report to a higher body",
+    "lv": "7-9"
+  },
+  {
+    "k": "身不由己|shēnbùyóujǐ",
+    "h": "身不由己",
+    "p": "shēnbùyóujǐ",
+    "m": "not under one’s control; involuntary",
+    "lv": "7-9"
+  },
+  {
+    "k": "深沉|shēnchén",
+    "h": "深沉",
+    "p": "shēnchén",
+    "m": "dark; deep",
+    "lv": "7-9"
+  },
+  {
+    "k": "深化|shēnhuà",
+    "h": "深化",
+    "p": "shēnhuà",
+    "m": "deepen",
+    "lv": "7-9"
+  },
+  {
+    "k": "身价|shēnjià",
+    "h": "身价",
+    "p": "shēnjià",
+    "m": "Value",
+    "lv": "7-9"
+  },
+  {
+    "k": "申领|shēnlǐng",
+    "h": "申领",
+    "p": "shēnlǐng",
+    "m": "apply for / claim",
+    "lv": "7-9"
+  },
+  {
+    "k": "深切|shēnqiè",
+    "h": "深切",
+    "p": "shēnqiè",
+    "m": "deeply / profound",
+    "lv": "7-9"
+  },
+  {
+    "k": "深情|shēnqíng",
+    "h": "深情",
+    "p": "shēnqíng",
+    "m": "deep affection / deep",
+    "lv": "7-9"
+  },
+  {
+    "k": "深情厚谊|shēnqíng-hòuyì",
+    "h": "深情厚谊",
+    "p": "shēnqíng-hòuyì",
+    "m": "deep friendship",
+    "lv": "7-9"
+  },
+  {
+    "k": "身躯|shēnqū",
+    "h": "身躯",
+    "p": "shēnqū",
+    "m": "Body",
+    "lv": "7-9"
+  },
+  {
+    "k": "深入人心|shēnrù-rénxīn",
+    "h": "深入人心",
+    "p": "shēnrù-rénxīn",
+    "m": "deeply rooted in people’s hearts",
+    "lv": "7-9"
+  },
+  {
+    "k": "绅士|shēnshì",
+    "h": "绅士",
+    "p": "shēnshì",
+    "m": "gentleman; gentry",
+    "lv": "7-9"
+  },
+  {
+    "k": "伸手|shēnshǒu",
+    "h": "伸手",
+    "p": "shēnshǒu",
+    "m": "Reach out",
+    "lv": "7-9"
+  },
+  {
+    "k": "深思|shēnsī",
+    "h": "深思",
+    "p": "shēnsī",
+    "m": "deep thinking / contemplation",
+    "lv": "7-9"
+  },
+  {
+    "k": "申诉|shēnsù",
+    "h": "申诉",
+    "p": "shēnsù",
+    "m": "appeal",
+    "lv": "7-9"
+  },
+  {
+    "k": "深邃|shēnsuì",
+    "h": "深邃",
+    "p": "shēnsuì",
+    "m": "profound",
+    "lv": "7-9"
+  },
+  {
+    "k": "伸缩|shēnsuō",
+    "h": "伸缩",
+    "p": "shēnsuō",
+    "m": "Stretch",
+    "lv": "7-9"
+  },
+  {
+    "k": "呻吟|shēnyín",
+    "h": "呻吟",
+    "p": "shēnyín",
+    "m": "groan; moan",
+    "lv": "7-9"
+  },
+  {
+    "k": "身影|shēnyǐng",
+    "h": "身影",
+    "p": "shēnyǐng",
+    "m": "Figure / shadow",
+    "lv": "7-9"
+  },
+  {
+    "k": "深造|shēnzào",
+    "h": "深造",
+    "p": "shēnzào",
+    "m": "further one's study",
+    "lv": "7-9"
+  },
+  {
+    "k": "伸张|shēnzhāng",
+    "h": "伸张",
+    "p": "shēnzhāng",
+    "m": "Assert",
+    "lv": "7-9"
+  },
+  {
+    "k": "身子|shēnzi",
+    "h": "身子",
+    "p": "shēnzi",
+    "m": "Body",
+    "lv": "7-9"
+  },
+  {
+    "k": "神气|shénqì",
+    "h": "神气",
+    "p": "shénqì",
+    "m": "expression; air; manner",
+    "lv": "7-9"
+  },
+  {
+    "k": "神情|shénqíng",
+    "h": "神情",
+    "p": "shénqíng",
+    "m": "expression",
+    "lv": "7-9"
+  },
+  {
+    "k": "神圣|shénshèng",
+    "h": "神圣",
+    "p": "shénshèng",
+    "m": "sacred; holy",
+    "lv": "7-9"
+  },
+  {
+    "k": "神态|shéntài",
+    "h": "神态",
+    "p": "shéntài",
+    "m": "expression; manner; bearing",
+    "lv": "7-9"
+  },
+  {
+    "k": "神仙|shénxiān",
+    "h": "神仙",
+    "p": "shénxiān",
+    "m": "supernatural being; immortal",
+    "lv": "7-9"
+  },
+  {
+    "k": "审|shěn",
+    "h": "审",
+    "p": "shěn",
+    "m": "Examine / Judge / Try",
+    "lv": "7-9"
+  },
+  {
+    "k": "审查|shěnchá",
+    "h": "审查",
+    "p": "shěnchá",
+    "m": "examine; investigate; check",
+    "lv": "7-9"
+  },
+  {
+    "k": "审定|shěndìng",
+    "h": "审定",
+    "p": "shěndìng",
+    "m": "Examine and determine / Approve",
+    "lv": "7-9"
+  },
+  {
+    "k": "审核|shěnhé",
+    "h": "审核",
+    "p": "shěnhé",
+    "m": "Review / Check",
+    "lv": "7-9"
+  },
+  {
+    "k": "审计|shěnjì",
+    "h": "审计",
+    "p": "shěnjì",
+    "m": "audit",
+    "lv": "7-9"
+  },
+  {
+    "k": "审理|shěnlǐ",
+    "h": "审理",
+    "p": "shěnlǐ",
+    "m": "try; hear [in court]",
+    "lv": "7-9"
+  },
+  {
+    "k": "审判|shěnpàn",
+    "h": "审判",
+    "p": "shěnpàn",
+    "m": "bring to trial; try [in court]",
+    "lv": "7-9"
+  },
+  {
+    "k": "审批|shěnpī",
+    "h": "审批",
+    "p": "shěnpī",
+    "m": "Examine and approve",
+    "lv": "7-9"
+  },
+  {
+    "k": "审视|shěnshì",
+    "h": "审视",
+    "p": "shěnshì",
+    "m": "Inspect / Examine",
+    "lv": "7-9"
+  },
+  {
+    "k": "渗|shèn",
+    "h": "渗",
+    "p": "shèn",
+    "m": "Permeate / Seep / Infiltrate",
+    "lv": "7-9"
+  },
+  {
+    "k": "肾|shèn",
+    "h": "肾",
+    "p": "shèn",
+    "m": "Kidney",
+    "lv": "7-9"
+  },
+  {
+    "k": "渗透|shèntòu",
+    "h": "渗透",
+    "p": "shèntòu",
+    "m": "osmosis; permeate; seep",
+    "lv": "7-9"
+  },
+  {
+    "k": "慎重|shènzhòng",
+    "h": "慎重",
+    "p": "shènzhòng",
+    "m": "careful; considerate; discreet",
+    "lv": "7-9"
+  },
+  {
+    "k": "生|shēng",
+    "h": "生",
+    "p": "shēng",
+    "m": "raw; unfamiliar",
+    "lv": "7-9"
+  },
+  {
+    "k": "生产线|shēngchǎnxiàn",
+    "h": "生产线",
+    "p": "shēngchǎnxiàn",
+    "m": "production line",
+    "lv": "7-9"
+  },
+  {
+    "k": "声称|shēngchēng",
+    "h": "声称",
+    "p": "shēngchēng",
+    "m": "Claim / declare",
+    "lv": "7-9"
+  },
+  {
+    "k": "牲畜|shēngchù",
+    "h": "牲畜",
+    "p": "shēngchù",
+    "m": "livestock; domestic animals",
+    "lv": "7-9"
+  },
+  {
+    "k": "升华|shēnghuá",
+    "h": "升华",
+    "p": "shēnghuá",
+    "m": "sublimate",
+    "lv": "7-9"
+  },
+  {
+    "k": "生机|shēngjī",
+    "h": "生机",
+    "p": "shēngjī",
+    "m": "lease of life; vitality",
+    "lv": "7-9"
+  },
+  {
+    "k": "生理|shēnglǐ",
+    "h": "生理",
+    "p": "shēnglǐ",
+    "m": "physiology",
+    "lv": "7-9"
+  },
+  {
+    "k": "声明|shēngmíng",
+    "h": "声明",
+    "p": "shēngmíng",
+    "m": "state; declare; announce",
+    "lv": "7-9"
+  },
+  {
+    "k": "生命线|shēngmìngxiàn",
+    "h": "生命线",
+    "p": "shēngmìngxiàn",
+    "m": "Lifeline",
+    "lv": "7-9"
+  },
+  {
+    "k": "生怕|shēngpà",
+    "h": "生怕",
+    "p": "shēngpà",
+    "m": "fear / be afraid",
+    "lv": "7-9"
+  },
+  {
+    "k": "生平|shēngpíng",
+    "h": "生平",
+    "p": "shēngpíng",
+    "m": "lifetime / life",
+    "lv": "7-9"
+  },
+  {
+    "k": "生前|shēngqián",
+    "h": "生前",
+    "p": "shēngqián",
+    "m": "lifetime / before death",
+    "lv": "7-9"
+  },
+  {
+    "k": "声势|shēngshì",
+    "h": "声势",
+    "p": "shēngshì",
+    "m": "impetus; momentum",
+    "lv": "7-9"
+  },
+  {
+    "k": "生疏|shēngshū",
+    "h": "生疏",
+    "p": "shēngshū",
+    "m": "not familiar; disacquaintance",
+    "lv": "7-9"
+  },
+  {
+    "k": "生死|shēngsǐ",
+    "h": "生死",
+    "p": "shēngsǐ",
+    "m": "life and death",
+    "lv": "7-9"
+  },
+  {
+    "k": "声望|shēngwàng",
+    "h": "声望",
+    "p": "shēngwàng",
+    "m": "Reputation / prestige",
+    "lv": "7-9"
+  },
+  {
+    "k": "生效|shēngxiào",
+    "h": "生效",
+    "p": "shēngxiào",
+    "m": "come into force; take effect",
+    "lv": "7-9"
+  },
+  {
+    "k": "生涯|shēngyá",
+    "h": "生涯",
+    "p": "shēngyá",
+    "m": "career / life",
+    "lv": "7-9"
+  },
+  {
+    "k": "生硬|shēngyìng",
+    "h": "生硬",
+    "p": "shēngyìng",
+    "m": "stiff / rigid",
+    "lv": "7-9"
+  },
+  {
+    "k": "声誉|shēngyù",
+    "h": "声誉",
+    "p": "shēngyù",
+    "m": "reputation; fame; prestige",
+    "lv": "7-9"
+  },
+  {
+    "k": "生育|shēngyù",
+    "h": "生育",
+    "p": "shēngyù",
+    "m": "give birth to; bear",
+    "lv": "7-9"
+  },
+  {
+    "k": "升值|shēngzhí",
+    "h": "升值",
+    "p": "shēngzhí",
+    "m": "appreciation",
+    "lv": "7-9"
+  },
+  {
+    "k": "绳子|shéngzi",
+    "h": "绳子",
+    "p": "shéngzi",
+    "m": "cord; rope; string",
+    "lv": "7-9"
+  },
+  {
+    "k": "省略|shěnglüè",
+    "h": "省略",
+    "p": "shěnglüè",
+    "m": "leave out; omit; abbreviation",
+    "lv": "7-9"
+  },
+  {
+    "k": "省事|shěngshì",
+    "h": "省事",
+    "p": "shěngshì",
+    "m": "save trouble / convenient",
+    "lv": "7-9"
+  },
+  {
+    "k": "盛产|shèngchǎn",
+    "h": "盛产",
+    "p": "shèngchǎn",
+    "m": "abound in; teem with",
+    "lv": "7-9"
+  },
+  {
+    "k": "胜出|shèngchū",
+    "h": "胜出",
+    "p": "shèngchū",
+    "m": "Win",
+    "lv": "7-9"
+  },
+  {
+    "k": "盛大|shèngdà",
+    "h": "盛大",
+    "p": "shèngdà",
+    "m": "grand / magnificent",
+    "lv": "7-9"
+  },
+  {
+    "k": "胜负|shèngfù",
+    "h": "胜负",
+    "p": "shèngfù",
+    "m": "victory or defeat",
+    "lv": "7-9"
+  },
+  {
+    "k": "盛会|shènghuì",
+    "h": "盛会",
+    "p": "shènghuì",
+    "m": "grand occasion / grand gathering",
+    "lv": "7-9"
+  },
+  {
+    "k": "盛开|shèngkāi",
+    "h": "盛开",
+    "p": "shèngkāi",
+    "m": "be in full bloom",
+    "lv": "7-9"
+  },
+  {
+    "k": "盛气凌人|shèngqì-língrén",
+    "h": "盛气凌人",
+    "p": "shèngqì-língrén",
+    "m": "Domineering / Overbearing",
+    "lv": "7-9"
+  },
+  {
+    "k": "盛情|shèngqíng",
+    "h": "盛情",
+    "p": "shèngqíng",
+    "m": "great kindness; warm hospitality",
+    "lv": "7-9"
+  },
+  {
+    "k": "胜任|shèngrèn",
+    "h": "胜任",
+    "p": "shèngrèn",
+    "m": "Competent",
+    "lv": "7-9"
+  },
+  {
+    "k": "盛夏|shèngxià",
+    "h": "盛夏",
+    "p": "shèngxià",
+    "m": "midsummer",
+    "lv": "7-9"
+  },
+  {
+    "k": "圣贤|shèngxián",
+    "h": "圣贤",
+    "p": "shèngxián",
+    "m": "Sage / saint",
+    "lv": "7-9"
+  },
+  {
+    "k": "盛行|shèngxíng",
+    "h": "盛行",
+    "p": "shèngxíng",
+    "m": "be current; be in vogue",
+    "lv": "7-9"
+  },
+  {
+    "k": "盛宴|shèngyàn",
+    "h": "盛宴",
+    "p": "shèngyàn",
+    "m": "feast",
+    "lv": "7-9"
+  },
+  {
+    "k": "失传|shīchuán",
+    "h": "失传",
+    "p": "shīchuán",
+    "m": "be lost to posterity; become extinct",
+    "lv": "7-9"
+  },
+  {
+    "k": "湿地|shīdì",
+    "h": "湿地",
+    "p": "shīdì",
+    "m": "wetland",
+    "lv": "7-9"
+  },
+  {
+    "k": "师范|shīfàn",
+    "h": "师范",
+    "p": "shīfàn",
+    "m": "teacher-training",
+    "lv": "7-9"
+  },
+  {
+    "k": "施工|shīgōng",
+    "h": "施工",
+    "p": "shīgōng",
+    "m": "Construction work",
+    "lv": "7-9"
+  },
+  {
+    "k": "施加|shījiā",
+    "h": "施加",
+    "p": "shījiā",
+    "m": "exert; bring to bear on; impose",
+    "lv": "7-9"
+  },
+  {
+    "k": "失控|shīkòng",
+    "h": "失控",
+    "p": "shīkòng",
+    "m": "Lose control / get out of control",
+    "lv": "7-9"
+  },
+  {
+    "k": "失礼|shīlǐ",
+    "h": "失礼",
+    "p": "shīlǐ",
+    "m": "be impolite",
+    "lv": "7-9"
+  },
+  {
+    "k": "失利|shīlì",
+    "h": "失利",
+    "p": "shīlì",
+    "m": "Lose / suffer defeat",
+    "lv": "7-9"
+  },
+  {
+    "k": "失灵|shīlíng",
+    "h": "失灵",
+    "p": "shīlíng",
+    "m": "Malfunction / break down",
+    "lv": "7-9"
+  },
+  {
+    "k": "失落|shīluò",
+    "h": "失落",
+    "p": "shīluò",
+    "m": "Feel lost / be disappointed",
+    "lv": "7-9"
+  },
+  {
+    "k": "失明|shīmíng",
+    "h": "失明",
+    "p": "shīmíng",
+    "m": "Blindness / lose one's sight",
+    "lv": "7-9"
+  },
+  {
+    "k": "湿润|shīrùn",
+    "h": "湿润",
+    "p": "shīrùn",
+    "m": "moist",
+    "lv": "7-9"
+  },
+  {
+    "k": "失事|shīshì",
+    "h": "失事",
+    "p": "shīshì",
+    "m": "be involved in a crash",
+    "lv": "7-9"
+  },
+  {
+    "k": "失态|shītài",
+    "h": "失态",
+    "p": "shītài",
+    "m": "lose one's composure",
+    "lv": "7-9"
+  },
+  {
+    "k": "尸体|shītǐ",
+    "h": "尸体",
+    "p": "shītǐ",
+    "m": "corpse; dead body; cadaver",
+    "lv": "7-9"
+  },
+  {
+    "k": "失效|shīxiào",
+    "h": "失效",
+    "p": "shīxiào",
+    "m": "Lose effectiveness / become invalid",
+    "lv": "7-9"
+  },
+  {
+    "k": "施行|shīxíng",
+    "h": "施行",
+    "p": "shīxíng",
+    "m": "implement; carry out",
+    "lv": "7-9"
+  },
+  {
+    "k": "施压|shīyā",
+    "h": "施压",
+    "p": "shīyā",
+    "m": "To put pressure on / to press",
+    "lv": "7-9"
+  },
+  {
+    "k": "施展|shīzhǎn",
+    "h": "施展",
+    "p": "shīzhǎn",
+    "m": "put to good use",
+    "lv": "7-9"
+  },
+  {
+    "k": "师长|shīzhǎng",
+    "h": "师长",
+    "p": "shīzhǎng",
+    "m": "Teacher / Master",
+    "lv": "7-9"
+  },
+  {
+    "k": "师资|shīzī",
+    "h": "师资",
+    "p": "shīzī",
+    "m": "Teaching staff / Faculty",
+    "lv": "7-9"
+  },
+  {
+    "k": "失踪|shīzōng",
+    "h": "失踪",
+    "p": "shīzōng",
+    "m": "be missing",
+    "lv": "7-9"
+  },
+  {
+    "k": "实地|shídì",
+    "h": "实地",
+    "p": "shídì",
+    "m": "On the spot / In situ",
+    "lv": "7-9"
+  },
+  {
+    "k": "时段|shíduàn",
+    "h": "时段",
+    "p": "shíduàn",
+    "m": "Time period / time segment",
+    "lv": "7-9"
+  },
+  {
+    "k": "时而|shí’ér",
+    "h": "时而",
+    "p": "shí’ér",
+    "m": "from time to time; sometimes",
+    "lv": "7-9"
+  },
+  {
+    "k": "时隔|shí gé",
+    "h": "时隔",
+    "p": "shí gé",
+    "m": "After an interval of time",
+    "lv": "7-9"
+  },
+  {
+    "k": "时好时坏|shíhǎo-shíhuài",
+    "h": "时好时坏",
+    "p": "shíhǎo-shíhuài",
+    "m": "fluctuate",
+    "lv": "7-9"
+  },
+  {
+    "k": "实话实说|shíhuà-shíshuō",
+    "h": "实话实说",
+    "p": "shíhuà-shíshuō",
+    "m": "speak the truth / tell it like it is",
+    "lv": "7-9"
+  },
+  {
+    "k": "时节|shíjié",
+    "h": "时节",
+    "p": "shíjié",
+    "m": "season",
+    "lv": "7-9"
+  },
+  {
+    "k": "时空|shíkōng",
+    "h": "时空",
+    "p": "shíkōng",
+    "m": "Time and space",
+    "lv": "7-9"
+  },
+  {
+    "k": "实况|shíkuàng",
+    "h": "实况",
+    "p": "shíkuàng",
+    "m": "Live broadcast / On-the-spot report",
+    "lv": "7-9"
+  },
+  {
+    "k": "时髦|shímáo",
+    "h": "时髦",
+    "p": "shímáo",
+    "m": "fashionable; stylish; in vogue",
+    "lv": "7-9"
+  },
+  {
+    "k": "时时|shíshí",
+    "h": "时时",
+    "p": "shíshí",
+    "m": "often / always",
+    "lv": "7-9"
+  },
+  {
+    "k": "时事|shíshì",
+    "h": "时事",
+    "p": "shíshì",
+    "m": "current events; current affairs",
+    "lv": "7-9"
+  },
+  {
+    "k": "实事求是|shíshì-qiúshì",
+    "h": "实事求是",
+    "p": "shíshì-qiúshì",
+    "m": "seek truth from facts; be realistic",
+    "lv": "7-9"
+  },
+  {
+    "k": "食宿|shísù",
+    "h": "食宿",
+    "p": "shísù",
+    "m": "Food and lodging / Board and lodging",
+    "lv": "7-9"
+  },
+  {
+    "k": "实体|shítǐ",
+    "h": "实体",
+    "p": "shítǐ",
+    "m": "Entity / Substance",
+    "lv": "7-9"
+  },
+  {
+    "k": "实物|shíwù",
+    "h": "实物",
+    "p": "shíwù",
+    "m": "Object / Physical object",
+    "lv": "7-9"
+  },
+  {
+    "k": "时装|shízhuāng",
+    "h": "时装",
+    "p": "shízhuāng",
+    "m": "fashion",
+    "lv": "7-9"
+  },
+  {
+    "k": "屎|shǐ",
+    "h": "屎",
+    "p": "shǐ",
+    "m": "feces /stool",
+    "lv": "7-9"
+  },
+  {
+    "k": "使唤|shǐhuan",
+    "h": "使唤",
+    "p": "shǐhuan",
+    "m": "Call",
+    "lv": "7-9"
+  },
+  {
+    "k": "使命|shǐmìng",
+    "h": "使命",
+    "p": "shǐmìng",
+    "m": "mission",
+    "lv": "7-9"
+  },
+  {
+    "k": "史无前例|shǐwúqiánlì",
+    "h": "史无前例",
+    "p": "shǐwúqiánlì",
+    "m": "unprecedented / without precedent",
+    "lv": "7-9"
+  },
+  {
+    "k": "使者|shǐzhě",
+    "h": "使者",
+    "p": "shǐzhě",
+    "m": "Messenger",
+    "lv": "7-9"
+  },
+  {
+    "k": "势必|shìbì",
+    "h": "势必",
+    "p": "shìbì",
+    "m": "be bound to; certainly will",
+    "lv": "7-9"
+  },
+  {
+    "k": "势不可当|shìbùkědāng",
+    "h": "势不可当",
+    "p": "shìbùkědāng",
+    "m": "overwhelming / irresistible",
+    "lv": "7-9"
+  },
+  {
+    "k": "视察|shìchá",
+    "h": "视察",
+    "p": "shìchá",
+    "m": "inspect / investigation",
+    "lv": "7-9"
+  },
+  {
+    "k": "市场经济|shìchǎng jīngjì",
+    "h": "市场经济",
+    "p": "shìchǎng jīngjì",
+    "m": "market economy",
+    "lv": "7-9"
+  },
+  {
+    "k": "世代|shìdài",
+    "h": "世代",
+    "p": "shìdài",
+    "m": "generation",
+    "lv": "7-9"
+  },
+  {
+    "k": "试点|shìdiǎn",
+    "h": "试点",
+    "p": "shìdiǎn",
+    "m": "pilot ; pilot project",
+    "lv": "7-9"
+  },
+  {
+    "k": "是非|shìfēi",
+    "h": "是非",
+    "p": "shìfēi",
+    "m": "right and wrong; quarrel; dispute",
+    "lv": "7-9"
+  },
+  {
+    "k": "世故|shìgù",
+    "h": "世故",
+    "p": "shìgù",
+    "m": "worldly wisdom; sophistication",
+    "lv": "7-9"
+  },
+  {
+    "k": "嗜好|shìhào",
+    "h": "嗜好",
+    "p": "shìhào",
+    "m": "Hobby / preference",
+    "lv": "7-9"
+  },
+  {
+    "k": "侍候|shìhòu",
+    "h": "侍候",
+    "p": "shìhòu",
+    "m": "Wait on",
+    "lv": "7-9"
+  },
+  {
+    "k": "事迹|shìjì",
+    "h": "事迹",
+    "p": "shìjì",
+    "m": "deed; achievement",
+    "lv": "7-9"
+  },
+  {
+    "k": "世间|shìjiān",
+    "h": "世间",
+    "p": "shìjiān",
+    "m": "the world",
+    "lv": "7-9"
+  },
+  {
+    "k": "视角|shìjiǎo",
+    "h": "视角",
+    "p": "shìjiǎo",
+    "m": "perspective / point of view",
+    "lv": "7-9"
+  },
+  {
+    "k": "适量|shìliàng",
+    "h": "适量",
+    "p": "shìliàng",
+    "m": "Proper amount",
+    "lv": "7-9"
+  },
+  {
+    "k": "士气|shìqì",
+    "h": "士气",
+    "p": "shìqì",
+    "m": "Morale / fighting spirit",
+    "lv": "7-9"
+  },
+  {
+    "k": "世人|shìrén",
+    "h": "世人",
+    "p": "shìrén",
+    "m": "people / the public",
+    "lv": "7-9"
+  },
+  {
+    "k": "适时|shìshí",
+    "h": "适时",
+    "p": "shìshí",
+    "m": "Timely",
+    "lv": "7-9"
+  },
+  {
+    "k": "逝世|shìshì",
+    "h": "逝世",
+    "p": "shìshì",
+    "m": "pass away; die",
+    "lv": "7-9"
+  },
+  {
+    "k": "事态|shìtài",
+    "h": "事态",
+    "p": "shìtài",
+    "m": "state of affairs; situation",
+    "lv": "7-9"
+  },
+  {
+    "k": "试探|shìtan",
+    "h": "试探",
+    "p": "shìtan",
+    "m": "Probe",
+    "lv": "7-9"
+  },
+  {
+    "k": "势头|shìtou",
+    "h": "势头",
+    "p": "shìtou",
+    "m": "Momentum / trend",
+    "lv": "7-9"
+  },
+  {
+    "k": "示威|shìwēi",
+    "h": "示威",
+    "p": "shìwēi",
+    "m": "demonstrate; protest",
+    "lv": "7-9"
+  },
+  {
+    "k": "事务所|shìwùsuǒ",
+    "h": "事务所",
+    "p": "shìwùsuǒ",
+    "m": "Office / Agency",
+    "lv": "7-9"
+  },
+  {
+    "k": "视线|shìxiàn",
+    "h": "视线",
+    "p": "shìxiàn",
+    "m": "line of sight",
+    "lv": "7-9"
+  },
+  {
+    "k": "试行|shìxíng",
+    "h": "试行",
+    "p": "shìxíng",
+    "m": "Trial",
+    "lv": "7-9"
+  },
+  {
+    "k": "视野|shìyě",
+    "h": "视野",
+    "p": "shìyě",
+    "m": "field of vision; scan",
+    "lv": "7-9"
+  },
+  {
+    "k": "事宜|shìyí",
+    "h": "事宜",
+    "p": "shìyí",
+    "m": "Matters needing attention",
+    "lv": "7-9"
+  },
+  {
+    "k": "示意|shìyì",
+    "h": "示意",
+    "p": "shìyì",
+    "m": "signal; hint; give a sign",
+    "lv": "7-9"
+  },
+  {
+    "k": "市值|shìzhí",
+    "h": "市值",
+    "p": "shìzhí",
+    "m": "market value",
+    "lv": "7-9"
+  },
+  {
+    "k": "柿子|shìzi",
+    "h": "柿子",
+    "p": "shìzi",
+    "m": "Persimmon",
+    "lv": "7-9"
+  },
+  {
+    "k": "收复|shōufù",
+    "h": "收复",
+    "p": "shōufù",
+    "m": "Recapture / Retake",
+    "lv": "7-9"
+  },
+  {
+    "k": "收割|shōugē",
+    "h": "收割",
+    "p": "shōugē",
+    "m": "harvest",
+    "lv": "7-9"
+  },
+  {
+    "k": "收据|shōujù",
+    "h": "收据",
+    "p": "shōujù",
+    "m": "receipt; acquittance",
+    "lv": "7-9"
+  },
+  {
+    "k": "收敛|shōuliǎn",
+    "h": "收敛",
+    "p": "shōuliǎn",
+    "m": "contract; shrink",
+    "lv": "7-9"
+  },
+  {
+    "k": "收留|shōuliú",
+    "h": "收留",
+    "p": "shōuliú",
+    "m": "give shelter to; take in",
+    "lv": "7-9"
+  },
+  {
+    "k": "收买|shōumǎi",
+    "h": "收买",
+    "p": "shōumǎi",
+    "m": "Bribe / Buy off",
+    "lv": "7-9"
+  },
+  {
+    "k": "收视率|shōushìlǜ",
+    "h": "收视率",
+    "p": "shōushìlǜ",
+    "m": "TV ratings / Viewing rate",
+    "lv": "7-9"
+  },
+  {
+    "k": "收缩|shōusuō",
+    "h": "收缩",
+    "p": "shōusuō",
+    "m": "shrink; contract",
+    "lv": "7-9"
+  },
+  {
+    "k": "收养|shōuyǎng",
+    "h": "收养",
+    "p": "shōuyǎng",
+    "m": "adopt",
+    "lv": "7-9"
+  },
+  {
+    "k": "收音机|shōuyīnjī",
+    "h": "收音机",
+    "p": "shōuyīnjī",
+    "m": "radio (set)",
+    "lv": "7-9"
+  },
+  {
+    "k": "收支|shōuzhī",
+    "h": "收支",
+    "p": "shōuzhī",
+    "m": "Income and expenditure",
+    "lv": "7-9"
+  },
+  {
+    "k": "手册|shǒucè",
+    "h": "手册",
+    "p": "shǒucè",
+    "m": "Manual / Handbook",
+    "lv": "7-9"
+  },
+  {
+    "k": "首创|shǒuchuàng",
+    "h": "首创",
+    "p": "shǒuchuàng",
+    "m": "Pioneering / Original",
+    "lv": "7-9"
+  },
+  {
+    "k": "手动|shǒudòng",
+    "h": "手动",
+    "p": "shǒudòng",
+    "m": "Manual / Hand-operated",
+    "lv": "7-9"
+  },
+  {
+    "k": "首府|shǒufǔ",
+    "h": "首府",
+    "p": "shǒufǔ",
+    "m": "Capital / Chief city",
+    "lv": "7-9"
+  },
+  {
+    "k": "首付|shǒufù",
+    "h": "首付",
+    "p": "shǒufù",
+    "m": "down payment",
+    "lv": "7-9"
+  },
+  {
+    "k": "守候|shǒuhòu",
+    "h": "守候",
+    "p": "shǒuhòu",
+    "m": "Wait for / Keep watch",
+    "lv": "7-9"
+  },
+  {
+    "k": "守护|shǒuhù",
+    "h": "守护",
+    "p": "shǒuhù",
+    "m": "guard; defend; ward",
+    "lv": "7-9"
+  },
+  {
+    "k": "手脚|shǒujiǎo",
+    "h": "手脚",
+    "p": "shǒujiǎo",
+    "m": "Hands and feet / Actions",
+    "lv": "7-9"
+  },
+  {
+    "k": "首脑|shǒunǎo",
+    "h": "首脑",
+    "p": "shǒunǎo",
+    "m": "head",
+    "lv": "7-9"
+  },
+  {
+    "k": "手帕|shǒupà",
+    "h": "手帕",
+    "p": "shǒupà",
+    "m": "Handkerchief",
+    "lv": "7-9"
+  },
+  {
+    "k": "首批|shǒupī",
+    "h": "首批",
+    "p": "shǒupī",
+    "m": "First batch",
+    "lv": "7-9"
+  },
+  {
+    "k": "手枪|shǒuqiāng",
+    "h": "手枪",
+    "p": "shǒuqiāng",
+    "m": "Pistol / Handgun",
+    "lv": "7-9"
+  },
+  {
+    "k": "首饰|shǒushì",
+    "h": "首饰",
+    "p": "shǒushì",
+    "m": "head ornament",
+    "lv": "7-9"
+  },
+  {
+    "k": "手头|shǒutóu",
+    "h": "手头",
+    "p": "shǒutóu",
+    "m": "On hand / At hand",
+    "lv": "7-9"
+  },
+  {
+    "k": "手腕|shǒuwàn",
+    "h": "手腕",
+    "p": "shǒuwàn",
+    "m": "Wrist",
+    "lv": "7-9"
+  },
+  {
+    "k": "首席|shǒuxí",
+    "h": "首席",
+    "p": "shǒuxí",
+    "m": "chief ; chief /principal",
+    "lv": "7-9"
+  },
+  {
+    "k": "守信|shǒuxìn",
+    "h": "守信",
+    "p": "shǒuxìn",
+    "m": "keep one's word",
+    "lv": "7-9"
+  },
+  {
+    "k": "手艺|shǒuyì",
+    "h": "手艺",
+    "p": "shǒuyì",
+    "m": "craftsmanship",
+    "lv": "7-9"
+  },
+  {
+    "k": "手掌|shǒuzhǎng",
+    "h": "手掌",
+    "p": "shǒuzhǎng",
+    "m": "Palm (of the hand)",
+    "lv": "7-9"
+  },
+  {
+    "k": "守株待兔|shǒuzhū-dàitù",
+    "h": "守株待兔",
+    "p": "shǒuzhū-dàitù",
+    "m": "wait idly for a windfall",
+    "lv": "7-9"
+  },
+  {
+    "k": "受宠若惊|shòuchǒng-ruòjīng",
+    "h": "受宠若惊",
+    "p": "shòuchǒng-ruòjīng",
+    "m": "be overwhelmed by an unexpected honour",
+    "lv": "7-9"
+  },
+  {
+    "k": "受挫|shòucuò",
+    "h": "受挫",
+    "p": "shòucuò",
+    "m": "be frustrated",
+    "lv": "7-9"
+  },
+  {
+    "k": "受害|shòuhài",
+    "h": "受害",
+    "p": "shòuhài",
+    "m": "Be harmed / suffer from",
+    "lv": "7-9"
+  },
+  {
+    "k": "受害人|shòuhàirén",
+    "h": "受害人",
+    "p": "shòuhàirén",
+    "m": "Victim",
+    "lv": "7-9"
+  },
+  {
+    "k": "受贿|shòuhuì",
+    "h": "受贿",
+    "p": "shòuhuì",
+    "m": "Accept bribes",
+    "lv": "7-9"
+  },
+  {
+    "k": "受惊|shòujīng",
+    "h": "受惊",
+    "p": "shòujīng",
+    "m": "Be frightened / be shocked",
+    "lv": "7-9"
+  },
+  {
+    "k": "受苦|shòukǔ",
+    "h": "受苦",
+    "p": "shòukǔ",
+    "m": "Suffer / endure hardship",
+    "lv": "7-9"
+  },
+  {
+    "k": "受理|shòulǐ",
+    "h": "受理",
+    "p": "shòulǐ",
+    "m": "Acceptance / handle",
+    "lv": "7-9"
+  },
+  {
+    "k": "受骗|shòupiàn",
+    "h": "受骗",
+    "p": "shòupiàn",
+    "m": "Be deceived / be cheated",
+    "lv": "7-9"
+  },
+  {
+    "k": "授权|shòuquán",
+    "h": "授权",
+    "p": "shòuquán",
+    "m": "Authorize / Empower",
+    "lv": "7-9"
+  },
+  {
+    "k": "受益|shòuyì",
+    "h": "受益",
+    "p": "shòuyì",
+    "m": "Benefit from / profit from",
+    "lv": "7-9"
+  },
+  {
+    "k": "受益匪浅|shòuyì-fěiqiǎn",
+    "h": "受益匪浅",
+    "p": "shòuyì-fěiqiǎn",
+    "m": "benefit greatly",
+    "lv": "7-9"
+  },
+  {
+    "k": "授予|shòuyǔ",
+    "h": "授予",
+    "p": "shòuyǔ",
+    "m": "award; grant; confer",
+    "lv": "7-9"
+  },
+  {
+    "k": "受罪|shòuzuì",
+    "h": "受罪",
+    "p": "shòuzuì",
+    "m": "endure hardships",
+    "lv": "7-9"
+  },
+  {
+    "k": "梳|shū",
+    "h": "梳",
+    "p": "shū",
+    "m": "Comb / To comb",
+    "lv": "7-9"
+  },
+  {
+    "k": "舒畅|shūchàng",
+    "h": "舒畅",
+    "p": "shūchàng",
+    "m": "happy; entirely free from worry",
+    "lv": "7-9"
+  },
+  {
+    "k": "疏导|shūdǎo",
+    "h": "疏导",
+    "p": "shūdǎo",
+    "m": "guide / channel",
+    "lv": "7-9"
+  },
+  {
+    "k": "疏忽|shūhu",
+    "h": "疏忽",
+    "p": "shūhu",
+    "m": "carelessness; negligence; oversight",
+    "lv": "7-9"
+  },
+  {
+    "k": "书记|shūjì",
+    "h": "书记",
+    "p": "shūjì",
+    "m": "secretary",
+    "lv": "7-9"
+  },
+  {
+    "k": "梳理|shūlǐ",
+    "h": "梳理",
+    "p": "shūlǐ",
+    "m": "To sort out / to comb through",
+    "lv": "7-9"
+  },
+  {
+    "k": "枢纽|shūniǔ",
+    "h": "枢纽",
+    "p": "shūniǔ",
+    "m": "Pivot / hub",
+    "lv": "7-9"
+  },
+  {
+    "k": "抒情|shūqíng",
+    "h": "抒情",
+    "p": "shūqíng",
+    "m": "Express emotions / Sentimental",
+    "lv": "7-9"
+  },
+  {
+    "k": "疏散|shūsàn",
+    "h": "疏散",
+    "p": "shūsàn",
+    "m": "evacuate / disperse",
+    "lv": "7-9"
+  },
+  {
+    "k": "疏通|shūtōng",
+    "h": "疏通",
+    "p": "shūtōng",
+    "m": "clear / unblock",
+    "lv": "7-9"
+  },
+  {
+    "k": "输血|shūxuè",
+    "h": "输血",
+    "p": "shūxuè",
+    "m": "Blood transfusion",
+    "lv": "7-9"
+  },
+  {
+    "k": "输液|shūyè",
+    "h": "输液",
+    "p": "shūyè",
+    "m": "Infusion",
+    "lv": "7-9"
+  },
+  {
+    "k": "疏远|shūyuǎn",
+    "h": "疏远",
+    "p": "shūyuǎn",
+    "m": "become estranged",
+    "lv": "7-9"
+  },
+  {
+    "k": "舒展|shūzhǎn",
+    "h": "舒展",
+    "p": "shūzhǎn",
+    "m": "stretch ; relaxed",
+    "lv": "7-9"
+  },
+  {
+    "k": "梳子|shūzi",
+    "h": "梳子",
+    "p": "shūzi",
+    "m": "comb",
+    "lv": "7-9"
+  },
+  {
+    "k": "赎|shú",
+    "h": "赎",
+    "p": "shú",
+    "m": "To redeem / To ransom",
+    "lv": "7-9"
+  },
+  {
+    "k": "曙光|shǔguāng",
+    "h": "曙光",
+    "p": "shǔguāng",
+    "m": "Dawn / daybreak",
+    "lv": "7-9"
+  },
+  {
+    "k": "属相|shǔxiàng",
+    "h": "属相",
+    "p": "shǔxiàng",
+    "m": "Chinese zodiac sign",
+    "lv": "7-9"
+  },
+  {
+    "k": "属性|shǔxìng",
+    "h": "属性",
+    "p": "shǔxìng",
+    "m": "Attribute / Property",
+    "lv": "7-9"
+  },
+  {
+    "k": "数一数二|shǔyī-shǔ’èr",
+    "h": "数一数二",
+    "p": "shǔyī-shǔ’èr",
+    "m": "rank among the best",
+    "lv": "7-9"
+  },
+  {
+    "k": "数额|shù’é",
+    "h": "数额",
+    "p": "shù’é",
+    "m": "number; amount; quota",
+    "lv": "7-9"
+  },
+  {
+    "k": "束缚|shùfù",
+    "h": "束缚",
+    "p": "shùfù",
+    "m": "tie; bind up; fetter",
+    "lv": "7-9"
+  },
+  {
+    "k": "树干|shùgàn",
+    "h": "树干",
+    "p": "shùgàn",
+    "m": "tree trunk",
+    "lv": "7-9"
+  },
+  {
+    "k": "数据库|shùjùkù",
+    "h": "数据库",
+    "p": "shùjùkù",
+    "m": "Database",
+    "lv": "7-9"
+  },
+  {
+    "k": "竖立|shùlì",
+    "h": "竖立",
+    "p": "shùlì",
+    "m": "erect",
+    "lv": "7-9"
+  },
+  {
+    "k": "数码|shùmǎ",
+    "h": "数码",
+    "p": "shùmǎ",
+    "m": "numerical code; digit; figure",
+    "lv": "7-9"
+  },
+  {
+    "k": "树梢|shùshāo",
+    "h": "树梢",
+    "p": "shùshāo",
+    "m": "Treetop / branch tip",
+    "lv": "7-9"
+  },
+  {
+    "k": "束手无策|shùshǒu-wúcè",
+    "h": "束手无策",
+    "p": "shùshǒu-wúcè",
+    "m": "be at a loss",
+    "lv": "7-9"
+  },
+  {
+    "k": "树荫|shùyīn",
+    "h": "树荫",
+    "p": "shùyīn",
+    "m": "Shade of a tree / tree canopy",
+    "lv": "7-9"
+  },
+  {
+    "k": "刷新|shuāxīn",
+    "h": "刷新",
+    "p": "shuāxīn",
+    "m": "Refresh / update",
+    "lv": "7-9"
+  },
+  {
+    "k": "耍|shuǎ",
+    "h": "耍",
+    "p": "shuǎ",
+    "m": "play with; flourish",
+    "lv": "7-9"
+  },
+  {
+    "k": "耍赖|shuǎlài",
+    "h": "耍赖",
+    "p": "shuǎlài",
+    "m": "Shirk",
+    "lv": "7-9"
+  },
+  {
+    "k": "衰减|shuāijiǎn",
+    "h": "衰减",
+    "p": "shuāijiǎn",
+    "m": "Decline",
+    "lv": "7-9"
+  },
+  {
+    "k": "摔跤|shuāijiāo",
+    "h": "摔跤",
+    "p": "shuāijiāo",
+    "m": "Wrestle / Grapple",
+    "lv": "7-9"
+  },
+  {
+    "k": "衰竭|shuāijié",
+    "h": "衰竭",
+    "p": "shuāijié",
+    "m": "Exhaustion",
+    "lv": "7-9"
+  },
+  {
+    "k": "衰落|shuāiluò",
+    "h": "衰落",
+    "p": "shuāiluò",
+    "m": "decline",
+    "lv": "7-9"
+  },
+  {
+    "k": "衰弱|shuāiruò",
+    "h": "衰弱",
+    "p": "shuāiruò",
+    "m": "Feeble",
+    "lv": "7-9"
+  },
+  {
+    "k": "衰退|shuāituì",
+    "h": "衰退",
+    "p": "shuāituì",
+    "m": "decline; decay; rust",
+    "lv": "7-9"
+  },
+  {
+    "k": "甩|shuǎi",
+    "h": "甩",
+    "p": "shuǎi",
+    "m": "swing; fling",
+    "lv": "7-9"
+  },
+  {
+    "k": "率|shuài",
+    "h": "率",
+    "p": "shuài",
+    "m": "To lead / To command",
+    "lv": "7-9"
+  },
+  {
+    "k": "拴|shuān",
+    "h": "拴",
+    "p": "shuān",
+    "m": "Tie up / Leash",
+    "lv": "7-9"
+  },
+  {
+    "k": "涮|shuàn",
+    "h": "涮",
+    "p": "shuàn",
+    "m": "Dip (food in boiling water)",
+    "lv": "7-9"
+  },
+  {
+    "k": "霜|shuāng",
+    "h": "霜",
+    "p": "shuāng",
+    "m": "Frost",
+    "lv": "7-9"
+  },
+  {
+    "k": "双胞胎|shuāngbāotāi",
+    "h": "双胞胎",
+    "p": "shuāngbāotāi",
+    "m": "twins",
+    "lv": "7-9"
+  },
+  {
+    "k": "双边|shuāngbiān",
+    "h": "双边",
+    "p": "shuāngbiān",
+    "m": "Bilateral / two-sided",
+    "lv": "7-9"
+  },
+  {
+    "k": "双重|shuāngchóng",
+    "h": "双重",
+    "p": "shuāngchóng",
+    "m": "Double / dual",
+    "lv": "7-9"
+  },
+  {
+    "k": "双向|shuāngxiàng",
+    "h": "双向",
+    "p": "shuāngxiàng",
+    "m": "Two-way / bidirectional",
+    "lv": "7-9"
+  },
+  {
+    "k": "双赢|shuāngyíng",
+    "h": "双赢",
+    "p": "shuāngyíng",
+    "m": "Win-win",
+    "lv": "7-9"
+  },
+  {
+    "k": "爽|shuǎng",
+    "h": "爽",
+    "p": "shuǎng",
+    "m": "refreshing /comfortable",
+    "lv": "7-9"
+  },
+  {
+    "k": "爽快|shuǎngkuai",
+    "h": "爽快",
+    "p": "shuǎngkuai",
+    "m": "straightforward; decisive",
+    "lv": "7-9"
+  },
+  {
+    "k": "水产|shuǐchǎn",
+    "h": "水产",
+    "p": "shuǐchǎn",
+    "m": "aquatic product",
+    "lv": "7-9"
+  },
+  {
+    "k": "水滴石穿|shuǐdī-shíchuān",
+    "h": "水滴石穿",
+    "p": "shuǐdī-shíchuān",
+    "m": "constant effort wears away obstacles",
+    "lv": "7-9"
+  },
+  {
+    "k": "水晶|shuǐjīng",
+    "h": "水晶",
+    "p": "shuǐjīng",
+    "m": "Crystal",
+    "lv": "7-9"
+  },
+  {
+    "k": "水利|shuǐlì",
+    "h": "水利",
+    "p": "shuǐlì",
+    "m": "water conservancy; irrigation works",
+    "lv": "7-9"
+  },
+  {
+    "k": "水龙头|shuǐlóngtóu",
+    "h": "水龙头",
+    "p": "shuǐlóngtóu",
+    "m": "stopcock; tap; faucet",
+    "lv": "7-9"
+  },
+  {
+    "k": "水落石出|shuǐluò-shíchū",
+    "h": "水落石出",
+    "p": "shuǐluò-shíchū",
+    "m": "the truth becomes clear",
+    "lv": "7-9"
+  },
+  {
+    "k": "水汽|shuǐqì",
+    "h": "水汽",
+    "p": "shuǐqì",
+    "m": "water vapor",
+    "lv": "7-9"
+  },
+  {
+    "k": "水土|shuǐtǔ",
+    "h": "水土",
+    "p": "shuǐtǔ",
+    "m": "natural environment",
+    "lv": "7-9"
+  },
+  {
+    "k": "水域|shuǐyù",
+    "h": "水域",
+    "p": "shuǐyù",
+    "m": "Water area / aquatic region",
+    "lv": "7-9"
+  },
+  {
+    "k": "水源|shuǐyuán",
+    "h": "水源",
+    "p": "shuǐyuán",
+    "m": "Water source / water origin",
+    "lv": "7-9"
+  },
+  {
+    "k": "水涨船高|shuǐzhǎng-chuángāo",
+    "h": "水涨船高",
+    "p": "shuǐzhǎng-chuángāo",
+    "m": "as circumstances improve, so do the benefits",
+    "lv": "7-9"
+  },
+  {
+    "k": "水准|shuǐzhǔn",
+    "h": "水准",
+    "p": "shuǐzhǔn",
+    "m": "Level / standard",
+    "lv": "7-9"
+  },
+  {
+    "k": "睡袋|shuìdài",
+    "h": "睡袋",
+    "p": "shuìdài",
+    "m": "sleeping bag",
+    "lv": "7-9"
+  },
+  {
+    "k": "税收|shuìshōu",
+    "h": "税收",
+    "p": "shuìshōu",
+    "m": "tax revenue / tax receipts",
+    "lv": "7-9"
+  },
+  {
+    "k": "税务|shuìwù",
+    "h": "税务",
+    "p": "shuìwù",
+    "m": "tax administration / taxation",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺差|shùnchā",
+    "h": "顺差",
+    "p": "shùnchā",
+    "m": "Trade surplus",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺畅|shùnchàng",
+    "h": "顺畅",
+    "p": "shùnchàng",
+    "m": "Smooth / Unobstructed",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺从|shùncóng",
+    "h": "顺从",
+    "p": "shùncóng",
+    "m": "Compliance / Obedience",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺理成章|shùnlǐ-chéngzhāng",
+    "h": "顺理成章",
+    "p": "shùnlǐ-chéngzhāng",
+    "m": "naturally and logically; as a matter of course",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺路|shùnlù",
+    "h": "顺路",
+    "p": "shùnlù",
+    "m": "On the way / Convenient",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺其自然|shùnqízìrán",
+    "h": "顺其自然",
+    "p": "shùnqízìrán",
+    "m": "let things take their natural course",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺势|shùnshì",
+    "h": "顺势",
+    "p": "shùnshì",
+    "m": "Take advantage of the situation",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺手|shùnshǒu",
+    "h": "顺手",
+    "p": "shùnshǒu",
+    "m": "Convenient / Skillfully",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺心|shùnxīn",
+    "h": "顺心",
+    "p": "shùnxīn",
+    "m": "Satisfactory / Content",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺延|shùnyán",
+    "h": "顺延",
+    "p": "shùnyán",
+    "m": "postpone /extend",
+    "lv": "7-9"
+  },
+  {
+    "k": "顺应|shùnyìng",
+    "h": "顺应",
+    "p": "shùnyìng",
+    "m": "Adapt to / Conform to",
+    "lv": "7-9"
+  },
+  {
+    "k": "说不上|shuōbushàng",
+    "h": "说不上",
+    "p": "shuōbushàng",
+    "m": "Hard to say / Can't say for sure",
+    "lv": "7-9"
+  },
+  {
+    "k": "说谎|shuōhuǎng",
+    "h": "说谎",
+    "p": "shuōhuǎng",
+    "m": "Lie",
+    "lv": "7-9"
+  },
+  {
+    "k": "说情|shuōqíng",
+    "h": "说情",
+    "p": "shuōqíng",
+    "m": "Intercede",
+    "lv": "7-9"
+  },
+  {
+    "k": "硕果|shuòguǒ",
+    "h": "硕果",
+    "p": "shuòguǒ",
+    "m": "abundant results / rich fruits",
+    "lv": "7-9"
+  },
+  {
+    "k": "丝|sī",
+    "h": "丝",
+    "p": "sī",
+    "m": "Silk / Thread",
+    "lv": "7-9"
+  },
+  {
+    "k": "撕|sī",
+    "h": "撕",
+    "p": "sī",
+    "m": "tear; rip",
+    "lv": "7-9"
+  },
+  {
+    "k": "丝绸|sīchóu",
+    "h": "丝绸",
+    "p": "sīchóu",
+    "m": "silk",
+    "lv": "7-9"
+  },
+  {
+    "k": "司法|sīfǎ",
+    "h": "司法",
+    "p": "sīfǎ",
+    "m": "administration of justice; judiciary",
+    "lv": "7-9"
+  },
+  {
+    "k": "丝毫|sīháo",
+    "h": "丝毫",
+    "p": "sīháo",
+    "m": "the slightest amount",
+    "lv": "7-9"
+  },
+  {
+    "k": "私家车|sījiāchē",
+    "h": "私家车",
+    "p": "sījiāchē",
+    "m": "Private car",
+    "lv": "7-9"
+  },
+  {
+    "k": "司空见惯|sīkōng-jiànguàn",
+    "h": "司空见惯",
+    "p": "sīkōng-jiànguàn",
+    "m": "commonplace / a common sight",
+    "lv": "7-9"
+  },
+  {
+    "k": "私立|sīlì",
+    "h": "私立",
+    "p": "sīlì",
+    "m": "private / privately funded",
+    "lv": "7-9"
+  },
+  {
+    "k": "司令|sīlìng",
+    "h": "司令",
+    "p": "sīlìng",
+    "m": "commander; commanding officer",
+    "lv": "7-9"
+  },
+  {
+    "k": "思前想后|sīqián-xiǎnghòu",
+    "h": "思前想后",
+    "p": "sīqián-xiǎnghòu",
+    "m": "to consider something from all sides; deliberate",
+    "lv": "7-9"
+  },
+  {
+    "k": "私事|sīshì",
+    "h": "私事",
+    "p": "sīshì",
+    "m": "personal matters / private affairs",
+    "lv": "7-9"
+  },
+  {
+    "k": "思索|sīsuǒ",
+    "h": "思索",
+    "p": "sīsuǒ",
+    "m": "think deeply; ponder; speculate",
+    "lv": "7-9"
+  },
+  {
+    "k": "私下|sīxià",
+    "h": "私下",
+    "p": "sīxià",
+    "m": "privately / behind the scenes",
+    "lv": "7-9"
+  },
+  {
+    "k": "思绪|sīxù",
+    "h": "思绪",
+    "p": "sīxù",
+    "m": "thoughts",
+    "lv": "7-9"
+  },
+  {
+    "k": "私营|sīyíng",
+    "h": "私营",
+    "p": "sīyíng",
+    "m": "private enterprise / privately owned",
+    "lv": "7-9"
+  },
+  {
+    "k": "私有|sīyǒu",
+    "h": "私有",
+    "p": "sīyǒu",
+    "m": "private ownership / privately owned",
+    "lv": "7-9"
+  },
+  {
+    "k": "私自|sīzì",
+    "h": "私自",
+    "p": "sīzì",
+    "m": "privately; secretly",
+    "lv": "7-9"
+  },
+  {
+    "k": "死心|sǐxīn",
+    "h": "死心",
+    "p": "sǐxīn",
+    "m": "give up hope; abandon hope",
+    "lv": "7-9"
+  },
+  {
+    "k": "寺|sì",
+    "h": "寺",
+    "p": "sì",
+    "m": "temple",
+    "lv": "7-9"
+  },
+  {
+    "k": "似曾相识|sìcéng-xiāngshí",
+    "h": "似曾相识",
+    "p": "sìcéng-xiāngshí",
+    "m": "seem familiar; seem to have met before",
+    "lv": "7-9"
+  },
+  {
+    "k": "四方|sìfāng",
+    "h": "四方",
+    "p": "sìfāng",
+    "m": "all directions",
+    "lv": "7-9"
+  },
+  {
+    "k": "伺机|sìjī",
+    "h": "伺机",
+    "p": "sìjī",
+    "m": "Wait for an opportunity",
+    "lv": "7-9"
+  },
+  {
+    "k": "饲料|sìliào",
+    "h": "饲料",
+    "p": "sìliào",
+    "m": "Feed / Fodder",
+    "lv": "7-9"
+  },
+  {
+    "k": "四面八方|sìmiàn-bāfāng",
+    "h": "四面八方",
+    "p": "sìmiàn-bāfāng",
+    "m": "all directions / from all sides",
+    "lv": "7-9"
+  },
+  {
+    "k": "寺庙|sìmiào",
+    "h": "寺庙",
+    "p": "sìmiào",
+    "m": "temple",
+    "lv": "7-9"
+  },
+  {
+    "k": "似是而非|sìshì-érfēi",
+    "h": "似是而非",
+    "p": "sìshì-érfēi",
+    "m": "seem true but be false; specious",
+    "lv": "7-9"
+  },
+  {
+    "k": "四通八达|sìtōng-bādá",
+    "h": "四通八达",
+    "p": "sìtōng-bādá",
+    "m": "accessible in all directions; well connected",
+    "lv": "7-9"
+  },
+  {
+    "k": "肆无忌惮|sìwú-jìdàn",
+    "h": "肆无忌惮",
+    "p": "sìwú-jìdàn",
+    "m": "act recklessly; act without restraint",
+    "lv": "7-9"
+  },
+  {
+    "k": "饲养|sìyǎng",
+    "h": "饲养",
+    "p": "sìyǎng",
+    "m": "raise; rear; feed",
+    "lv": "7-9"
+  },
+  {
+    "k": "四肢|sìzhī",
+    "h": "四肢",
+    "p": "sìzhī",
+    "m": "the four limbs; arms and legs",
+    "lv": "7-9"
+  },
+  {
+    "k": "松弛|sōngchí",
+    "h": "松弛",
+    "p": "sōngchí",
+    "m": "Loose / relaxed",
+    "lv": "7-9"
+  },
+  {
+    "k": "松树|sōngshù",
+    "h": "松树",
+    "p": "sōngshù",
+    "m": "pine tree",
+    "lv": "7-9"
+  },
+  {
+    "k": "松懈|sōngxiè",
+    "h": "松懈",
+    "p": "sōngxiè",
+    "m": "lax ; relax",
+    "lv": "7-9"
+  },
+  {
+    "k": "耸|sǒng",
+    "h": "耸",
+    "p": "sǒng",
+    "m": "tower aloft; rise straight up; alarm",
+    "lv": "7-9"
+  },
+  {
+    "k": "耸立|sǒnglì",
+    "h": "耸立",
+    "p": "sǒnglì",
+    "m": "Tower",
+    "lv": "7-9"
+  },
+  {
+    "k": "怂恿|sǒngyǒng",
+    "h": "怂恿",
+    "p": "sǒngyǒng",
+    "m": "encourage /egg on",
+    "lv": "7-9"
+  },
+  {
+    "k": "送别|sòngbié",
+    "h": "送别",
+    "p": "sòngbié",
+    "m": "Send off",
+    "lv": "7-9"
+  },
+  {
+    "k": "送行|sòngxíng",
+    "h": "送行",
+    "p": "sòngxíng",
+    "m": "see off",
+    "lv": "7-9"
+  },
+  {
+    "k": "搜查|sōuchá",
+    "h": "搜查",
+    "p": "sōuchá",
+    "m": "Search / Investigate",
+    "lv": "7-9"
+  },
+  {
+    "k": "搜救|sōujiù",
+    "h": "搜救",
+    "p": "sōujiù",
+    "m": "Search and rescue",
+    "lv": "7-9"
+  },
+  {
+    "k": "搜寻|sōuxún",
+    "h": "搜寻",
+    "p": "sōuxún",
+    "m": "Search / Seek",
+    "lv": "7-9"
+  },
+  {
+    "k": "酥|sū",
+    "h": "酥",
+    "p": "sū",
+    "m": "Flaky / Crumbly / Delicate",
+    "lv": "7-9"
+  },
+  {
+    "k": "苏醒|sūxǐng",
+    "h": "苏醒",
+    "p": "sūxǐng",
+    "m": "regain consciousness",
+    "lv": "7-9"
+  },
+  {
+    "k": "俗|sú",
+    "h": "俗",
+    "p": "sú",
+    "m": "Common / Vulgar / Customary",
+    "lv": "7-9"
+  },
+  {
+    "k": "俗称|súchēng",
+    "h": "俗称",
+    "p": "súchēng",
+    "m": "be commonly known as ; common name",
+    "lv": "7-9"
+  },
+  {
+    "k": "俗话|súhuà",
+    "h": "俗话",
+    "p": "súhuà",
+    "m": "common saying; adage",
+    "lv": "7-9"
+  },
+  {
+    "k": "俗语|súyǔ",
+    "h": "俗语",
+    "p": "súyǔ",
+    "m": "Colloquialism",
+    "lv": "7-9"
+  },
+  {
+    "k": "素|sù",
+    "h": "素",
+    "p": "sù",
+    "m": "Plain / Vegetarian / Element",
+    "lv": "7-9"
+  },
+  {
+    "k": "素不相识|sùbùxiāngshí",
+    "h": "素不相识",
+    "p": "sùbùxiāngshí",
+    "m": "Complete strangers / Total strangers",
+    "lv": "7-9"
+  },
+  {
+    "k": "素材|sùcái",
+    "h": "素材",
+    "p": "sùcái",
+    "m": "raw material / source material",
+    "lv": "7-9"
+  },
+  {
+    "k": "诉苦|sùkǔ",
+    "h": "诉苦",
+    "p": "sùkǔ",
+    "m": "Complain",
+    "lv": "7-9"
+  },
+  {
+    "k": "诉求|sùqiú",
+    "h": "诉求",
+    "p": "sùqiú",
+    "m": "appeal for ; demand",
+    "lv": "7-9"
+  },
+  {
+    "k": "素食|sùshí",
+    "h": "素食",
+    "p": "sùshí",
+    "m": "vegetarian food",
+    "lv": "7-9"
+  },
+  {
+    "k": "诉说|sùshuō",
+    "h": "诉说",
+    "p": "sùshuō",
+    "m": "Talk about",
+    "lv": "7-9"
+  },
+  {
+    "k": "诉讼|sùsòng",
+    "h": "诉讼",
+    "p": "sùsòng",
+    "m": "lawsuit; litigation; legal action",
+    "lv": "7-9"
+  },
+  {
+    "k": "素养|sùyǎng",
+    "h": "素养",
+    "p": "sùyǎng",
+    "m": "accomplishment / culture",
+    "lv": "7-9"
+  },
+  {
+    "k": "诉诸|sùzhū",
+    "h": "诉诸",
+    "p": "sùzhū",
+    "m": "resort to",
+    "lv": "7-9"
+  },
+  {
+    "k": "蒜|suàn",
+    "h": "蒜",
+    "p": "suàn",
+    "m": "Garlic",
+    "lv": "7-9"
+  },
+  {
+    "k": "算计|suànjì",
+    "h": "算计",
+    "p": "suànjì",
+    "m": "calculate / scheme",
+    "lv": "7-9"
+  },
+  {
+    "k": "算盘|suànpán",
+    "h": "算盘",
+    "p": "suànpán",
+    "m": "abacus / calculation",
+    "lv": "7-9"
+  },
+  {
+    "k": "算数|suànshù",
+    "h": "算数",
+    "p": "suànshù",
+    "m": "do sums; count",
+    "lv": "7-9"
+  },
+  {
+    "k": "算账|suànzhàng",
+    "h": "算账",
+    "p": "suànzhàng",
+    "m": "settle accounts / hold accountable",
+    "lv": "7-9"
+  },
+  {
+    "k": "虽说|suīshuō",
+    "h": "虽说",
+    "p": "suīshuō",
+    "m": "Although",
+    "lv": "7-9"
+  },
+  {
+    "k": "随处可见|suíchù kě jiàn",
+    "h": "随处可见",
+    "p": "suíchù kě jiàn",
+    "m": "Can be seen everywhere / Ubiquitous",
+    "lv": "7-9"
+  },
+  {
+    "k": "随机|suíjī",
+    "h": "随机",
+    "p": "suíjī",
+    "m": "Random / Arbitrary",
+    "lv": "7-9"
+  },
+  {
+    "k": "随即|suíjí",
+    "h": "随即",
+    "p": "suíjí",
+    "m": "immediately; presently",
+    "lv": "7-9"
+  },
+  {
+    "k": "随身|suíshēn",
+    "h": "随身",
+    "p": "suíshēn",
+    "m": "carry ... with one; with one",
+    "lv": "7-9"
+  },
+  {
+    "k": "随时随地|suíshí-suídì",
+    "h": "随时随地",
+    "p": "suíshí-suídì",
+    "m": "anytime and anywhere",
+    "lv": "7-9"
+  },
+  {
+    "k": "随心所欲|suíxīnsuǒyù",
+    "h": "随心所欲",
+    "p": "suíxīnsuǒyù",
+    "m": "do as one pleases; follow one's own wishes",
+    "lv": "7-9"
+  },
+  {
+    "k": "隧道|suìdào",
+    "h": "隧道",
+    "p": "suìdào",
+    "m": "tunnel",
+    "lv": "7-9"
+  },
+  {
+    "k": "损人利己|sǔnrén-lìjǐ",
+    "h": "损人利己",
+    "p": "sǔnrén-lìjǐ",
+    "m": "harm others for personal gain",
+    "lv": "7-9"
+  },
+  {
+    "k": "缩|suō",
+    "h": "缩",
+    "p": "suō",
+    "m": "To shrink / To contract",
+    "lv": "7-9"
+  },
+  {
+    "k": "缩减|suōjiǎn",
+    "h": "缩减",
+    "p": "suōjiǎn",
+    "m": "reduce",
+    "lv": "7-9"
+  },
+  {
+    "k": "缩水|suōshuǐ",
+    "h": "缩水",
+    "p": "suōshuǐ",
+    "m": "Shrink",
+    "lv": "7-9"
+  },
+  {
+    "k": "缩影|suōyǐng",
+    "h": "缩影",
+    "p": "suōyǐng",
+    "m": "Microcosm",
+    "lv": "7-9"
+  },
+  {
+    "k": "锁定|suǒdìng",
+    "h": "锁定",
+    "p": "suǒdìng",
+    "m": "Lock / Fixate",
+    "lv": "7-9"
+  },
+  {
+    "k": "索赔|suǒpéi",
+    "h": "索赔",
+    "p": "suǒpéi",
+    "m": "claim compensation / sue for damages",
+    "lv": "7-9"
+  },
+  {
+    "k": "索取|suǒqǔ",
+    "h": "索取",
+    "p": "suǒqǔ",
+    "m": "obtain",
+    "lv": "7-9"
+  },
+  {
+    "k": "所属|suǒshǔ",
+    "h": "所属",
+    "p": "suǒshǔ",
+    "m": "Affiliated with / Belonging to",
+    "lv": "7-9"
+  },
+  {
+    "k": "琐碎|suǒsuì",
+    "h": "琐碎",
+    "p": "suǒsuì",
+    "m": "trivial",
+    "lv": "7-9"
+  },
+  {
+    "k": "所谓|suǒwèi",
+    "h": "所谓",
+    "p": "suǒwèi",
+    "m": "So-called / Alleged",
+    "lv": "7-9"
+  },
+  {
+    "k": "索性|suǒxìng",
+    "h": "索性",
+    "p": "suǒxìng",
+    "m": "might as well; simply",
+    "lv": "7-9"
+  },
+  {
+    "k": "所在|suǒzài",
+    "h": "所在",
+    "p": "suǒzài",
+    "m": "location",
+    "lv": "7-9"
+  },
+  {
+    "k": "所作所为|suǒzuò-suǒwéi",
+    "h": "所作所为",
+    "p": "suǒzuò-suǒwéi",
+    "m": "one's actions / what one does",
+    "lv": "7-9"
+  },
+  {
+    "k": "塌|tā",
+    "h": "塌",
+    "p": "tā",
+    "m": "collapse; cave in; sink",
+    "lv": "7-9"
+  },
+  {
+    "k": "踏|tà",
+    "h": "踏",
+    "p": "tà",
+    "m": "step on",
+    "lv": "7-9"
+  },
+  {
+    "k": "胎|tāi",
+    "h": "胎",
+    "p": "tāi",
+    "m": "Embryo / Fetus",
+    "lv": "7-9"
+  },
+  {
+    "k": "胎儿|tāi’ér",
+    "h": "胎儿",
+    "p": "tāi’ér",
+    "m": "Fetus",
+    "lv": "7-9"
+  },
+  {
+    "k": "泰斗|tàidǒu",
+    "h": "泰斗",
+    "p": "tàidǒu",
+    "m": "a leading authority",
+    "lv": "7-9"
+  },
+  {
+    "k": "太极|tàijí",
+    "h": "太极",
+    "p": "tàijí",
+    "m": "Tai Chi / supreme ultimate",
+    "lv": "7-9"
+  },
+  {
+    "k": "太平|tàipíng",
+    "h": "太平",
+    "p": "tàipíng",
+    "m": "Peaceful / calm",
+    "lv": "7-9"
+  },
+  {
+    "k": "态势|tàishì",
+    "h": "态势",
+    "p": "tàishì",
+    "m": "situation",
+    "lv": "7-9"
+  },
+  {
+    "k": "摊|tān",
+    "h": "摊",
+    "p": "tān",
+    "m": "to spread out",
+    "lv": "7-9"
+  },
+  {
+    "k": "瘫|tān",
+    "h": "瘫",
+    "p": "tān",
+    "m": "To paralyze",
+    "lv": "7-9"
+  },
+  {
+    "k": "贪|tān",
+    "h": "贪",
+    "p": "tān",
+    "m": "To covet / Greedy",
+    "lv": "7-9"
+  },
+  {
+    "k": "贪吃|tānchī",
+    "h": "贪吃",
+    "p": "tānchī",
+    "m": "greedy / gluttonous",
+    "lv": "7-9"
+  },
+  {
+    "k": "瘫痪|tānhuàn",
+    "h": "瘫痪",
+    "p": "tānhuàn",
+    "m": "paralysis; palsy",
+    "lv": "7-9"
+  },
+  {
+    "k": "贪婪|tānlán",
+    "h": "贪婪",
+    "p": "tānlán",
+    "m": "avaricious; greedy; rapacious",
+    "lv": "7-9"
+  },
+  {
+    "k": "贪污|tānwū",
+    "h": "贪污",
+    "p": "tānwū",
+    "m": "corruption; embezzle",
+    "lv": "7-9"
+  },
+  {
+    "k": "坛|tán",
+    "h": "坛",
+    "p": "tán",
+    "m": "Altar / Platform / Raised area",
+    "lv": "7-9"
+  },
+  {
+    "k": "痰|tán",
+    "h": "痰",
+    "p": "tán",
+    "m": "Phlegm",
+    "lv": "7-9"
+  },
+  {
+    "k": "谈及|tánjí",
+    "h": "谈及",
+    "p": "tánjí",
+    "m": "mention",
+    "lv": "7-9"
+  },
+  {
+    "k": "坦白|tǎnbái",
+    "h": "坦白",
+    "p": "tǎnbái",
+    "m": "honest; frank; candid",
+    "lv": "7-9"
+  },
+  {
+    "k": "坦诚|tǎnchéng",
+    "h": "坦诚",
+    "p": "tǎnchéng",
+    "m": "Frank / sincere",
+    "lv": "7-9"
+  },
+  {
+    "k": "坦克|tǎnkè",
+    "h": "坦克",
+    "p": "tǎnkè",
+    "m": "Tank (military vehicle)",
+    "lv": "7-9"
+  },
+  {
+    "k": "坦然|tǎnrán",
+    "h": "坦然",
+    "p": "tǎnrán",
+    "m": "Calm / composed",
+    "lv": "7-9"
+  },
+  {
+    "k": "坦率|tǎnshuài",
+    "h": "坦率",
+    "p": "tǎnshuài",
+    "m": "candid; frank; outspoken",
+    "lv": "7-9"
+  },
+  {
+    "k": "坦言|tǎnyán",
+    "h": "坦言",
+    "p": "tǎnyán",
+    "m": "frankly say ; frank statement",
+    "lv": "7-9"
+  },
+  {
+    "k": "毯子|tǎnzi",
+    "h": "毯子",
+    "p": "tǎnzi",
+    "m": "Blanket / rug",
+    "lv": "7-9"
+  },
+  {
+    "k": "探|tàn",
+    "h": "探",
+    "p": "tàn",
+    "m": "Probe / Explore / Investigate",
+    "lv": "7-9"
+  },
+  {
+    "k": "炭|tàn",
+    "h": "炭",
+    "p": "tàn",
+    "m": "Charcoal",
+    "lv": "7-9"
+  },
+  {
+    "k": "探测|tàncè",
+    "h": "探测",
+    "p": "tàncè",
+    "m": "survey; sound; probe",
+    "lv": "7-9"
+  },
+  {
+    "k": "探究|tànjiū",
+    "h": "探究",
+    "p": "tànjiū",
+    "m": "explore",
+    "lv": "7-9"
+  },
+  {
+    "k": "叹气|tànqì",
+    "h": "叹气",
+    "p": "tànqì",
+    "m": "sigh",
+    "lv": "7-9"
+  },
+  {
+    "k": "探亲|tànqīn",
+    "h": "探亲",
+    "p": "tànqīn",
+    "m": "to visit one's relatives; pay a family visit",
+    "lv": "7-9"
+  },
+  {
+    "k": "探求|tànqiú",
+    "h": "探求",
+    "p": "tànqiú",
+    "m": "Seek / Inquire into",
+    "lv": "7-9"
+  },
+  {
+    "k": "探望|tànwàng",
+    "h": "探望",
+    "p": "tànwàng",
+    "m": "visit; pay a visit to; call on",
+    "lv": "7-9"
+  },
+  {
+    "k": "探险|tànxiǎn",
+    "h": "探险",
+    "p": "tànxiǎn",
+    "m": "Explore / Adventure",
+    "lv": "7-9"
+  },
+  {
+    "k": "堂|táng",
+    "h": "堂",
+    "p": "táng",
+    "m": "measure word for halls or large rooms",
+    "lv": "7-9"
+  },
+  {
+    "k": "糖尿病|tángniàobìng",
+    "h": "糖尿病",
+    "p": "tángniàobìng",
+    "m": "Diabetes",
+    "lv": "7-9"
+  },
+  {
+    "k": "淌|tǎng",
+    "h": "淌",
+    "p": "tǎng",
+    "m": "Drip / Flow",
+    "lv": "7-9"
+  },
+  {
+    "k": "倘若|tǎngruò",
+    "h": "倘若",
+    "p": "tǎngruò",
+    "m": "if, in case",
+    "lv": "7-9"
+  },
+  {
+    "k": "滔滔不绝|tāotāo-bùjué",
+    "h": "滔滔不绝",
+    "p": "tāotāo-bùjué",
+    "m": "exhaust oneself by talking",
+    "lv": "7-9"
+  },
+  {
+    "k": "掏腰包|tāo yāobāo",
+    "h": "掏腰包",
+    "p": "tāo yāobāo",
+    "m": "pay out of one's own pocket",
+    "lv": "7-9"
+  },
+  {
+    "k": "淘|táo",
+    "h": "淘",
+    "p": "táo",
+    "m": "Clean / Wash / Sift",
+    "lv": "7-9"
+  },
+  {
+    "k": "逃避|táobì",
+    "h": "逃避",
+    "p": "táobì",
+    "m": "escape; evade; shirk",
+    "lv": "7-9"
+  },
+  {
+    "k": "陶瓷|táocí",
+    "h": "陶瓷",
+    "p": "táocí",
+    "m": "ceramics; pottery and porcelain",
+    "lv": "7-9"
+  },
+  {
+    "k": "逃生|táoshēng",
+    "h": "逃生",
+    "p": "táoshēng",
+    "m": "Escape",
+    "lv": "7-9"
+  },
+  {
+    "k": "逃亡|táowáng",
+    "h": "逃亡",
+    "p": "táowáng",
+    "m": "Flee",
+    "lv": "7-9"
+  },
+  {
+    "k": "陶冶|táoyě",
+    "h": "陶冶",
+    "p": "táoyě",
+    "m": "Temper / Cultivate",
+    "lv": "7-9"
+  },
+  {
+    "k": "陶醉|táozuì",
+    "h": "陶醉",
+    "p": "táozuì",
+    "m": "to be infatuated with",
+    "lv": "7-9"
+  },
+  {
+    "k": "讨|tǎo",
+    "h": "讨",
+    "p": "tǎo",
+    "m": "To discuss / To demand",
+    "lv": "7-9"
+  },
+  {
+    "k": "讨好|tǎohǎo",
+    "h": "讨好",
+    "p": "tǎohǎo",
+    "m": "to win favor by fawning on somebody",
+    "lv": "7-9"
+  },
+  {
+    "k": "讨价还价|tǎojià-huánjià",
+    "h": "讨价还价",
+    "p": "tǎojià-huánjià",
+    "m": "to bargain; to haggle over the price",
+    "lv": "7-9"
+  },
+  {
+    "k": "特此|tècǐ",
+    "h": "特此",
+    "p": "tècǐ",
+    "m": "hereby",
+    "lv": "7-9"
+  },
+  {
+    "k": "特例|tèlì",
+    "h": "特例",
+    "p": "tèlì",
+    "m": "exception / special case",
+    "lv": "7-9"
+  },
+  {
+    "k": "特权|tèquán",
+    "h": "特权",
+    "p": "tèquán",
+    "m": "privilege / special right",
+    "lv": "7-9"
+  },
+  {
+    "k": "特邀|tèyāo",
+    "h": "特邀",
+    "p": "tèyāo",
+    "m": "specially invited; invited as a special guest",
+    "lv": "7-9"
+  },
+  {
+    "k": "特制|tèzhì",
+    "h": "特制",
+    "p": "tèzhì",
+    "m": "specially made / custom-made",
+    "lv": "7-9"
+  },
+  {
+    "k": "特质|tèzhì",
+    "h": "特质",
+    "p": "tèzhì",
+    "m": "characteristic / trait",
+    "lv": "7-9"
+  },
+  {
+    "k": "腾|téng",
+    "h": "腾",
+    "p": "téng",
+    "m": "To soar / To gallop / To move",
+    "lv": "7-9"
+  },
+  {
+    "k": "疼爱|téngài",
+    "h": "疼爱",
+    "p": "téngài",
+    "m": "be very fond of; love dearly",
+    "lv": "7-9"
+  },
+  {
+    "k": "藤蔓|téngwàn",
+    "h": "藤蔓",
+    "p": "téngwàn",
+    "m": "vine",
+    "lv": "7-9"
+  },
+  {
+    "k": "剔除|tīchú",
+    "h": "剔除",
+    "p": "tīchú",
+    "m": "Remove / eliminate",
+    "lv": "7-9"
+  },
+  {
+    "k": "梯子|tīzi",
+    "h": "梯子",
+    "p": "tīzi",
+    "m": "Ladder / stairway",
+    "lv": "7-9"
+  },
+  {
+    "k": "提拔|tíbá",
+    "h": "提拔",
+    "p": "tíbá",
+    "m": "promote",
+    "lv": "7-9"
+  },
+  {
+    "k": "提纲|tígāng",
+    "h": "提纲",
+    "p": "tígāng",
+    "m": "outline; syllabus; synopsis",
+    "lv": "7-9"
+  },
+  {
+    "k": "提及|tíjí",
+    "h": "提及",
+    "p": "tíjí",
+    "m": "refer to",
+    "lv": "7-9"
+  },
+  {
+    "k": "提炼|tíliàn",
+    "h": "提炼",
+    "p": "tíliàn",
+    "m": "extract and refine",
+    "lv": "7-9"
+  },
+  {
+    "k": "提名|tímíng",
+    "h": "提名",
+    "p": "tímíng",
+    "m": "Nominate / Put forward (a candidate)",
+    "lv": "7-9"
+  },
+  {
+    "k": "提速|tísù",
+    "h": "提速",
+    "p": "tísù",
+    "m": "Increase speed / Speed up",
+    "lv": "7-9"
+  },
+  {
+    "k": "提心吊胆|tíxīn-diàodǎn",
+    "h": "提心吊胆",
+    "p": "tíxīn-diàodǎn",
+    "m": "live in fear / be on tenterhooks",
+    "lv": "7-9"
+  },
+  {
+    "k": "提议|tíyì",
+    "h": "提议",
+    "p": "tíyì",
+    "m": "propose; suggest; move",
+    "lv": "7-9"
+  },
+  {
+    "k": "体裁|tǐcái",
+    "h": "体裁",
+    "p": "tǐcái",
+    "m": "form of writing",
+    "lv": "7-9"
+  },
+  {
+    "k": "体谅|tǐliàng",
+    "h": "体谅",
+    "p": "tǐliàng",
+    "m": "show understanding and sympathy for",
+    "lv": "7-9"
+  },
+  {
+    "k": "体面|tǐmiàn",
+    "h": "体面",
+    "p": "tǐmiàn",
+    "m": "dignity; propriety; face",
+    "lv": "7-9"
+  },
+  {
+    "k": "体能|tǐnéng",
+    "h": "体能",
+    "p": "tǐnéng",
+    "m": "Physical Fitness",
+    "lv": "7-9"
+  },
+  {
+    "k": "体魄|tǐpò",
+    "h": "体魄",
+    "p": "tǐpò",
+    "m": "physique",
+    "lv": "7-9"
+  },
+  {
+    "k": "体态|tǐtài",
+    "h": "体态",
+    "p": "tǐtài",
+    "m": "posture",
+    "lv": "7-9"
+  },
+  {
+    "k": "体贴|tǐtiē",
+    "h": "体贴",
+    "p": "tǐtiē",
+    "m": "show consideration for",
+    "lv": "7-9"
+  },
+  {
+    "k": "体制|tǐzhì",
+    "h": "体制",
+    "p": "tǐzhì",
+    "m": "System",
+    "lv": "7-9"
+  },
+  {
+    "k": "体质|tǐzhì",
+    "h": "体质",
+    "p": "tǐzhì",
+    "m": "Constitution",
+    "lv": "7-9"
+  },
+  {
+    "k": "剃|tì",
+    "h": "剃",
+    "p": "tì",
+    "m": "Shave / Trim",
+    "lv": "7-9"
+  },
+  {
+    "k": "替补|tìbǔ",
+    "h": "替补",
+    "p": "tìbǔ",
+    "m": "substitute ; substitute",
+    "lv": "7-9"
+  },
+  {
+    "k": "替换|tìhuàn",
+    "h": "替换",
+    "p": "tìhuàn",
+    "m": "To replace / to substitute",
+    "lv": "7-9"
+  },
+  {
+    "k": "天长地久|tiāncháng-dìjiǔ",
+    "h": "天长地久",
+    "p": "tiāncháng-dìjiǔ",
+    "m": "everlasting; enduring",
+    "lv": "7-9"
+  },
+  {
+    "k": "天敌|tiāndí",
+    "h": "天敌",
+    "p": "tiāndí",
+    "m": "natural enemy",
+    "lv": "7-9"
+  },
+  {
+    "k": "天地|tiāndì",
+    "h": "天地",
+    "p": "tiāndì",
+    "m": "Heaven and earth / universe",
+    "lv": "7-9"
+  },
+  {
+    "k": "天鹅|tiān’é",
+    "h": "天鹅",
+    "p": "tiān’é",
+    "m": "Swan",
+    "lv": "7-9"
+  },
+  {
+    "k": "天分|tiānfèn",
+    "h": "天分",
+    "p": "tiānfèn",
+    "m": "Talent / natural gift",
+    "lv": "7-9"
+  },
+  {
+    "k": "天赋|tiānfù",
+    "h": "天赋",
+    "p": "tiānfù",
+    "m": "natural gift, talent",
+    "lv": "7-9"
+  },
+  {
+    "k": "天花板|tiānhuābǎn",
+    "h": "天花板",
+    "p": "tiānhuābǎn",
+    "m": "ceiling",
+    "lv": "7-9"
+  },
+  {
+    "k": "添加剂|tiānjiājì",
+    "h": "添加剂",
+    "p": "tiānjiājì",
+    "m": "additive",
+    "lv": "7-9"
+  },
+  {
+    "k": "天经地义|tiānjīng-dìyì",
+    "h": "天经地义",
+    "p": "tiānjīng-dìyì",
+    "m": "a matter of course; natural and reasonable",
+    "lv": "7-9"
+  },
+  {
+    "k": "天伦之乐|tiānlúnzhīlè",
+    "h": "天伦之乐",
+    "p": "tiānlúnzhīlè",
+    "m": "the happiness of a family reunion",
+    "lv": "7-9"
+  },
+  {
+    "k": "天平|tiānpíng",
+    "h": "天平",
+    "p": "tiānpíng",
+    "m": "Balance / scales",
+    "lv": "7-9"
+  },
+  {
+    "k": "天桥|tiānqiáo",
+    "h": "天桥",
+    "p": "tiānqiáo",
+    "m": "Overpass / pedestrian bridge",
+    "lv": "7-9"
+  },
+  {
+    "k": "天生|tiānshēng",
+    "h": "天生",
+    "p": "tiānshēng",
+    "m": "inherent; innate",
+    "lv": "7-9"
+  },
+  {
+    "k": "天使|tiānshǐ",
+    "h": "天使",
+    "p": "tiānshǐ",
+    "m": "Angel",
+    "lv": "7-9"
+  },
+  {
+    "k": "天堂|tiāntáng",
+    "h": "天堂",
+    "p": "tiāntáng",
+    "m": "heaven; paradise",
+    "lv": "7-9"
+  },
+  {
+    "k": "天线|tiānxiàn",
+    "h": "天线",
+    "p": "tiānxiàn",
+    "m": "Antenna / aerial",
+    "lv": "7-9"
+  },
+  {
+    "k": "天性|tiānxìng",
+    "h": "天性",
+    "p": "tiānxìng",
+    "m": "Nature / inherent disposition",
+    "lv": "7-9"
+  },
+  {
+    "k": "填补|tiánbǔ",
+    "h": "填补",
+    "p": "tiánbǔ",
+    "m": "to fill a gap; to make up for a deficiency",
+    "lv": "7-9"
+  },
+  {
+    "k": "填充|tiánchōng",
+    "h": "填充",
+    "p": "tiánchōng",
+    "m": "Fill in / stuff",
+    "lv": "7-9"
+  },
+  {
+    "k": "田间|tiánjiān",
+    "h": "田间",
+    "p": "tiánjiān",
+    "m": "field",
+    "lv": "7-9"
+  },
+  {
+    "k": "甜美|tiánměi",
+    "h": "甜美",
+    "p": "tiánměi",
+    "m": "sweet / lovely",
+    "lv": "7-9"
+  },
+  {
+    "k": "甜蜜|tiánmì",
+    "h": "甜蜜",
+    "p": "tiánmì",
+    "m": "sweet / honeyed",
+    "lv": "7-9"
+  },
+  {
+    "k": "田野|tiányě",
+    "h": "田野",
+    "p": "tiányě",
+    "m": "fields; open country",
+    "lv": "7-9"
+  },
+  {
+    "k": "田园|tiányuán",
+    "h": "田园",
+    "p": "tiányuán",
+    "m": "countryside",
+    "lv": "7-9"
+  },
+  {
+    "k": "舔|tiǎn",
+    "h": "舔",
+    "p": "tiǎn",
+    "m": "to lick; lap",
+    "lv": "7-9"
+  },
+  {
+    "k": "挑剔|tiāoti",
+    "h": "挑剔",
+    "p": "tiāoti",
+    "m": "to be picky; to nitpick",
+    "lv": "7-9"
+  },
+  {
+    "k": "调和|tiáohé",
+    "h": "调和",
+    "p": "tiáohé",
+    "m": "mediate; reconcile",
+    "lv": "7-9"
+  },
+  {
+    "k": "调剂|tiáojì",
+    "h": "调剂",
+    "p": "tiáojì",
+    "m": "to adjust; to regulate",
+    "lv": "7-9"
+  },
+  {
+    "k": "调解|tiáojiě",
+    "h": "调解",
+    "p": "tiáojiě",
+    "m": "mediate; make peace; arbitrate",
+    "lv": "7-9"
+  },
+  {
+    "k": "调侃|tiáokǎn",
+    "h": "调侃",
+    "p": "tiáokǎn",
+    "m": "Banter",
+    "lv": "7-9"
+  },
+  {
+    "k": "调控|tiáokòng",
+    "h": "调控",
+    "p": "tiáokòng",
+    "m": "Control",
+    "lv": "7-9"
+  },
+  {
+    "k": "条款|tiáokuǎn",
+    "h": "条款",
+    "p": "tiáokuǎn",
+    "m": "clause; article; provision",
+    "lv": "7-9"
+  },
+  {
+    "k": "条理|tiáolǐ",
+    "h": "条理",
+    "p": "tiáolǐ",
+    "m": "proper arrangement; orderliness",
+    "lv": "7-9"
+  },
+  {
+    "k": "条例|tiáolì",
+    "h": "条例",
+    "p": "tiáolì",
+    "m": "Regulation / rule",
+    "lv": "7-9"
+  },
+  {
+    "k": "调料|tiáoliào",
+    "h": "调料",
+    "p": "tiáoliào",
+    "m": "seasoning; condiment",
+    "lv": "7-9"
+  },
+  {
+    "k": "调试|tiáoshì",
+    "h": "调试",
+    "p": "tiáoshì",
+    "m": "Debug",
+    "lv": "7-9"
+  },
+  {
+    "k": "条约|tiáoyuē",
+    "h": "条约",
+    "p": "tiáoyuē",
+    "m": "convention; treaty; pact",
+    "lv": "7-9"
+  },
+  {
+    "k": "挑|tiǎo",
+    "h": "挑",
+    "p": "tiǎo",
+    "m": "lift; raise",
+    "lv": "7-9"
+  },
+  {
+    "k": "挑拨|tiǎobō",
+    "h": "挑拨",
+    "p": "tiǎobō",
+    "m": "instigate; incite; foment",
+    "lv": "7-9"
+  },
+  {
+    "k": "挑衅|tiǎoxìn",
+    "h": "挑衅",
+    "p": "tiǎoxìn",
+    "m": "provoke; defiance",
+    "lv": "7-9"
+  },
+  {
+    "k": "跳槽|tiàocáo",
+    "h": "跳槽",
+    "p": "tiàocáo",
+    "m": "Job-hopping",
+    "lv": "7-9"
+  },
+  {
+    "k": "跳动|tiàodòng",
+    "h": "跳动",
+    "p": "tiàodòng",
+    "m": "Beat",
+    "lv": "7-9"
+  },
+  {
+    "k": "跳伞|tiàosǎn",
+    "h": "跳伞",
+    "p": "tiàosǎn",
+    "m": "Parachute",
+    "lv": "7-9"
+  },
+  {
+    "k": "眺望|tiàowàng",
+    "h": "眺望",
+    "p": "tiàowàng",
+    "m": "overlook",
+    "lv": "7-9"
+  },
+  {
+    "k": "跳跃|tiàoyuè",
+    "h": "跳跃",
+    "p": "tiàoyuè",
+    "m": "jump; skip; hop",
+    "lv": "7-9"
+  },
+  {
+    "k": "贴切|tiēqiè",
+    "h": "贴切",
+    "p": "tiēqiè",
+    "m": "Appropriate",
+    "lv": "7-9"
+  },
+  {
+    "k": "铁|tiě",
+    "h": "铁",
+    "p": "tiě",
+    "m": "iron",
+    "lv": "7-9"
+  },
+  {
+    "k": "帖子|tiězi",
+    "h": "帖子",
+    "p": "tiězi",
+    "m": "Note / Card",
+    "lv": "7-9"
+  },
+  {
+    "k": "听从|tīngcóng",
+    "h": "听从",
+    "p": "tīngcóng",
+    "m": "Obey / comply with",
+    "lv": "7-9"
+  },
+  {
+    "k": "停泊|tíngbó",
+    "h": "停泊",
+    "p": "tíngbó",
+    "m": "anchor; berth; mooring",
+    "lv": "7-9"
+  },
+  {
+    "k": "停顿|tíngdùn",
+    "h": "停顿",
+    "p": "tíngdùn",
+    "m": "stop; halt; pause",
+    "lv": "7-9"
+  },
+  {
+    "k": "停放|tíngfàng",
+    "h": "停放",
+    "p": "tíngfàng",
+    "m": "Park",
+    "lv": "7-9"
+  },
+  {
+    "k": "停业|tíngyè",
+    "h": "停业",
+    "p": "tíngyè",
+    "m": "Close down",
+    "lv": "7-9"
+  },
+  {
+    "k": "停滞|tíngzhì",
+    "h": "停滞",
+    "p": "tíngzhì",
+    "m": "stagnate; come to a standstill",
+    "lv": "7-9"
+  },
+  {
+    "k": "亭子|tíngzi",
+    "h": "亭子",
+    "p": "tíngzi",
+    "m": "pavilion; kiosk",
+    "lv": "7-9"
+  },
+  {
+    "k": "挺|tǐng",
+    "h": "挺",
+    "p": "tǐng",
+    "m": "quite",
+    "lv": "7-9"
+  },
+  {
+    "k": "挺拔|tǐngbá",
+    "h": "挺拔",
+    "p": "tǐngbá",
+    "m": "tall and straight",
+    "lv": "7-9"
+  },
+  {
+    "k": "通|tōng",
+    "h": "通",
+    "p": "tōng",
+    "m": "to connect; to be accessible",
+    "lv": "7-9"
+  },
+  {
+    "k": "通报|tōngbào",
+    "h": "通报",
+    "p": "tōngbào",
+    "m": "circulate a notice ; circular",
+    "lv": "7-9"
+  },
+  {
+    "k": "通畅|tōngchàng",
+    "h": "通畅",
+    "p": "tōngchàng",
+    "m": "Unobstructed",
+    "lv": "7-9"
+  },
+  {
+    "k": "通车|tōngchē",
+    "h": "通车",
+    "p": "tōngchē",
+    "m": "Open to traffic",
+    "lv": "7-9"
+  },
+  {
+    "k": "通告|tōnggào",
+    "h": "通告",
+    "p": "tōnggào",
+    "m": "Notice",
+    "lv": "7-9"
+  },
+  {
+    "k": "通红|tōnghóng",
+    "h": "通红",
+    "p": "tōnghóng",
+    "m": "bright red; red all over",
+    "lv": "7-9"
+  },
+  {
+    "k": "通货膨胀|tōnghuò péngzhàng",
+    "h": "通货膨胀",
+    "p": "tōnghuò péngzhàng",
+    "m": "inflation; expansion of the currency",
+    "lv": "7-9"
+  },
+  {
+    "k": "通缉|tōngjī",
+    "h": "通缉",
+    "p": "tōngjī",
+    "m": "issue a wanted notice for",
+    "lv": "7-9"
+  },
+  {
+    "k": "通顺|tōngshùn",
+    "h": "通顺",
+    "p": "tōngshùn",
+    "m": "Smooth",
+    "lv": "7-9"
+  },
+  {
+    "k": "通俗|tōngsú",
+    "h": "通俗",
+    "p": "tōngsú",
+    "m": "popular; common",
+    "lv": "7-9"
+  },
+  {
+    "k": "通通|tōngtōng",
+    "h": "通通",
+    "p": "tōngtōng",
+    "m": "All",
+    "lv": "7-9"
+  },
+  {
+    "k": "通宵|tōngxiāo",
+    "h": "通宵",
+    "p": "tōngxiāo",
+    "m": "All night",
+    "lv": "7-9"
+  },
+  {
+    "k": "同胞|tóngbāo",
+    "h": "同胞",
+    "p": "tóngbāo",
+    "m": "compatriot; sibling",
+    "lv": "7-9"
+  },
+  {
+    "k": "同比|tóngbǐ",
+    "h": "同比",
+    "p": "tóngbǐ",
+    "m": "year-on-year",
+    "lv": "7-9"
+  },
+  {
+    "k": "同步|tóngbù",
+    "h": "同步",
+    "p": "tóngbù",
+    "m": "Synchronize / keep pace with",
+    "lv": "7-9"
+  },
+  {
+    "k": "同等|tóngděng",
+    "h": "同等",
+    "p": "tóngděng",
+    "m": "Equal / equivalent",
+    "lv": "7-9"
+  },
+  {
+    "k": "同感|tónggǎn",
+    "h": "同感",
+    "p": "tónggǎn",
+    "m": "Same feeling / mutual understanding",
+    "lv": "7-9"
+  },
+  {
+    "k": "同伙|tónghuǒ",
+    "h": "同伙",
+    "p": "tónghuǒ",
+    "m": "Accomplice / associate",
+    "lv": "7-9"
+  },
+  {
+    "k": "同盟|tóngméng",
+    "h": "同盟",
+    "p": "tóngméng",
+    "m": "Alliance / coalition",
+    "lv": "7-9"
+  },
+  {
+    "k": "同期|tóngqī",
+    "h": "同期",
+    "p": "tóngqī",
+    "m": "same period",
+    "lv": "7-9"
+  },
+  {
+    "k": "同仁|tóngrén",
+    "h": "同仁",
+    "p": "tóngrén",
+    "m": "colleague",
+    "lv": "7-9"
+  },
+  {
+    "k": "同志|tóngzhì",
+    "h": "同志",
+    "p": "tóngzhì",
+    "m": "comrade",
+    "lv": "7-9"
+  },
+  {
+    "k": "同舟共济|tóngzhōu-gòngjì",
+    "h": "同舟共济",
+    "p": "tóngzhōu-gòngjì",
+    "m": "work together through difficulties; pull together",
+    "lv": "7-9"
+  },
+  {
+    "k": "捅|tǒng",
+    "h": "捅",
+    "p": "tǒng",
+    "m": "Poke / Stab",
+    "lv": "7-9"
+  },
+  {
+    "k": "筒|tǒng",
+    "h": "筒",
+    "p": "tǒng",
+    "m": "Tube / Cylinder",
+    "lv": "7-9"
+  },
+  {
+    "k": "统筹|tǒngchóu",
+    "h": "统筹",
+    "p": "tǒngchóu",
+    "m": "Plan overall",
+    "lv": "7-9"
+  },
+  {
+    "k": "统统|tǒngtǒng",
+    "h": "统统",
+    "p": "tǒngtǒng",
+    "m": "all; completely; entirely",
+    "lv": "7-9"
+  },
+  {
+    "k": "统治|tǒngzhì",
+    "h": "统治",
+    "p": "tǒngzhì",
+    "m": "rule; dominate; govern",
+    "lv": "7-9"
+  },
+  {
+    "k": "痛|tòng",
+    "h": "痛",
+    "p": "tòng",
+    "m": "painful; to hurt",
+    "lv": "7-9"
+  },
+  {
+    "k": "痛心|tòngxīn",
+    "h": "痛心",
+    "p": "tòngxīn",
+    "m": "distressed / heartbroken",
+    "lv": "7-9"
+  },
+  {
+    "k": "偷窥|tōukuī",
+    "h": "偷窥",
+    "p": "tōukuī",
+    "m": "Spy",
+    "lv": "7-9"
+  },
+  {
+    "k": "偷懒|tōulǎn",
+    "h": "偷懒",
+    "p": "tōulǎn",
+    "m": "Be lazy",
+    "lv": "7-9"
+  },
+  {
+    "k": "投奔|tóubèn",
+    "h": "投奔",
+    "p": "tóubèn",
+    "m": "Flee to / Seek refuge with",
+    "lv": "7-9"
+  },
+  {
+    "k": "投放|tóufàng",
+    "h": "投放",
+    "p": "tóufàng",
+    "m": "launch / put into (market)",
+    "lv": "7-9"
+  },
+  {
+    "k": "投稿|tóugǎo",
+    "h": "投稿",
+    "p": "tóugǎo",
+    "m": "Submit (an article) / Contribute",
+    "lv": "7-9"
+  },
+  {
+    "k": "头号|tóuhào",
+    "h": "头号",
+    "p": "tóuhào",
+    "m": "Top / first-rate",
+    "lv": "7-9"
+  },
+  {
+    "k": "投机|tóujī",
+    "h": "投机",
+    "p": "tóujī",
+    "m": "speculate; be opportunistic",
+    "lv": "7-9"
+  }
+]

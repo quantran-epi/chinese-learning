@@ -4,6 +4,7 @@ import { allGrammar as grammarPoints, allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
 import { SpeedPicker, speedRates } from '../components/SpeedPicker'
+import { hskLabel, hskLevels } from '../types'
 
 const shortText = ['今天', '我', '去', '学校', '。']
 
@@ -11,7 +12,7 @@ export function Read() {
   const { setting, state, saveWord, toast } = useLearner()
   const [tab, setTab] = useState<'story' | 'grammar' | 'talk'>('story')
   const [picked, setPicked] = useState<string | null>(null)
-  const [grammarLevel, setGrammarLevel] = useState<0 | 1 | 2 | 3 | 4>(1)
+  const [grammarLevel, setGrammarLevel] = useState<0 | 1 | 2 | 3 | 4 | 5 | 6 | 7>(1)
   const [grammarLimit, setGrammarLimit] = useState(10)
   const showPinyin = state.settings.pinyinByDefault
   const play = (text: string) => { if (state.settings.sound) speak(text, speedRates[state.settings.speechRate]); else toast('Bật âm thanh để nghe mẫu') }
@@ -67,11 +68,11 @@ export function Read() {
       {tab === 'grammar' && (
         <>
         <div className="row">
-          {([1, 2, 3, 4, 0] as const).map((lv) => <button key={lv} className={`chip ${grammarLevel === lv ? 'chip-mint' : ''}`} onClick={() => { setGrammarLevel(lv); setGrammarLimit(10) }}>{lv === 0 ? 'Tất cả' : `HSK ${lv}`}</button>)}
+          {([...hskLevels, 0] as const).map((lv) => <button key={lv} className={`chip ${grammarLevel === lv ? 'chip-mint' : ''}`} onClick={() => { setGrammarLevel(lv); setGrammarLimit(10) }}>{hskLabel(lv)}</button>)}
         </div>
         <div className="stack">{shownGrammar.map((g) => (
           <section className="card stack" key={g.id}>
-            <div className="row" style={{ justifyContent: 'space-between' }}><strong>{g.title}</strong><span className="chip">HSK {g.hsk}</span></div>
+            <div className="row" style={{ justifyContent: 'space-between' }}><strong>{g.title}</strong><span className="chip">{hskLabel(g.hsk)}</span></div>
             <div className="word-pinyin">{g.pattern}</div>
             <div>{g.explanation}</div>
             {g.examples.map((e) => <div key={e.hanzi} className="card-soft">
@@ -88,7 +89,7 @@ export function Read() {
       {tab === 'talk' && (
         <div className="stack">{[...dialogues, ...extraDialogues].map((d) => (
           <section className="card stack" key={d.id}>
-            <div className="row" style={{ justifyContent: 'space-between' }}><strong>{d.title}</strong><span className="chip chip-mint">HSK {d.hsk}</span></div>
+            <div className="row" style={{ justifyContent: 'space-between' }}><strong>{d.title}</strong><span className="chip chip-mint">{hskLabel(d.hsk)}</span></div>
             {d.lines.map((line, i) => (
               <div key={i} className="card-soft"><div className="muted">{line.speaker === 'a' ? 'Bạn' : 'Người khác'}</div>
                 <div className="cn">{line.hanzi}</div>

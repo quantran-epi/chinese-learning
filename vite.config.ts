@@ -6,8 +6,8 @@ import { VitePWA } from 'vite-plugin-pwa'
 export default defineConfig({
   base: process.env.VITE_BASE_PATH ?? '/',
   build: {
-    // ponytail: the 2k-word dataset is a single precached chunk (~116KB gzip). Raise the warning ceiling instead of splitting it until dictionary search needs level-scoped lazy loading.
-    chunkSizeWarningLimit: 600,
+    // ponytail: full HSK1-9 dataset is one 2.4MB precached chunk (~477KB gzip). Split by level only when dictionary search needs level-scoped lazy loading.
+    chunkSizeWarningLimit: 3000,
     rollupOptions: {
       output: {
         manualChunks(id) {
@@ -25,7 +25,7 @@ export default defineConfig({
       manifest: {
         name: 'Hành trình HSK — Học tiếng Trung',
         short_name: 'HSK Journey',
-        description: 'Học tiếng Trung từ con số không đến HSK4, offline trên điện thoại.',
+        description: 'Học tiếng Trung từ con số không đến HSK 7-9, offline trên điện thoại.',
         lang: 'vi',
         start_url: './',
         scope: './',
@@ -41,7 +41,8 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,woff2,json}'],
         navigateFallback: 'index.html',
-        cleanupOutdatedCaches: true
+        cleanupOutdatedCaches: true,
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024
       },
       devOptions: { enabled: false }
     })

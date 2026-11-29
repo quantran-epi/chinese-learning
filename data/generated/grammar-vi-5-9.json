@@ -1,0 +1,1272 @@
+{
+  "The Suffix 头 in Chinese": {
+    "title": "Hậu tố 头",
+    "explain": "头 tạo danh từ chỉ vật, người hoặc khái niệm; có khi chỉ vị trí.",
+    "pattern": "石头（shítou）、木头（mùtou）、街头（jiētóu）"
+  },
+  "Demonstrative pronouns: 彼此, 如此 and 本": {
+    "title": "Đại từ chỉ định 彼此、如此、本",
+    "explain": "彼此 chỉ lẫn nhau, 如此 chỉ như vậy, 本 chỉ cái này hoặc của mình trong văn phong trang trọng.",
+    "pattern": "彼此帮助（bǐcǐ bāngzhù）、事情如此（shìqíng rúcǐ）、本公司（běn gōngsī）"
+  },
+  "Chinese measure words: 册, 朵, 届 and more": {
+    "title": "Lượng từ 册、朵、届",
+    "explain": "册 dùng cho sách, 朵 cho hoa, 届 cho kỳ họp hoặc khóa học.",
+    "pattern": "一册书（yí cè shū）、三朵花（sān duǒ huā）、一届会议（yí jiè huìyì）"
+  },
+  "The measure word 眼 for a quick look": {
+    "title": "Lượng từ 眼 chỉ cái nhìn",
+    "explain": "眼 đếm số lần nhìn, thường đi với 看.",
+    "pattern": "看了一眼（kàn le yì yǎn）"
+  },
+  "Chinese adverbs of degree: 过于, 相当, 较 and more": {
+    "title": "Phó từ mức độ 过于、相当、较",
+    "explain": "过于 chỉ quá mức, 相当 chỉ khá, 较 chỉ tương đối trong văn viết.",
+    "pattern": "过于紧张（guòyú jǐnzhāng）、相当好（xiāngdāng hǎo）、较快（jiào kuài）"
+  },
+  "Chinese time adverbs: 时刻, 曾经, 立刻 and more": {
+    "title": "Phó từ thời gian 时刻、曾经、立刻",
+    "explain": "时刻 chỉ luôn luôn, 曾经 chỉ từng xảy ra, 立刻 chỉ ngay lập tức.",
+    "pattern": "时刻准备着（shíkè zhǔnbèi zhe）、曾经去过（céngjīng qù guo）、立刻出发（lìkè chūfā）"
+  },
+  "Chinese frequency adverbs: 老是, 通常 and 时常": {
+    "title": "Phó từ tần suất 老是、通常、时常",
+    "explain": "老是 chỉ lặp lại nhiều lần, hơi chê; 通常 chỉ thông thường; 时常 chỉ thường xảy ra.",
+    "pattern": "老是迟到（lǎoshì chídào）、通常八点上班（tōngcháng bā diǎn shàngbān）、时常想起（shícháng xiǎngqǐ）"
+  },
+  "Chinese manner adverbs: 尽量 and 亲自": {
+    "title": "Phó từ cách thức 尽量、亲自",
+    "explain": "尽量 chỉ cố gắng tối đa, 亲自 chỉ tự mình làm.",
+    "pattern": "尽量帮忙（jǐnliàng bāngmáng）、亲自去（qīnzì qù）"
+  },
+  "Chinese adverbs 便 and 一旦": {
+    "title": "Phó từ 便 và 一旦",
+    "explain": "便 chỉ liền đó, trong văn viết; 一旦 chỉ ngay khi điều kiện xảy ra.",
+    "pattern": "说便做（shuō biàn zuò）、一旦下雨就不去（yídàn xiàyǔ jiù bú qù）"
+  },
+  "Chinese adverbs 似乎 and 仿佛": {
+    "title": "Phó từ 似乎 và 仿佛",
+    "explain": "Cả hai chỉ dường như, cảm giác không chắc chắn; 仿佛 thường gợi so sánh và văn chương hơn.",
+    "pattern": "似乎明白了（sìhū míngbai le）、仿佛在梦里（fǎngfú zài mèng lǐ）"
+  },
+  "Chinese modal adverbs: 毕竟, 居然, 反正 and more": {
+    "title": "Phó từ thái độ 毕竟、居然、反正",
+    "explain": "毕竟 chỉ xét cho cùng, 居然 chỉ ngạc nhiên, 反正 chỉ dù sao cũng vậy.",
+    "pattern": "毕竟是孩子（bìjìng shì háizi）、居然来了（jūrán lái le）、反正都一样（fǎnzhèng dōu yíyàng）"
+  },
+  "自从: Since a Past Starting Point": {
+    "title": "自从: từ một thời điểm trong quá khứ",
+    "explain": "自从 nêu mốc bắt đầu trong quá khứ, thường đi với 以后, 就 hoặc 一直.",
+    "pattern": "自从去年以来，他一直住在这里。（zìcóng qùnián yǐlái, tā yìzhí zhù zài zhèlǐ.）"
+  },
+  "朝 and 沿着: Direction and Route": {
+    "title": "朝 và 沿着: hướng và lộ trình",
+    "explain": "朝 chỉ hướng đi tới, 沿着 chỉ đi dọc theo một đường hoặc vật.",
+    "pattern": "朝东走（cháo dōng zǒu）、沿着河边走（yánzhe hébiān zǒu）"
+  },
+  "替, 同 and 较: For, With and Compared with": {
+    "title": "替、同、较: thay, cùng, so với",
+    "explain": "替 chỉ thay ai làm gì, 同 chỉ cùng với, 较 chỉ so sánh trong văn viết.",
+    "pattern": "替他请假（tì tā qǐngjià）、同大家一起（tóng dàjiā yìqǐ）、较去年好（jiào qùnián hǎo）"
+  },
+  "凭: By Means of or on the Basis of": {
+    "title": "凭: dựa vào",
+    "explain": "凭 nêu phương tiện, căn cứ hoặc tư cách để làm việc gì.",
+    "pattern": "凭票入场（píng piào rùchǎng）"
+  },
+  "据: According to Information or Evidence": {
+    "title": "据: theo như",
+    "explain": "据 nêu nguồn tin hoặc căn cứ, thường đứng đầu câu trong văn viết.",
+    "pattern": "据他说，会议改期了。（jù tā shuō, huìyì gǎiqī le.）"
+  },
+  "依据: In Accordance with a Basis or Standard": {
+    "title": "依据: căn cứ theo",
+    "explain": "依据 chỉ căn cứ vào quy định, tiêu chuẩn, dữ liệu để hành động.",
+    "pattern": "依据合同办事（yījù hétong bànshì）"
+  },
+  "以及 and 同: Connecting Items and Participants": {
+    "title": "以及 và 同: nối đối tượng",
+    "explain": "以及 nối các hạng mục trong văn viết; 同 nối người hoặc vật tham gia cùng.",
+    "pattern": "老师以及学生（lǎoshī yǐjí xuésheng）、我同朋友（wǒ tóng péngyou）"
+  },
+  "从而, 可见, 假如 and 总之: Linking Ideas": {
+    "title": "从而、可见、假如、总之: kết nối ý",
+    "explain": "从而 nêu kết quả, 可见 nêu suy luận, 假如 nêu giả thiết, 总之 nêu kết luận chung.",
+    "pattern": "从而解决问题（cóng'ér jiějué wèntí）、可见很重要（kějiàn hěn zhòngyào）、假如明天下雨（jiǎrú míngtiān xiàyǔ）、总之很好（zǒngzhī hěn hǎo）"
+  },
+  "似的: Expressing Resemblance or an Impression": {
+    "title": "似的: giống như",
+    "explain": "似的 đứng sau cụm so sánh để chỉ dường như, giống như.",
+    "pattern": "像个孩子似的（xiàng ge háizi shìde）"
+  },
+  "A来A去: Repeated or Back-and-Forth Actions": {
+    "title": "A来A去: hành động lặp lại",
+    "explain": "Lặp động từ với 来…去 chỉ hành động qua lại hoặc lặp đi lặp lại.",
+    "pattern": "走来走去（zǒu lái zǒu qù）"
+  },
+  "A着A着: As an Action Continues, Something Happens": {
+    "title": "A着A着: đang làm thì…",
+    "explain": "Lặp động từ với 着…着 chỉ một việc đang tiếp diễn thì có việc khác xảy ra.",
+    "pattern": "看着看着就睡着了（kàn zhe kàn zhe jiù shuìzháo le）"
+  },
+  "没A没B: Fixed Expressions with 没": {
+    "title": "没A没B: thành ngữ với 没",
+    "explain": "Cấu trúc cố định lặp 没 để phủ định hai ý, tạo sắc thái nhấn mạnh.",
+    "pattern": "没完没了（méi wán méi liǎo）"
+  },
+  "说A就A: Acting as Soon as One Decides": {
+    "title": "说A就A: nói là làm",
+    "explain": "说…就… chỉ hành động xảy ra ngay sau khi nói ra, diễn tả quyết đoán.",
+    "pattern": "说走就走（shuō zǒu jiù zǒu）"
+  },
+  "不得了: Extreme Degree and Alarm": {
+    "title": "不得了: cực kỳ, không được rồi",
+    "explain": "不得了 đứng sau tính từ chỉ mức độ rất cao, hoặc nêu tình huống đáng lo.",
+    "pattern": "高兴得不得了（gāoxìng de bùdéliǎo）"
+  },
+  "用不着: There Is No Need to": {
+    "title": "用不着: không cần",
+    "explain": "用不着 chỉ không cần thiết phải làm gì.",
+    "pattern": "用不着你帮忙（yòng bu zháo nǐ bāngmáng）"
+  },
+  "从……来看: Judging from a Particular Perspective": {
+    "title": "从……来看: xét từ góc độ",
+    "explain": "从…来看 nêu góc độ hoặc căn cứ để đánh giá.",
+    "pattern": "从经济来看，这个方案可行。（cóng jīngjì lái kàn, zhège fāng'àn kěxíng.）"
+  },
+  "A的A，B的B: Different People Doing Different Things": {
+    "title": "A的A，B的B: mỗi bên một kiểu",
+    "explain": "Lặp cấu trúc 的 để phân biệt người hoặc vật làm việc khác nhau.",
+    "pattern": "来的来，去的去（lái de lái, qù de qù）"
+  },
+  "（自）……以来: From a Past Point Until Now": {
+    "title": "（自）……以来: từ… đến nay",
+    "explain": "（自）…以来 chỉ khoảng thời gian từ một mốc quá khứ đến hiện tại.",
+    "pattern": "自古以来（zì gǔ yǐlái）、去年以来（qùnián yǐlái）"
+  },
+  "由……组成: Describing What Something Is Made Up Of": {
+    "title": "由……组成: được tạo thành từ",
+    "explain": "由 nêu thành phần cấu tạo, 组成 chỉ hợp thành.",
+    "pattern": "由十个省组成（yóu shí ge shěng zǔchéng）"
+  },
+  "X也不是，Y也不是: Unable to Settle on Either Option": {
+    "title": "X也不是，Y也不是: không biết chọn",
+    "explain": "Cấu trúc chỉ lúng túng, không quyết định được giữa hai cách.",
+    "pattern": "去也不是，不去也不是（qù yě búshì, bú qù yě búshì）"
+  },
+  "X也X不得，Y也Y不得: Unable to Do Either": {
+    "title": "X也X不得，Y也Y不得: làm cũng không được",
+    "explain": "…不得 chỉ không thể làm; lặp hai vế chỉ cả hai cách đều không được.",
+    "pattern": "进也进不得，退也退不得（jìn yě jìn bu de, tuì yě tuì bu de）"
+  },
+  "X是它，Y也是它: Either Way, It Is the Same Thing": {
+    "title": "X是它，Y也是它:无论如何都是它",
+    "explain": "Cấu trúc nhấn mạnh kết quả không đổi dù chọn cách nào.",
+    "pattern": "买是它，不买也是它（mǎi shì tā, bù mǎi yě shì tā）"
+  },
+  "X着也是X着: If You Are Doing Nothing Else": {
+    "title": "X着也是X着: đang làm mà cũng như không",
+    "explain": "着…也是着… chỉ tình trạng tiếp diễn nhưng không có kết quả gì.",
+    "pattern": "等着也是等着，不如先走（děng zhe yě shì děng zhe, bùrú xiān zǒu）"
+  },
+  "不管怎么说: In Any Case": {
+    "title": "不管怎么说: dù sao đi nữa",
+    "explain": "不管怎么说 nêu kết luận không thay đổi dù xét theo cách nào.",
+    "pattern": "不管怎么说，谢谢你（bùguǎn zěnme shuō, xièxie nǐ）"
+  },
+  "真有你／他／她的: That Is Impressive": {
+    "title": "真有你的: giỏi thật, có tài thật",
+    "explain": "真有你的 khen hoặc đùa rằng ai đó làm được việc đáng ngạc nhiên.",
+    "pattern": "这么难都做成了，真有你的！（zhème nán dōu zuòchéng le, zhēn yǒu nǐ de!）"
+  },
+  "X什么X: Telling Someone to Stop an Action": {
+    "title": "X什么X: đừng làm X nữa",
+    "explain": "Lặp động từ với 什么 giữa để phản đối, bảo người ta thôi.",
+    "pattern": "笑什么笑！（xiào shénme xiào!）"
+  },
+  "什么X不X的: It Is Nothing to Worry About": {
+    "title": "什么X不X的: có gì đâu mà…",
+    "explain": "Cấu trúc dùng để nói một việc không đáng bận tâm.",
+    "pattern": "什么累不累的，没关系（shénme lèi bu lèi de, méi guānxi）"
+  },
+  "不X白不X: If It Is Free, Make Use of It": {
+    "title": "不X白不X: không làm thì phí",
+    "explain": "不…白不… chỉ nên tranh thủ vì không tốn gì.",
+    "pattern": "不吃白不吃（bù chī bái bù chī）"
+  },
+  "X来X去，都是／就是……: After Going Back and Forth": {
+    "title": "X来X去，都是……: qua lại rồi vẫn là",
+    "explain": "Lặp động từ với 来去 rồi nêu kết quả không đổi.",
+    "pattern": "想来想去，还是这个办法（xiǎng lái xiǎng qù, háishì zhège bànfǎ）"
+  },
+  "Verb + 什么（就）是什么: Accepting What Is Decided": {
+    "title": "动词＋什么（就）是什么: bảo sao làm vậy",
+    "explain": "Cấu trúc chỉ chấp nhận hoàn toàn quyết định hoặc lời nói của người khác.",
+    "pattern": "你说什么就是什么（nǐ shuō shénme jiù shì shénme）"
+  },
+  "Multiple Adverbials in One Sentence": {
+    "title": "Nhiều trạng ngữ trong một câu",
+    "explain": "Một câu có thể xếp nhiều trạng ngữ thời gian, nơi chốn, cách thức trước động từ.",
+    "pattern": "他昨天在家里认真地写作业。（tā zuótiān zài jiālǐ rènzhēn de xiě zuòyè.）"
+  },
+  "Potential Complements with 得 and 不得": {
+    "title": "Bổ ngữ năng lực 得 và 不得",
+    "explain": "V＋得 chỉ làm được, V＋不得 chỉ không được hoặc không thể làm.",
+    "pattern": "来得及（lái de jí）、去不得（qù bu de）"
+  },
+  "Expressing an Extreme Degree with 得不得了": {
+    "title": "Mức độ cực đoan với 得不得了",
+    "explain": "得不得了 đứng sau tính từ hoặc động từ chỉ mức độ rất cao.",
+    "pattern": "热得不得了（rè de bùdéliǎo）"
+  },
+  "Extended Meanings of Chinese Directional Complements": {
+    "title": "Nghĩa mở rộng của bổ ngữ xu hướng",
+    "explain": "Bổ ngữ xu hướng có thể mang nghĩa bóng như bắt đầu, tiếp tục hoặc đạt kết quả.",
+    "pattern": "想起来（xiǎngqǐlái）、坚持下去（jiānchí xiàqù）"
+  },
+  "Result or State Followed by a Verb Phrase": {
+    "title": "Kết quả hoặc trạng thái rồi đến cụm động từ",
+    "explain": "Một cụm chỉ kết quả có thể nối với cụm động từ khác để nêu hành động tiếp theo.",
+    "pattern": "看完书去吃饭（kàn wán shū qù chīfàn）"
+  },
+  "得 Followed by a Subject–Predicate Phrase": {
+    "title": "得 theo sau bởi cụm chủ-vị",
+    "explain": "Sau 得 có thể đặt cả cụm chủ-vị để miêu tả mức độ hoặc hậu quả.",
+    "pattern": "忙得他没时间吃饭（máng de tā méi shíjiān chīfàn）"
+  },
+  "得 Followed by a Fixed Expression": {
+    "title": "得 theo sau bởi thành ngữ cố định",
+    "explain": "Một số thành ngữ cố định đứng sau 得 làm bổ ngữ mức độ.",
+    "pattern": "高兴得手舞足蹈（gāoxìng de shǒuwǔ-zúdǎo）"
+  },
+  "有着 for Existence and Possession": {
+    "title": "有着: tồn tại và sở hữu",
+    "explain": "有着 là dạng trang trọng của 有, dùng trong văn viết để nêu tồn tại hoặc sở hữu.",
+    "pattern": "有着悠久的历史（yǒuzhe yōujiǔ de lìshǐ）"
+  },
+  "有 for Attached or Displayed Items": {
+    "title": "有 chỉ vật dính hoặc trưng bày",
+    "explain": "有 nêu vật được dán, treo hoặc trưng bày ở một chỗ.",
+    "pattern": "门上有一张纸（mén shàng yǒu yì zhāng zhǐ）"
+  },
+  "The 把 + 一 + Verb Construction": {
+    "title": "Cấu trúc 把 + 一 + 动词",
+    "explain": "把＋一＋động từ chỉ thử làm một lần, mang sắc thái nhẹ nhàng.",
+    "pattern": "把门一推就开了（bǎ mén yì tuī jiù kāi le）"
+  },
+  "把 Sentences with Two Objects": {
+    "title": "Câu 把 có hai tân ngữ",
+    "explain": "Câu 把 có thể kèm thêm đối tượng gián tiếp sau động từ.",
+    "pattern": "他把书给了我（tā bǎ shū gěi le wǒ）"
+  },
+  "Consecutive Verbs Expressing Relations": {
+    "title": "Động từ liên tiếp biểu thị quan hệ",
+    "explain": "Hai động từ đứng cạnh nhau có thể biểu thị quan hệ nguyên nhân, trình tự hoặc mục đích.",
+    "pattern": "坐下来休息（zuòxiàlái xiūxi）"
+  },
+  "Comparisons with a Quantity Difference": {
+    "title": "So sánh kèm chênh lệch số lượng",
+    "explain": "Trong câu so sánh có thể thêm số lượng chỉ mức chênh nhau sau tính từ.",
+    "pattern": "他比我高两厘米（tā bǐ wǒ gāo liǎng límǐ）"
+  },
+  "被 Passive Sentences with 给": {
+    "title": "Câu bị động 被 có 给",
+    "explain": "被…给… là dạng khẩu ngữ, 给 đứng trước động từ, có thể lược bỏ.",
+    "pattern": "杯子被他给打碎了（bēizi bèi tā gěi dǎsuì le）"
+  },
+  "Sequential Clauses with 便": {
+    "title": "Mệnh đề trình tự với 便",
+    "explain": "便 chỉ việc xảy ra ngay sau đó, thường dùng trong văn viết.",
+    "pattern": "他一听便笑了（tā yì tīng biàn xiào le）"
+  },
+  "Offering Alternatives with 或是……或是……": {
+    "title": "Đưa ra lựa chọn với 或是……或是……",
+    "explain": "Cặp 或是 nối các lựa chọn, tương tự 或者 nhưng trang trọng hơn.",
+    "pattern": "或是喝茶，或是喝咖啡（huòshì hē chá, huòshì hē kāfēi）"
+  },
+  "Hypothetical Situations with 一旦……就……": {
+    "title": "Giả thiết với 一旦……就……",
+    "explain": "一旦…就… chỉ ngay khi điều kiện xảy ra thì có kết quả tương ứng.",
+    "pattern": "一旦发现问题就马上报告（yídàn fāxiàn wèntí jiù mǎshàng bàogào）"
+  },
+  "Hypotheticals with 假如……（就）……": {
+    "title": "Giả thiết với 假如……（就）……",
+    "explain": "假如 nêu điều kiện giả định, vế sau có thể có 就 hoặc không.",
+    "pattern": "假如你来，我就等你（jiǎrú nǐ lái, wǒ jiù děng nǐ）"
+  },
+  "Contingencies with 万一……（就）……": {
+    "title": "Trường hợp bất ngờ với 万一……（就）……",
+    "explain": "万一 nêu khả năng nhỏ nhưng cần phòng trước.",
+    "pattern": "万一下雨，就带把伞（wànyī xiàyǔ, jiù dài bǎ sǎn）"
+  },
+  "Consequences with 要不然 and 不然": {
+    "title": "Hậu quả với 要不然、不然",
+    "explain": "要不然 / 不然 nêu điều sẽ xảy ra nếu không làm như đã nói.",
+    "pattern": "快点走，要不然迟到了（kuài diǎn zǒu, yàobùrán chídào le）"
+  },
+  "因而 for a result that follows from a cause": {
+    "title": "因而: vì thế mà",
+    "explain": "因而 nêu kết quả suy ra từ nguyên nhân ở vế trước, dùng trong văn viết.",
+    "pattern": "准备充分，因而很顺利（zhǔnbèi chōngfèn, yīn'ér hěn shùnlì）"
+  },
+  "可见 for a conclusion drawn from evidence": {
+    "title": "可见: có thể thấy",
+    "explain": "可见 dẫn ra kết luận hoặc suy luận từ điều vừa nêu.",
+    "pattern": "大家都来了，可见他很受欢迎（dàjiā dōu lái le, kějiàn tā hěn shòu huānyíng）"
+  },
+  "哪怕……也…… for an unlikely concession": {
+    "title": "哪怕……也……: dù cho… vẫn…",
+    "explain": "哪怕 nêu nhượng bộ, kể cả trường hợp khó xảy ra, vế sau vẫn đúng.",
+    "pattern": "哪怕很难，也要试试（nǎpà hěn nán, yě yào shìshi）"
+  },
+  "不但不／不但没有……反而……: Contrary results": {
+    "title": "不但不／不但没有……反而……: không những không… mà trái lại…",
+    "explain": "Cặp cấu trúc nêu kết quả trái ngược với kỳ vọng.",
+    "pattern": "他不但不生气，反而笑了（tā búdàn bù shēngqì, fǎn'ér xiào le）"
+  },
+  "不是……还／还是……: Beyond the first requirement": {
+    "title": "不是……还／还是……: không phải… mà còn…",
+    "explain": "Cấu trúc bác bỏ một ý rồi thêm ý khác, mang sắc thái nhấn mạnh.",
+    "pattern": "这不是帮忙，还是添乱（zhè búshì bāngmáng, háishì tiānluàn）"
+  },
+  "为的是 for stating a purpose": {
+    "title": "为的是: là để",
+    "explain": "为的是 nêu mục đích của hành động ở vế trước.",
+    "pattern": "早起为的是赶火车（zǎoqǐ wèi de shì gǎn huǒchē）"
+  },
+  "没有……就没有……: A necessary condition": {
+    "title": "没有……就没有……: không có… thì không có…",
+    "explain": "Cặp phủ định nêu điều kiện cần thiết.",
+    "pattern": "没有努力就没有成功（méiyǒu nǔlì jiù méiyǒu chénggōng）"
+  },
+  "不……不……: Two uses of compact clauses": {
+    "title": "不……不……: hai cách dùng",
+    "explain": "Cấu trúc có thể nêu hai điều kiện cùng phủ định hoặc nhấn mạnh điều kiện cần.",
+    "pattern": "不学不会（bù xué bú huì）、不知不觉（bù zhī bù jué）"
+  },
+  "再……也……: No matter how much": {
+    "title": "再……也……: dù… đến đâu cũng…",
+    "explain": "再…也… nêu nhượng bộ: dù mức độ cao đến đâu thì kết quả vẫn vậy.",
+    "pattern": "再忙也要吃饭（zài máng yě yào chīfàn）"
+  },
+  "Common Chinese prefixes: 超-, 多-, 反-, 无-, 亚-, 准-": {
+    "title": "Tiền tố phổ biến 超-、多-、反-、无-、亚-、准-",
+    "explain": "Các tiền tố tạo từ: 超 chỉ vượt mức, 多 chỉ nhiều, 反 chỉ phản đối, 无 chỉ không có, 亚 chỉ hạng hai, 准 chỉ gần đúng.",
+    "pattern": "超市（chāoshì）、多媒体（duō méitǐ）、反对方（fǎnduì fāng）"
+  },
+  "Common Chinese Suffixes: 化、式、型、性": {
+    "title": "Hậu tố phổ biến 化、式、型、性",
+    "explain": "化 chỉ sự chuyển hóa, 式 chỉ kiểu cách, 型 chỉ loại hình, 性 chỉ tính chất.",
+    "pattern": "现代化（xiàndàihuà）、中式（zhōngshì）、大型（dàxíng）、重要性（zhòngyào xìng）"
+  },
+  "人家: Other People, Someone Else, or “I”": {
+    "title": "人家: người ta, người khác hoặc tôi",
+    "explain": "人家 chỉ người khác, hoặc dùng thay 我 trong khẩu ngữ để nói về mình, nghe thân mật hoặc hơi nũng nịu.",
+    "pattern": "人家不想去（rénjia bù xiǎng qù）"
+  },
+  "Specialised Measure Words: 串、滴、枝、扇、卷": {
+    "title": "Lượng từ chuyên dùng 串、滴、枝、扇、卷",
+    "explain": "串 dùng cho chuỗi, 滴 cho giọt, 枝 cho cành, 扇 cho cửa, 卷 cho cuộn hoặc quyển.",
+    "pattern": "一串葡萄（yí chuàn pútao）、一滴水（yì dī shuǐ）、一扇门（yí shàn mén）"
+  },
+  "番 as a Measure Word for an Episode or Round": {
+    "title": "Lượng từ 番 chỉ hồi, lượt",
+    "explain": "番 đếm hồi, lượt, lần trong một chuỗi sự việc.",
+    "pattern": "一番话（yì fān huà）、三番五次（sān fān wǔ cì）"
+  },
+  "Degree Adverbs 特、异常 and 较为": {
+    "title": "Phó từ mức độ 特、异常、较为",
+    "explain": "特 chỉ rất trong khẩu ngữ, 异常 chỉ bất thường và rất, 较为 chỉ tương đối trong văn viết.",
+    "pattern": "特好（tè hǎo）、异常安静（yìcháng ānjìng）、较为方便（jiào wèi fāngbiàn）"
+  },
+  "Scope Adverbs 净、一同 and 大都": {
+    "title": "Phó từ phạm vi 净、一同、大都",
+    "explain": "净 chỉ toàn bộ, 一同 chỉ cùng nhau, 大都 chỉ phần lớn.",
+    "pattern": "净说好话（jìng shuō hǎohuà）、一同出发（yìtóng chūfā）、大都同意（dàdōu tóngyì）"
+  },
+  "Time Adverbs: 一时、不时、仍旧、依旧、一向": {
+    "title": "Phó từ thời gian 一时、不时、仍旧、依旧、一向",
+    "explain": "一时 chỉ tạm thời, 不时 chỉ thỉnh thoảng, 仍旧 / 依旧 chỉ vẫn như cũ, 一向 chỉ từ trước đến nay.",
+    "pattern": "一时想不起来（yìshí xiǎng bu qǐlái）、不时看看（bùshí kànkan）、仍旧如此（réngjiù rúcǐ）"
+  },
+  "一再 and 再三: Repeated Reminders and Consideration": {
+    "title": "一再 và 再三: lặp lại nhiều lần",
+    "explain": "Cả hai chỉ lặp đi lặp lại; 再三 thường đi với nghĩ, 考虑, 提醒.",
+    "pattern": "一再说明（yízài shuōmíng）、再三考虑（sānzài kǎolǜ）"
+  },
+  "Manner Adverbs: 不禁、赶忙、特地、特意、偷偷": {
+    "title": "Phó từ cách thức 不禁、赶忙、特地、特意、偷偷",
+    "explain": "不禁 chỉ không kìm được, 赶忙 chỉ vội vàng, 特地 / 特意 chỉ cố ý làm riêng, 偷偷 chỉ lén lút.",
+    "pattern": "不禁笑了（bùjīn xiào le）、赶忙道歉（gǎnmáng dàoqiàn）、特地来一趟（tèdì lái yí tàng）"
+  },
+  "未必: Not Necessarily in Chinese": {
+    "title": "未必: chưa chắc",
+    "explain": "未必 chỉ không nhất định đúng hoặc không nhất định xảy ra.",
+    "pattern": "他未必知道（tā wèibì zhīdào）"
+  },
+  "Modal Adverbs: 恰好、倒是、干脆、明明、总算": {
+    "title": "Phó từ thái độ 恰好、倒是、干脆、明明、总算",
+    "explain": "恰好 chỉ vừa khít, 倒是 chỉ trái với kỳ vọng, 干脆 chỉ thẳng thắn, 明明 chỉ rõ ràng, 总算 chỉ cuối cùng cũng được.",
+    "pattern": "恰好赶上（qiàhǎo gǎnshàng）、倒是挺好（dàoshì tǐng hǎo）、总算完成了（zǒngsuàn wánchéng le）"
+  },
+  "于 for Time and Place": {
+    "title": "于: tại, vào",
+    "explain": "于 nêu thời gian hoặc nơi chốn, thường dùng trong văn viết.",
+    "pattern": "成立于一九九零年（chénglì yú yījiǔjiǔlíng nián）"
+  },
+  "至于 for Introducing a Topic or Aspect": {
+    "title": "至于: nói đến, về phần",
+    "explain": "至于 nêu chuyển sang một chủ đề hoặc khía cạnh khác.",
+    "pattern": "至于细节，以后再谈（zhìyú xìjié, yǐhòu zài tán）"
+  },
+  "因 for Stating a Cause": {
+    "title": "因: vì, bởi",
+    "explain": "因 nêu nguyên nhân, thường dùng trong văn viết, có thể đi với 而, 此.",
+    "pattern": "因下雨而延期（yīn xiàyǔ ér yánqī）"
+  },
+  "除 for Excluding or Excepting": {
+    "title": "除: trừ, ngoài",
+    "explain": "除 nêu ngoại lệ, thường đi với 了, 外, 之外.",
+    "pattern": "除他以外都来了（chú tā yǐwài dōu lái le）"
+  },
+  "不料 for an Unexpected Turn": {
+    "title": "不料: không ngờ",
+    "explain": "不料 nêu kết quả ngoài dự kiến, thường đứng đầu vế sau.",
+    "pattern": "本想去，不料下雨了（běn xiǎng qù, bùliào xiàyǔ le）"
+  },
+  "所 in Relative Clauses": {
+    "title": "所 trong câu quan hệ",
+    "explain": "所 đứng trước động từ trong cụm định ngữ trang trọng, giữ vai trò như that/which.",
+    "pattern": "我所认识的人（wǒ suǒ rènshi de rén）"
+  },
+  "啦 and 嘛 as Sentence-Final Particles": {
+    "title": "Từ cuối câu 啦 và 嘛",
+    "explain": "啦 hợp âm của 了＋啊, nêu tình hình mới; 嘛 làm câu nhẹ nhàng, giải thích hoặc nhắc nhở.",
+    "pattern": "下雨啦（xiàyǔ la）、别急嘛（bié jí ma）"
+  },
+  "也好 for Acceptance and Alternatives": {
+    "title": "也好: cũng được, dù… cũng",
+    "explain": "也好 đứng sau lựa chọn để chấp nhận, hoặc nêu nhượng bộ trước khi nêu ý chính.",
+    "pattern": "喝茶也好（hē chá yě hǎo）、不去也好（bú qù yě hǎo）"
+  },
+  "A这A那: Asking or Thinking About Many Things": {
+    "title": "A这A那: đủ thứ chuyện",
+    "explain": "Lặp động từ với 这…那… chỉ nói hoặc nghĩ đủ chuyện này chuyện kia.",
+    "pattern": "问这问那（wèn zhè wèn nà）"
+  },
+  "The four-character pattern 左A右B": {
+    "title": "Thành ngữ bốn chữ 左A右B",
+    "explain": "Cấu trúc cố định với 左 và 右 chỉ hành động hai bên hoặc trái phải.",
+    "pattern": "左顾右盼（zuǒ gù yòu pàn）"
+  },
+  "好（不）容易: After a Lot of Effort or at Last": {
+    "title": "好（不）容易: khó khăn lắm mới",
+    "explain": "好容易 và 不容易 dù phủ định khác nhau nhưng đều chỉ làm được sau nhiều nỗ lực.",
+    "pattern": "好不容易才买到票（hǎo bù róngyì cái mǎidào piào）"
+  },
+  "那倒（也）是: Acknowledging a Point": {
+    "title": "那倒（也）是: quả là vậy, nhưng…",
+    "explain": "那倒是 chấp nhận ý người khác rồi thường nối thêm điều cần lưu ý.",
+    "pattern": "那倒是，不过时间不够（nà dàoshì, búguò shíjiān bù gòu）"
+  },
+  "算了: Let It Go or Leave It at That": {
+    "title": "算了: thôi được rồi",
+    "explain": "算了 chỉ từ bỏ ý định hoặc không truy cứu nữa.",
+    "pattern": "算了，别说了（suànle, bié shuō le）"
+  },
+  "得了: Fine, That’ll Do, or You May as Well": {
+    "title": "得了: được rồi, thôi thì…",
+    "explain": "得了 chỉ chấp nhận một tình huống, hoặc dùng như lời nhắc nhẹ nhàng.",
+    "pattern": "得了，别争了（déle, bié zhēng le）"
+  },
+  "A一量词，B一量词: Repeated Contributions": {
+    "title": "A一量词，B一量词: mỗi cái một lượng",
+    "explain": "Lặp cấu trúc số từ và lượng từ để liệt kê từng phần, thường chỉ đóng góp phân tán.",
+    "pattern": "你一言，我一语（nǐ yì yán, wǒ yì yǔ）"
+  },
+  "东一A，西一A: Scattered or Uneven Distribution": {
+    "title": "东一A，西一A: rải rác, không đều",
+    "explain": "Cấu trúc chỉ vật hoặc hành động phân bố ở nhiều nơi, thiếu hệ thống.",
+    "pattern": "东一句，西一句（dōng yí jù, xī yí jù）"
+  },
+  "到……为止: Up To or Until a Point": {
+    "title": "到……为止: cho đến…",
+    "explain": "到…为止 nêu mức giới hạn hoặc thời điểm kết thúc.",
+    "pattern": "到昨天为止（dào zuótiān wéizhǐ）"
+  },
+  "X到Y头上来了: Turning an Action or Blame on Someone": {
+    "title": "X到Y头上来了: đổ lỗi hoặc tác động tới ai",
+    "explain": "…到…头上来了 chỉ hành động, trách nhiệm hoặc hậu quả nhắm vào một người.",
+    "pattern": "麻烦到我头上来了（máfan dào wǒ tóushàng lái le）"
+  },
+  "不X不……，一X……: Learning Through Experience": {
+    "title": "不X不……，一X……: không làm thì không biết",
+    "explain": "Cấu trúc nhấn mạnh phải tự trải nghiệm mới hiểu rõ.",
+    "pattern": "不吃不知道，一吃忘不了（bù chī bù zhīdào, yì chī wàng bu liǎo）"
+  },
+  "好你个X: an indignant or teasing rebuke": {
+    "title": "好你个X: trêu chọc hoặc trách mắng",
+    "explain": "好你个… là cách mở đầu phẫn nộ hoặc đùa vui khi trách ai.",
+    "pattern": "好你个调皮鬼！（hǎo nǐ ge tiáopíguǐ!）"
+  },
+  "早（也）不X，晚（也）不X: bad timing": {
+    "title": "早（也）不X，晚（也）不X: không đúng lúc",
+    "explain": "Cấu trúc chê thời điểm làm việc gì không hợp lý.",
+    "pattern": "早不来，晚不来，偏偏这时来（zǎo bù lái, wǎn bù lái, piānpiān zhè shí lái）"
+  },
+  "看/瞧把……X得: reacting to someone’s state": {
+    "title": "看/瞧把……X得: nhìn ai bị… thế",
+    "explain": "看/瞧把…得… nêu phản ứng trước tình trạng hoặc hậu quả của ai.",
+    "pattern": "看你把他气得！（kàn nǐ bǎ tā qì de!）"
+  },
+  "放着X不Y: leaving something unused or unattended": {
+    "title": "放着X不Y: có mà không dùng",
+    "explain": "放着…不… chỉ có sẵn đối tượng nhưng không sử dụng hoặc không xử lý.",
+    "pattern": "放着书不看（fàngzhe shū bù kàn）"
+  },
+  "X了就X了，（没）有……: accepting an outcome": {
+    "title": "X了就X了，（没）有……: làm rồi thì làm rồi",
+    "explain": "Cấu trúc chấp nhận hậu quả đã xảy ra, thường nối thêm lời an ủi hoặc nhận xét.",
+    "pattern": "丢了就丢了，没有什么大不了（diū le jiù diū le, méiyǒu shénme dàbùliǎo）"
+  },
+  "这/那也不X，那/这也不Y: rejecting everything": {
+    "title": "这也不X，那也不Y: cái này chẳng được, cái kia cũng chẳng được",
+    "explain": "Lặp cấu trúc phủ định để chê trách sự kén chọn hoặc từ chối mọi lựa chọn.",
+    "pattern": "这也不吃，那也不吃（zhè yě bù chī, nà yě bù chī）"
+  },
+  "X归X，Y归Y: separating two matters": {
+    "title": "X归X，Y归Y: chuyện nào ra chuyện đó",
+    "explain": "归 chỉ phân biệt hai việc, không được lẫn lộn.",
+    "pattern": "工作归工作，休息归休息（gōngzuò guī gōngzuò, xiūxi guī xiūxi）"
+  },
+  "看你X的／瞧他X的: commenting on someone’s reaction": {
+    "title": "看你X的／瞧他X的: nhìn cách ai… đó",
+    "explain": "看你…的 nêu nhận xét, thường chê, về cách cư xử hoặc phản ứng của ai.",
+    "pattern": "瞧他高兴的！（qiáo tā gāoxìng de!）"
+  },
+  "动词／形容词 + 透了: expressing an extreme degree": {
+    "title": "Động từ／tính từ + 透了: cực kỳ",
+    "explain": "透了 đứng sau tính từ hoặc động từ chỉ mức độ rất cao, hàm nghĩa tiêu cực hoặc mạnh.",
+    "pattern": "坏透了（huài tòu le）、累透了（lèi tòu le）"
+  },
+  "Non-human subjects in 把 sentences": {
+    "title": "Chủ ngữ không phải người trong câu 把",
+    "explain": "Chủ ngữ câu 把 có thể là sự vật hoặc hiện tượng gây tác động.",
+    "pattern": "风把门吹开了（fēng bǎ mén chuī kāi le）"
+  },
+  "The 把 construction with a result or effect": {
+    "title": "Cấu trúc 把 kèm kết quả hoặc tác động",
+    "explain": "Sau động từ trong câu 把 thường có bổ ngữ kết quả chỉ hậu quả của đối tượng.",
+    "pattern": "他把杯子打破了（tā bǎ bēizi dǎpò le）"
+  },
+  "Alternating changes with 一时……一时……": {
+    "title": "Thay đổi liên tiếp với 一时……一时……",
+    "explain": "一时…一时… chỉ trạng thái hoặc hành động thay đổi qua lại trong thời gian ngắn.",
+    "pattern": "一时笑，一时哭（yìshí xiào, yìshí kū）"
+  },
+  "Presenting alternatives with 要么……要么……": {
+    "title": "Đưa lựa chọn với 要么……要么……",
+    "explain": "要么…要么… nêu hai lựa chọn, thường chỉ chọn một trong hai.",
+    "pattern": "要么坐车，要么走路（yàome zuòchē, yàome zǒulù）"
+  },
+  "Concession and contrast with 虽……但／可／却／也……": {
+    "title": "Nhượng bộ và đối lập với 虽……但／可／却／也……",
+    "explain": "虽 mở đầu vế nhượng bộ, vế sau dùng 但, 可, 却 hoặc 也 để nêu đối lập.",
+    "pattern": "虽小，但很好用（suī xiǎo, dàn hěn hǎoyòng）"
+  },
+  "General conditions with 凡是……都……": {
+    "title": "Điều kiện tổng quát với 凡是……都……",
+    "explain": "凡是…都… chỉ mọi đối tượng thuộc phạm vi nêu ra đều như vậy.",
+    "pattern": "凡是学生都可以参加（fánshì xuésheng dōu kěyǐ cānjiā）"
+  },
+  "An exception as a necessary condition: 除非……才……": {
+    "title": "Ngoại lệ là điều kiện cần: 除非……才……",
+    "explain": "除非…才… chỉ chỉ khi điều kiện nêu ra xảy ra thì mới có kết quả.",
+    "pattern": "除非你去，我才去（chúfēi nǐ qù, wǒ cái qù）"
+  },
+  "A condition and its alternative outcome: 除非……否则／不然……": {
+    "title": "Điều kiện và kết quả khác: 除非……否则／不然……",
+    "explain": "除非…否则… chỉ nếu không làm theo điều kiện thì sẽ có hậu quả khác.",
+    "pattern": "除非下雨，否则就去（chúfēi xiàyǔ, fǒuzé jiù qù）"
+  },
+  "Concession with 就算……也……": {
+    "title": "Nhượng bộ với 就算……也……",
+    "explain": "就算…也… giả định một trường hợp cực đoan nhưng kết quả vẫn không đổi.",
+    "pattern": "就算失败也不后悔（jiùsuàn shībài yě bù hòuhuǐ）"
+  },
+  "Purpose with 以便": {
+    "title": "Mục đích với 以便",
+    "explain": "以便 nêu mục đích của hành động trước đó, tương tự 好 để.",
+    "pattern": "早点出发，以便赶上火车（zǎo diǎn chūfā, yǐbiàn gǎnshàng huǒchē）"
+  },
+  "The prefixes 后— and 亲—": {
+    "title": "Tiền tố 后— và 亲—",
+    "explain": "后 chỉ sau hoặc hậu, 亲 chỉ quan hệ thân thiết hoặc trực tiếp.",
+    "pattern": "后代（hòudài）、亲自（qīnzì）、亲属（qīnshǔ）"
+  },
+  "Common Chinese Suffixes for Abstract Ideas, People and Fields": {
+    "title": "Hậu tố chỉ khái niệm trừu tượng, người và lĩnh vực",
+    "explain": "Các hậu tố như 性, 度, 家, 界, 学 tạo danh từ trừu tượng, chỉ người hoặc ngành.",
+    "pattern": "可能性（kěnéng xìng）、作家（zuòjiā）、学术界（xuéshù jiè）"
+  },
+  "Advanced Chinese Verbs and Verb-Like Expressions": {
+    "title": "Động từ nâng cao và cụm như động từ",
+    "explain": "Một số cụm từ đứng ở vị trí động từ, mang sắc thái trang trọng hoặc cố định.",
+    "pattern": "予以考虑（yǔyǐ kǎolǜ）、加以解决（jiāyǐ jiějué）"
+  },
+  "我 in Formal Names and Institutional Statements": {
+    "title": "我 trong tên chính thức và văn bản tổ chức",
+    "explain": "我 trong văn phong trang trọng chỉ đơn vị hoặc tổ chức nói, thay cho 我们.",
+    "pattern": "我公司（wǒ gōngsī）、我院（wǒ yuàn）"
+  },
+  "彼、这么着 and 兹: Demonstratives in Context": {
+    "title": "彼、这么着、兹: đại từ chỉ định theo ngữ cảnh",
+    "explain": "彼 chỉ kia hoặc người kia, 这么着 chỉ làm như thế này, 兹 chỉ này trong văn bản trang trọng.",
+    "pattern": "彼此（bǐcǐ）、就这么办（jiù zhème bàn）、兹证明（zī zhèngmíng）"
+  },
+  "何 and 怎么着: Asking About What, Why and What to Do": {
+    "title": "何 và 怎么着: hỏi cái gì, tại sao, làm thế nào",
+    "explain": "何 là từ hỏi trang trọng chỉ cái gì, tại sao; 怎么着 hỏi làm thế nào trong khẩu ngữ.",
+    "pattern": "为何（wèi hé）、何不试试（hé bù shìshi）、怎么着才好（zěnme zhāo cái hǎo）"
+  },
+  "若干: An Indefinite Quantity in Formal Chinese": {
+    "title": "若干: một số lượng không xác định",
+    "explain": "若干 chỉ một số lượng không nêu rõ, dùng trong văn viết.",
+    "pattern": "若干问题（ruògān wèntí）"
+  },
+  "Ten Chinese Measure Words: 重, 截, 缕 and More": {
+    "title": "Mười lượng từ: 重、截、缕…",
+    "explain": "重 chỉ lớp, 截 chỉ đoạn, 缕 chỉ sợi; các lượng từ khác dùng cho đơn vị chuyên biệt.",
+    "pattern": "一重障碍（yì chóng zhàng'ài）、一截木头（yí jié mùtou）、一缕烟（yì lǚ yān）"
+  },
+  "通 as a Chinese Verbal Measure Word": {
+    "title": "Lượng từ động tác 通",
+    "explain": "通 đếm số lần hoặc một lượt hành động, thường đi với 说, 骂, 打.",
+    "pattern": "骂了一通（mà le yí tòng）"
+  },
+  "人次: Counting Visits and Attendance Occasions": {
+    "title": "人次: đếm lượt người",
+    "explain": "人次 là đơn vị đếm lượt tham gia, không phải số người duy nhất.",
+    "pattern": "接待游客十万人次（jiēdài yóukè shí wàn réncì）"
+  },
+  "Advanced Chinese Degree Adverbs: 大为, 略微, 尤为 and More": {
+    "title": "Phó từ mức độ nâng cao 大为、略微、尤为",
+    "explain": "大为 chỉ mức độ rất lớn, 略微 chỉ hơi, 尤为 chỉ đặc biệt trong văn viết.",
+    "pattern": "大为改观（dàwéi gǎiguān）、略微下降（lüèwēi xiàjiàng）、尤为重要（yóuwéi zhòngyào）"
+  },
+  "Chinese Scope Adverbs: Covering, Limiting and Summarising": {
+    "title": "Phó từ phạm vi: bao quát, giới hạn, tóm lược",
+    "explain": "Các phó từ như 全体, 唯独, 总共 chỉ phạm vi bao gồm, loại trừ hoặc tổng cộng.",
+    "pattern": "全体通过（quántǐ tōngguò）、唯独他没来（wéidú tā méi lái）、总共十人（zǒnggòng shí rén）"
+  },
+  "Chinese Time Adverbs: Sequence, Timing and Deferral": {
+    "title": "Phó từ thời gian: trình tự, thời điểm, trì hoãn",
+    "explain": "Các phó từ như 随即, 预先, 暂且 chỉ trình tự, chuẩn bị trước hoặc tạm thời.",
+    "pattern": "随即离开（suíjí líkāi）、预先准备（yùxiān zhǔnbèi）、暂且如此（zànqiě rúcǐ）"
+  },
+  "Chinese Frequency Adverbs: Repetition and Repeated Events": {
+    "title": "Phó từ tần suất: lặp lại và sự kiện lặp",
+    "explain": "Các phó từ như 反复, 连连, 逐日 chỉ hành động lặp lại hoặc diễn ra theo chu kỳ.",
+    "pattern": "反复练习（fǎnfù liànxí）、连连点头（liánlián diǎntóu）"
+  },
+  "Chinese Manner Adverbs: Intention, Force and Procedure": {
+    "title": "Phó từ cách thức: ý đồ, cưỡng bức, thủ tục",
+    "explain": "Các phó từ như 蓄意, 强行, 逐步 chỉ hành động có chủ đích, cưỡng bức hoặc theo từng bước.",
+    "pattern": "蓄意破坏（xùyì pòhuài）、强行通过（qiángxíng tōngguò）、逐步解决（zhúbù jiějué）"
+  },
+  "Chinese Negative Adverbs: 不见得、绝不 and 无须": {
+    "title": "Phó từ phủ định 不见得、绝不、无须",
+    "explain": "不见得 chỉ chưa chắc, 绝不 chỉ tuyệt đối không, 无须 chỉ không cần.",
+    "pattern": "不见得对（bùjiànde duì）、绝不放弃（jué bù fàngqì）、无须担心（wúxū dānxīn）"
+  },
+  "Chinese Modal Adverbs: Certainty, Surprise and Advice": {
+    "title": "Phó từ thái độ: chắc chắn, ngạc nhiên, khuyên nhủ",
+    "explain": "Các phó từ như 想必, 竟, 千万 thể hiện suy đoán, bất ngờ hoặc lời khuyên nhấn mạnh.",
+    "pattern": "想必知道（xiǎngbì zhīdào）、竟然忘了（jìngrán wàng le）、千万小心（qiānwàn xiǎoxīn）"
+  },
+  "乃: A Formal Chinese Copular Expression": {
+    "title": "乃: là, chính là (văn cổ)",
+    "explain": "乃 là từ nối dạng cổ, dùng như 是 trong văn bản trang trọng.",
+    "pattern": "乃本校学生（nǎi běn xiào xuésheng）"
+  },
+  "打 as a Chinese Preposition for Time and Place": {
+    "title": "打 làm giới từ chỉ thời gian, nơi chốn",
+    "explain": "打 có thể thay 从 để nêu điểm bắt đầu về thời gian hoặc nơi chốn, mang sắc thái khẩu ngữ.",
+    "pattern": "打今天起（dǎ jīntiān qǐ）、打这儿走（dǎ zhèr zǒu）"
+  },
+  "当着 and 就: Introducing a Person or Topic": {
+    "title": "当着 và 就: nêu người hoặc chủ đề",
+    "explain": "当着 chỉ ngay trước mặt ai, 就 nêu đối tượng hoặc phạm vi được nói tới.",
+    "pattern": "当着大家的面（dāngzhe dàjiā de miàn）、就这个问题（jiù zhège wèntí）"
+  },
+  "Chinese Prepositions for Basis and Authority": {
+    "title": "Giới từ chỉ căn cứ và thẩm quyền",
+    "explain": "Các giới từ như 按, 照, 凭, 据 nêu căn cứ, tiêu chuẩn hoặc nguồn thông tin.",
+    "pattern": "按规定办（àn guīdìng bàn）、凭经验判断（píng jīngyàn pànduàn）"
+  },
+  "Advanced conjunctions for reasons, conditions and precautions": {
+    "title": "Liên từ nâng cao chỉ lý do, điều kiện, phòng ngừa",
+    "explain": "Các liên từ như 鉴于, 设若, 免得 nối vế nêu lý do, giả thiết hoặc mục đích tránh điều gì.",
+    "pattern": "鉴于情况变化（jiànyú qíngkuàng biànhuà）、免得迟到（miǎnde chídào）"
+  },
+  "加之, 乃至 and 且: adding information and linking ideas": {
+    "title": "加之、乃至、且: thêm thông tin và nối ý",
+    "explain": "加之 chỉ thêm vào, 乃至 chỉ mức độ tiến lên, 且 chỉ hơn nữa trong văn viết.",
+    "pattern": "加之时间不够（jiāzhī shíjiān bù gòu）、乃至全国（nǎizhì quánguó）、且很重要（qiě hěn zhòngyào）"
+  },
+  "罢了、也罢 and 矣: sentence-final particles": {
+    "title": "Từ cuối câu 罢了、也罢、矣",
+    "explain": "罢了 chỉ chỉ thế thôi, 也罢 chỉ chấp nhận hoặc nêu lựa chọn, 矣 là từ cổ chỉ hoàn thành.",
+    "pattern": "如此而已罢了（rúcǐ éryǐ bàle）、去也罢（qù yě bà）、可矣（kě yǐ）"
+  },
+  "爱A不A: expressing indifference or defiance": {
+    "title": "爱A不A: mặc kệ, thích thì làm",
+    "explain": "爱…不… chỉ thái độ không quan tâm hoặc hơi bất mãn với lựa chọn của người khác.",
+    "pattern": "爱去不去（ài qù bú qù）"
+  },
+  "半A半B: describing mixed or partial states": {
+    "title": "半A半B: nửa… nửa…",
+    "explain": "Cấu trúc chỉ trạng thái trộn lẫn hoặc mới làm được một phần.",
+    "pattern": "半信半疑（bàn xìn bàn yí）"
+  },
+  "不A不B: expressing a balanced or absent state": {
+    "title": "不A不B: vừa không… vừa không…",
+    "explain": "Cấu trúc phủ định cả hai ý, thường tạo thành thành ngữ cố định.",
+    "pattern": "不慌不忙（bù huāng bù máng）"
+  },
+  "不A而B: contrastive Chinese four-character expressions": {
+    "title": "不A而B: thành ngữ đối lập bốn chữ",
+    "explain": "Cấu trúc nêu điều không làm mà vẫn đạt kết quả trái lại, mang sắc thái trang trọng.",
+    "pattern": "不劳而获（bù láo ér huò）"
+  },
+  "东A西B: describing movement and scattered effort": {
+    "title": "东A西B: đi khắp nơi, làm rải rác",
+    "explain": "Cấu trúc chỉ hành động diễn ra ở nhiều hướng hoặc nhiều chỗ không tập trung.",
+    "pattern": "东张西望（dōng zhāng xī wàng）"
+  },
+  "非A非B: describing two qualities or categories": {
+    "title": "非A非B: không phải… cũng không phải…",
+    "explain": "Cấu trúc loại trừ hai tính chất hoặc phạm vi cùng lúc.",
+    "pattern": "非驴非马（féi lǘ fēi mǎ）"
+  },
+  "忽A忽B: describing alternating changes": {
+    "title": "忽A忽B: lúc thì… lúc thì…",
+    "explain": "Cấu trúc chỉ trạng thái thay đổi nhanh và liên tiếp.",
+    "pattern": "忽冷忽热（hū lěng hū rè）"
+  },
+  "或A或B: Either One State or Another": {
+    "title": "或A或B: hoặc… hoặc…",
+    "explain": "Cấu trúc nêu một trong hai trạng thái hoặc lựa chọn.",
+    "pattern": "或明或暗（huò míng huò àn）"
+  },
+  "可A可B: Flexible Alternatives in Chinese": {
+    "title": "可A可B: có thể… lại có thể…",
+    "explain": "Cấu trúc chỉ đối tượng có thể thuộc một trong hai trạng thái, đều được chấp nhận.",
+    "pattern": "可大可小（kě dà kě xiǎo）"
+  },
+  "连A带B: Combining Two Actions or Elements": {
+    "title": "连A带B: vừa… vừa…, cả… lẫn…",
+    "explain": "Cấu trúc nối hai hành động hoặc hai thành phần cùng xảy ra.",
+    "pattern": "连说带笑（lián shuō dài xiào）"
+  },
+  "七A八B: Scattered or Disordered Patterns": {
+    "title": "七A八B: lộn xộn, rối ren",
+    "explain": "Cấu trúc bốn chữ chỉ sự phân tán, không gọn gàng.",
+    "pattern": "七零八落（qī líng bā luò）"
+  },
+  "时A时B: Alternating States or Actions": {
+    "title": "时A时B: lúc… lúc…",
+    "explain": "Cấu trúc chỉ trạng thái hoặc hành động xen kẽ theo thời gian.",
+    "pattern": "时有时无（shí yǒu shí wú）"
+  },
+  "无A不B: Strong Generalisation or Emphasis": {
+    "title": "无A不B: không… mà không…",
+    "explain": "Cấu trúc khẳng định toàn bộ phạm vi bằng cách phủ định hai lần.",
+    "pattern": "无所不知（wú suǒ bù zhī）"
+  },
+  "无A可B: Having No A Available to B": {
+    "title": "无A可B: không còn… để…",
+    "explain": "Cấu trúc chỉ không có đối tượng hoặc cách nào để làm việc gì.",
+    "pattern": "无可奈何（wú kě nàihé）"
+  },
+  "自A自B: Actions Done by Oneself": {
+    "title": "自A自B: tự… tự…",
+    "explain": "Cấu trúc chỉ hành động bản thân tự làm hoặc tự gây ra.",
+    "pattern": "自言自语（zì yán zì yǔ）"
+  },
+  "不瞒你说: A Candid Conversational Preface": {
+    "title": "不瞒你说: nói thật với bạn",
+    "explain": "不瞒你说 mở đầu lời nói thật, thân mật trước khi nêu ý chính.",
+    "pattern": "不瞒你说，我也不知道（bù mán nǐ shuō, wǒ yě bù zhīdào）"
+  },
+  "不是 as a Conversational Interjection": {
+    "title": "不是 làm từ cảm thán hội thoại",
+    "explain": "不是 đầu câu dùng để sửa lời, phản đối nhẹ hoặc bắt đầu giải thích.",
+    "pattern": "不是，我不是这个意思（búshì, wǒ búshì zhège yìsi）"
+  },
+  "不是我说你: “I don’t mean to criticise you, but…”": {
+    "title": "不是我说你: không phải tôi trách bạn, nhưng…",
+    "explain": "不是我说你 mở đầu lời góp ý hoặc phê phán nhẹ, giảm tính trực diện.",
+    "pattern": "不是我说你，你太粗心了（búshì wǒ shuō nǐ, nǐ tài cūxīn le）"
+  },
+  "反过来（说）: conversely; looking at it the other way": {
+    "title": "反过来（说）: ngược lại, nhìn theo hướng khác",
+    "explain": "反过来（说） nêu ý ngược lại hoặc nhìn vấn đề từ phía khác.",
+    "pattern": "反过来想，也有道理（fǎn guòlái xiǎng, yě yǒu dàolǐ）"
+  },
+  "概括来说: broadly speaking; to summarise": {
+    "title": "概括来说: nói chung, tóm lại",
+    "explain": "概括来说 dẫn ra kết luận khái quát từ các ý vừa nêu.",
+    "pattern": "概括来说，这办法可行（gàikuò lái shuō, zhè bànfǎ kěxíng）"
+  },
+  "归根到底: ultimately; when all is said and done": {
+    "title": "归根到底: xét cho cùng",
+    "explain": "归根到底 chỉ bản chất hoặc kết quả cuối cùng của vấn đề.",
+    "pattern": "归根到底还是钱的问题（guīgēn dàodǐ háishì qián de wèntí）"
+  },
+  "话是这么说: that may be true, but…": {
+    "title": "话是这么说: nói thì nói vậy, nhưng…",
+    "explain": "话是这么说 chấp nhận lời nói rồi nêu điều ngược lại hoặc lưu ý thêm.",
+    "pattern": "话是这么说，可做不到（huà shì zhème shuō, kě zuò bu dào）"
+  },
+  "话（又）说回来: coming back to the point": {
+    "title": "话（又）说回来: nói lại thêm",
+    "explain": "话又说回来 dùng để quay lại chủ đề hoặc thêm góc nhìn khác.",
+    "pattern": "话又说回来，他也很难（huà yòu shuō huílái, tā yě hěn nán）"
+  },
+  "换句话说: in other words": {
+    "title": "换句话说: nói cách khác",
+    "explain": "换句话说 dùng để diễn đạt lại ý vừa nói cho dễ hiểu.",
+    "pattern": "换句话说，就是不同意（huàn jù huà shuō, jiùshì bù tóngyì）"
+  },
+  "简（而）言之: in short; briefly put": {
+    "title": "简（而）言之: tóm lại, nói ngắn gọn",
+    "explain": "简言之 hoặc 简而言之 nêu kết luận ngắn gọn, dùng trong văn viết.",
+    "pattern": "简言之，不行（jiǎn yán zhī, bùxíng）"
+  },
+  "可不（是嘛）: exactly; that’s right": {
+    "title": "可不（是嘛）: đúng vậy, phải không",
+    "explain": "可不 hoặc 可不是嘛 dùng để xác nhận mạnh, tán thành lời người khác.",
+    "pattern": "可不，我也这么想（kěbù, wǒ yě zhème xiǎng）"
+  },
+  "老实说: honestly; to be frank": {
+    "title": "老实说: nói thật",
+    "explain": "老实说 mở đầu ý nói thật lòng, thường kèm điều hơi khó nói.",
+    "pattern": "老实说，我不喜欢（lǎoshishuō, wǒ bù xǐhuan）"
+  },
+  "还别说: Admitting Something Is True": {
+    "title": "还别说: đúng là thế, phải nói là",
+    "explain": "还别说 thừa nhận điều gì đó là đúng, ngạc nhiên nhẹ.",
+    "pattern": "还别说，真管用（hái bié shuō, zhēn guǎnyòng）"
+  },
+  "你看你: Calling Attention to Someone’s Behaviour": {
+    "title": "你看你: nhìn xem bạn thế kia",
+    "explain": "你看你 nêu nhận xét trách móc hoặc ngạc nhiên về cư xử của người khác.",
+    "pattern": "你看你，又把衣服弄脏了（nǐ kàn nǐ, yòu bǎ yīfu nòng zāng le）"
+  },
+  "说到哪儿去了: Rejecting a Misunderstanding": {
+    "title": "说到哪儿去了: nói thế nào vậy",
+    "explain": "说到哪儿去了 phản đối lời nói hoặc hiểu lầm của người khác.",
+    "pattern": "说到哪儿去了，我没那个意思（shuō dào nǎr qù le, wǒ méi nàge yìsi）"
+  },
+  "说真的: To Be Honest": {
+    "title": "说真的: nói thật lòng",
+    "explain": "说真的 nhấn mạnh lời nói chân thành.",
+    "pattern": "说真的，我挺担心（shuō zhēn de, wǒ tǐng dānxīn）"
+  },
+  "退一步说: Considering a Concession": {
+    "title": "退一步说: lùi một bước mà nói",
+    "explain": "退一步说 tạm nhượng bộ trong lập luận rồi nêu ý tiếp theo.",
+    "pattern": "退一步说，就算他同意也没用（tuì yìbù shuō, jiùsuàn tā tóngyì yě méi yòng）"
+  },
+  "无论如何: In Any Case or No Matter What": {
+    "title": "无论如何: dù thế nào đi nữa",
+    "explain": "无论如何 chỉ kết quả không thay đổi trong mọi trường hợp.",
+    "pattern": "无论如何都要来（wúlùn rúhé dōu yào lái）"
+  },
+  "要（让）我说: Giving a Personal Opinion": {
+    "title": "要（让）我说: theo tôi, để tôi nói",
+    "explain": "要我说 / 让我说 mở đầu ý kiến cá nhân.",
+    "pattern": "要我说，还是先问问他（yào wǒ shuō, háishì xiān wènwen tā）"
+  },
+  "这不: Introducing a Present Result or Example": {
+    "title": "这不: này, xem nào",
+    "explain": "这不 dùng để chỉ một kết quả hoặc ví dụ ngay trước mắt.",
+    "pattern": "这不，他来了（zhè bù, tā lái le）"
+  },
+  "这样一来: Introducing a Consequence": {
+    "title": "这样一来: như thế này thì",
+    "explain": "这样一来 nêu hệ quả từ tình huống vừa nói.",
+    "pattern": "这样一来就简单了（zhèyàng yìlái jiù jiǎndān le）"
+  },
+  "真是的: Expressing Annoyance or Surprise": {
+    "title": "真是的: đúng là, thật là",
+    "explain": "真是的 nêu cảm giác khó chịu, ngạc nhiên hoặc trách móc nhẹ.",
+    "pattern": "真是的，怎么又忘了（zhēnshide, zěnme yòu wàng le）"
+  },
+  "综上所述: To Sum Up": {
+    "title": "综上所述: tóm lại từ những điều trên",
+    "explain": "综上所述 nêu kết luận tổng hợp các phân tích trước đó, dùng trong văn viết.",
+    "pattern": "综上所述，方案可行（zōngshàng suǒshù, fāng'àn kěxíng）"
+  },
+  "总的来说: Overall": {
+    "title": "总的来说: nhìn chung",
+    "explain": "总的来说 nêu nhận xét chung cho toàn bộ tình huống.",
+    "pattern": "总的来说还不错（zǒng de lái shuō hái búcuò）"
+  },
+  "总而言之: In Short; All in All": {
+    "title": "总而言之: tóm lại, nói chung",
+    "explain": "总而言之 nêu kết luận chung sau nhiều ý.",
+    "pattern": "总而言之，要小心（zǒng'ér yánzhī, yào xiǎoxīn）"
+  },
+  "X到这个地步／份上: Reach This Point": {
+    "title": "X到这个地步／份上: đến mức này rồi",
+    "explain": "到这个地步 / 到这个份上 chỉ tình huống đã phát triển đến mức nghiêm trọng.",
+    "pattern": "闹到这个地步（nào dào zhège dìbù）"
+  },
+  "X得要命／要死: Extremely X": {
+    "title": "X得要命／要死: cực kỳ",
+    "explain": "得要命 / 得要死 đứng sau tính từ chỉ mức độ rất cao trong khẩu ngữ.",
+    "pattern": "疼得要命（téng de yàomìng）"
+  },
+  "X都不／没X: Not Even X": {
+    "title": "X都不／没X: đến… cũng không",
+    "explain": "Lặp động từ hoặc danh từ với 都不 / 都没 nhấn mạnh phủ định toàn bộ.",
+    "pattern": "看都不看（kàn dōu bú kàn）"
+  },
+  "X就X个Y: Do X to Your Heart’s Content": {
+    "title": "X就X个Y: cứ X thoải mái",
+    "explain": "Cấu trúc khuyến khích người ta làm một việc đến mức thỏa mãn.",
+    "pattern": "吃就吃个够（chī jiù chī ge gòu）"
+  },
+  "X了Y，Y了X: Reversed Repetition": {
+    "title": "X了Y，Y了X: đảo ngược lặp lại",
+    "explain": "Lặp hai thành tố theo thứ tự đảo ngược để nêu quan hệ qua lại.",
+    "pattern": "人帮人，人又被人帮（rén bāng rén, rén yòu bèi rén bāng）"
+  },
+  "X也好，Y也罢: Whether X or Y": {
+    "title": "X也好，Y也罢: dù… hay…",
+    "explain": "Cặp 也好…也罢 nêu mọi lựa chọn đều như nhau.",
+    "pattern": "去也好，不去也罢（qù yě hǎo, bú qù yě bà）"
+  },
+  "别提（有）多……了: Extremely; So Very": {
+    "title": "别提（有）多……了: khỏi nói là…",
+    "explain": "别提多…了 nêu mức độ rất cao, không cần nói cũng rõ.",
+    "pattern": "别提有多高兴了（bié tí yǒu duō gāoxìng le）"
+  },
+  "不亚于: Be No Less Than": {
+    "title": "不亚于: không thua kém",
+    "explain": "不亚于 so sánh và nói đối tượng này ngang hoặc hơn đối tượng kia.",
+    "pattern": "不亚于专家（bú yà yú zhuānjiā）"
+  },
+  "不知……是好 / 才好: Not Know What to Do": {
+    "title": "不知……是好／才好: không biết nên… thế nào",
+    "explain": "不知…是好 / 才好 chỉ lúng túng, không biết làm gì hoặc cảm thấy thế nào.",
+    "pattern": "不知怎么办才好（bù zhī zěnme bàn cái hǎo）"
+  },
+  "动不动就: At the Slightest Thing": {
+    "title": "动不动就: cứ một chút là",
+    "explain": "动不动就 chỉ phản ứng xảy ra với lý do rất nhỏ, hơi chê.",
+    "pattern": "动不动就生气（dòngbudòng jiù shēngqì）"
+  },
+  "动词 + 得个: End Up with a Result": {
+    "title": "Động từ + 得个: cuối cùng được…",
+    "explain": "得个 sau động từ nêu kết quả cuối cùng, thường mang sắc thái mỉa mai.",
+    "pattern": "忙得个半死（máng de ge bànsǐ）"
+  },
+  "动词 + 个 + X: Do Something to One’s Full Satisfaction": {
+    "title": "Động từ + 个 + X: làm cho thỏa mãn",
+    "explain": "Chèn 个 giữa động từ và bổ ngữ để nhấn mạnh hành động trọn vẹn.",
+    "pattern": "吃个饱（chī ge bǎo）"
+  },
+  "该X（就）X，该Y（就）Y: Do What Is Appropriate": {
+    "title": "该X（就）X，该Y（就）Y: việc gì làm việc đó",
+    "explain": "Lặp cấu trúc 该…就… chỉ làm đúng điều cần làm trong từng trường hợp.",
+    "pattern": "该说就说，该做就做（gāi shuō jiù shuō, gāi zuò jiù zuò）"
+  },
+  "何至于: How Could It Come to This?": {
+    "title": "何至于: sao lại đến thế",
+    "explain": "何至于 nêu ngạc nhiên rằng tình huống không đáng bị đẩy đến mức đó.",
+    "pattern": "何至于闹成这样（hé zhìyú nào chéng zhèyàng）"
+  },
+  "仅次于: Second Only to": {
+    "title": "仅次于: chỉ đứng sau",
+    "explain": "仅次于 chỉ xếp hạng ngay dưới một đối tượng, không ai khác vượt qua.",
+    "pattern": "仅次于北京（jǐn cì yú Běijīng）"
+  },
+  "看在X的面子上: For X’s Sake": {
+    "title": "看在X的面子上: vì thể diện của X",
+    "explain": "看在…的面子上 chỉ làm gì để tỏ lễ nhường hoặc vì quan hệ với ai.",
+    "pattern": "看在你的面子上，算了（kàn zài nǐ de miànzi shàng, suànle）"
+  },
+  "没什么 + Verb + 头儿: Not Worth Doing": {
+    "title": "没什么＋动词＋头儿: chẳng đáng làm",
+    "explain": "没什么…头儿 chỉ việc gì không đáng để làm hoặc bàn.",
+    "pattern": "没什么看头儿（méi shénme kàn tóur）"
+  },
+  "没什么好……的: There is nothing to…": {
+    "title": "没什么好……的: chẳng có gì đáng…",
+    "explain": "没什么好…的 chỉ không có lý do hoặc giá trị để làm việc gì.",
+    "pattern": "没什么好怕的（méi shénme hǎo pà de）"
+  },
+  "莫过于: Nothing surpasses…": {
+    "title": "莫过于: không gì bằng",
+    "explain": "莫过于 dùng để nêu trường hợp tối thượng trong một phạm vi.",
+    "pattern": "莫过于亲眼看见（mò guò yú qīnyǎn kànjiàn）"
+  },
+  "你说你一个X，……: You’re a…, so…": {
+    "title": "你说你一个X，……: bạn là một… mà…",
+    "explain": "你说你一个… mở đầu lời trách nhẹ, nhấn mạnh tư cách khiến người ta kỳ vọng.",
+    "pattern": "你说你一个老师，怎么还迟到（nǐ shuō nǐ yí ge lǎoshī, zěnme hái chídào）"
+  },
+  "什么A的B的: “All that A and B”": {
+    "title": "什么A的B的: đủ thứ A với B",
+    "explain": "什么…的…的 chỉ liệt kê nhiều thứ lại, mang sắc thái không đồng tình.",
+    "pattern": "什么钱啊利的，我不在乎（shénme qián a lì de, wǒ bú zài hu）"
+  },
+  "视……而定: Depend on…": {
+    "title": "视……而定: tùy vào… mà quyết định",
+    "explain": "视…而定 chỉ kết quả phụ thuộc vào điều kiện nêu ra, dùng trong văn viết.",
+    "pattern": "视情况而定（shì qíngkuàng ér dìng）"
+  },
+  "谈何……: How can one speak of…?": {
+    "title": "谈何……: nói đến… thì còn lâu",
+    "explain": "谈何… phủ định khả năng nói tới điều gì vì điều kiện chưa đủ.",
+    "pattern": "谈何容易（tán hé róngyì）"
+  },
+  "无非／不过／只是……罢了／而已: Nothing but…": {
+    "title": "无非／不过／只是……罢了／而已: chỉ là… thôi",
+    "explain": "Các cặp từ này đều hạn chế ý nói, chỉ là một điều đơn giản, không có gì hơn.",
+    "pattern": "不过开个玩笑而已（búguò kāi ge wánxiào éryǐ）"
+  },
+  "想X之所想，急X之所急: Consider and address X’s needs": {
+    "title": "想X之所想，急X之所急: nghĩ điều X nghĩ, lo điều X lo",
+    "explain": "Cấu trúc trang trọng nói chăm lo đúng nhu cầu và nỗi lo của ai.",
+    "pattern": "想群众之所想，急群众之所急（xiǎng qúnzhòng zhī suǒ xiǎng, jí qúnzhòng zhī suǒ jí）"
+  },
+  "向……致以……: Extend…to…": {
+    "title": "向……致以……: gửi tới…",
+    "explain": "向…致以… dùng trong nghi thức để gửi lời chúc, lời cảm ơn hoặc lời chào.",
+    "pattern": "向大家致以问候（xiàng dàjiā zhìyǐ wènhòu）"
+  },
+  "要X有／没X，要Y有／没Y: Have or lack every qualification": {
+    "title": "要X有／没X，要Y有／没Y: muốn gì có gì / chẳng có gì",
+    "explain": "Lặp cấu trúc để nói đầy đủ mọi mặt hoặc thiếu mọi mặt.",
+    "pattern": "要钱有钱，要人有人（yào qián yǒu qián, yào rén yǒu rén）"
+  },
+  "因……而……: Expressing Cause and Result": {
+    "title": "因……而……: vì… mà…",
+    "explain": "因…而… nêu nguyên nhân và hệ quả, thông dụng trong văn viết.",
+    "pattern": "因成功而高兴（yīn chénggōng ér gāoxìng）"
+  },
+  "有何X: Asking What There Is or What Use It Has": {
+    "title": "有何X: có gì, có ích gì",
+    "explain": "有何… là cách hỏi trang trọng, đôi khi mang sắc thái phản biện.",
+    "pattern": "有何不可（yǒu hé bù kě）"
+  },
+  "有什么……头儿: Asking Whether Something Is Worth Doing": {
+    "title": "有什么……头儿: có gì đáng… không",
+    "explain": "有什么…头儿 hỏi hoặc phủ nhận giá trị của một hành động.",
+    "pattern": "有什么好说的头儿（yǒu shénme hǎo shuō de tóur）"
+  },
+  "（在）……之余: Beyond or Alongside an Activity": {
+    "title": "（在）……之余: ngoài… ra",
+    "explain": "…之余 chỉ sau khi làm việc gì hoặc bên cạnh việc đó.",
+    "pattern": "工作之余学习（gōngzuò zhī yú xuéxí）"
+  },
+  "值此……之际，……: Formal Occasion Greetings": {
+    "title": "值此……之际，……: nhân dịp…",
+    "explain": "值此…之际 mở đầu lời chúc hoặc phát biểu trang trọng nhân một dịp.",
+    "pattern": "值此新春之际，祝大家健康（zhí cǐ xīnchūn zhī jì, zhù dàjiā jiànkāng）"
+  },
+  "A + Adjective + 于/过 + B: Comparing Degree or Superiority": {
+    "title": "A + tính từ + 于／过 + B: so sánh hơn kém",
+    "explain": "于 và 过 đứng sau tính từ để nêu đối tượng bị so sánh, dùng trong văn viết.",
+    "pattern": "重于泰山（zhòng yú Tàishān）、好过从前（hǎo guò cóngqián）"
+  },
+  "一来……，二来……，三来……: Giving Reasons in Sequence": {
+    "title": "一来……，二来……，三来……: nêu lý do theo thứ tự",
+    "explain": "Cấu trúc liệt kê các lý do hoặc mục đích theo thứ tự nhất, nhì, ba.",
+    "pattern": "一来没空，二来太远（yìlái méi kòng, èrlái tài yuǎn）"
+  },
+  "一则……，二则……，三则……: Listing Points or Reasons": {
+    "title": "一则……，二则……，三则……: liệt kê các điểm",
+    "explain": "Cấu trúc nối các ý hoặc lý do theo thứ tự trong văn viết.",
+    "pattern": "一则便宜，二则方便（yīzé piányi, èrzé fāngbiàn）"
+  },
+  "所谓……，就是……: Defining a Term": {
+    "title": "所谓……，就是……: cái gọi là…, tức là…",
+    "explain": "所谓 nêu thuật ngữ đang được giải thích, 就是 đưa ra định nghĩa.",
+    "pattern": "所谓低碳，就是减少排放（suǒwèi dītàn, jiùshì jiǎnshǎo páifàng）"
+  },
+  "或……，或……: Presenting Alternatives": {
+    "title": "或……，或……: hoặc…, hoặc…",
+    "explain": "Cặp 或 nêu các lựa chọn hoặc khả năng, dùng trong văn viết.",
+    "pattern": "或去，或留，你自己决定（huò qù, huò liú, nǐ zìjǐ juédìng）"
+  },
+  "宁可／宁愿……，也不……: Would Rather Do One Thing Than Another": {
+    "title": "宁可／宁愿……，也不……: thà… chứ không…",
+    "explain": "宁可 / 宁愿 nêu lựa chọn người ta muốn hơn dù có khó khăn.",
+    "pattern": "宁可辛苦，也不求人（nìngkě xīnkǔ, yě bù qiú rén）"
+  },
+  "与其……，宁愿／宁可……: Rather Than One Option, Choose Another": {
+    "title": "与其……，宁愿／宁可……: thà… hơn là…",
+    "explain": "与其 nêu phương án bị loại, vế sau nêu phương án được chọn.",
+    "pattern": "与其等他，宁可先走（yǔqí děng tā, nìngkě xiān zǒu）"
+  },
+  "X（倒）是X（了）: Acknowledging One Point Before a Contrast": {
+    "title": "X（倒）是X（了）: thừa nhận rồi mới nêu đối lập",
+    "explain": "Cấu trúc chấp nhận một ý trước, sau đó thường nêu điều trái lại hoặc hạn chế.",
+    "pattern": "贵是贵了，可质量好（guì shì guì le, kě zhìliàng hǎo）"
+  },
+  "别看……，……: Despite What It May Seem": {
+    "title": "别看……，……: đừng nhìn bề ngoài",
+    "explain": "别看 nêu điều dễ gây hiểu lầm, vế sau nêu sự thật trái lại.",
+    "pattern": "别看他年纪小，很能干（bié kàn tā niánjì xiǎo, hěn nénggàn）"
+  },
+  "虽说……，但／可……: Although …, Yet …": {
+    "title": "虽说……，但／可……: tuy… nhưng…",
+    "explain": "虽说 là dạng khẩu ngữ của 虽然, vế sau có 但 hoặc 可 nêu đối lập.",
+    "pattern": "虽说远，可不算难走（suīshuō yuǎn, kě bú suàn nán zǒu）"
+  },
+  "无论……与否，都……: Regardless of Whether": {
+    "title": "无论……与否，都……: dù… hay không",
+    "explain": "…与否 nêu hai khả năng khẳng định hoặc phủ định, 都 nêu kết quả chung.",
+    "pattern": "无论同意与否，都要说（wúlùn tóngyì yǔfǒu, dōu yào shuō）"
+  },
+  "Conditional Pattern: 凡……（者），均（可）……": {
+    "title": "Điều kiện 凡……（者），均（可）……",
+    "explain": "Cấu trúc văn bản trang trọng chỉ mọi đối tượng thuộc phạm vi đều được áp dụng.",
+    "pattern": "凡报名者均可参加（fán báomíng zhě jūn kě cānjiā）"
+  },
+  "假若／假使……，……: Introducing a Hypothesis": {
+    "title": "假若／假使……，……: giả sử…",
+    "explain": "假若, 假使 nêu giả thiết, tương tự 假如 trong văn viết.",
+    "pattern": "假若下雨，就改天（jiǎruò xiàyǔ, jiù gǎitiān）"
+  },
+  "幸亏／幸好……，不然／否则……: If Not for Good Fortune": {
+    "title": "幸亏／幸好……，不然／否则……: may mà…, nếu không thì…",
+    "explain": "幸亏 / 幸好 nêu điều may mắn tránh được hậu quả xấu.",
+    "pattern": "幸好带伞了，不然就淋湿了（xìnghǎo dài sǎn le, bùrán jiù línshī le）"
+  },
+  "纵然／纵使……，也……: Even If …, Still …": {
+    "title": "纵然／纵使……，也……: dù… vẫn…",
+    "explain": "纵然 / 纵使 nêu nhượng bộ mạnh trong văn viết, vế sau giữ nguyên kết quả.",
+    "pattern": "纵使困难，也要坚持（zòngshǐ kùnnan, yě yào jiānchí）"
+  },
+  "Cause and Result: （因）……，故……": {
+    "title": "Nguyên nhân - kết quả （因）……，故……",
+    "explain": "故 nêu kết quả suy từ nguyên nhân, dạng cổ dùng trong văn bản trang trọng.",
+    "pattern": "因准备不足，故未能成功（yīn zhǔnbèi bùzú, gù wèi néng chénggōng）"
+  },
+  "Consequences: ……，以至（于）……": {
+    "title": "Hệ quả ……，以至（于）……",
+    "explain": "以至 / 以至于 nêu kết quả hoặc mức độ phát triển đến từ vế trước.",
+    "pattern": "太忙，以至于没吃饭（tài máng, yǐzhìyú méi chīfàn）"
+  },
+  "Emphasis: 别说……，都／也……": {
+    "title": "Nhấn mạnh 别说……，都／也……",
+    "explain": "别说 đưa ra trường hợp thấp hơn mà còn như vậy, để nhấn mạnh trường hợp kia.",
+    "pattern": "别说大人，孩子都懂（bié shuō dàren, háizi dōu dǒng）"
+  },
+  "Adding a Further Complaint: ……不说，还……": {
+    "title": "Thêm lời phàn nàn ……不说，还……",
+    "explain": "…不说，还… nêu một điều chưa ổn rồi thêm điều khác, thường là chê bai.",
+    "pattern": "迟到不说，还不道歉（chídào bù shuō, hái bú dàoqiàn）"
+  },
+  "Escalation: 连……都……，更不用说……了": {
+    "title": "Tăng cấp 连……都……，更不用说……了",
+    "explain": "Cấu trúc nêu trường hợp cơ bản đã như vậy rồi suy ra trường hợp khác càng đúng.",
+    "pattern": "连他都知道，更不用说我们了（lián tā dōu zhīdào, gèng bù yòng shuō wǒmen le）"
+  },
+  "Escalation: ……尚且……，（更）何况……": {
+    "title": "Tăng cấp ……尚且……，（更）何况……",
+    "explain": "尚且…何况… nêu trường hợp trước còn như vậy, trường hợp sau càng chắc đúng.",
+    "pattern": "大人尚且怕，何况孩子（dàren shàngqiě pà, hékuàng háizi）"
+  },
+  "Adding a More Difficult Case: 更不用说……了": {
+    "title": "Thêm trường hợp khó hơn 更不用说……了",
+    "explain": "更不用说 nêu đối tượng khó hơn hoặc ở mức cao hơn thì càng đúng.",
+    "pattern": "他不会，更不用说你了（tā bú huì, gèng bù yòng shuō nǐ le）"
+  },
+  "Stating a Purpose: 为（了）……起见，……": {
+    "title": "Nêu mục đích 为（了）……起见，……",
+    "explain": "为了…起见 chỉ làm gì nhằm mục đích phòng tránh hoặc bảo đảm điều gì.",
+    "pattern": "为了安全起见，先检查（wèi le ānquán qǐjiàn, xiān jiǎnchá）"
+  },
+  "Expressing Purpose with 以": {
+    "title": "Nêu mục đích với 以",
+    "explain": "以 nêu mục đích hoặc phương tiện, thường dùng trong văn viết.",
+    "pattern": "以方便群众（yǐ fāngbiàn qúnzhòng）"
+  },
+  "Necessity and Condition: 非得……才……": {
+    "title": "Cần thiết và điều kiện 非得……才……",
+    "explain": "非得…才… nhấn mạnh bắt buộc phải có điều kiện đó mới đạt kết quả.",
+    "pattern": "非得你去才行（fēi děi nǐ qù cái xíng）"
+  },
+  "任……也……: No Matter Who or What": {
+    "title": "任……也……: dù ai, dù gì cũng…",
+    "explain": "任 nêu mọi đối tượng hoặc trường hợp, vế sau giữ nguyên kết quả.",
+    "pattern": "任谁说也不听（rèn shuí shuō yě bù tīng）"
+  },
+  "Multiple Parallel Clauses in Chinese": {
+    "title": "Nhiều mệnh đề song song",
+    "explain": "Nhiều vế cùng cấp được nối nhau bằng dấu phẩy hoặc từ nối để liệt kê.",
+    "pattern": "他又唱歌，又跳舞，还画画（tā yòu chànggē, yòu tiàowǔ, hái huàhuà）"
+  },
+  "Multiple Concessive and Contrastive Clauses": {
+    "title": "Nhiều mệnh đề nhượng bộ và đối lập",
+    "explain": "Có thể xếp chồng nhiều vế 虽然, 尽管 rồi nối với các vế đối lập.",
+    "pattern": "虽然难，虽然累，可他没放弃（suīrán nán, suīrán lèi, kě tā méi fàngqì）"
+  },
+  "Multiple Conditional Clauses in Chinese": {
+    "title": "Nhiều mệnh đề điều kiện",
+    "explain": "Nhiều điều kiện có thể đứng liên tiếp trước kết quả chung.",
+    "pattern": "如果你来，如果时间合适，我们就谈（rúguǒ nǐ lái, rúguǒ shíjiān héshì, wǒmen jiù tán）"
+  },
+  "Multiple Cause-and-Effect Clauses in Chinese": {
+    "title": "Nhiều mệnh đề nhân quả",
+    "explain": "Các cặp 因为…所以… có thể được dùng liên tiếp để nêu nhiều nguyên nhân và hệ quả.",
+    "pattern": "因为下雨，因为堵车，所以迟到了（yīnwèi xiàyǔ, yīnwèi dǔchē, suǒyǐ chídào le）"
+  },
+  "Multiple Progressive Clauses in Chinese": {
+    "title": "Nhiều mệnh đề tiến triển",
+    "explain": "Các cặp 不但…而且… có thể xếp chồng để tăng dần mức độ ý nói.",
+    "pattern": "不但贵，而且慢，还不好用（búdàn guì, érqiě màn, hái bù hǎoyòng）"
+  },
+  "Chronological Order in Chinese Paragraphs": {
+    "title": "Trật tự thời gian trong đoạn văn",
+    "explain": "Các sự việc được sắp xếp theo trình tự trước sau, thường có từ chỉ thời gian.",
+    "pattern": "先起床，再吃饭，然后上学（xiān qǐchuáng, zài chīfàn, ránhòu shàngxué）"
+  },
+  "Spatial Order in Chinese Paragraphs": {
+    "title": "Trật tự không gian trong đoạn văn",
+    "explain": "Miêu tả được sắp theo vị trí như trên xuống, trái sang phải, trong ra ngoài.",
+    "pattern": "桌子上、椅子上、地上都有书（zhuōzi shàng, yǐzi shàng, dìshàng dōu yǒu shū）"
+  },
+  "Logical Order in Chinese Paragraphs": {
+    "title": "Trật tự lô-gic trong đoạn văn",
+    "explain": "Ý được sắp theo nguyên nhân, điều kiện, kết quả hoặc mức độ quan trọng.",
+    "pattern": "首先提出问题，然后分析，最后解决（shǒuxiān tíchū wèntí, ránhòu fēnxī, zuìhòu jiějué）"
+  },
+  "Topic Extension in Chinese Discourse": {
+    "title": "Mở rộng chủ đề trong diễn ngôn",
+    "explain": "Chủ đề được giữ lại và phát triển thêm bằng các câu tiếp theo cùng nói về nó.",
+    "pattern": "这本书很好。作者是位老教授。内容也很有意思。（zhè běn shū hěn hǎo. Zuòzhě shì wèi lǎo jiàoshòu. Nèiróng yě hěn yǒu yìsi.）"
+  },
+  "Changing the Topic in Chinese Discourse": {
+    "title": "Chuyển chủ đề trong diễn ngôn",
+    "explain": "Từ nối như 至于, 另外, 话说回来 báo hiệu chuyển sang chủ đề khác.",
+    "pattern": "先说工作。至于旅行，下次再谈。（xiān shuō gōngzuò. Zhìyú lǚxíng, xià cì zài tán.）"
+  },
+  "Omitting Repeated Elements in Chinese": {
+    "title": "Tỉnh lược thành phần lặp lại",
+    "explain": "Thành phần đã xuất hiện ở câu trước có thể được bỏ ở câu sau.",
+    "pattern": "他喜欢喝茶，我也喜欢（tā xǐhuan hē chá, wǒ yě xǐhuan）"
+  },
+  "Omitting Elements Anticipated by What Follows": {
+    "title": "Tỉnh lược thành phần sẽ xuất hiện sau",
+    "explain": "Có thể bỏ thành phần ở vế trước vì vế sau sẽ nêu rõ nó.",
+    "pattern": "他买了，我也买了书（tā mǎi le, wǒ yě mǎi le shū）"
+  }
+}

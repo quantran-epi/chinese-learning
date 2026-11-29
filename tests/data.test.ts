@@ -3,10 +3,10 @@ import assert from 'node:assert/strict'
 import { allWords, allLessons, allGrammar } from '../src/data/all'
 import generated from '../src/data/hsk-generated.json'
 
-test('full dataset covers HSK1-4 vocabulary', () => {
-  const counts = [1, 2, 3, 4].map((lv) => allWords.filter((w) => w.hsk === lv).length)
-  assert.deepEqual(counts, [299, 207, 506, 1021])
-  assert.equal(allWords.length, 2033)
+test('full dataset covers HSK1-9 vocabulary', () => {
+  const counts = [1, 2, 3, 4, 5, 6, 7].map((lv) => allWords.filter((w) => w.hsk === lv).length)
+  assert.deepEqual(counts, [299, 201, 496, 999, 1591, 1792, 5584])
+  assert.equal(allWords.length, 10962)
   assert.ok(allWords.every((w) => w.pinyin && w.meaning && w.hanzi))
 })
 
@@ -18,9 +18,9 @@ test('every generated lesson references an existing word and valid answer', () =
   }
 })
 
-test('grammar index covers all 339 HSK1-4 topics', () => {
-  assert.equal(generated.grammar.length, 339)
-  assert.equal(allGrammar.length, 344)
+test('grammar index covers all 593 HSK1-9 topics', () => {
+  assert.equal(generated.grammar.length, 593)
+  assert.equal(allGrammar.length, 598)
 })
 
 test('homographs have pinyin-specific meanings', () => {
