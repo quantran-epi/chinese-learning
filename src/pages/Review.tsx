@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { allWords as words } from '../data/all'
+import { isDue } from '../engine/srs'
 import { useLearner } from '../state/LearnerContext'
 import { WordCard } from '../components/WordCard'
 import { hskLabel, type HskLevel } from '../types'
@@ -18,7 +19,7 @@ export function Review() {
   const rawLevel = Number(params.get('level'))
   const scopedLevel = Number.isInteger(rawLevel) && rawLevel >= 1 && rawLevel <= 7 ? rawLevel as HskLevel : null
   const pool = scopedLevel ? words.filter((w) => w.hsk === scopedLevel) : words
-  const dueWords = pool.filter((w) => !state.srs[w.id] || state.srs[w.id].due <= Date.now())
+  const dueWords = pool.filter((w) => !state.srs[w.id] || isDue(state.srs[w.id]))
   const [queue, setQueue] = useState<string[]>(() => dueWords.map((w) => w.id))
   const [graded, setGraded] = useState(0)
   const [flip, setFlip] = useState(false)
@@ -29,7 +30,8 @@ export function Review() {
   }, [scopedLevel])
   const activeId = queue[graded]
   const word = words.find((w) => w.id === activeId)
-  const total = queue.length || dueWords.length
+  const total = queue.length
+  const finished = total > 0 && graded >= total
 
   function grade(key: 'again' | 'hard' | 'good' | 'easy') {
     if (!word) return
@@ -47,12 +49,12 @@ export function Review() {
 
   return (
     <div className="app stack">
-      <header><div className="muted">Ôn tập{scopedLevel ? ` · ${hskLabel(scopedLevel)}` : ''}</div><div className="h1">{total} từ trong phiên này</div></header>
+      <header><div className="muted">Ôn tập{scopedLevel ? ` · ${hskLabel(scopedLevel)}` : ''}</div><div className="h1">{finished ? `Đã ôn ${graded}/${total} từ` : `${total} từ trong phiên này`}</div></header>
       <div className="progress"><i style={{ width: `${total ? Math.min(100, (graded / total) * 100) : 0}%` }} /></div>
       {word ? <WordCard word={word} showAnswer={flip} onFlip={() => setFlip(!flip)} /> : (
         <div className="card-soft stack">
-          <strong>Hết từ cần ôn</strong>
-          <div className="muted">Quay lại khi đến hạn, hoặc học bài mới để thêm từ.</div>
+          <strong>{finished ? 'Đã xong phiên ôn tập' : 'Hết từ cần ôn'}</strong>
+          <div className="muted">{finished ? `Bạn vừa ôn ${graded} từ. Quay lại khi đến hạn, hoặc học bài mới để thêm từ.` : 'Quay lại khi đến hạn, hoặc học bài mới để thêm từ.'}</div>
           <button className="btn btn-ghost" onClick={restart}>Bắt đầu phiên mới</button>
         </div>
       )}

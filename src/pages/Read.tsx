@@ -54,7 +54,7 @@ export function Read() {
             return (
               <div className="card-soft">
                 {word ? <><strong className="cn">{word.hanzi}</strong> · {word.pinyin} · {word.meaning}</> : <strong>Dấu câu</strong>}
-                {showPinyin && word && <div className="muted">{word.examplePinyin}</div>}
+                {showPinyin && word && <div className="muted">{word.examplePinyin ?? word.pinyin}</div>}
                 <button className="btn btn-ghost" style={{ marginLeft: 8, minHeight: 32 }} disabled={!word}
                   onClick={() => { if (word) { saveWord(word.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') } }}>
                   <Icon name="star" size={15} /> {saved ? 'Đã lưu' : 'Lưu'}

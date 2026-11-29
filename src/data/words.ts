@@ -23,5 +23,3 @@ export const words: Word[] = [
   { id: 'w-环境', hanzi: '环境', pinyin: 'huánjìng', meaning: 'môi trường', hsk: 4, example: '这里环境很好。', examplePinyin: 'Zhèlǐ huánjìng hěn hǎo.', exampleMeaning: 'Môi trường ở đây rất tốt.' },
   { id: 'w-发展', hanzi: '发展', pinyin: 'fāzhǎn', meaning: 'phát triển', hsk: 4, example: '城市发展很快。', examplePinyin: 'Chéngshì fāzhǎn hěn kuài.', exampleMeaning: 'Thành phố phát triển rất nhanh.' }
 ]
-
-export const wordById = new Map(words.map((w) => [w.id, w]))

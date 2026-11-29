@@ -13,11 +13,14 @@ for (const w of words) {
   if (![1, 2, 3, 4, 5, 6, 7].includes(w.hsk)) problems.push(`bad hsk level ${w.id}`)
 }
 const grammarIds = new Set<string>(grammarPoints.map((g) => g.id))
-for (const l of lessons) for (const e of l.exercises) {
+for (const l of lessons) {
+  if (!l.exercises.some((e) => e.type === 'listen')) problems.push(`no listen exercise in ${l.id}`)
+  for (const e of l.exercises) {
   if (e.wordId && !ids.has(e.wordId)) problems.push(`lesson ${l.id} references missing word ${e.wordId}`)
   if (e.grammarId && !grammarIds.has(e.grammarId)) problems.push(`lesson ${l.id} references missing grammar ${e.grammarId}`)
   if (!e.options.includes(e.answer)) problems.push(`lesson ${l.id} answer not in options: ${e.id}`)
   if (new Set(e.options).size !== e.options.length) problems.push(`duplicate options in ${e.id}`)
+  }
 }
 for (const g of grammarPoints) if (!g.pattern) problems.push(`incomplete grammar ${g.id}`)
 for (const s of strokeLessons) if (!s.strokes.length) problems.push(`no strokes for ${s.char}`)
@@ -42,6 +45,7 @@ for (const w of generated.words) {
 if (generated.grammar.length !== 593) problems.push(`expected 593 grammar topics, got ${generated.grammar.length}`)
 for (const g of generated.grammar) grammarIds.add(g.id)
 for (const l of generated.lessons) {
+  if (!l.exercises.some((e) => e.type === 'listen')) problems.push(`no listen exercise in ${l.id}`)
   for (const gid of l.grammarIds ?? []) if (!grammarIds.has(gid)) problems.push(`lesson ${l.id} references missing grammar ${gid}`)
   for (const e of l.exercises) {
     if (e.wordId && !ids.has(e.wordId)) problems.push(`lesson ${l.id} references missing word ${e.wordId}`)

@@ -49,15 +49,13 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
     const key = `${item.h}|${item.p}`
     if (seenKeys.has(key)) continue
     seenKeys.add(key)
+    // ponytail: no authored example sentence available; word is its own example, derived at render time instead of stored 3x per word.
     const word: Word = {
       id: `hsk${level}-${i}`,
       hanzi: item.h,
       pinyin: item.p === 'hóng-lǜdēng' ? 'hónglǜdēng' : item.p,
       meaning: meaningOf(item),
-      hsk: level as HskLevel,
-      example: item.h,
-      examplePinyin: item.p === 'hóng-lǜdēng' ? 'hónglǜdēng' : item.p,
-      exampleMeaning: meaningOf(item)
+      hsk: level as HskLevel
     }
     out.push(word)
     byLevel[level].push(word)

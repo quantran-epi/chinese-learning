@@ -5,6 +5,11 @@ import { Icon } from './Icons'
 export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer: boolean; onFlip?: () => void }) {
   const { state, saveWord, toast } = useLearner()
   const saved = state.savedWords.includes(word.id)
+  const example = {
+    hanzi: word.example ?? word.hanzi,
+    pinyin: word.examplePinyin ?? word.pinyin,
+    meaning: word.exampleMeaning ?? word.meaning
+  }
   return (
     <div className="card stack" onClick={onFlip} role={onFlip ? 'button' : undefined} tabIndex={onFlip ? 0 : undefined}
       onKeyDown={(e) => { if (onFlip && e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); onFlip() } }}>
@@ -20,11 +25,11 @@ export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer:
         <>
           <div className="word-pinyin">{word.pinyin}</div>
           <div className="h2">{word.meaning}</div>
-          <div className="card-soft">
-            <div className="cn">{word.example}</div>
-            <div className="muted">{word.examplePinyin}</div>
-            <div>{word.exampleMeaning}</div>
-          </div>
+          {word.example && <div className="card-soft">
+            <div className="cn">{example.hanzi}</div>
+            <div className="muted">{example.pinyin}</div>
+            <div>{example.meaning}</div>
+          </div>}
         </>
       ) : <div className="muted">Chạm để xem nghĩa và pinyin</div>}
     </div>

@@ -3,6 +3,7 @@ import { currentStreak } from '../engine/store'
 import { useLearner } from '../state/LearnerContext'
 import { hskLabel } from '../types'
 
+// ponytail: readiness is a heuristic; writing is proxied by saved words until writing completions are tracked.
 const skills = [
   { label: 'Từ vựng', value: (s: ReturnType<typeof useLearner>['state']) => Object.keys(s.srs).length / words.length },
   { label: 'Bài học', value: (s: ReturnType<typeof useLearner>['state']) => s.completedLessons.length / lessons.length },

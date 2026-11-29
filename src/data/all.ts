@@ -5,7 +5,6 @@ import { grammarPoints } from './grammar'
 import type { Exercise, GrammarPoint, HskLevel, Word } from '../types'
 
 export const allWords: Word[] = [...seedWords, ...(generated.words as Word[])]
-export const allWordById = new Map(allWords.map((w) => [w.id, w]))
 
 export interface LessonData { id: string; title: string; hsk: HskLevel; grammarIds?: string[]; exercises: Exercise[] }
 export const allLessons: LessonData[] = [...seedLessons, ...(generated.lessons as LessonData[])]

@@ -9,9 +9,9 @@ export interface Word {
   pinyin: string
   meaning: string
   hsk: HskLevel
-  example: string
-  examplePinyin: string
-  exampleMeaning: string
+  example?: string
+  examplePinyin?: string
+  exampleMeaning?: string
 }
 
 export interface GrammarPoint {

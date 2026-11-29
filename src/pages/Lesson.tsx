@@ -1,13 +1,16 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { allGrammar, allLessons, allWords } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { Mascot } from '../components/Mascot'
+import { Icon } from '../components/Icons'
+import { speak } from '../engine/speech'
+import { speedRates } from '../components/SpeedPicker'
 
 export function Lesson() {
   const { id } = useParams()
   const navigate = useNavigate()
-  const { rate, finishLesson, toast } = useLearner()
+  const { state, rate, finishLesson, toast } = useLearner()
   const lesson = allLessons.find((l) => l.id === id)
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<string | null>(null)
@@ -15,6 +18,13 @@ export function Lesson() {
   const word = allWords.find((w) => w.id === exercise?.wordId)
   const grammarPoint = exercise?.grammarId ? allGrammar.find((g) => g.id === exercise.grammarId) : undefined
   const lessonGrammar = (lesson?.grammarIds ?? []).map((gid) => allGrammar.find((g) => g.id === gid)).filter((g) => !!g)
+  const isListening = exercise?.type === 'listen' && !!word
+
+  useEffect(() => {
+    if (!isListening || picked) return
+    if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }
+    if (!speak(word!.hanzi, speedRates[state.settings.speechRate])) toast('Thiết bị này không hỗ trợ phát âm tiếng Trung')
+  }, [isListening, index, picked, state.settings.sound, state.settings.speechRate, word, toast])
 
   if (!lesson || !exercise || (!word && exercise.type !== 'grammar')) return (
     <div className="app"><div className="card stack">Không tìm thấy bài học này.<button className="btn btn-ghost btn-block" onClick={() => navigate('/')}>Về trang học</button></div></div>
@@ -80,6 +90,12 @@ export function Lesson() {
               <div>{grammarPoint.examples[0].meaning}</div>
             </div>
           )}
+        </div>
+      ) : isListening ? (
+        <div className="card stack" style={{ alignItems: 'center' }}>
+          <button className="btn" onClick={() => { if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }; if (!speak(word!.hanzi, speedRates[state.settings.speechRate])) toast('Thiết bị này không hỗ trợ phát âm tiếng Trung') }}
+            aria-label="Nghe lại"><Icon name="speak-out" size={24} /> Nghe lại</button>
+          <span className="muted">Chọn nghĩa bạn vừa nghe</span>
         </div>
       ) : <div className="card cn" style={{ textAlign: 'center', fontSize: '2.4rem' }}>{word?.hanzi}</div>}
       <div className="stack">

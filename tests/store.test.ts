@@ -1,6 +1,8 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { currentStreak, initialState, localDay, rateWord, setDailyGoal, toggleSaved } from '../src/engine/store'
+import { allLessons, allWords } from '../src/data/all'
 
 test('localDay uses local calendar date, not UTC', () => {
   const d = new Date(2026, 0, 1, 23, 30)
@@ -32,6 +34,13 @@ test('rating a word saves card, history and streak', () => {
 
 test('speech rate defaults to normal', () => {
   assert.equal(initialState.settings.speechRate, 'normal')
+})
+
+test('lesson listen exercises expose audio and grade the spoken word', () => {
+  assert.ok(allLessons.every((l) => l.exercises.some((e) => e.type === 'listen' && e.wordId && e.options.includes(e.answer))))
+  const generated = JSON.parse(readFileSync('src/data/hsk-generated.json', 'utf8')) as { words: { hanzi: string }[] }
+  assert.ok(generated.words.every((w) => !('example' in w)), 'generated words must not duplicate the word as an example')
+  assert.ok(allWords.find((w) => w.id === 'w-你好')?.example, 'curated words keep authored examples')
 })
 
 test('toggleSaved adds then removes word', () => {
