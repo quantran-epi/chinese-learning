@@ -14,7 +14,6 @@ export function Lesson() {
   const lesson = allLessons.find((l) => l.id === id)
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<string | null>(null)
-  const [ratedWords, setRatedWords] = useState<string[]>([])
   const exercise = lesson?.exercises[index]
   const word = allWords.find((w) => w.id === exercise?.wordId)
   const grammarPoint = exercise?.grammarId ? allGrammar.find((g) => g.id === exercise.grammarId) : undefined
@@ -39,8 +38,8 @@ export function Lesson() {
   function next() {
     if (!picked) return
     const correct = picked === exercise!.answer
-    if (word && !ratedWords.includes(word.id)) { rate(word.id, correct ? 'good' : 'again'); setRatedWords((ids) => [...ids, word.id]) }
-    else if (!word) practice(exercise!.id, correct)
+    if (word) rate(word.id, correct ? 'good' : 'again')
+    else practice(exercise!.id, correct)
     if (index + 1 < lesson!.exercises.length) { setIndex(index + 1); setPicked(null); return }
     finishLesson(lesson!.id)
     toast(`Hoàn thành ${lesson!.title}!${wasDone ? '' : ' +20 điểm'}`)

@@ -4,6 +4,15 @@ import { lessons } from '../src/data/lessons'
 import { grammarPoints } from '../src/data/grammar'
 import { strokeLessons } from '../src/data/hanzi'
 
+function checkDuplicateKeys(text: string, label: string) {
+  const keys = text.match(/"(?:[^"\\]|\\.)*"\s*:/g) ?? []
+  const seen = new Set<string>()
+  for (const raw of keys) {
+    const key = raw.slice(0, raw.lastIndexOf('"')).replace(/^"/, '')
+    if (seen.has(key)) problems.push(`duplicate JSON key ${key} in ${label}`)
+    seen.add(key)
+  }
+}
 const problems: string[] = []
 const ids = new Set<string>()
 for (const w of words) {
@@ -30,7 +39,9 @@ const raw = JSON.parse(readFileSync('data/generated/hsk-words-raw.json', 'utf8')
 for (const level of [1, 2, 3, 4]) {
   const path = `data/generated/vi-${level}.json`
   if (!existsSync(path)) { problems.push(`missing ${path}`); continue }
-  const vi = JSON.parse(readFileSync(path, 'utf8')) as Record<string, string>
+  const viText = readFileSync(path, 'utf8')
+  checkDuplicateKeys(viText, path)
+  const vi = JSON.parse(viText) as Record<string, string>
   for (const item of raw[String(level)] ?? []) {
     if (!vi[item.h]) problems.push(`missing Vietnamese gloss for ${item.h} (HSK${level})`)
   }

@@ -77,7 +77,7 @@ const wordFixes: Record<string, string> = {
   '约定俗成|yuēdìng-súchéng': 'theo thói quen hình thành; thành thông lệ',
   '主宰|zhǔzǎi': 'chủ tể; làm chủ',
   '纵然|zòngrán': 'dù; dù cho',
-  '空|kòng': 'chỗ trống; rảnh rỗi',
+  '空|kòng': 'rảnh rỗi, dành thời gian (đọc kòng)',
   '地方|dìfāng': 'địa phương; khu vực',
   '谁|shéi': 'ai? người nào? (đọc shéi)',
   '谁|shuí': 'ai? người nào? (đọc shuí)',
@@ -125,6 +125,14 @@ const grammarExamples: Record<string, { hanzi: string; pinyin: string; meaning: 
   'The prefixes 小- and 第-': { hanzi: '小王 / 第一', pinyin: 'xiǎo Wáng / dì-yī', meaning: 'Anh Vương / thứ nhất' }
 }
 
+// ponytail: source patterns sometimes use Chinese grammar meta-terms; swap them for Vietnamese equivalents so learners can read the formula.
+const grammarTerms: Record<string, string> = {
+  '主语': 'chủ ngữ', '谓语': 'vị ngữ', '宾语': 'tân ngữ', '动词': 'động từ',
+  '形容词': 'tính từ', '名词': 'danh từ', '量词': 'lượng từ', '介词': 'giới từ',
+  '数词': 'số từ', '副词': 'phó từ', '时间': 'thời gian', '地点': 'nơi chốn',
+  '补语': 'bổ ngữ', '代词': 'đại từ', '短语': 'cụm từ', '结构': 'cấu trúc'
+}
+const translatePattern = (pattern: string) => pattern.replace(/主语|谓语|宾语|动词|形容词|名词|量词|介词|数词|副词|时间|地点|补语|代词|短语|结构/g, (term) => grammarTerms[term])
 const grammarTitles = JSON.parse(readFileSync('data/generated/grammar-titles-all.json', 'utf8')) as Record<string, string[]>
 const grammarAdvancedPath = 'data/generated/grammar-vi-5-9.json'
 const grammarAdvanced: Record<string, { title: string; explain: string; pattern: string }> = existsSync(grammarAdvancedPath)
@@ -140,7 +148,7 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
     grammar.push({
       id: `gg${level}-${i}`,
       title: g?.title ?? title,
-      pattern: g?.pattern ?? '',
+      pattern: translatePattern(g?.pattern ?? ''),
       explanation: g?.explain ?? title,
       examples: grammarExamples[title] ? [grammarExamples[title]] : [],
       hsk: level as HskLevel
@@ -186,7 +194,16 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
         const ambiguous = slice.filter((x) => x.hanzi === w.hanzi).length > 1
         return { id: `g${level}-${lessonNo}-${i}`, type: 'choice', prompt: `「${w.hanzi}」${ambiguous ? ` (${w.pinyin})` : ''} nghĩa là gì?`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
       }
-      if (i % 3 === 1) return { id: `g${level}-${lessonNo}-${i}`, type: 'pinyin', prompt: `Chọn pinyin đúng cho ${w.hanzi}`, wordId: w.id, options: [w.pinyin, ...pickDistinct(pinyins, [w.pinyin], i * 3, 2).filter((p) => normalizePinyin(p) !== normalizePinyin(w.pinyin))], answer: w.pinyin }
+      if (i % 3 === 1) {
+        const distinct: string[] = []
+        for (const p of pickDistinct(pinyins, [w.pinyin], i * 3, 12)) {
+          const key = normalizePinyin(p)
+          if (key === normalizePinyin(w.pinyin) || distinct.some((d) => normalizePinyin(d) === key)) continue
+          distinct.push(p)
+          if (distinct.length === 2) break
+        }
+        return { id: `g${level}-${lessonNo}-${i}`, type: 'pinyin', prompt: `Chọn pinyin đúng cho ${w.hanzi}`, wordId: w.id, options: [w.pinyin, ...distinct], answer: w.pinyin }
+      }
       return { id: `g${level}-${lessonNo}-${i}`, type: 'listen', prompt: 'Nghe và chọn nghĩa đúng cho từ bạn nghe được', wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
     })
     const points = [0, 1].map((j) => levelGrammar[Math.floor((lessonNo * levelGrammar.length) / 10) + j]).filter(Boolean)
