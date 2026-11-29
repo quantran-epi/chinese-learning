@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import type { HskLevel, LearnerState, Rating, SpeechSpeed } from '../types'
-import { completeLesson, initialState, loadState, rateWord, saveState, setDailyGoal, setLevel, toggleSaved } from '../engine/store'
+import type { HskLevel, LearnerState, Rating, SpeechSpeed, ThemeName } from '../types'
+import { completeLesson, initialState, loadState, rateWord, saveState, setDailyGoal, setLevel, setTheme, toggleSaved } from '../engine/store'
+import { applyTheme, writeStoredTheme } from '../engine/theme'
 
 interface LearnerApi {
   state: LearnerState
@@ -12,6 +13,7 @@ interface LearnerApi {
   saveWord: (wordId: string) => void
   setting: (key: keyof LearnerState['settings'], value: boolean) => void
   speechRate: (speed: SpeechSpeed) => void
+  theme: (name: ThemeName) => void
   toast: (message: string) => void
   message: string | null
 }
@@ -30,6 +32,7 @@ export function LearnerProvider({ children }: { children: ReactNode }) {
     live.current = true
     void loadState().then((s) => {
       if (!live.current) return
+      applyTheme(s.settings.theme)
       setState(s)
       setReady(true)
     })
@@ -70,9 +73,19 @@ export function LearnerProvider({ children }: { children: ReactNode }) {
     setState((s) => ({ ...s, settings: { ...s.settings, [key]: value } })), [])
   const speechRate = useCallback((speed: SpeechSpeed) =>
     setState((s) => ({ ...s, settings: { ...s.settings, speechRate: speed } })), [])
+  const theme = useCallback((name: ThemeName) => {
+    writeStoredTheme(name)
+    applyTheme(name)
+    setState((s) => setTheme(s, name))
+  }, [])
 
-  const value = useMemo(() => ({ state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, speechRate, toast, message }),
-    [state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, speechRate, toast, message])
+  // Apply the saved theme to the document before children render on first paint after hydration.
+  useEffect(() => {
+    applyTheme(state.settings.theme)
+  }, [state.settings.theme])
+
+  const value = useMemo(() => ({ state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, speechRate, theme, toast, message }),
+    [state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, speechRate, theme, toast, message])
 
   if (!ready) return <div className="app"><div className="card">Đang tải tiến trình học…</div></div>
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>

@@ -1,12 +1,12 @@
 # Hành trình HSK
 
-PWA/web-first học tiếng Trung từ Zero đến HSK 7-9, có lộ trình chứng chỉ tuần tự. Sidebar trên desktop, bottom nav trên điện thoại, precache offline, giao diện tiếng Việt, phong cách Mascot pastel.
+PWA/web-first học tiếng Trung từ Zero đến HSK 7-9, có lộ trình chứng chỉ tuần tự. Sidebar trên desktop, bottom nav trên điện thoại, precache offline, giao diện tiếng Việt, 4 theme đổi ngay (Mascot Pastel / Giấy Mực / Đêm Tập Trung / Cam Năng Động).
 
 ## Chạy
 
 ```bash
 npm install
-npm test                  # 23 tests, import trực tiếp TS engine/store/data
+npm test                  # 26 tests, import trực tiếp TS engine/store/data
 npm run validate:data     # kiểm tra dataset, id, pinyin, nghĩa tiếng Việt
 npm run build
 npm run preview
@@ -27,7 +27,7 @@ npm run preview
 - **Tiến độ:** streak ngày liên tiếp (local date), độ chính xác, kỹ năng, mức sẵn sàng HSK.
 - **Thi thử:** 10 câu theo cấp đang học, có timer, chấm điểm, thử lại.
 - **Lộ trình chứng chỉ:** tổng quan HSK1-9, số từ/ngữ pháp/bài, kỹ năng, tiến độ từng cấp; bài tuần tự chỉ là gợi ý, học tự do; tra cứu, nghe, xem cách viết, luyện viết và ôn toàn bộ từ vựng của từng cấp; danh sách ngữ pháp đầy đủ của từng cấp.
-- **Cài đặt:** mục tiêu ngày, âm thanh, tốc độ đọc, pinyin, mẫu viết chữ; lưu offline.
+- **Cài đặt:** mục tiêu ngày, âm thanh, tốc độ đọc, pinyin, mẫu viết chữ; đổi 4 theme giao diện, lưu offline, áp dụng trước khi render.
 - **Chất lượng:** error boundary, hydrate state trước khi render, debounced persistence, lazy-load pages, font self-hosted, manifest/icons PWA.
 
 ## Dữ liệu

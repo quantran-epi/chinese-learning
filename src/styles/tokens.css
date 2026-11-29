@@ -1,4 +1,5 @@
-:root {
+:root,
+:root[data-theme='pastel'] {
   --bg: #fbf8f5;
   --surface: #ffffff;
   --surface-soft: #fff1f3;
@@ -12,6 +13,8 @@
   --butter: #ffd783;
   --danger: #ef6f6f;
   --success: #57b894;
+  --btn-text: #33323a;
+  --shadow-color: 239, 143, 166;
 
   --font-sans: 'Nunito', ui-rounded, system-ui, sans-serif;
   --font-cn: 'Noto Sans SC', 'PingFang SC', system-ui, sans-serif;
@@ -29,21 +32,81 @@
   --radius-xl: 32px; --radius-full: 9999px;
 
   --shadow-sm: 0 2px 0 rgba(51,50,58,.06);
-  --shadow-md: 0 6px 18px rgba(239,143,166,.14);
-  --shadow-lg: 0 14px 30px rgba(239,143,166,.2);
+  --shadow-md: 0 6px 18px rgba(var(--shadow-color), .14);
+  --shadow-lg: 0 14px 30px rgba(var(--shadow-color), .2);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --bg: #23212a; --surface: #2e2b36; --surface-soft: #3a2d36;
-    --border: #443e4d; --text: #f4f0f2; --text-muted: #b2abb8;
-    --primary: #f3a2b7; --primary-hover: #f7bccb;
-    color-scheme: dark;
-  }
+:root[data-theme='ink'] {
+  --bg: #f3eee4;
+  --surface: #fffdf8;
+  --surface-soft: #e9dfce;
+  --border: #ddd1bd;
+  --text: #26221d;
+  --text-muted: #736b60;
+  --primary: #2f6d62;
+  --primary-hover: #1f4f47;
+  --mint: #d6ad55;
+  --lilac: #9c8c74;
+  --butter: #e9cf9a;
+  --danger: #c85b52;
+  --success: #3f7f63;
+  --btn-text: #fffdf8;
+  --shadow-color: 47, 109, 98;
 }
+
+:root[data-theme='night'] {
+  --bg: #111a24;
+  --surface: #182535;
+  --surface-soft: #223247;
+  --border: #2d3e52;
+  --text: #e8f0f7;
+  --text-muted: #a1b1c2;
+  --primary: #7cc7e8;
+  --primary-hover: #5aaed2;
+  --mint: #6ee7b7;
+  --lilac: #a78bfa;
+  --butter: #ffd783;
+  --danger: #ff8b8b;
+  --success: #6ee7b7;
+  --btn-text: #0c1520;
+  --shadow-color: 124, 199, 232;
+  color-scheme: dark;
+}
+
+:root[data-theme='citrus'] {
+  --bg: #fffaf0;
+  --surface: #ffffff;
+  --surface-soft: #fff0cf;
+  --border: #f2e2c0;
+  --text: #2a2922;
+  --text-muted: #77725f;
+  --primary: #ff9f1c;
+  --primary-hover: #e8790b;
+  --mint: #4fb99f;
+  --lilac: #c9a0dc;
+  --butter: #ffe08a;
+  --danger: #ef6f6f;
+  --success: #3f9b7a;
+  --btn-text: #2a2922;
+  --shadow-color: 255, 159, 28;
+}
+
+/* Legacy dark setting from earlier builds maps to the focused night palette. */
 :root[data-theme='dark'] {
-  --bg: #23212a; --surface: #2e2b36; --surface-soft: #3a2d36;
-  --border: #443e4d; --text: #f4f0f2; --text-muted: #b2abb8;
-  --primary: #f3a2b7; --primary-hover: #f7bccb;
+  --bg: #111a24;
+  --surface: #182535;
+  --surface-soft: #223247;
+  --border: #2d3e52;
+  --text: #e8f0f7;
+  --text-muted: #a1b1c2;
+  --primary: #7cc7e8;
+  --primary-hover: #5aaed2;
+  --mint: #6ee7b7;
+  --lilac: #a78bfa;
+  --butter: #ffd783;
+  --danger: #ff8b8b;
+  --success: #6ee7b7;
+  --btn-text: #0c1520;
+  --shadow-color: 124, 199, 232;
   color-scheme: dark;
 }

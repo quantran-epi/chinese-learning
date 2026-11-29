@@ -1,6 +1,7 @@
 import { get, set } from 'idb-keyval'
-import type { HskLevel, LearnerState, Rating } from '../types'
+import { type HskLevel, type LearnerState, type Rating, type ThemeName } from '../types'
 import { newCard, schedule } from './srs'
+import { normalizeTheme, readStoredTheme } from './theme'
 
 const KEY = 'learner-v1'
 
@@ -14,7 +15,7 @@ export const initialState: LearnerState = {
   history: [],
   completedLessons: [],
   savedWords: [],
-  settings: { sound: true, pinyinByDefault: true, reminders: false, handwritingHints: true, speechRate: 'normal' }
+  settings: { sound: true, pinyinByDefault: true, reminders: false, handwritingHints: true, speechRate: 'normal', theme: 'pastel' }
 }
 
 export function localDay(d = new Date()): string {
@@ -45,8 +46,16 @@ export function currentStreak(days: string[], now = new Date()): number {
 export async function loadState(): Promise<LearnerState> {
   try {
     const saved = await get<LearnerState>(KEY)
-    if (!saved) return initialState
-    return { ...initialState, ...saved, settings: { ...initialState.settings, ...saved.settings } }
+    const stored = readStoredTheme()
+    if (!saved) return stored ? { ...initialState, settings: { ...initialState.settings, theme: stored } } : initialState
+    const theme = stored ?? normalizeTheme(saved.settings?.theme)
+    return {
+      ...initialState, ...saved,
+      settings: {
+        ...initialState.settings, ...saved.settings,
+        theme: theme ?? initialState.settings.theme
+      }
+    }
   } catch {
     return initialState
   }
@@ -89,6 +98,10 @@ export function completeLesson(state: LearnerState, lessonId: string): LearnerSt
     points: state.points + 20,
     streakDays: touchStreak(state)
   }
+}
+
+export function setTheme(state: LearnerState, theme: ThemeName): LearnerState {
+  return { ...state, settings: { ...state.settings, theme } }
 }
 
 export function toggleSaved(state: LearnerState, wordId: string): LearnerState {

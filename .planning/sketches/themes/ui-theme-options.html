@@ -1,0 +1,300 @@
+<title>UI Theme Options</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Design plan — Layout: review board of four desktop-first app shells, each showing the same real lesson/home content so color and type differences are comparable. Color: page uses neutral slate + one ink accent; each option carries its own palette tokens. Type: Be Vietnam Pro for UI, Noto Sans SC for Hanzi, with per-theme display treatment. */
+:root {
+  --page: #f5f4f2;
+  --panel: #fff;
+  --ink: #20242b;
+  --muted: #666d78;
+  --line: #dcdde1;
+  --accent: #3f6d63;
+  --accent-soft: #e5efec;
+  --font-ui: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-cn: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Songti SC", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 48px;
+}
+button { font: inherit; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.page-head { max-width: 1180px; margin: 0 auto 24px; display: grid; gap: 10px; }
+.eyebrow { font-size: .74rem; font-weight: 800; letter-spacing: .12em; color: var(--accent); }
+h1 { margin: 0; font-size: clamp(1.7rem, 4vw, 2.5rem); line-height: 1.1; text-wrap: balance; }
+.intro { margin: 0; max-width: 68ch; color: var(--muted); line-height: 1.6; }
+.selection { margin-top: 8px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.selection strong { color: var(--accent); }
+
+.options { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 430px), 1fr)); gap: 20px; }
+.option { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 16px; display: grid; gap: 14px; align-content: start; }
+.option-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.option-title { display: grid; gap: 2px; }
+.option-title strong { font-size: 1.08rem; }
+.option-title span { color: var(--muted); font-size: .84rem; line-height: 1.5; }
+.tag { border-radius: 999px; background: var(--accent-soft); color: var(--accent); padding: 5px 10px; font-size: .72rem; font-weight: 800; }
+
+.theme-pastel { --bg:#fbf8f5; --surface:#fff; --soft:#fff1f3; --text:#33323a; --muted:#817e8b; --primary:#ef8fa6; --deep:#e37390; --mint:#8fd4c1; --border:#efe0df; --display:var(--font-ui); }
+.theme-ink { --bg:#f3eee4; --surface:#fffdf8; --soft:#e9dfce; --text:#26221d; --muted:#736b60; --primary:#2f6d62; --deep:#1f4f47; --mint:#d6ad55; --border:#ddd1bd; --display:Georgia, "Times New Roman", serif; }
+.theme-night { --bg:#111a24; --surface:#182535; --soft:#223247; --text:#e8f0f7; --muted:#a1b1c2; --primary:#7cc7e8; --deep:#5aaed2; --mint:#6ee7b7; --border:#2d3e52; --display:var(--font-ui); }
+.theme-citrus { --bg:#fffaf0; --surface:#fff; --soft:#fff0cf; --text:#2a2922; --muted:#77725f; --primary:#ff9f1c; --deep:#e8790b; --mint:#4fb99f; --border:#f2e2c0; --display:var(--font-ui); }
+
+.mock { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: grid; grid-template-columns: 86px minmax(0, 1fr); min-height: 292px; font-size: 11px; }
+.mock-side { background: var(--surface); border-right: 1px solid var(--border); padding: 12px 8px; display: grid; align-content: start; gap: 8px; }
+.mock-brand { font-family: var(--display); font-weight: 800; font-size: 12px; line-height: 1.2; margin-bottom: 4px; }
+.mock-nav { display: grid; gap: 4px; }
+.mock-nav span { padding: 6px 7px; border-radius: 8px; color: var(--muted); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mock-nav span.on { background: var(--soft); color: var(--deep); }
+.mock-main { padding: 14px; display: grid; align-content: start; gap: 10px; min-width: 0; }
+.mock-kicker { color: var(--muted); }
+.mock-heading { font-family: var(--display); font-size: 19px; font-weight: 800; line-height: 1.15; margin: 0; }
+.mock-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px; display: grid; gap: 8px; }
+.mock-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.mock-pill { border-radius: 999px; background: var(--soft); color: var(--deep); padding: 4px 8px; font-weight: 800; }
+.mock-btn { border: 0; border-radius: 999px; background: var(--primary); color: #20242b; padding: 7px 10px; font-weight: 800; }
+.theme-night .mock-btn { color: #0c1520; }
+.mock-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+.mock-tile { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 9px; display: grid; gap: 2px; min-width: 0; }
+.mock-tile b { font-size: 11px; }
+.mock-tile small { color: var(--muted); font-size: 9px; }
+.mock-word { background: var(--soft); border-radius: 10px; padding: 9px; display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+.hanzi { font-family: var(--font-cn); font-size: 20px; font-weight: 700; }
+.mock-word small { color: var(--muted); display: block; }
+.mock-ghost { border: 1px solid var(--border); border-radius: 999px; color: var(--text); background: transparent; padding: 5px 8px; font-weight: 700; white-space: nowrap; }
+
+.swatch-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.swatch { width: 26px; height: 26px; border-radius: 8px; border: 1px solid rgba(0,0,0,.1); }
+.pick { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 9px 14px; font-weight: 800; cursor: pointer; justify-self: start; }
+.pick[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+.note { margin: 0; color: var(--muted); font-size: .78rem; line-height: 1.5; }
+
+.section-head { max-width: 1180px; margin: 36px auto 16px; display: grid; gap: 6px; }
+.section-head h2 { margin: 0; font-size: 1.3rem; }
+.section-head p { margin: 0; color: var(--muted); font-size: .86rem; line-height: 1.5; }
+.design-grid { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+.design-card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 15px; display: grid; gap: 12px; align-content: start; }
+.design-card h3 { margin: 0; font-size: 1rem; }
+.design-card > p { margin: 0; font-size: .82rem; line-height: 1.5; color: var(--muted); }
+.mini { height: 150px; border-radius: 12px; background: #f9f8f6; border: 1px solid #e6e2de; padding: 12px; overflow: hidden; display: grid; gap: 7px; }
+.mini-bar { height: 9px; border-radius: 999px; background: #dcd8d3; }
+.mini-bar.w70 { width: 70% } .mini-bar.w45 { width: 45% } .mini-bar.accent { background: #ef8fa6 } .mini-bar.mint { background: #8fd4c1 }
+.mini-row { display: flex; gap: 7px; align-items: center; }
+.mini-box { flex: 1; min-width: 0; height: 42px; border: 1px solid #e6e2de; border-radius: 9px; background: #fff; display: grid; place-items: center; font-size: 10px; font-weight: 800; color: #555; }
+.mini-pill { font-size: 9px; font-weight: 800; padding: 4px 8px; border-radius: 999px; background: #fff1f3; color: #c14a70; }
+.mini-sidebar { display: grid; grid-template-columns: 58px 1fr; gap: 8px; height: 100%; }
+.mini-sidebar > div:first-child { background: #fff; border: 1px solid #e6e2de; border-radius: 8px; padding: 8px 5px; display: grid; align-content: start; gap: 5px; }
+.mini-sidebar > div:first-child i { height: 6px; border-radius: 999px; background: #dedad5; display: block }
+.mini-sidebar > div:last-child { display: grid; align-content: start; gap: 6px; }
+.mascot-face { width: 62px; height: 62px; border-radius: 50%; margin: 0 auto; position: relative; background: var(--mascot-bg, #fff); border: 2px solid var(--mascot-line, #333); }
+.mascot-face::before, .mascot-face::after { content: ''; position: absolute; top: 22px; width: 9px; height: 12px; border-radius: 50%; background: var(--mascot-line, #333); }
+.mascot-face::before { left: 14px } .mascot-face::after { right: 14px }
+.mascot-panda { --mascot-bg:#fff; --mascot-line:#33323a }
+.mascot-cloud { --mascot-bg:#e9f6ff; --mascot-line:#4c7691; border-radius: 42% 42% 50% 50% }
+.mascot-ink { --mascot-bg:#f3eee4; --mascot-line:#2f6d62; border-radius: 18px }
+.mascot-star { --mascot-bg:#fff3c4; --mascot-line:#e8790b; border-radius: 50% 50% 45% 45% }
+.mini-caption { font-size: 10px; font-weight: 800; color: #666; text-align: center; }
+.grid-two { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; }
+.grammar-line { border-left: 3px solid #8fd4c1; padding-left: 8px; font-size: 10px; line-height: 1.5; }
+.grammar-line b { display: block; color: #333 }
+.stroke-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.stroke-cell { aspect-ratio: 1; border: 1px dashed #d9b7c0; border-radius: 8px; display: grid; place-items: center; font-size: 18px; font-family: var(--font-cn); color: #444; background: #fff }
+.stroke-cell.on { background: #fff1f3; border-style: solid; border-color: #ef8fa6 }
+.progress-ring { width: 70px; height: 70px; border-radius: 50%; margin: 4px auto; background: conic-gradient(#8fd4c1 0 68%, #eee 68% 100%); display: grid; place-items: center; }
+.progress-ring::after { content: '68%'; width: 52px; height: 52px; border-radius: 50%; background: #f9f8f6; display: grid; place-items: center; font-size: 12px; font-weight: 800; }
+
+@media (max-width: 520px) {
+  .mock { grid-template-columns: 62px minmax(0,1fr); min-height: 0; }
+  .mock-side { padding: 10px 5px; }
+  .mock-brand { font-size: 10px; }
+  .mock-nav span { font-size: 9px; padding: 5px 4px; }
+  .mock-main { padding: 11px; }
+  .mock-heading { font-size: 16px; }
+  .mock-tiles { grid-template-columns: minmax(0,1fr); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="page-head">
+  <div class="eyebrow">HÀNH TRÌNH HSK · THEME REVIEW</div>
+  <h1>Bốn hướng giao diện để duyệt</h1>
+  <p class="intro">Cùng một màn hình thật: sidebar desktop, bài tiếp theo, tool grid, và một dòng từ vựng có nút xem cách viết. Chọn hướng bạn muốn giữ lại; phần chọn chỉ lưu trên trình duyệt này.</p>
+  <div class="selection" role="status"><span>Đang chọn:</span><strong id="picked-name">Chưa chọn</strong><span id="picked-note">So sánh palette, độ tương phản và cách dùng chữ trước khi quyết định.</span></div>
+</div>
+
+<div class="options">
+  <article class="option theme-pastel" data-theme-option="pastel">
+    <div class="option-head">
+      <div class="option-title"><strong>A · Mascot Pastel</strong><span>Hướng hiện tại. Dịu, thân thiện, dễ nhìn lâu. Rất hợp người mới học.</span></div>
+      <span class="tag">Giữ nguyên</span>
+    </div>
+    <div class="mock" aria-label="Mô phỏng theme Mascot Pastel">
+      <aside class="mock-side"><div class="mock-brand">Hành trình HSK</div><div class="mock-nav"><span class="on">Học</span><span>Chứng chỉ</span><span>Ôn từ</span><span>Viết chữ</span><span>Nghe</span></div></aside>
+      <div class="mock-main">
+        <div><div class="mock-kicker">Hôm nay · 🔥 12 ngày</div><h2 class="mock-heading">Chào Bạn học! 👋</h2></div>
+        <div class="mock-card"><div class="mock-row"><span class="mock-kicker">Bài tiếp theo</span><span class="mock-pill">HSK 3</span></div><b>Chào hỏi cơ bản</b><span class="mock-kicker">12 câu · ~5 phút</span><button class="mock-btn">Học bài này</button></div>
+        <div class="mock-tiles"><div class="mock-tile"><b>◈ Chứng chỉ</b><small>Lộ trình HSK 1-9</small></div><div class="mock-tile"><b>✎ Viết chữ</b><small>Thứ tự nét</small></div><div class="mock-tile"><b>⌕ Tra từ</b><small>10962 từ</small></div><div class="mock-tile"><b>↻ Ôn từ</b><small>24 từ đến hạn</small></div></div>
+        <div class="mock-word"><div><span class="hanzi">按钮</span><b> ànniǔ</b><small>nút bấm; nút điều khiển</small></div><button class="mock-ghost">✎ Viết</button></div>
+      </div>
+    </div>
+    <div class="swatch-row"><span class="swatch" style="background:#fbf8f5"></span><span class="swatch" style="background:#fff1f3"></span><span class="swatch" style="background:#ef8fa6"></span><span class="swatch" style="background:#8fd4c1"></span><span class="swatch" style="background:#ffd783"></span><span class="swatch" style="background:#33323a"></span></div>
+    <button class="pick" data-pick="pastel" aria-pressed="false">Chọn hướng A</button>
+    <p class="note">Ưu điểm: nhận diện mascot rõ, màu candy tạo cảm giác vui. Nhược: hồng đất có thể hơi nhạt với người lớn.</p>
+  </article>
+
+  <article class="option theme-ink" data-theme-option="ink">
+    <div class="option-head">
+      <div class="option-title"><strong>B · Giấy Mực</strong><span>Giấy cũ, mực xanh đậm, tiêu đề serif. Hướng học thuật hơn, vẫn ấm.</span></div>
+      <span class="tag">Mới</span>
+    </div>
+    <div class="mock" aria-label="Mô phỏng theme Giấy Mực">
+      <aside class="mock-side"><div class="mock-brand">Hành trình HSK</div><div class="mock-nav"><span class="on">Học</span><span>Chứng chỉ</span><span>Ôn từ</span><span>Viết chữ</span><span>Nghe</span></div></aside>
+      <div class="mock-main">
+        <div><div class="mock-kicker">Hôm nay · Chuỗi 12 ngày</div><h2 class="mock-heading">Chào Bạn học!</h2></div>
+        <div class="mock-card"><div class="mock-row"><span class="mock-kicker">Bài tiếp theo</span><span class="mock-pill">HSK 3</span></div><b>Chào hỏi cơ bản</b><span class="mock-kicker">12 câu · ~5 phút</span><button class="mock-btn">Học bài này</button></div>
+        <div class="mock-tiles"><div class="mock-tile"><b>◈ Chứng chỉ</b><small>Lộ trình HSK 1-9</small></div><div class="mock-tile"><b>✎ Viết chữ</b><small>Thứ tự nét</small></div><div class="mock-tile"><b>⌕ Tra từ</b><small>10962 từ</small></div><div class="mock-tile"><b>↻ Ôn từ</b><small>24 từ đến hạn</small></div></div>
+        <div class="mock-word"><div><span class="hanzi">按钮</span><b> ànniǔ</b><small>nút bấm; nút điều khiển</small></div><button class="mock-ghost">✎ Viết</button></div>
+      </div>
+    </div>
+    <div class="swatch-row"><span class="swatch" style="background:#f3eee4"></span><span class="swatch" style="background:#e9dfce"></span><span class="swatch" style="background:#2f6d62"></span><span class="swatch" style="background:#d6ad55"></span><span class="swatch" style="background:#26221d"></span></div>
+    <button class="pick" data-pick="ink" aria-pressed="false">Chọn hướng B</button>
+    <p class="note">Ưu điểm: tương phản tốt, hợp người học nghiêm túc và đọc nhiều. Nhược: bớt “cute”, mascot cần vẽ lại cho hợp chất liệu giấy.</p>
+  </article>
+
+  <article class="option theme-night" data-theme-option="night">
+    <div class="option-head">
+      <div class="option-title"><strong>C · Đêm Tập Trung</strong><span>Nền xanh đêm, điểm nhấn xanh dương và mint. Hợp học tối, ít chói mắt.</span></div>
+      <span class="tag">Dark mode</span>
+    </div>
+    <div class="mock" aria-label="Mô phỏng theme Đêm Tập Trung">
+      <aside class="mock-side"><div class="mock-brand">Hành trình HSK</div><div class="mock-nav"><span class="on">Học</span><span>Chứng chỉ</span><span>Ôn từ</span><span>Viết chữ</span><span>Nghe</span></div></aside>
+      <div class="mock-main">
+        <div><div class="mock-kicker">Hôm nay · Chuỗi 12 ngày</div><h2 class="mock-heading">Chào Bạn học!</h2></div>
+        <div class="mock-card"><div class="mock-row"><span class="mock-kicker">Bài tiếp theo</span><span class="mock-pill">HSK 3</span></div><b>Chào hỏi cơ bản</b><span class="mock-kicker">12 câu · ~5 phút</span><button class="mock-btn">Học bài này</button></div>
+        <div class="mock-tiles"><div class="mock-tile"><b>◈ Chứng chỉ</b><small>Lộ trình HSK 1-9</small></div><div class="mock-tile"><b>✎ Viết chữ</b><small>Thứ tự nét</small></div><div class="mock-tile"><b>⌕ Tra từ</b><small>10962 từ</small></div><div class="mock-tile"><b>↻ Ôn từ</b><small>24 từ đến hạn</small></div></div>
+        <div class="mock-word"><div><span class="hanzi">按钮</span><b> ànniǔ</b><small>nút bấm; nút điều khiển</small></div><button class="mock-ghost">✎ Viết</button></div>
+      </div>
+    </div>
+    <div class="swatch-row"><span class="swatch" style="background:#111a24"></span><span class="swatch" style="background:#223247"></span><span class="swatch" style="background:#7cc7e8"></span><span class="swatch" style="background:#6ee7b7"></span><span class="swatch" style="background:#e8f0f7"></span></div>
+    <button class="pick" data-pick="night" aria-pressed="false">Chọn hướng C</button>
+    <p class="note">Ưu điểm: đẹp vào buổi tối, nổi bật chữ Hán và nét viết. Nhược: không phải mặc định sáng được; nên làm theme phụ.</p>
+  </article>
+
+  <article class="option theme-citrus" data-theme-option="citrus">
+    <div class="option-head">
+      <div class="option-title"><strong>D · Cam Năng Động</strong><span>Nền kem sáng, cam làm hành động chính, mint làm hoàn thành. Tươi và rõ.</span></div>
+      <span class="tag">Mới</span>
+    </div>
+    <div class="mock" aria-label="Mô phỏng theme Cam Năng Động">
+      <aside class="mock-side"><div class="mock-brand">Hành trình HSK</div><div class="mock-nav"><span class="on">Học</span><span>Chứng chỉ</span><span>Ôn từ</span><span>Viết chữ</span><span>Nghe</span></div></aside>
+      <div class="mock-main">
+        <div><div class="mock-kicker">Hôm nay · 🔥 12 ngày</div><h2 class="mock-heading">Chào Bạn học! 👋</h2></div>
+        <div class="mock-card"><div class="mock-row"><span class="mock-kicker">Bài tiếp theo</span><span class="mock-pill">HSK 3</span></div><b>Chào hỏi cơ bản</b><span class="mock-kicker">12 câu · ~5 phút</span><button class="mock-btn">Học bài này</button></div>
+        <div class="mock-tiles"><div class="mock-tile"><b>◈ Chứng chỉ</b><small>Lộ trình HSK 1-9</small></div><div class="mock-tile"><b>✎ Viết chữ</b><small>Thứ tự nét</small></div><div class="mock-tile"><b>⌕ Tra từ</b><small>10962 từ</small></div><div class="mock-tile"><b>↻ Ôn từ</b><small>24 từ đến hạn</small></div></div>
+        <div class="mock-word"><div><span class="hanzi">按钮</span><b> ànniǔ</b><small>nút bấm; nút điều khiển</small></div><button class="mock-ghost">✎ Viết</button></div>
+      </div>
+    </div>
+    <div class="swatch-row"><span class="swatch" style="background:#fffaf0"></span><span class="swatch" style="background:#fff0cf"></span><span class="swatch" style="background:#ff9f1c"></span><span class="swatch" style="background:#4fb99f"></span><span class="swatch" style="background:#2a2922"></span></div>
+    <button class="pick" data-pick="citrus" aria-pressed="false">Chọn hướng D</button>
+    <p class="note">Ưu điểm: CTA rất rõ, hợp app có nhiều bài tập ngắn. Nhược: cam dễ mệt khi đọc đoạn dài.</p>
+  </article>
+</div>
+
+<div class="section-head">
+  <div class="eyebrow">PHẦN 2 · THIẾT KẾ CHỨC NĂNG</div>
+  <h2>Option thiết kế ngoài màu sắc</h2>
+  <p>Palette chỉ là một phần. Nhóm option này đổi cấu trúc shell, cách trình bày bài học, ngữ pháp, chữ viết và tiến độ. Cùng xem nhanh để chọn hướng trước khi sửa code.</p>
+</div>
+
+<div class="design-grid">
+  <article class="design-card">
+    <h3>1 · Shell điều hướng</h3>
+    <div class="mini mini-sidebar">
+      <div><i></i><i></i><i></i><i></i></div>
+      <div><div class="mini-bar w70 accent"></div><div class="mini-box">Bài tiếp theo</div><div class="grid-two"><div class="mini-box">Ôn</div><div class="mini-box">Viết</div></div></div>
+    </div>
+    <p><b>Sidebar cố định</b> trên desktop, bottom nav 5 mục trên mobile. Giữ cấu trúc hiện tại, chỉ tinh chỉnh độ rộng và icon SVG.</p>
+    <span class="tag">Khuyên dùng</span>
+  </article>
+
+  <article class="design-card">
+    <h3>2 · Mascot</h3>
+    <div class="mini" style="place-items:center;align-content:center">
+      <div class="mascot-face mascot-panda"></div>
+      <div class="mini-caption">Panda · hiện tại</div>
+      <div class="mini-row"><div class="mascot-face mascot-cloud" style="transform:scale(.55)"></div><div class="mascot-face mascot-ink" style="transform:scale(.55)"></div><div class="mascot-face mascot-star" style="transform:scale(.55)"></div></div>
+    </div>
+    <p>Bốn biến thể: panda, mây, mực xanh, sao cam. Chọn một làm nhận diện; các biến thể khác có thể dùng làm mood khi đúng/sai.</p>
+  </article>
+
+  <article class="design-card">
+    <h3>3 · Bài học</h3>
+    <div class="mini">
+      <div class="mini-row"><span class="mini-pill">3 / 9</span><div class="mini-bar w70 accent"></div></div>
+      <div class="mini-box" style="font-size:20px;font-family:var(--font-cn)">按钮</div>
+      <div class="mini-bar w70"></div><div class="mini-bar w45"></div><div class="mini-bar w70 mint"></div>
+    </div>
+    <p>Một câu một màn hình: progress ngắn, chữ Hán to, đáp án xếp dọc, feedback ngay dưới. Ưu tiên thao tác một tay.</p>
+  </article>
+
+  <article class="design-card">
+    <h3>4 · Ngữ pháp</h3>
+    <div class="mini">
+      <div class="grammar-line"><b>A + 喜欢 + B</b>Đặt 喜欢 giữa chủ ngữ và tân ngữ</div>
+      <div class="mini-box" style="justify-content:start;padding:8px;font-family:var(--font-cn)">我喜欢苹果。</div>
+      <div class="mini-bar w45 mint"></div>
+    </div>
+    <p>Mỗi điểm ngữ pháp là thẻ: tiêu đề, mẫu, giải thích, câu mẫu, rồi bài tập liền kề. Có thể thu gọn bằng <code>&lt;details&gt;</code>.</p>
+  </article>
+
+  <article class="design-card">
+    <h3>5 · Bảng viết</h3>
+    <div class="mini" style="align-content:center">
+      <div class="stroke-grid"><div class="stroke-cell on">按</div><div class="stroke-cell">钮</div><div class="stroke-cell">安</div><div class="stroke-cell">装</div></div>
+      <div class="mini-caption">Chọn chữ → xem nét → tự viết</div>
+    </div>
+    <p>Với từ nhiều chữ, hiện chips chọn chữ trước; bảng viết chiếm trọn chiều ngang trên mobile, tối đa 300px trên desktop.</p>
+  </article>
+
+  <article class="design-card">
+    <h3>6 · Tiến độ</h3>
+    <div class="mini" style="grid-template-columns:110px 1fr;align-items:center">
+      <div class="progress-ring"></div>
+      <div style="display:grid;gap:7px"><div class="mini-bar w70"></div><div class="mini-bar w45 mint"></div><div class="mini-pill" style="justify-self:start">Chuỗi 12 ngày</div></div>
+    </div>
+    <p>Dùng vòng tiến độ cho phần trăm chứng chỉ, nhưng giữ số liệu chữ ở Home (từ đã ôn, streak, bài xong).</p>
+  </article>
+</div>
+
+<script>
+const names = {
+  pastel: 'A · Mascot Pastel',
+  ink: 'B · Giấy Mực',
+  night: 'C · Đêm Tập Trung',
+  citrus: 'D · Cam Năng Động'
+}
+const notes = {
+  pastel: 'Tiếp tục với mascot pastel hiện tại, chỉ tinh chỉnh nhỏ.',
+  ink: 'Đổi sang hướng giấy mực, cần vẽ lại mascot cho hợp.',
+  night: 'Giữ sáng làm mặc định, thêm dark mode theo hướng này.',
+  citrus: 'Đổi accent sang cam, tăng độ rõ cho nút hành động.'
+}
+function pick(key) {
+  if (!names[key]) return
+  const name = document.getElementById('picked-name')
+  const note = document.getElementById('picked-note')
+  if (name) name.textContent = names[key]
+  if (note) note.textContent = notes[key]
+  for (const button of document.querySelectorAll('[data-pick]')) button.setAttribute('aria-pressed', String(button.getAttribute('data-pick') === key))
+  try { localStorage.setItem('hsk-theme-option', key) } catch {}
+}
+for (const button of document.querySelectorAll('[data-pick]')) button.addEventListener('click', () => pick(button.getAttribute('data-pick')))
+try { pick(localStorage.getItem('hsk-theme-option') || '') } catch {}
+</script>

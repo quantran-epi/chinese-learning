@@ -32,6 +32,14 @@ export interface Dialogue {
 
 export type Rating = 'again' | 'hard' | 'good' | 'easy'
 export type SpeechSpeed = 'slow' | 'normal' | 'fast'
+export type ThemeName = 'pastel' | 'ink' | 'night' | 'citrus'
+export const themeNames: ThemeName[] = ['pastel', 'ink', 'night', 'citrus']
+export const themeLabels: Record<ThemeName, string> = {
+  pastel: 'Mascot Pastel',
+  ink: 'Giấy Mực',
+  night: 'Đêm Tập Trung',
+  citrus: 'Cam Năng Động'
+}
 
 export interface SrsCard {
   wordId: string
@@ -64,6 +72,7 @@ export interface LearnerState {
     reminders: boolean
     handwritingHints: boolean
     speechRate: SpeechSpeed
+    theme: ThemeName
   }
 }
 

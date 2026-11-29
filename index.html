@@ -7,6 +7,15 @@
     <meta name="description" content="Học tiếng Trung từ con số không đến HSK4 — offline, mobile-first." />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <title>Hành trình HSK</title>
+    <script>
+      try {
+        var t = localStorage.getItem('theme');
+        if (['pastel', 'ink', 'night', 'citrus'].indexOf(t) >= 0) {
+          document.documentElement.dataset.theme = t;
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', { pastel: '#ef8fa6', ink: '#2f6d62', night: '#7cc7e8', citrus: '#ff9f1c' }[t]);
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

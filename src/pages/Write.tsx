@@ -6,6 +6,7 @@ import wo from 'hanzi-writer-data/我.json'
 import xue from 'hanzi-writer-data/学.json'
 import { strokeLessons } from '../data/hanzi'
 import { useLearner } from '../state/LearnerContext'
+import { writerColors } from '../engine/theme'
 
 const charData: Record<string, typeof ni> = { 你: ni, 好: hao, 我: wo, 学: xue }
 
@@ -24,8 +25,7 @@ export function Write() {
     const w = HanziWriter.create(target.current, item.char, {
       width: 300, height: 300, padding: 12,
       showOutline: state.settings.handwritingHints, showCharacter: true,
-      strokeColor: '#33323a', outlineColor: '#efe0df',
-      highlightColor: '#ef8fa6', drawingColor: '#e37390',
+      ...writerColors(),
       charDataLoader: (char, done, err) => {
         const data = charData[char]
         if (data) done(data)
@@ -35,7 +35,7 @@ export function Write() {
     writer.current = w
     const node = target.current
     return () => { w.cancelQuiz(); writer.current = null; if (node) node.innerHTML = '' }
-  }, [item.char, state.settings.handwritingHints])
+  }, [item.char, state.settings.handwritingHints, state.settings.theme])
 
   function watch(n = stroke) {
     const w = writer.current

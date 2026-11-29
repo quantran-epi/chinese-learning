@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import HanziWriter from 'hanzi-writer'
 import { loadHanziData } from '../engine/hanziData'
+import { writerColors } from '../engine/theme'
 import { useLearner } from '../state/LearnerContext'
 
 export function HanziPractice({ char, pinyin, meaning }: { char: string; pinyin?: string; meaning?: string }) {
@@ -25,8 +26,7 @@ export function HanziPractice({ char, pinyin, meaning }: { char: string; pinyin?
       const w = HanziWriter.create(node, char, {
         width: 300, height: 300, padding: 12,
         showOutline: state.settings.handwritingHints, showCharacter: true,
-        strokeColor: '#33323a', outlineColor: '#efe0df',
-        highlightColor: '#ef8fa6', drawingColor: '#e37390',
+        ...writerColors(),
         charDataLoader: () => data,
         showHintAfterMisses: state.settings.handwritingHints ? 2 : false
       })
@@ -39,7 +39,7 @@ export function HanziPractice({ char, pinyin, meaning }: { char: string; pinyin?
       writer.current = null
       node.innerHTML = ''
     }
-  }, [char, state.settings.handwritingHints])
+  }, [char, state.settings.handwritingHints, state.settings.theme])
 
   function watch(n: number) {
     const w = writer.current
