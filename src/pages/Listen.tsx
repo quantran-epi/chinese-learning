@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { speak as say } from '../engine/speech'
+import { SpeedPicker, speedRates } from '../components/SpeedPicker'
 
 const sample = words.filter((w) => w.hsk <= 2).slice(0, 12)
 
@@ -15,7 +16,7 @@ export function Listen() {
 
   function speak() {
     if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }
-    if (!say(word.hanzi, 0.8)) { toast('Thiết bị này không hỗ trợ phát âm tiếng Trung'); return }
+    if (!say(word.hanzi, speedRates[state.settings.speechRate])) { toast('Thiết bị này không hỗ trợ phát âm tiếng Trung'); return }
   }
 
   return (
@@ -26,6 +27,7 @@ export function Listen() {
           <span className="chip chip-mint">HSK {word.hsk}</span>
           <span className="muted">{index + 1}/{sample.length}</span>
         </div>
+        <SpeedPicker />
         <button className="btn" onClick={speak}>▶ Phát âm</button>
         <button className="btn btn-ghost" onClick={() => setShow(!show)}>{show ? 'Ẩn' : 'Hiện'} phiên âm</button>
         {show && <div className="card-soft"><div className="cn">{word.hanzi}</div><div className="word-pinyin">{word.pinyin}</div></div>}

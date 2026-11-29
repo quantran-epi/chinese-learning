@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
+import { speedRates } from '../components/SpeedPicker'
 
 export function Dictionary() {
   const { state, saveWord, toast } = useLearner()
@@ -32,7 +33,7 @@ export function Dictionary() {
             <div style={{ display: 'grid', gap: 6 }}>
               <span className="chip chip-butter">HSK {w.hsk}</span>
               <button className="btn btn-ghost" style={{ minHeight: 36 }} onClick={() => { saveWord(w.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') }}>{saved ? '★' : '☆'}</button>
-              <button className="btn btn-ghost" style={{ minHeight: 36 }} onClick={() => { if (state.settings.sound) speak(w.hanzi); else toast('Bật âm thanh để nghe mẫu') }}>▶</button>
+              <button className="btn btn-ghost" style={{ minHeight: 36 }} onClick={() => { if (state.settings.sound) speak(w.hanzi, speedRates[state.settings.speechRate]); else toast('Bật âm thanh để nghe mẫu') }}>▶</button>
             </div>
           </div>
         })}

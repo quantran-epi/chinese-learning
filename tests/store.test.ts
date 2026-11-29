@@ -30,6 +30,10 @@ test('rating a word saves card, history and streak', () => {
   assert.equal(currentStreak(next.streakDays, new Date(2026, 0, 30)), 1)
 })
 
+test('speech rate defaults to normal', () => {
+  assert.equal(initialState.settings.speechRate, 'normal')
+})
+
 test('toggleSaved adds then removes word', () => {
   const once = toggleSaved(initialState, 'w-你好')
   assert.deepEqual(once.savedWords, ['w-你好'])

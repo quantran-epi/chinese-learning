@@ -3,6 +3,7 @@ import { dialogues, extraDialogues } from '../data/dialogues'
 import { allGrammar as grammarPoints, allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
+import { SpeedPicker, speedRates } from '../components/SpeedPicker'
 
 const shortText = ['今天', '我', '去', '学校', '。']
 
@@ -13,7 +14,7 @@ export function Read() {
   const [grammarLevel, setGrammarLevel] = useState<0 | 1 | 2 | 3 | 4>(1)
   const [grammarLimit, setGrammarLimit] = useState(10)
   const showPinyin = state.settings.pinyinByDefault
-  const play = (text: string) => { if (state.settings.sound) speak(text); else toast('Bật âm thanh để nghe mẫu') }
+  const play = (text: string) => { if (state.settings.sound) speak(text, speedRates[state.settings.speechRate]); else toast('Bật âm thanh để nghe mẫu') }
   const shownGrammar = grammarPoints.filter((g) => grammarLevel === 0 || g.hsk === grammarLevel).slice(0, grammarLimit)
 
   return (
@@ -24,6 +25,7 @@ export function Read() {
           <button key={key} className={`chip ${tab === key ? 'chip-mint' : ''}`} onClick={() => setTab(key)}>{label}</button>
         ))}
       </div>
+      <SpeedPicker />
       {tab === 'story' && (
         <section className="card stack">
           <div className="row" style={{ justifyContent: 'space-between' }}>

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Mascot } from '../components/Mascot'
+import { SpeedPicker } from '../components/SpeedPicker'
 import { currentStreak } from '../engine/store'
 import { useLearner } from '../state/LearnerContext'
 import { allWords as words } from '../data/all'
@@ -30,6 +31,7 @@ export function Profile() {
           </label>
         ))}
       </section>
+      <SpeedPicker />
       <section className="card stack">
         <div className="h2">Từ vựng đã lưu</div>
         <div className="muted">{state.savedWords.length} / {words.length} từ · Lưu trên thiết bị, dùng được offline.</div>

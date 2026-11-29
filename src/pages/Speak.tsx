@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
+import { SpeedPicker, speedRates } from '../components/SpeedPicker'
 
 const sample = words.filter((w) => w.hsk <= 2).slice(10, 22)
 type Recognition = { lang: string; interimResults: boolean; onresult: (e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void; onend: () => void; onerror: () => void; start: () => void }
@@ -37,6 +38,7 @@ export function Speak() {
         <div className="word-hanzi cn">{word.hanzi}</div>
         <div className="word-pinyin">{word.pinyin}</div>
         <div>{word.meaning}</div>
+        <SpeedPicker />
         <button className="btn" onClick={listen} disabled={active}>{active ? 'Đang nghe…' : '🎤 Nói nào'}</button>
         {heard && <div className="card-soft">
           <div className="muted">Mình nghe được</div>
@@ -44,7 +46,7 @@ export function Speak() {
           <div className={match ? 'word-pinyin' : 'muted'}>{match ? 'Khớp rồi! Giỏi lắm.' : 'Chưa khớp. Nghe mẫu rồi thử lại.'}</div>
         </div>}
         <div className="row">
-          <button className="btn btn-ghost" onClick={() => { if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }; if (!speak(word.hanzi, 0.8)) toast('Thiết bị không hỗ trợ phát âm') }}>Nghe mẫu</button>
+          <button className="btn btn-ghost" onClick={() => { if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }; if (!speak(word.hanzi, speedRates[state.settings.speechRate])) toast('Thiết bị không hỗ trợ phát âm') }}>Nghe mẫu</button>
           <button className="btn" onClick={() => { if (match) rate(word.id, 'good'); setHeard(''); setIndex((index + 1) % sample.length) }}>Từ tiếp</button>
         </div>
         <div className="muted">Chấm điểm chỉ để gợi ý, không chặn tiến trình học.</div>

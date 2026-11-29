@@ -28,6 +28,7 @@ export interface Dialogue {
 }
 
 export type Rating = 'again' | 'hard' | 'good' | 'easy'
+export type SpeechSpeed = 'slow' | 'normal' | 'fast'
 
 export interface SrsCard {
   wordId: string
@@ -59,6 +60,7 @@ export interface LearnerState {
     pinyinByDefault: boolean
     reminders: boolean
     handwritingHints: boolean
+    speechRate: SpeechSpeed
   }
 }
 

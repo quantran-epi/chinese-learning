@@ -14,7 +14,7 @@ export const initialState: LearnerState = {
   history: [],
   completedLessons: [],
   savedWords: [],
-  settings: { sound: true, pinyinByDefault: true, reminders: false, handwritingHints: true }
+  settings: { sound: true, pinyinByDefault: true, reminders: false, handwritingHints: true, speechRate: 'normal' }
 }
 
 export function localDay(d = new Date()): string {

@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import type { HskLevel, LearnerState, Rating } from '../types'
+import type { HskLevel, LearnerState, Rating, SpeechSpeed } from '../types'
 import { completeLesson, initialState, loadState, rateWord, saveState, setDailyGoal, setLevel, toggleSaved } from '../engine/store'
 
 interface LearnerApi {
@@ -11,6 +11,7 @@ interface LearnerApi {
   finishLesson: (lessonId: string) => void
   saveWord: (wordId: string) => void
   setting: (key: keyof LearnerState['settings'], value: boolean) => void
+  speechRate: (speed: SpeechSpeed) => void
   toast: (message: string) => void
   message: string | null
 }
@@ -67,9 +68,11 @@ export function LearnerProvider({ children }: { children: ReactNode }) {
   const saveWord = useCallback((id: string) => setState((s) => toggleSaved(s, id)), [])
   const setting = useCallback((key: keyof LearnerState['settings'], value: boolean) =>
     setState((s) => ({ ...s, settings: { ...s.settings, [key]: value } })), [])
+  const speechRate = useCallback((speed: SpeechSpeed) =>
+    setState((s) => ({ ...s, settings: { ...s.settings, speechRate: speed } })), [])
 
-  const value = useMemo(() => ({ state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, toast, message }),
-    [state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, toast, message])
+  const value = useMemo(() => ({ state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, speechRate, toast, message }),
+    [state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, speechRate, toast, message])
 
   if (!ready) return <div className="app"><div className="card">Đang tải tiến trình học…</div></div>
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>
