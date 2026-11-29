@@ -13,6 +13,7 @@ export const initialState: LearnerState = {
   streakDays: [],
   srs: {},
   history: [],
+  practice: [],
   completedLessons: [],
   savedWords: [],
   settings: { sound: true, pinyinByDefault: true, reminders: false, handwritingHints: true, speechRate: 'normal', theme: 'pastel' }
@@ -78,6 +79,15 @@ export function rateWord(state: LearnerState, wordId: string, rating: Rating, no
     srs: { ...state.srs, [wordId]: schedule(card, rating, now.getTime()) },
     history: [...state.history, { wordId, ratedAt: now.getTime(), rating }].slice(-2000),
     points: state.points + (rating === 'again' ? 1 : 5),
+    streakDays: touchStreak(state, now)
+  }
+}
+
+export function logPractice(state: LearnerState, exerciseId: string, correct: boolean, now = new Date()): LearnerState {
+  return {
+    ...state,
+    practice: [...state.practice, { exerciseId, at: now.getTime(), correct }].slice(-2000),
+    points: state.points + (correct ? 2 : 1),
     streakDays: touchStreak(state, now)
   }
 }

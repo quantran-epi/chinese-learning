@@ -12,7 +12,7 @@ const options: { key: SpeechSpeed; label: string }[] = [
 export function SpeedPicker() {
   const { state, speechRate } = useLearner()
   return (
-    <div className="row" style={{ flexWrap: 'wrap' }} aria-label="Tốc độ đọc">
+    <div className="row" style={{ flexWrap: 'wrap' }} role="group" aria-label="Tốc độ đọc">
       <span className="muted">Tốc độ đọc</span>
       {options.map((o) => (
         <button key={o.key} className={`chip ${state.settings.speechRate === o.key ? 'chip-mint' : ''}`}

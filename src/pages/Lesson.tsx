@@ -10,7 +10,7 @@ import { speedRates } from '../components/SpeedPicker'
 export function Lesson() {
   const { id } = useParams()
   const navigate = useNavigate()
-  const { state, rate, finishLesson, toast } = useLearner()
+  const { state, rate, practice, finishLesson, toast } = useLearner()
   const lesson = allLessons.find((l) => l.id === id)
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<string | null>(null)
@@ -34,7 +34,9 @@ export function Lesson() {
   function choose(option: string) {
     if (picked) return
     setPicked(option)
-    if (word) rate(word.id, option === exercise!.answer ? 'good' : 'again')
+    const correct = option === exercise!.answer
+    if (word) rate(word.id, correct ? 'good' : 'again')
+    else practice(exercise!.id, correct)
   }
 
   function next() {
@@ -110,7 +112,7 @@ export function Lesson() {
       {picked && (
         <div className={`card-soft ${correct ? 'answer-correct' : 'answer-wrong'}`}>
           <strong>{correct ? 'Đúng rồi! 🎉' : 'Chưa đúng — đáp án: ' + exercise.answer}</strong>
-          {exercise.explanation && <div className="muted">{exercise.explanation}</div>}
+          {exercise.explanation && exercise.explanation !== exercise.answer && <div className="muted">{exercise.explanation}</div>}
           {word && <div>{word.pinyin} · {word.meaning}</div>}
           <button className="btn btn-block" onClick={next}>{index + 1 < lesson.exercises.length ? 'Câu tiếp' : 'Kết thúc bài'}</button>
         </div>

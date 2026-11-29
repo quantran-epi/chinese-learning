@@ -81,7 +81,9 @@ const wordFixes: Record<string, string> = {
   '地方|dìfāng': 'địa phương; khu vực'
 }
 const stripPos = (s: string) => s.replace(/^(?:(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw)(?:\s*,\s*(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw))*):\s*/i, '')
-const curatedHanzi = new Set(curated.map((w) => w.hanzi))
+// ponytail: source pinyin differs from curated tone marks for a few words; normalized compare avoids adding silent homograph copies.
+const normalizeKey = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
+const curatedKeys = new Set(curated.map((w) => `${w.hanzi}|${normalizeKey(w.pinyin)}`))
 const seenKeys = new Set<string>()
 const out: Word[] = []
 const byLevel: Record<number, Word[]> = { 1: [], 2: [], 3: [], 4: [], 5: [], 6: [], 7: [] }
@@ -92,7 +94,7 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
   const meaningOf = (item: { h: string; p: string; m: string }) =>
     stripPos(wordFixes[`${item.h}|${item.p}`] ?? vi[item.h] ?? viExtra[`${item.h}|${item.p}`] ?? item.m)
   for (const [i, item] of (raw[String(level)] ?? []).entries()) {
-    if (curatedHanzi.has(item.h)) continue
+    if (curatedKeys.has(`${item.h}|${normalizeKey(item.p)}`)) continue
     const key = `${item.h}|${item.p}`
     if (seenKeys.has(key)) continue
     seenKeys.add(key)

@@ -85,7 +85,7 @@ export function HanziPractice({ char, pinyin, meaning }: { char: string; pinyin?
       <div className="cn" style={{ fontSize: '1.8rem', fontWeight: 700 }}>{char} <span className="word-pinyin" style={{ fontSize: '1rem' }}>{[pinyin, meaning].filter(Boolean).join(' · ')}</span></div>
       {status === 'loading' && <div className="muted">Đang tải dữ liệu nét…</div>}
       {status === 'error' && <div className="muted">Chữ này chưa có dữ liệu nét. Thử chữ khác.</div>}
-      <div ref={target} className="write-board" aria-label={`Bảng viết chữ ${char}`} />
+      <div ref={target} className="write-board" role="img" aria-label={`Bảng viết chữ ${char}. Xem nét rồi tự viết bằng chuột hoặc ngón tay.`} />
       {status === 'ready' && <>
         <div className="row" style={{ flexWrap: 'wrap', justifyContent: 'center' }}>
           <button className="btn btn-ghost" onClick={() => watch(nextStroke())}>Xem nét {nextStroke() + 1}</button>

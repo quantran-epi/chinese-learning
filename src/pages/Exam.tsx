@@ -15,15 +15,16 @@ function uniqueMeanings(pool: string[], answer: string, offset: number, count: n
 export function Exam() {
   const { state, toast } = useLearner()
   const level = state.level ?? 1
+  const [retry, setRetry] = useState(0)
   const questions = useMemo(() => {
     const pool = words.filter((w) => w.hsk === level)
     const meanings = [...new Set(pool.map((w) => w.meaning))]
     return Array.from({ length: 10 }, (_, i) => {
-      const w = pool[i * 17 % pool.length]
-      const others = uniqueMeanings(meanings, w.meaning, i * 11, 3)
+      const w = pool[(i * 17 + retry * 3) % pool.length]
+      const others = uniqueMeanings(meanings, w.meaning, i * 11 + retry, 3)
       return { word: w, options: [w.meaning, ...others].sort() }
     })
-  }, [level])
+  }, [level, retry])
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<string | null>(null)
   const [score, setScore] = useState(0)
@@ -39,7 +40,7 @@ export function Exam() {
   }, [done, timedOut])
 
   function choose(option: string) {
-    if (picked) return
+    if (picked || timedOut) return
     setPicked(option)
     if (option === q.word.meaning) setScore((s) => s + 1)
   }
@@ -59,7 +60,7 @@ export function Exam() {
           <div className="h2">Kết thúc</div>
           <div className="word-hanzi">{score}/{questions.length}</div>
           <div className="muted">Đây là bản luyện từ vựng, chưa thay thế đề thi HSK chính thức.</div>
-          <button className="btn btn-block" onClick={() => { setIndex(0); setScore(0); setPicked(null); setLeft(120); setDone(false); setTimedOut(false); toast('Bắt đầu lại') }}>Thử lại</button>
+          <button className="btn btn-block" onClick={() => { setIndex(0); setScore(0); setPicked(null); setLeft(120); setDone(false); setTimedOut(false); setRetry((n) => n + 1); toast('Bắt đầu lại') }}>Thử lại</button>
         </section>
       ) : (
         <section className="card stack">
@@ -67,7 +68,7 @@ export function Exam() {
           <div className="cn" style={{ fontSize: '2rem' }}>{q.word.hanzi}</div>
           <div className="word-pinyin">{q.word.pinyin}</div>
           <div className="stack">{q.options.map((o) => (
-            <button key={o} className={`answer ${picked ? (o === q.word.meaning ? 'correct' : o === picked ? 'wrong' : '') : ''}`} onClick={() => choose(o)}>{o}</button>
+            <button key={o} disabled={timedOut} className={`answer ${picked ? (o === q.word.meaning ? 'correct' : o === picked ? 'wrong' : '') : ''}`} onClick={() => choose(o)}>{o}</button>
           ))}</div>
           {picked && !timedOut && <button className="btn btn-block" onClick={next}>{index + 1 === questions.length ? 'Xem kết quả' : 'Câu tiếp'}</button>}
         </section>

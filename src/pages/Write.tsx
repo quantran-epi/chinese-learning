@@ -96,7 +96,7 @@ export function Write() {
       <div className="write-grid">
         <section className="card stack" style={{ alignItems: 'center' }}>
           <div className="cn" style={{ fontSize: '2rem', fontWeight: 700 }}>{item.char} <span className="word-pinyin" style={{ fontSize: '1rem' }}>{item.pinyin} · {item.meaning}</span></div>
-          <div ref={target} className="write-board" aria-label={`Bảng viết chữ ${item.char}`} />
+          <div ref={target} className="write-board" role="img" aria-label={`Bảng viết chữ ${item.char}. Xem nét rồi tự viết bằng chuột hoặc ngón tay.`} />
           <div className="row" style={{ flexWrap: 'wrap', justifyContent: 'center' }}>
             <button className="btn btn-ghost" onClick={() => watch()}>Xem nét {stroke + 1}</button>
             <button className="btn btn-ghost" onClick={watchAll}>Xem cả chữ</button>

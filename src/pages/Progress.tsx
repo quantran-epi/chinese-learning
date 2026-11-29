@@ -7,7 +7,7 @@ import { hskLabel } from '../types'
 const skills = [
   { label: 'Từ vựng', value: (s: ReturnType<typeof useLearner>['state']) => Object.keys(s.srs).length / words.length },
   { label: 'Bài học', value: (s: ReturnType<typeof useLearner>['state']) => s.completedLessons.length / lessons.length },
-  { label: 'Nghe & nói', value: (s: ReturnType<typeof useLearner>['state']) => s.history.length / 200 },
+  { label: 'Nghe & nói', value: (s: ReturnType<typeof useLearner>['state']) => (s.history.length + s.practice.length) / 200 },
   { label: 'Viết chữ', value: (s: ReturnType<typeof useLearner>['state']) => s.savedWords.length / 100 }
 ]
 

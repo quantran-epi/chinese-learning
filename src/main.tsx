@@ -26,11 +26,7 @@ registerSW({
   immediate: true,
   onNeedReload: () => {
     // vite-plugin-pwa autoUpdate reloads by default; defer until the page is left so exams are not interrupted mid-view.
-    const reload = () => window.location.reload()
-    window.addEventListener('pagehide', reload, { once: true })
-    document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'hidden') reload()
-    }, { once: true })
+    window.addEventListener('pagehide', () => window.location.reload(), { once: true })
   }
 })
 

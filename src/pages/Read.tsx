@@ -17,6 +17,7 @@ export function Read() {
   const [grammarLimit, setGrammarLimit] = useState(10)
   const showPinyin = state.settings.pinyinByDefault
   const play = (text: string) => { if (state.settings.sound) speak(text, speedRates[state.settings.speechRate]); else toast('Bật âm thanh để nghe mẫu') }
+  const grammarTotal = grammarPoints.filter((g) => grammarLevel === 0 || g.hsk === grammarLevel).length
   const shownGrammar = grammarPoints.filter((g) => grammarLevel === 0 || g.hsk === grammarLevel).slice(0, grammarLimit)
 
   return (
@@ -84,7 +85,7 @@ export function Read() {
             </div>)}
           </section>
         ))}</div>
-        <button className="btn btn-ghost btn-block" onClick={() => setGrammarLimit((n) => n + 10)}>Xem thêm ngữ pháp</button>
+        {grammarTotal > grammarLimit && <button className="btn btn-ghost btn-block" onClick={() => setGrammarLimit((n) => n + 10)}>Xem thêm ngữ pháp</button>}
         </>
       )}
       {tab === 'talk' && (

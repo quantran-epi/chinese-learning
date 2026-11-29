@@ -56,6 +56,12 @@ export interface ReviewLog {
   rating: Rating
 }
 
+export interface PracticeLog {
+  exerciseId: string
+  at: number
+  correct: boolean
+}
+
 export interface LearnerState {
   name: string
   dailyGoalMinutes: number
@@ -64,6 +70,7 @@ export interface LearnerState {
   streakDays: string[]
   srs: Record<string, SrsCard>
   history: ReviewLog[]
+  practice: PracticeLog[]
   completedLessons: string[]
   savedWords: string[]
   settings: {

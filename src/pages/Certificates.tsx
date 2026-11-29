@@ -167,7 +167,7 @@ export function Certificates() {
       </section>
 
       <section className="card stack">
-        <div><div className="h2">Ngữ pháp {hskLabel(level)}</div><div className="muted">{levelGrammar.length} điểm ngữ pháp · xem mẫu câu và mở bài học để luyện tập</div></div>
+        <div><div className="h2">Ngữ pháp {hskLabel(level)}</div><div className="muted">{levelGrammar.length} điểm ngữ pháp · xem công thức và mở bài học để luyện tập</div></div>
         <div className="stack">
           {levelGrammar.slice(0, grammarLimit).map((g) => (
             <details className="card-soft" key={g.id}>
@@ -182,7 +182,7 @@ export function Certificates() {
                     <div className="muted">{ex.meaning}</div>
                   </div>
                 ))}
-                {!g.examples.length && <div className="muted">Chưa có câu mẫu cho điểm ngữ pháp này.</div>}
+                {!g.examples.length && <div className="muted">Xem công thức và giải thích ở trên; mở bài học để luyện tập.</div>}
               </div>
             </details>
           ))}

@@ -1,12 +1,13 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { HskLevel, LearnerState, Rating, SpeechSpeed, ThemeName } from '../types'
-import { completeLesson, initialState, loadState, rateWord, saveState, setDailyGoal, setLevel, setTheme, toggleSaved } from '../engine/store'
+import { completeLesson, initialState, loadState, logPractice, rateWord, saveState, setDailyGoal, setLevel, setTheme, toggleSaved } from '../engine/store'
 import { applyTheme, writeStoredTheme } from '../engine/theme'
 
 interface LearnerApi {
   state: LearnerState
   ready: boolean
   rate: (wordId: string, rating: Rating) => void
+  practice: (exerciseId: string, correct: boolean) => void
   level: (level: HskLevel) => void
   dailyGoal: (minutes: number) => void
   finishLesson: (lessonId: string) => void
@@ -65,6 +66,7 @@ export function LearnerProvider({ children }: { children: ReactNode }) {
 
   const toast = useCallback((m: string) => setMessage(m), [])
   const rate = useCallback((wordId: string, rating: Rating) => setState((s) => rateWord(s, wordId, rating)), [])
+  const practice = useCallback((exerciseId: string, correct: boolean) => setState((s) => logPractice(s, exerciseId, correct)), [])
   const level = useCallback((l: HskLevel) => setState((s) => setLevel(s, l)), [])
   const dailyGoal = useCallback((minutes: number) => setState((s) => setDailyGoal(s, minutes)), [])
   const finishLesson = useCallback((id: string) => setState((s) => completeLesson(s, id)), [])
@@ -84,8 +86,8 @@ export function LearnerProvider({ children }: { children: ReactNode }) {
     if (ready) applyTheme(state.settings.theme)
   }, [ready, state.settings.theme])
 
-  const value = useMemo(() => ({ state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, speechRate, theme, toast, message }),
-    [state, ready, rate, level, dailyGoal, finishLesson, saveWord, setting, speechRate, theme, toast, message])
+  const value = useMemo(() => ({ state, ready, rate, practice, level, dailyGoal, finishLesson, saveWord, setting, speechRate, theme, toast, message }),
+    [state, ready, rate, practice, level, dailyGoal, finishLesson, saveWord, setting, speechRate, theme, toast, message])
 
   if (!ready) return <div className="app"><div className="card">Đang tải tiến trình học…</div></div>
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>

@@ -10,6 +10,7 @@
     <script>
       try {
         var t = localStorage.getItem('theme');
+        if (t === 'dark') t = 'night';
         if (['pastel', 'ink', 'night', 'citrus'].indexOf(t) >= 0) {
           document.documentElement.dataset.theme = t;
           document.querySelector('meta[name="theme-color"]').setAttribute('content', { pastel: '#ef8fa6', ink: '#2f6d62', night: '#7cc7e8', citrus: '#ff9f1c' }[t]);

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import { allWords as words } from '../data/all'
 import { isDue } from '../engine/srs'
@@ -21,12 +21,17 @@ export function Review() {
   const pool = scopedLevel ? words.filter((w) => w.hsk === scopedLevel) : words
   const dueWords = pool.filter((w) => !state.srs[w.id] || isDue(state.srs[w.id])).slice(0, 20)
   const [queue, setQueue] = useState<string[]>(() => dueWords.map((w) => w.id))
+  const initialQueue = useRef(queue)
   const [graded, setGraded] = useState(0)
   const [flip, setFlip] = useState(false)
   useEffect(() => {
-    setQueue(dueWords.slice(0, 20).map((w) => w.id))
+    // ponytail: queue is frozen for the session; only scopedLevel change resets it. Upgrade when per-card reshuffling is wanted.
+    const next = dueWords.slice(0, 20).map((w) => w.id)
+    initialQueue.current = next
+    setQueue(next)
     setGraded(0)
     setFlip(false)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [scopedLevel])
   const activeId = queue[graded]
   const word = words.find((w) => w.id === activeId)
@@ -42,7 +47,7 @@ export function Review() {
   }
 
   function restart() {
-    setQueue(dueWords.slice(0, 20).map((w) => w.id))
+    setQueue(initialQueue.current)
     setGraded(0)
     setFlip(false)
   }
