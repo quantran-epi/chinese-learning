@@ -6,7 +6,7 @@ PWA/web-first học tiếng Trung từ Zero đến HSK4. Sidebar trên desktop, 
 
 ```bash
 npm install
-npm test                  # 13 tests, import trực tiếp TS engine/store/data
+npm test                  # 17 tests, import trực tiếp TS engine/store/data
 npm run validate:data     # kiểm tra dataset, id, pinyin, nghĩa tiếng Việt
 npm run build
 npm run preview
@@ -31,7 +31,7 @@ npm run preview
 
 ## Dữ liệu
 
-- Từ vựng HSK 3.0 (2032 entries) và 339 chủ điểm ngữ pháp: [HSKBoost HSK 3.0 Resources](https://github.com/hskboost/hsk-3.0-resources), CC BY 4.0. Nghĩa tiếng Việt do quy trình tạo nội dung trong dự án dịch từ gloss tiếng Anh; kiểm tra bằng `npm run validate:data`.
+- Từ vựng HSK 3.0 (2032 entries) và 339 chủ điểm ngữ pháp: [HSKBoost HSK 3.0 Resources](https://github.com/hskboost/hsk-3.0-resources), CC BY 4.0. Đây là tập con HSK1-4, **chưa đầy đủ** theo chuẩn HSK 3.0 (cộng dồn HSK1 500 / HSK2 1272 / HSK3 2245 / HSK4 3245). App cũng chưa phủ HSK5-9, HSKK, MCT, BCT hay YCT. Nguồn số liệu chuẩn: [HSKBoost](https://hskboost.com/en/). Nghĩa tiếng Việt do quy trình tạo nội dung trong dự án dịch từ gloss tiếng Anh; kiểm tra bằng `npm run validate:data`.
 - Dữ liệu nét chữ: `hanzi-writer-data`.
 - Raw data nằm ở `data/raw/`; dữ liệu đã dịch ở `data/generated/`; bundle ứng dụng tạo bằng `npx tsx scripts/build-data.ts` ra `src/data/hsk-generated.json`.
 - Đây là bộ học nền tảng, không phải đề thi HSK chính thức. Mode thi thử chỉ là luyện từ vựng.
