@@ -35,6 +35,7 @@ export function Speak() {
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
   const hasFinal = useRef(false)
   const timedOut = useRef(false)
+  const failed = useRef(false)
   const word = sample[index % sample.length]
 
   function finish() {
@@ -68,6 +69,7 @@ export function Speak() {
     recRef.current = rec
     hasFinal.current = false
     timedOut.current = false
+    failed.current = false
     let finalText = ''
     let heardAnything = false
 
@@ -87,7 +89,7 @@ export function Speak() {
       const noResult = !heardAnything
       finish()
       if (!hasFinal.current) setHeard(null)
-      if (noResult && !timedOut.current) toast('Không nghe thấy gì. Nhấn "Nói nào" rồi nói gần micro hơn.')
+      if (noResult && !timedOut.current && !failed.current) toast('Không nghe thấy gì. Nhấn "Nói nào" rồi nói gần micro hơn.')
     }
     rec.onerror = (e) => {
       const message = e.error === 'not-allowed' || e.error === 'service-not-allowed'
@@ -95,6 +97,7 @@ export function Speak() {
         : e.error === 'no-speech'
           ? 'Không nghe thấy gì. Thử lại ở nơi yên tĩnh.'
           : 'Không nhận được giọng nói. Thử lại.'
+      failed.current = true
       finish()
       setHeard(null)
       toast(message)

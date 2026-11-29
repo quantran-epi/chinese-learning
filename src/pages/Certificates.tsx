@@ -10,6 +10,7 @@ import { hskLabel, hskLevels, type HskLevel } from '../types'
 
 const HanziPractice = lazy(() => import('../components/HanziPractice').then((m) => ({ default: m.HanziPractice })))
 const PAGE_SIZE = 20
+const normalize = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 type WordFilter = 'all' | 'saved' | 'new'
 
 export function Certificates() {
@@ -28,11 +29,11 @@ export function Certificates() {
   const levelWords = useMemo(() => allWords.filter((w) => w.hsk === level), [level])
   const levelGrammar = useMemo(() => allGrammar.filter((g) => g.hsk === level), [level])
   const filteredWords = useMemo(() => {
-    const needle = query.trim().toLowerCase()
+    const needle = normalize(query.trim())
     return levelWords.filter((w) => {
       if (filter === 'saved' && !state.savedWords.includes(w.id)) return false
       if (filter === 'new' && state.srs[w.id]) return false
-      return !needle || w.hanzi.includes(needle) || w.pinyin.toLowerCase().includes(needle) || w.meaning.toLowerCase().includes(needle)
+      return !needle || w.hanzi.includes(query.trim()) || normalize(w.pinyin).includes(needle) || normalize(w.meaning).includes(needle)
     })
   }, [levelWords, query, filter, state.savedWords, state.srs])
   const shownWords = filteredWords.slice(0, limit)
@@ -150,7 +151,7 @@ export function Certificates() {
                           onClick={() => setWritingCharIndex(i)}>{c}</button>)}
                       </div>}
                       <Suspense fallback={<div className="card-soft muted">Đang mở bảng viết…</div>}>
-                        <HanziPractice char={chars[writingCharIndex] ?? chars[0]} pinyin={w.pinyin} meaning={w.meaning} />
+                        <HanziPractice char={chars[writingCharIndex] ?? chars[0]} pinyin={chars.length === 1 ? w.pinyin : undefined} meaning={chars.length === 1 ? w.meaning : undefined} />
                       </Suspense>
                     </div>
                   )}
