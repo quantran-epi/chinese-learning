@@ -39,10 +39,20 @@ export default defineConfig({
         ]
       },
       workbox: {
+        // Stroke data is fetched on demand: precaching 3000+ character files would make first load heavy.
         globPatterns: ['**/*.{js,css,html,svg,woff2,json}'],
+        globIgnores: ['hanzi/*.json'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
-        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
+        runtimeCaching: [{
+          urlPattern: /\/hanzi\/[^/]+\.json$/,
+          handler: 'CacheFirst',
+          options: {
+            cacheName: 'hanzi-stroke-data',
+            expiration: { maxEntries: 800, maxAgeSeconds: 60 * 60 * 24 * 365 }
+          }
+        }]
       },
       devOptions: { enabled: false }
     })

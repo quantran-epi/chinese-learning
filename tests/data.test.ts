@@ -1,5 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { existsSync } from 'node:fs'
 import { allWords, allLessons, allGrammar } from '../src/data/all'
 import generated from '../src/data/hsk-generated.json'
 
@@ -10,12 +11,22 @@ test('full dataset covers HSK1-9 vocabulary', () => {
   assert.ok(allWords.every((w) => w.pinyin && w.meaning && w.hanzi))
 })
 
-test('every generated lesson references an existing word and valid answer', () => {
-  const ids = new Set(allWords.map((w) => w.id))
+test('every lesson exercise references valid content and unique options', () => {
+  const wordIds = new Set(allWords.map((w) => w.id))
+  const grammarIds = new Set(allGrammar.map((g) => g.id))
   for (const lesson of allLessons) for (const e of lesson.exercises) {
-    assert.ok(ids.has(e.wordId), `${e.id} missing word ${e.wordId}`)
+    if (e.wordId) assert.ok(wordIds.has(e.wordId), `${e.id} missing word ${e.wordId}`)
+    else assert.equal(e.type, 'grammar', `${e.id} has no word or grammar reference`)
+    if (e.grammarId) assert.ok(grammarIds.has(e.grammarId), `${e.id} missing grammar ${e.grammarId}`)
     assert.ok(e.options.includes(e.answer), `${e.id} answer not in options`)
     assert.equal(new Set(e.options).size, e.options.length, `${e.id} duplicate options`)
+  }
+})
+
+test('each lesson shows and practices grammar', () => {
+  for (const lesson of allLessons) {
+    assert.ok(lesson.grammarIds && lesson.grammarIds.length >= 2, `${lesson.id} missing grammar points`)
+    assert.ok(lesson.exercises.filter((e) => e.type === 'grammar').length >= 2, `${lesson.id} missing grammar exercises`)
   }
 })
 
@@ -43,6 +54,13 @@ test('homographs have pinyin-specific meanings', () => {
 test('grammar rules do not teach incorrect patterns', () => {
   assert.ok(allGrammar.every((g) => !g.pattern.includes('他是在教室里') && !g.pattern.includes('他老师') && !g.pattern.includes('我把门开了')))
   assert.equal(generated.grammar.find((g) => g.id === 'gg1-0')?.examples[0]?.hanzi, '小王 / 第一')
+})
+
+test('every vocabulary character has stroke data', () => {
+  for (const word of allWords) for (const char of word.hanzi) {
+    if (!/\p{Script=Han}/u.test(char)) continue
+    assert.ok(existsSync(`public/hanzi/${char}.json`), `missing stroke data for ${char}`)
+  }
 })
 
 test('Vietnamese meanings have no raw POS tags and keep basic senses', () => {

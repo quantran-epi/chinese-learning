@@ -6,7 +6,7 @@ PWA/web-first học tiếng Trung từ Zero đến HSK 7-9, có lộ trình ch�
 
 ```bash
 npm install
-npm test                  # 21 tests, import trực tiếp TS engine/store/data
+npm test                  # 23 tests, import trực tiếp TS engine/store/data
 npm run validate:data     # kiểm tra dataset, id, pinyin, nghĩa tiếng Việt
 npm run build
 npm run preview
@@ -18,15 +18,15 @@ npm run preview
 
 ## Tính năng
 
-- **Học:** 72 bài theo tuần, HSK1-9 (HSK7-9 gộp theo nguồn), 5 dạng câu: nghĩa, pinyin, dịch, sắp xếp, nghe.
+- **Học:** 72 bài theo tuần, HSK1-9 (HSK7-9 gộp theo nguồn); mỗi bài có phần ngữ pháp chi tiết và bài tập ngữ pháp riêng. Các dạng câu: nghĩa, pinyin, dịch, sắp xếp, nghe, ngữ pháp.
 - **Ôn tập:** SRS SM-2 rút gọn, Again/Hard/Good/Easy, hàng đợi ổn định theo phiên, lưu IndexedDB.
-- **Viết chữ:** Hanzi Writer dạy từng nét theo thứ tự. Xem nét, xem cả chữ, tự viết từng nét, chấm ngay, gợi ý sau 2 lần sai. Danh sách nét bằng tiếng Việt.
+- **Viết chữ:** Hanzi Writer dạy từng nét theo thứ tự. Xem nét, xem cả chữ, tự viết từng nét, chấm ngay, gợi ý sau 2 lần sai. Mở trực tiếp từ danh sách từ vựng của từng chứng chỉ (chọn từng chữ trong từ nhiều chữ); dữ liệu nét tải theo yêu cầu và cache offline.
 - **Nghe:** phát âm zh-CN, chọn tốc độ chậm/bình thường/nhanh, transcript toggle, chọn nghĩa. **Nói:** SpeechRecognition, so sánh câu nói với mẫu, chỉ gợi ý, không chặn tiến trình.
 - **Đọc & giao tiếp:** 8 đoạn hội thoại HSK1-4, 598 điểm ngữ pháp lọc theo cấp, tap-to-lookup, bật/tắt pinyin.
 - **Từ điển:** tra cứu 10962 từ theo chữ/pinyin/nghĩa, lọc HSK, lưu từ, phát âm.
 - **Tiến độ:** streak ngày liên tiếp (local date), độ chính xác, kỹ năng, mức sẵn sàng HSK.
 - **Thi thử:** 10 câu theo cấp đang học, có timer, chấm điểm, thử lại.
-- **Lộ trình chứng chỉ:** tổng quan HSK1-9, số từ/ngữ pháp/bài, kỹ năng, tiến độ từng cấp; bài tuần tự chỉ là gợi ý, học tự do; tra cứu và ôn toàn bộ từ vựng của từng cấp.
+- **Lộ trình chứng chỉ:** tổng quan HSK1-9, số từ/ngữ pháp/bài, kỹ năng, tiến độ từng cấp; bài tuần tự chỉ là gợi ý, học tự do; tra cứu, nghe, xem cách viết, luyện viết và ôn toàn bộ từ vựng của từng cấp; danh sách ngữ pháp đầy đủ của từng cấp.
 - **Cài đặt:** mục tiêu ngày, âm thanh, tốc độ đọc, pinyin, mẫu viết chữ; lưu offline.
 - **Chất lượng:** error boundary, hydrate state trước khi render, debounced persistence, lazy-load pages, font self-hosted, manifest/icons PWA.
 

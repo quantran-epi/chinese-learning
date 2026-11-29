@@ -12,8 +12,10 @@ for (const w of words) {
   if (!w.hanzi || !w.pinyin || !w.meaning) problems.push(`incomplete word ${w.id}`)
   if (![1, 2, 3, 4, 5, 6, 7].includes(w.hsk)) problems.push(`bad hsk level ${w.id}`)
 }
+const grammarIds = new Set<string>(grammarPoints.map((g) => g.id))
 for (const l of lessons) for (const e of l.exercises) {
-  if (!ids.has(e.wordId)) problems.push(`lesson ${l.id} references missing word ${e.wordId}`)
+  if (e.wordId && !ids.has(e.wordId)) problems.push(`lesson ${l.id} references missing word ${e.wordId}`)
+  if (e.grammarId && !grammarIds.has(e.grammarId)) problems.push(`lesson ${l.id} references missing grammar ${e.grammarId}`)
   if (!e.options.includes(e.answer)) problems.push(`lesson ${l.id} answer not in options: ${e.id}`)
   if (new Set(e.options).size !== e.options.length) problems.push(`duplicate options in ${e.id}`)
 }
@@ -38,6 +40,16 @@ for (const w of generated.words) {
   if (!w.hanzi || !w.pinyin || !w.meaning) problems.push(`incomplete generated word ${w.id}`)
 }
 if (generated.grammar.length !== 593) problems.push(`expected 593 grammar topics, got ${generated.grammar.length}`)
+for (const g of generated.grammar) grammarIds.add(g.id)
+for (const l of generated.lessons) {
+  for (const gid of l.grammarIds ?? []) if (!grammarIds.has(gid)) problems.push(`lesson ${l.id} references missing grammar ${gid}`)
+  for (const e of l.exercises) {
+    if (e.wordId && !ids.has(e.wordId)) problems.push(`lesson ${l.id} references missing word ${e.wordId}`)
+    if (e.grammarId && !grammarIds.has(e.grammarId)) problems.push(`lesson ${l.id} references missing grammar ${e.grammarId}`)
+    if (!e.options.includes(e.answer)) problems.push(`lesson ${l.id} answer not in options: ${e.id}`)
+    if (new Set(e.options).size !== e.options.length) problems.push(`duplicate options in ${e.id}`)
+  }
+}
 
 // Every HSK5-9 word must have a Vietnamese translation, including homograph keys.
 const translated: Record<string, string> = {}

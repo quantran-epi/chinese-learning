@@ -90,3 +90,7 @@ a.stroke-step:hover { background: var(--surface-soft) }
 .cert-word { align-items: center }
 .cert-word > div:first-child { overflow-wrap: anywhere }
 .cert-word small { display: block }
+.answer-correct { color: var(--success) }
+.answer-wrong { color: var(--danger) }
+details.card > summary, details.card-soft > summary { padding: 2px 0 }
+details.card[open] > summary, details.card-soft[open] > summary { margin-bottom: 4px }

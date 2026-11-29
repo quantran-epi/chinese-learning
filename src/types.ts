@@ -69,9 +69,11 @@ export interface LearnerState {
 
 export interface Exercise {
   id: string
-  type: 'choice' | 'pinyin' | 'translate' | 'arrange' | 'listen'
+  type: 'choice' | 'pinyin' | 'translate' | 'arrange' | 'listen' | 'grammar'
   prompt: string
-  wordId: string
+  wordId?: string
+  grammarId?: string
   options: string[]
   answer: string
+  explanation?: string
 }

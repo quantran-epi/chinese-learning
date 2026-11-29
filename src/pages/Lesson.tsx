@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
-import { allLessons as lessons } from '../data/all'
-import { allWords as words } from '../data/all'
+import { allGrammar, allLessons, allWords } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { Mascot } from '../components/Mascot'
 
@@ -9,19 +8,22 @@ export function Lesson() {
   const { id } = useParams()
   const navigate = useNavigate()
   const { rate, finishLesson, toast } = useLearner()
-  const lesson = lessons.find((l) => l.id === id)
+  const lesson = allLessons.find((l) => l.id === id)
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<string | null>(null)
   const exercise = lesson?.exercises[index]
-  const word = words.find((w) => w.id === exercise?.wordId)
+  const word = allWords.find((w) => w.id === exercise?.wordId)
+  const grammarPoint = exercise?.grammarId ? allGrammar.find((g) => g.id === exercise.grammarId) : undefined
+  const lessonGrammar = (lesson?.grammarIds ?? []).map((gid) => allGrammar.find((g) => g.id === gid)).filter((g) => !!g)
 
-  if (!lesson || !exercise || !word) return <div className="app"><div className="card stack">Không tìm thấy bài học này.<button className="btn btn-ghost btn-block" onClick={() => navigate('/')}>Về trang học</button></div></div>
-  const wordId = word.id
+  if (!lesson || !exercise || (!word && exercise.type !== 'grammar')) return (
+    <div className="app"><div className="card stack">Không tìm thấy bài học này.<button className="btn btn-ghost btn-block" onClick={() => navigate('/')}>Về trang học</button></div></div>
+  )
 
   function choose(option: string) {
     if (picked) return
     setPicked(option)
-    rate(wordId, option === exercise!.answer ? 'good' : 'again')
+    if (word) rate(word.id, option === exercise!.answer ? 'good' : 'again')
   }
 
   function next() {
@@ -31,19 +33,58 @@ export function Lesson() {
     navigate('/')
   }
 
-  const correct = picked === exercise!.answer
+  const correct = picked === exercise.answer
   return (
     <div className="app stack">
       <div className="row" style={{ justifyContent: 'space-between' }}>
-        <button className="btn btn-ghost" onClick={() => navigate('/')}>✕</button>
+        <button className="btn btn-ghost" onClick={() => navigate('/')} aria-label="Thoát bài học">✕</button>
         <div className="progress" style={{ flex: 1 }}><i style={{ width: `${(index / lesson.exercises.length) * 100}%` }} /></div>
         <span className="muted">{index + 1}/{lesson.exercises.length}</span>
       </div>
+
+      {lessonGrammar.length > 0 && (
+        <details className="card">
+          <summary className="h2" style={{ cursor: 'pointer' }}>Ngữ pháp trong bài ({lessonGrammar.length} điểm)</summary>
+          <div className="stack" style={{ marginTop: 12 }}>
+            {lessonGrammar.map((g) => (
+              <div className="card-soft stack" key={g!.id}>
+                <strong>{g!.title}</strong>
+                {g!.pattern && <div className="chip chip-mint" style={{ justifySelf: 'start' }}>{g!.pattern}</div>}
+                <div>{g!.explanation}</div>
+                {g!.examples.map((ex, i) => (
+                  <div className="card" key={i}>
+                    <div className="cn" style={{ fontSize: '1.15rem' }}>{ex.hanzi}</div>
+                    <div className="word-pinyin">{ex.pinyin}</div>
+                    <div className="muted">{ex.meaning}</div>
+                  </div>
+                ))}
+              </div>
+            ))}
+          </div>
+        </details>
+      )}
+
       <div className="row"><Mascot size={48} mood={correct ? 'cheer' : 'happy'} /><div className="h2">{exercise.prompt}</div></div>
-      <div className="card cn" style={{ textAlign: 'center', fontSize: '2.4rem' }}>{word.hanzi}</div>
+      {exercise.type === 'grammar' && grammarPoint ? (
+        <div className="card stack">
+          <div className="row" style={{ justifyContent: 'space-between' }}>
+            <strong className="h2">{grammarPoint.title}</strong>
+            <span className="chip chip-butter">Ngữ pháp</span>
+          </div>
+          {grammarPoint.pattern && <div className="chip chip-mint" style={{ justifySelf: 'start' }}>{grammarPoint.pattern}</div>}
+          <div className="muted">{grammarPoint.explanation}</div>
+          {grammarPoint.examples[0] && (
+            <div className="card-soft">
+              <div className="cn" style={{ fontSize: '1.2rem' }}>{grammarPoint.examples[0].hanzi}</div>
+              <div className="word-pinyin">{grammarPoint.examples[0].pinyin}</div>
+              <div>{grammarPoint.examples[0].meaning}</div>
+            </div>
+          )}
+        </div>
+      ) : <div className="card cn" style={{ textAlign: 'center', fontSize: '2.4rem' }}>{word?.hanzi}</div>}
       <div className="stack">
         {exercise.options.map((option) => (
-          <button key={option} className={`answer ${picked ? (option === exercise!.answer ? 'correct' : option === picked ? 'wrong' : '') : ''}`} onClick={() => choose(option)}>
+          <button key={option} className={`answer ${picked ? (option === exercise.answer ? 'correct' : option === picked ? 'wrong' : '') : ''}`} onClick={() => choose(option)}>
             {option}
           </button>
         ))}
@@ -51,8 +92,9 @@ export function Lesson() {
       {picked && (
         <div className={`card-soft ${correct ? 'answer-correct' : 'answer-wrong'}`}>
           <strong>{correct ? 'Đúng rồi! 🎉' : 'Chưa đúng — đáp án: ' + exercise.answer}</strong>
-          <div>{word.pinyin} · {word.meaning}</div>
-          <button className="btn btn-block" onClick={next}>{index + 1 < lesson!.exercises.length ? 'Câu tiếp' : 'Kết thúc bài'}</button>
+          {exercise.explanation && <div className="muted">{exercise.explanation}</div>}
+          {word && <div>{word.pinyin} · {word.meaning}</div>}
+          <button className="btn btn-block" onClick={next}>{index + 1 < lesson.exercises.length ? 'Câu tiếp' : 'Kết thúc bài'}</button>
         </div>
       )}
     </div>

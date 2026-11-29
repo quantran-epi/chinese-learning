@@ -64,37 +64,6 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
   }
 }
 
-// Generate 10 lessons per level × 5 mixed exercises from the level's vocabulary.
-const lessons: { id: string; title: string; hsk: HskLevel; exercises: Exercise[] }[] = []
-const distractors = [...new Set(out.map((w) => w.meaning))]
-
-function pickDistinct(pool: string[], excluded: string[], offset: number, count: number): string[] {
-  const candidates = pool.filter((s) => !excluded.includes(s))
-  const picked: string[] = []
-  for (let k = 0; k < candidates.length && picked.length < count; k++) {
-    const item = candidates[(offset + k) % candidates.length]
-    if (!picked.includes(item)) picked.push(item)
-  }
-  return picked
-}
-
-for (const level of [1, 2, 3, 4, 5, 6, 7]) {
-  const pool = byLevel[level]
-  const pinyins = [...new Set(pool.map((w) => w.pinyin))]
-  const stride = Math.max(1, Math.ceil(pool.length / 10))
-  for (let lessonNo = 0; lessonNo < 10; lessonNo++) {
-    const slice = pool.slice(lessonNo * stride, lessonNo * stride + 12)
-    if (!slice.length) continue
-    const exercises: Exercise[] = slice.slice(0, 5).map((w, i) => {
-      const others = pickDistinct(distractors, [w.meaning], lessonNo * 7 + i * 13, 2)
-      if (i % 3 === 0) return { id: `g${level}-${lessonNo}-${i}`, type: 'choice', prompt: `「${w.hanzi}」nghĩa là gì?`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
-      if (i % 3 === 1) return { id: `g${level}-${lessonNo}-${i}`, type: 'pinyin', prompt: `Chọn pinyin đúng cho ${w.hanzi}`, wordId: w.id, options: [w.pinyin, ...pickDistinct(pinyins, [w.pinyin], i * 3, 2)], answer: w.pinyin }
-      return { id: `g${level}-${lessonNo}-${i}`, type: 'listen', prompt: `Nghe và chọn nghĩa đúng cho „${w.hanzi}“`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
-    })
-    lessons.push({ id: `lesson-hsk${level}-${lessonNo + 1}`, title: `${level === 7 ? 'HSK 7-9' : `HSK ${level}`} · Tuần ${lessonNo + 1}`, hsk: level as HskLevel, exercises })
-  }
-}
-
 // Example sentences tied to the grammar rule. Keyed by the original English topic title.
 const grammarExamples: Record<string, { hanzi: string; pinyin: string; meaning: string }> = {
   'Existence and location with 是': { hanzi: '他在教室里。', pinyin: 'tā zài jiàoshì lǐ.', meaning: 'Anh ấy đang ở trong lớp học.' },
@@ -122,6 +91,72 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
       explanation: g?.explain ?? title,
       examples: grammarExamples[title] ? [grammarExamples[title]] : [],
       hsk: level as HskLevel
+    })
+  }
+}
+
+// Generate 10 lessons per level × 5 vocabulary and 4 grammar exercises.
+const lessons: { id: string; title: string; hsk: HskLevel; grammarIds: string[]; exercises: Exercise[] }[] = []
+const distractors = [...new Set(out.map((w) => w.meaning))]
+
+function pickDistinct(pool: string[], excluded: string[], offset: number, count: number): string[] {
+  const candidates = pool.filter((s) => !excluded.includes(s))
+  const picked: string[] = []
+  for (let k = 0; k < candidates.length && picked.length < count; k++) {
+    const item = candidates[(offset + k) % candidates.length]
+    if (!picked.includes(item)) picked.push(item)
+  }
+  return picked
+}
+
+const grammarMeanings = [...new Set(grammar.flatMap((g) => g.examples.map((e) => e.meaning)))]
+const grammarPatterns = [...new Set(grammar.map((g) => g.pattern).filter(Boolean))]
+const grammarExplanations = [...new Set(grammar.map((g) => g.explanation).filter(Boolean))]
+
+for (const level of [1, 2, 3, 4, 5, 6, 7]) {
+  const pool = byLevel[level]
+  const levelGrammar = grammar.filter((g) => g.hsk === level)
+  const pinyins = [...new Set(pool.map((w) => w.pinyin))]
+  const stride = Math.max(1, Math.ceil(pool.length / 10))
+  for (let lessonNo = 0; lessonNo < 10; lessonNo++) {
+    const slice = pool.slice(lessonNo * stride, lessonNo * stride + 12)
+    if (!slice.length) continue
+    const vocabExercises: Exercise[] = slice.slice(0, 5).map((w, i) => {
+      const others = pickDistinct(distractors, [w.meaning], lessonNo * 7 + i * 13, 2)
+      if (i % 3 === 0) return { id: `g${level}-${lessonNo}-${i}`, type: 'choice', prompt: `「${w.hanzi}」nghĩa là gì?`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
+      if (i % 3 === 1) return { id: `g${level}-${lessonNo}-${i}`, type: 'pinyin', prompt: `Chọn pinyin đúng cho ${w.hanzi}`, wordId: w.id, options: [w.pinyin, ...pickDistinct(pinyins, [w.pinyin], i * 3, 2)], answer: w.pinyin }
+      return { id: `g${level}-${lessonNo}-${i}`, type: 'listen', prompt: `Nghe và chọn nghĩa đúng cho „${w.hanzi}“`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
+    })
+    const points = [0, 1].map((j) => levelGrammar[(lessonNo * 2 + j) % levelGrammar.length]).filter(Boolean)
+    const grammarExercises: Exercise[] = points.flatMap((g, j) => {
+      const items: Exercise[] = []
+      const example = g.examples[0]
+      if (example) items.push({
+        id: `gg${level}-${lessonNo}-${j}-m`, type: 'grammar', grammarId: g.id,
+        prompt: `Chọn nghĩa đúng cho câu 「${example.hanzi}」`,
+        options: [example.meaning, ...pickDistinct(grammarMeanings, [example.meaning], lessonNo * 5 + j * 7, 2)].sort(),
+        answer: example.meaning, explanation: `${g.title}. ${g.explanation}`
+      })
+      if (g.pattern) items.push({
+        id: `gg${level}-${lessonNo}-${j}-p`, type: 'grammar', grammarId: g.id,
+        prompt: `Chọn mẫu đúng cho 「${g.title}」`,
+        options: [g.pattern, ...pickDistinct(grammarPatterns, [g.pattern], lessonNo * 3 + j * 5, 2)].sort(),
+        answer: g.pattern, explanation: g.explanation
+      })
+      if (!items.length) items.push({
+        id: `gg${level}-${lessonNo}-${j}-e`, type: 'grammar', grammarId: g.id,
+        prompt: `Chọn giải thích đúng cho 「${g.title}」`,
+        options: [g.explanation, ...pickDistinct(grammarExplanations, [g.explanation], lessonNo * 3 + j * 5, 2)].sort(),
+        answer: g.explanation, explanation: g.explanation
+      })
+      return items
+    })
+    lessons.push({
+      id: `lesson-hsk${level}-${lessonNo + 1}`,
+      title: `${level === 7 ? 'HSK 7-9' : `HSK ${level}`} · Tuần ${lessonNo + 1}`,
+      hsk: level as HskLevel,
+      grammarIds: points.map((g) => g.id),
+      exercises: [...vocabExercises, ...grammarExercises]
     })
   }
 }
