@@ -1,6 +1,7 @@
 import { allWords as words, allLessons as lessons } from '../data/all'
 import { currentStreak } from '../engine/store'
 import { useLearner } from '../state/LearnerContext'
+import { hskLabel } from '../types'
 
 const skills = [
   { label: 'Từ vựng', value: (s: ReturnType<typeof useLearner>['state']) => Object.keys(s.srs).length / words.length },
@@ -33,7 +34,7 @@ export function Progress() {
         })}
       </section>
       <section className="card stack">
-        <div className="h2">Sẵn sàng HSK {state.level ?? 1}</div>
+        <div className="h2">Sẵn sàng {hskLabel(state.level ?? 1)}</div>
         <div className="progress"><i style={{ width: `${readiness}%` }} /></div>
         <div className="muted">{readiness}% · {Object.keys(state.srs).length}/{words.length} từ đã ôn · {state.completedLessons.length}/{lessons.length} bài</div>
       </section>

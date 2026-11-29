@@ -4,6 +4,7 @@ import { allGrammar as grammarPoints, allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
 import { SpeedPicker, speedRates } from '../components/SpeedPicker'
+import { Icon } from '../components/Icons'
 import { hskLabel, hskLevels } from '../types'
 
 const shortText = ['今天', '我', '去', '学校', '。']
@@ -56,7 +57,7 @@ export function Read() {
                 {showPinyin && word && <div className="muted">{word.examplePinyin}</div>}
                 <button className="btn btn-ghost" style={{ marginLeft: 8, minHeight: 32 }} disabled={!word}
                   onClick={() => { if (word) { saveWord(word.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') } }}>
-                  {saved ? '★ Đã lưu' : '☆ Lưu'}
+                  <Icon name="star" size={15} /> {saved ? 'Đã lưu' : 'Lưu'}
                 </button>
                 {word && <button className="btn btn-ghost" style={{ minHeight: 32 }} onClick={() => play(word.hanzi)}>Nghe</button>}
               </div>

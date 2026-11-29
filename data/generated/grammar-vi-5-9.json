@@ -325,9 +325,9 @@
     "pattern": "他不但不生气，反而笑了（tā búdàn bù shēngqì, fǎn'ér xiào le）"
   },
   "不是……还／还是……: Beyond the first requirement": {
-    "title": "不是……还／还是……: không phải… mà còn…",
-    "explain": "Cấu trúc bác bỏ một ý rồi thêm ý khác, mang sắc thái nhấn mạnh.",
-    "pattern": "这不是帮忙，还是添乱（zhè búshì bāngmáng, háishì tiānluàn）"
+    "title": "不是 A，而是 B: không phải A mà là B",
+    "explain": "Cấu trúc bác bỏ một ý rồi thay bằng ý khác.",
+    "pattern": "这不是帮忙，而是添乱（zhè búshì bāngmáng, érshì tiānluàn）"
   },
   "为的是 for stating a purpose": {
     "title": "为的是: là để",
@@ -637,7 +637,7 @@
   "Ten Chinese Measure Words: 重, 截, 缕 and More": {
     "title": "Mười lượng từ: 重、截、缕…",
     "explain": "重 chỉ lớp, 截 chỉ đoạn, 缕 chỉ sợi; các lượng từ khác dùng cho đơn vị chuyên biệt.",
-    "pattern": "一重障碍（yì chóng zhàng'ài）、一截木头（yí jié mùtou）、一缕烟（yì lǚ yān）"
+    "pattern": "一重障碍（yì chóng zhàng'ài）、一截木头（yì jié mùtou）、一缕烟（yì lǚ yān）"
   },
   "通 as a Chinese Verbal Measure Word": {
     "title": "Lượng từ động tác 通",
@@ -747,7 +747,7 @@
   "非A非B: describing two qualities or categories": {
     "title": "非A非B: không phải… cũng không phải…",
     "explain": "Cấu trúc loại trừ hai tính chất hoặc phạm vi cùng lúc.",
-    "pattern": "非驴非马（féi lǘ fēi mǎ）"
+    "pattern": "非驴非马（fēi lǘ fēi mǎ）"
   },
   "忽A忽B: describing alternating changes": {
     "title": "忽A忽B: lúc thì… lúc thì…",

@@ -27,8 +27,13 @@ const wordFixes: Record<string, string> = {
   '重|zhòng': 'nặng; nghiêm trọng',
   '有些|yǒuxiē': 'một số',
   '红绿灯|hóng-lǜdēng': 'đèn giao thông',
-  '红绿灯|hónglǜdēng': 'đèn giao thông'
+  '红绿灯|hónglǜdēng': 'đèn giao thông',
+  '不动产|búdòngchǎn': 'tài sản bất động (không di dời được, thuật ngữ pháp lý)',
+  '房地产|fángdìchǎn': 'nhà đất/bất động sản (lĩnh vực kinh doanh nhà đất)',
+  '星球|xīngqiú': 'thiên thể; quả cầu trên bầu trời',
+  '行星|xíngxīng': 'hành tinh'
 }
+const stripPos = (s: string) => s.replace(/^(?:n|v|adj|adv|conj|prep|pron|num|num_mw|mw):\s*/i, '')
 const curatedHanzi = new Set(curated.map((w) => w.hanzi))
 const seenKeys = new Set<string>()
 const out: Word[] = []
@@ -38,7 +43,7 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
   const viPath = `data/generated/vi-${level}.json`
   const vi: Record<string, string> = existsSync(viPath) ? JSON.parse(readFileSync(viPath, 'utf8')) : {}
   const meaningOf = (item: { h: string; p: string; m: string }) =>
-    wordFixes[`${item.h}|${item.p}`] ?? viExtra[`${item.h}|${item.p}`] ?? vi[item.h] ?? item.m
+    stripPos(wordFixes[`${item.h}|${item.p}`] ?? vi[item.h] ?? viExtra[`${item.h}|${item.p}`] ?? item.m)
   for (const [i, item] of (raw[String(level)] ?? []).entries()) {
     if (curatedHanzi.has(item.h)) continue
     const key = `${item.h}|${item.p}`
@@ -61,16 +66,29 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
 
 // Generate 10 lessons per level × 5 mixed exercises from the level's vocabulary.
 const lessons: { id: string; title: string; hsk: HskLevel; exercises: Exercise[] }[] = []
-const distractors = out.map((w) => w.meaning)
+const distractors = [...new Set(out.map((w) => w.meaning))]
+
+function pickDistinct(pool: string[], excluded: string[], offset: number, count: number): string[] {
+  const candidates = pool.filter((s) => !excluded.includes(s))
+  const picked: string[] = []
+  for (let k = 0; k < candidates.length && picked.length < count; k++) {
+    const item = candidates[(offset + k) % candidates.length]
+    if (!picked.includes(item)) picked.push(item)
+  }
+  return picked
+}
+
 for (const level of [1, 2, 3, 4, 5, 6, 7]) {
   const pool = byLevel[level]
+  const pinyins = [...new Set(pool.map((w) => w.pinyin))]
+  const stride = Math.max(1, Math.ceil(pool.length / 10))
   for (let lessonNo = 0; lessonNo < 10; lessonNo++) {
-    const slice = pool.slice(lessonNo * 24, lessonNo * 24 + 12)
+    const slice = pool.slice(lessonNo * stride, lessonNo * stride + 12)
     if (!slice.length) continue
     const exercises: Exercise[] = slice.slice(0, 5).map((w, i) => {
-      const others = distractors.filter((m) => m !== w.meaning).slice((lessonNo * 7 + i * 13) % (distractors.length - 3), (lessonNo * 7 + i * 13) % (distractors.length - 3) + 2)
+      const others = pickDistinct(distractors, [w.meaning], lessonNo * 7 + i * 13, 2)
       if (i % 3 === 0) return { id: `g${level}-${lessonNo}-${i}`, type: 'choice', prompt: `「${w.hanzi}」nghĩa là gì?`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
-      if (i % 3 === 1) return { id: `g${level}-${lessonNo}-${i}`, type: 'pinyin', prompt: `Chọn pinyin đúng cho ${w.hanzi}`, wordId: w.id, options: [w.pinyin, ...byLevel[level].filter((x) => x.pinyin !== w.pinyin).slice(i * 3, i * 3 + 2).map((x) => x.pinyin)], answer: w.pinyin }
+      if (i % 3 === 1) return { id: `g${level}-${lessonNo}-${i}`, type: 'pinyin', prompt: `Chọn pinyin đúng cho ${w.hanzi}`, wordId: w.id, options: [w.pinyin, ...pickDistinct(pinyins, [w.pinyin], i * 3, 2)], answer: w.pinyin }
       return { id: `g${level}-${lessonNo}-${i}`, type: 'listen', prompt: `Nghe và chọn nghĩa đúng cho „${w.hanzi}“`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
     })
     lessons.push({ id: `lesson-hsk${level}-${lessonNo + 1}`, title: `${level === 7 ? 'HSK 7-9' : `HSK ${level}`} · Tuần ${lessonNo + 1}`, hsk: level as HskLevel, exercises })

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Mascot } from '../components/Mascot'
+import { Icon, type IconName } from '../components/Icons'
 import { useLearner } from '../state/LearnerContext'
 import { currentStreak } from '../engine/store'
 import { allLessons as lessons } from '../data/all'
@@ -31,13 +32,19 @@ export function Home() {
         <Link className="btn btn-block" to={`/lesson/${next.id}`}>Học bài này</Link>
       </section>
       <div className="tool-grid">
-        <Link className="card tool" to="/certificates">◈ <strong>Chứng chỉ</strong><small>Lộ trình HSK 1-9</small></Link>
-        <Link className="card tool" to="/review">↻ <strong>Ôn từ</strong><small>{due} từ đến hạn</small></Link>
-        <Link className="card tool" to="/write">✎ <strong>Viết chữ</strong><small>Thứ tự nét</small></Link>
-        <Link className="card tool" to="/listen">♪ <strong>Nghe</strong><small>Chọn nghĩa</small></Link>
-        <Link className="card tool" to="/speak">◉ <strong>Nói</strong><small>Nhắc lại</small></Link>
-        <Link className="card tool" to="/dictionary">⌕ <strong>Tra từ</strong><small>{allWords.length} từ</small></Link>
-        <Link className="card tool" to="/progress">▥ <strong>Tiến độ</strong><small>Thống kê</small></Link>
+        {([
+          ['certificate', '/certificates', 'Chứng chỉ', 'Lộ trình HSK 1-9'],
+          ['review', '/review', 'Ôn từ', `${due} từ đến hạn`],
+          ['write', '/write', 'Viết chữ', 'Thứ tự nét'],
+          ['listen', '/listen', 'Nghe', 'Chọn nghĩa'],
+          ['speak', '/speak', 'Nói', 'Nhắc lại'],
+          ['dictionary', '/dictionary', 'Tra từ', `${allWords.length} từ`],
+          ['progress', '/progress', 'Tiến độ', 'Thống kê'],
+          ['read', '/read', 'Đọc & nói', 'Ngữ pháp, hội thoại'],
+          ['exam', '/exam', 'Thi thử', '10 câu mỗi lần']
+        ] as const).map(([icon, to, title, sub]) => (
+          <Link className="card tool" to={to} key={to}><Icon name={icon as IconName} size={22} /><strong>{title}</strong><small>{sub}</small></Link>
+        ))}
       </div>
       <section className="card stack">
         <div className="h2">Lộ trình HSK</div>

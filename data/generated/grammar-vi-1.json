@@ -51,7 +51,7 @@
   },
   "Basic Chinese Numbers": {
     "title": "Số đếm cơ bản trong tiếng Trung",
-    "explain": "Số cơ bản từ 一 đến 十, rồi 十一, 二十, 一百; dùng 两 thay 一 trước lượng từ.",
+    "explain": "Số cơ bản từ 一 đến 十, rồi 十一, 二十, 一百. 两 nghĩa là hai, dùng trước lượng từ thay cho 二; 一 nghĩa là một.",
     "pattern": ""
   },
   "Common Chinese Noun Measure Words": {

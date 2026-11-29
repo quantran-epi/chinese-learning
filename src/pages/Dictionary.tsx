@@ -4,6 +4,7 @@ import { allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
 import { speedRates } from '../components/SpeedPicker'
+import { Icon } from '../components/Icons'
 
 export function Dictionary() {
   const { state, saveWord, toast } = useLearner()
@@ -33,8 +34,10 @@ export function Dictionary() {
             </div>
             <div style={{ display: 'grid', gap: 6 }}>
               <span className="chip chip-butter">{hskLabel(w.hsk)}</span>
-              <button className="btn btn-ghost" style={{ minHeight: 36 }} onClick={() => { saveWord(w.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') }}>{saved ? '★' : '☆'}</button>
-              <button className="btn btn-ghost" style={{ minHeight: 36 }} onClick={() => { if (state.settings.sound) speak(w.hanzi, speedRates[state.settings.speechRate]); else toast('Bật âm thanh để nghe mẫu') }}>▶</button>
+              <button className="btn btn-ghost" style={{ minHeight: 44, padding: '0 12px' }} aria-label={saved ? `Bỏ lưu ${w.hanzi}` : `Lưu ${w.hanzi}`}
+                onClick={() => { saveWord(w.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') }}><Icon name="star" size={18} /></button>
+              <button className="btn btn-ghost" style={{ minHeight: 44, padding: '0 12px' }} aria-label={`Nghe ${w.hanzi}`}
+                onClick={() => { if (state.settings.sound) speak(w.hanzi, speedRates[state.settings.speechRate]); else toast('Bật âm thanh để nghe mẫu') }}><Icon name="speak-out" size={18} /></button>
             </div>
           </div>
         })}

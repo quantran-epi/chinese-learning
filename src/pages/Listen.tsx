@@ -4,6 +4,7 @@ import { allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { speak as say } from '../engine/speech'
 import { SpeedPicker, speedRates } from '../components/SpeedPicker'
+import { Icon } from '../components/Icons'
 
 const sample = words.filter((w) => w.hsk <= 2).slice(0, 12)
 
@@ -29,7 +30,7 @@ export function Listen() {
           <span className="muted">{index + 1}/{sample.length}</span>
         </div>
         <SpeedPicker />
-        <button className="btn" onClick={speak}>▶ Phát âm</button>
+        <button className="btn" onClick={speak}><Icon name="speak-out" size={18} /> Phát âm</button>
         <button className="btn btn-ghost" onClick={() => setShow(!show)}>{show ? 'Ẩn' : 'Hiện'} phiên âm</button>
         {show && <div className="card-soft"><div className="cn">{word.hanzi}</div><div className="word-pinyin">{word.pinyin}</div></div>}
         <div className="stack">

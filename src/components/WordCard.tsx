@@ -1,5 +1,6 @@
 import type { Word } from '../types'
 import { useLearner } from '../state/LearnerContext'
+import { Icon } from './Icons'
 
 export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer: boolean; onFlip?: () => void }) {
   const { state, saveWord, toast } = useLearner()
@@ -11,7 +12,7 @@ export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer:
         <span className="chip chip-mint">HSK {word.hsk}</span>
         <button className="btn btn-ghost" style={{ minHeight: 36, padding: '0 12px' }}
           onClick={(e) => { e.stopPropagation(); saveWord(word.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') }}>
-          {saved ? '★ Đã lưu' : '☆ Lưu'}
+          <Icon name="star" size={16} /> {saved ? 'Đã lưu' : 'Lưu'}
         </button>
       </div>
       <div className="word-hanzi cn">{word.hanzi}</div>

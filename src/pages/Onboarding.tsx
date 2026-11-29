@@ -34,7 +34,7 @@ export function Onboarding() {
             <button key={min} className="btn btn-ghost" onClick={() => { dailyGoal(min); toast(`Mục tiêu ${min} phút/ngày`); navigate('/') }}>{min} phút</button>
           ))}
         </div>
-        <div className="muted">Đang ôn {state.level ? `HSK ${state.level}` : 'HSK 1'} · dữ liệu lưu offline.</div>
+        <div className="muted">Đang ôn {state.level ? hskLabel(state.level) : 'HSK 1'} · dữ liệu lưu offline.</div>
       </>}
     </div>
   )

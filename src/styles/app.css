@@ -86,3 +86,7 @@ a.stroke-step:hover { background: var(--surface-soft) }
 .tool strong { font-size: var(--text-base) }
 .tool small { color: var(--text-muted); font-size: var(--text-xs) }
 @media (min-width: 700px) { .tool-grid { grid-template-columns: repeat(3, minmax(0,1fr)) } }
+@media (min-width: 700px) { .cert-stats { grid-template-columns: repeat(4, minmax(0,1fr)) } }
+.cert-word { align-items: center }
+.cert-word > div:first-child { overflow-wrap: anywhere }
+.cert-word small { display: block }

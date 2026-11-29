@@ -3,14 +3,24 @@ import { allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { hskLabel } from '../types'
 
+function uniqueMeanings(pool: string[], answer: string, offset: number, count: number): string[] {
+  const picked: string[] = []
+  for (let k = 0; k < pool.length && picked.length < count; k++) {
+    const item = pool[(offset + k) % pool.length]
+    if (item !== answer && !picked.includes(item)) picked.push(item)
+  }
+  return picked
+}
+
 export function Exam() {
   const { state, toast } = useLearner()
   const level = state.level ?? 1
   const questions = useMemo(() => {
     const pool = words.filter((w) => w.hsk === level)
+    const meanings = [...new Set(pool.map((w) => w.meaning))]
     return Array.from({ length: 10 }, (_, i) => {
       const w = pool[i * 17 % pool.length]
-      const others = pool.filter((x) => x.id !== w.id).slice((i * 11) % 20, (i * 11) % 20 + 3).map((x) => x.meaning)
+      const others = uniqueMeanings(meanings, w.meaning, i * 11, 3)
       return { word: w, options: [w.meaning, ...others].sort() }
     })
   }, [level])

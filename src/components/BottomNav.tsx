@@ -1,27 +1,32 @@
-import { NavLink } from 'react-router-dom'
+import { NavLink, useLocation } from 'react-router-dom'
+import { Icon, type IconName } from './Icons'
 
-export const navItems = [
-  { to: '/', label: 'Học', icon: '◇' },
-  { to: '/certificates', label: 'Chứng chỉ', icon: '◈' },
-  { to: '/review', label: 'Ôn', icon: '↻' },
-  { to: '/write', label: 'Viết', icon: '✎' },
-  { to: '/listen', label: 'Nghe', icon: '♪' },
-  { to: '/speak', label: 'Nói', icon: '◉' },
-  { to: '/read', label: 'Đọc', icon: '▤' },
-  { to: '/dictionary', label: 'Tra từ', icon: '⌕' },
-  { to: '/progress', label: 'Tiến độ', icon: '▥' },
-  { to: '/exam', label: 'Thi thử', icon: '✓' },
-  { to: '/profile', label: 'Tôi', icon: '☺' }
+export const navItems: { to: string; label: string; icon: IconName }[] = [
+  { to: '/', label: 'Học', icon: 'home' },
+  { to: '/certificates', label: 'Chứng chỉ', icon: 'certificate' },
+  { to: '/review', label: 'Ôn', icon: 'review' },
+  { to: '/write', label: 'Viết', icon: 'write' },
+  { to: '/listen', label: 'Nghe', icon: 'listen' },
+  { to: '/speak', label: 'Nói', icon: 'speak' },
+  { to: '/read', label: 'Đọc', icon: 'read' },
+  { to: '/dictionary', label: 'Tra từ', icon: 'dictionary' },
+  { to: '/progress', label: 'Tiến độ', icon: 'progress' },
+  { to: '/exam', label: 'Thi thử', icon: 'exam' },
+  { to: '/profile', label: 'Tôi', icon: 'profile' }
 ]
 
 const primary = navItems.filter((i) => ['/', '/certificates', '/review', '/write', '/profile'].includes(i.to))
 
+const learningRoutes = ['/read', '/exam', '/lesson']
+
 export function BottomNav() {
+  const { pathname } = useLocation()
   return (
     <nav className="nav" aria-label="Điều hướng chính">
       {primary.map((item) => (
-        <NavLink key={item.to} to={item.to} end={item.to === '/'} className={({ isActive }) => isActive ? 'active' : ''}>
-          <span aria-hidden="true">{item.icon}</span><br />{item.label}
+        <NavLink key={item.to} to={item.to} end={item.to === '/'}
+          className={({ isActive }) => isActive || (item.to === '/' && learningRoutes.some((r) => pathname.startsWith(r))) ? 'active' : ''}>
+          <Icon name={item.icon} size={21} aria-hidden="true" /><br />{item.label}
         </NavLink>
       ))}
     </nav>
@@ -34,7 +39,7 @@ export function SideNav() {
       <div className="brand">Hành trình HSK</div>
       {navItems.map((item) => (
         <NavLink key={item.to} to={item.to} end={item.to === '/'} className={({ isActive }) => isActive ? 'active' : ''}>
-          <span aria-hidden="true">{item.icon}</span>{item.label}
+          <Icon name={item.icon} size={19} aria-hidden="true" />{item.label}
         </NavLink>
       ))}
     </nav>

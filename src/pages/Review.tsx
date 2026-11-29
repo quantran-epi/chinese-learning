@@ -1,7 +1,9 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { WordCard } from '../components/WordCard'
+import { hskLabel, type HskLevel } from '../types'
 
 const ratings = [
   { key: 'again' as const, label: 'Lại', hint: '1 ngày' },
@@ -12,10 +14,19 @@ const ratings = [
 
 export function Review() {
   const { state, rate, toast } = useLearner()
-  const dueWords = words.filter((w) => !state.srs[w.id] || state.srs[w.id].due <= Date.now())
+  const [params] = useSearchParams()
+  const rawLevel = Number(params.get('level'))
+  const scopedLevel = Number.isInteger(rawLevel) && rawLevel >= 1 && rawLevel <= 7 ? rawLevel as HskLevel : null
+  const pool = scopedLevel ? words.filter((w) => w.hsk === scopedLevel) : words
+  const dueWords = pool.filter((w) => !state.srs[w.id] || state.srs[w.id].due <= Date.now())
   const [queue, setQueue] = useState<string[]>(() => dueWords.map((w) => w.id))
   const [graded, setGraded] = useState(0)
   const [flip, setFlip] = useState(false)
+  useEffect(() => {
+    setQueue(dueWords.map((w) => w.id))
+    setGraded(0)
+    setFlip(false)
+  }, [scopedLevel])
   const activeId = queue[graded]
   const word = words.find((w) => w.id === activeId)
   const total = queue.length || dueWords.length
@@ -36,7 +47,7 @@ export function Review() {
 
   return (
     <div className="app stack">
-      <header><div className="muted">Ôn tập</div><div className="h1">{total} từ trong phiên này</div></header>
+      <header><div className="muted">Ôn tập{scopedLevel ? ` · ${hskLabel(scopedLevel)}` : ''}</div><div className="h1">{total} từ trong phiên này</div></header>
       <div className="progress"><i style={{ width: `${total ? Math.min(100, (graded / total) * 100) : 0}%` }} /></div>
       {word ? <WordCard word={word} showAnswer={flip} onFlip={() => setFlip(!flip)} /> : (
         <div className="card-soft stack">
