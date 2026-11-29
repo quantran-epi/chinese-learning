@@ -182,7 +182,10 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
     if (!slice.length) continue
     const vocabExercises: Exercise[] = slice.slice(0, 5).map((w, i) => {
       const others = pickDistinct(distractors, [w.meaning], lessonNo * 7 + i * 13, 2)
-      if (i % 3 === 0) return { id: `g${level}-${lessonNo}-${i}`, type: 'choice', prompt: `「${w.hanzi}」nghĩa là gì?`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
+      if (i % 3 === 0) {
+        const ambiguous = slice.filter((x) => x.hanzi === w.hanzi).length > 1
+        return { id: `g${level}-${lessonNo}-${i}`, type: 'choice', prompt: `「${w.hanzi}」${ambiguous ? ` (${w.pinyin})` : ''} nghĩa là gì?`, wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
+      }
       if (i % 3 === 1) return { id: `g${level}-${lessonNo}-${i}`, type: 'pinyin', prompt: `Chọn pinyin đúng cho ${w.hanzi}`, wordId: w.id, options: [w.pinyin, ...pickDistinct(pinyins, [w.pinyin], i * 3, 2).filter((p) => normalizePinyin(p) !== normalizePinyin(w.pinyin))], answer: w.pinyin }
       return { id: `g${level}-${lessonNo}-${i}`, type: 'listen', prompt: 'Nghe và chọn nghĩa đúng cho từ bạn nghe được', wordId: w.id, options: [w.meaning, ...others], answer: w.meaning }
     })

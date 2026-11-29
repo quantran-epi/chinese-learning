@@ -43,11 +43,12 @@ export function Lesson() {
     else if (!word) practice(exercise!.id, correct)
     if (index + 1 < lesson!.exercises.length) { setIndex(index + 1); setPicked(null); return }
     finishLesson(lesson!.id)
-    toast(`Hoàn thành ${lesson!.title}! +20 điểm`)
+    toast(`Hoàn thành ${lesson!.title}!${wasDone ? '' : ' +20 điểm'}`)
     navigate(`/lesson/${lesson!.id}`)
   }
 
   const correct = picked === exercise.answer
+  const wasDone = state.completedLessons.includes(lesson?.id ?? '')
   return (
     <div className="app stack">
       <div className="row" style={{ justifyContent: 'space-between' }}>

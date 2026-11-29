@@ -7,7 +7,9 @@ function uniqueMeanings(pool: string[], answer: string, offset: number, count: n
   const picked: string[] = []
   for (let k = 0; k < pool.length && picked.length < count; k++) {
     const item = pool[(offset + k) % pool.length]
-    if (item !== answer && !picked.includes(item)) picked.push(item)
+    const a = item.toLowerCase(); const b = answer.toLowerCase()
+    const overlap = a === b || a.includes(b) || b.includes(a) || picked.some((p) => p.toLowerCase().includes(a) || a.includes(p.toLowerCase()))
+    if (!overlap) picked.push(item)
   }
   return picked
 }
