@@ -98,7 +98,7 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
   const viPath = `data/generated/vi-${level}.json`
   const vi: Record<string, string> = existsSync(viPath) ? JSON.parse(readFileSync(viPath, 'utf8')) : {}
   const meaningOf = (item: { h: string; p: string; m: string }) =>
-    stripPos(wordFixes[`${item.h}|${item.p}`] ?? vi[item.h] ?? viExtra[`${item.h}|${item.p}`] ?? item.m)
+    stripPos(wordFixes[`${item.h}|${item.p}`] ?? vi[item.h] ?? viExtra[`${item.h}|${item.p}`] ?? item.m).trim()
   for (const [i, item] of (raw[String(level)] ?? []).entries()) {
     if (curatedKeys.has(`${item.h}|${normalizeKey(item.p)}`)) continue
     const key = `${item.h}|${item.p}`
@@ -200,11 +200,11 @@ for (const level of [1, 2, 3, 4, 5, 6, 7]) {
         id: `gg${level}-${lessonNo}-${j}-p`, type: 'grammar', grammarId: g.id,
         prompt: `Chọn nghĩa đúng của mẫu 「${g.pattern}」`,
         options: [g.explanation, ...pickDistinct(grammarExplanations, [g.explanation], lessonNo * 3 + j * 5, 2)].sort(),
-        answer: g.explanation, explanation: g.explanation
+        answer: g.explanation
       })
       if (!items.length) items.push({
         id: `gg${level}-${lessonNo}-${j}-e`, type: 'grammar', grammarId: g.id,
-        prompt: `Chọn giải thích đúng cho điểm ngữ pháp số ${grammar.indexOf(g) + 1} trong cấp này`,
+        prompt: `Chọn giải thích đúng cho 「${g.title}」`,
         options: [g.explanation, ...pickDistinct(grammarExplanations, [g.explanation], lessonNo * 3 + j * 5, 2)].sort(),
         answer: g.explanation
       })
