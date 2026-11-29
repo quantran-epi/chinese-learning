@@ -40,14 +40,14 @@ export function Lesson() {
     if (index + 1 < lesson!.exercises.length) { setIndex(index + 1); setPicked(null); return }
     finishLesson(lesson!.id)
     toast(`Hoàn thành ${lesson!.title}! +20 điểm`)
-    navigate('/')
+    navigate(`/lesson/${lesson!.id}`)
   }
 
   const correct = picked === exercise.answer
   return (
     <div className="app stack">
       <div className="row" style={{ justifyContent: 'space-between' }}>
-        <button className="btn btn-ghost" onClick={() => navigate('/')} aria-label="Thoát bài học">✕</button>
+        <button className="btn btn-ghost" onClick={() => navigate(`/lesson/${id}`)} aria-label="Thoát bài học">✕</button>
         <div className="progress" style={{ flex: 1 }}><i style={{ width: `${(index / lesson.exercises.length) * 100}%` }} /></div>
         <span className="muted">{index + 1}/{lesson.exercises.length}</span>
       </div>

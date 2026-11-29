@@ -20,6 +20,7 @@ const Speak = lazy(() => import('./pages/Speak').then((m) => ({ default: m.Speak
 const Dictionary = lazy(() => import('./pages/Dictionary').then((m) => ({ default: m.Dictionary })))
 const Progress = lazy(() => import('./pages/Progress').then((m) => ({ default: m.Progress })))
 const Exam = lazy(() => import('./pages/Exam').then((m) => ({ default: m.Exam })))
+const LessonIntro = lazy(() => import('./pages/LessonIntro').then((m) => ({ default: m.LessonIntro })))
 
 registerSW({ immediate: true })
 
@@ -32,7 +33,8 @@ function App() {
         <Suspense fallback={<div className="app"><div className="card">Đang mở trang…</div></div>}>
           <Routes>
             <Route path="/start" element={<Onboarding />} />
-            <Route path="/lesson/:id" element={<Lesson />} />
+            <Route path="/lesson/:id" element={<LessonIntro />} />
+            <Route path="/lesson/:id/practice" element={<Lesson />} />
             <Route path="/" element={<><Home /><BottomNav /></>} />
             <Route path="/certificates" element={<><Certificates /><BottomNav /></>} />
             <Route path="/review" element={<><Review /><BottomNav /></>} />

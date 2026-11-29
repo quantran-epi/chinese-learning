@@ -1,35 +1,108 @@
+import { useEffect, useRef, useState } from 'react'
 import { hskLabel } from '../types'
-import { useState } from 'react'
 import { allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
 import { SpeedPicker, speedRates } from '../components/SpeedPicker'
 
 const sample = words.filter((w) => w.hsk <= 2).slice(10, 22)
-type Recognition = { lang: string; interimResults: boolean; onresult: (e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void; onend: () => void; onerror: () => void; start: () => void }
+interface Recognition {
+  lang: string
+  continuous: boolean
+  interimResults: boolean
+  onresult: (e: { resultIndex: number; results: ArrayLike<ArrayLike<{ transcript: string }> & { isFinal: boolean }> }) => void
+  onend: () => void
+  onerror: (e: { error: string }) => void
+  start: () => void
+  stop: () => void
+}
 
-function strip(s: string) { return s.toLowerCase().replace(/[\s.,!?。！？]/g, '') }
+function normalize(s: string) {
+  return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9一-鿿]/g, '')
+}
+function matches(heard: string, expected: string) {
+  const spoken = normalize(heard)
+  return spoken === normalize(expected) || spoken.endsWith(normalize(expected))
+}
 
 export function Speak() {
   const { state, rate, toast } = useLearner()
   const [index, setIndex] = useState(0)
   const [heard, setHeard] = useState('')
   const [active, setActive] = useState(false)
+  const recRef = useRef<Recognition | null>(null)
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null)
   const word = sample[index % sample.length]
 
-  function listen() {
-    const Speech = (window as unknown as { SpeechRecognition?: new () => Recognition; webkitSpeechRecognition?: new () => Recognition }).SpeechRecognition
-      ?? (window as unknown as { webkitSpeechRecognition?: new () => Recognition }).webkitSpeechRecognition
-    if (!Speech) { toast('Trình duyệt không hỗ trợ nhận giọng nói. Thử Chrome trên điện thoại.'); return }
-    const rec = new Speech()
-    rec.lang = 'zh-CN'; rec.interimResults = false
-    rec.onresult = (e) => { setHeard(e.results[0][0].transcript); setActive(false) }
-    rec.onend = () => setActive(false)
-    rec.onerror = () => { setActive(false); toast('Không nghe rõ. Thử lại ở nơi yên tĩnh.') }
-    rec.start(); setActive(true); setHeard('')
+  function finish() {
+    if (timer.current) { clearTimeout(timer.current); timer.current = null }
+    recRef.current = null
+    setActive(false)
   }
 
-  const match = heard && strip(heard) === strip(word.hanzi)
+  function stop() {
+    if (timer.current) { clearTimeout(timer.current); timer.current = null }
+    try { recRef.current?.stop() } catch { /* already stopped */ }
+    finish()
+  }
+
+  useEffect(() => () => {
+    if (timer.current) clearTimeout(timer.current)
+    try { recRef.current?.stop() } catch { /* already stopped */ }
+  }, [])
+
+  function listen() {
+    if (active) { stop(); return }
+    const Constructor = (window as unknown as { SpeechRecognition?: new () => Recognition; webkitSpeechRecognition?: new () => Recognition }).SpeechRecognition
+      ?? (window as unknown as { webkitSpeechRecognition?: new () => Recognition }).webkitSpeechRecognition
+    if (!Constructor) { toast('Trình duyệt không hỗ trợ nhận giọng nói. Thử Chrome trên điện thoại.'); return }
+
+    const rec = new Constructor()
+    rec.lang = 'zh-CN'
+    rec.continuous = false
+    rec.interimResults = true
+    recRef.current = rec
+    let finalText = ''
+    let heardAnything = false
+
+    rec.onresult = (e) => {
+      let interim = ''
+      for (let i = e.resultIndex; i < e.results.length; i++) {
+        const result = e.results[i]
+        heardAnything = true
+        if (result.isFinal) finalText += result[0].transcript
+        else interim += result[0].transcript
+      }
+      if (finalText) { setHeard(finalText.trim()); finish() }
+      else if (interim) setHeard(interim.trim())
+    }
+    rec.onend = () => {
+      const noResult = !heardAnything
+      finish()
+      if (noResult) toast('Không nghe thấy gì. Nhấn "Nói nào" rồi nói gần micro hơn.')
+    }
+    rec.onerror = (e) => {
+      const message = e.error === 'not-allowed' || e.error === 'service-not-allowed'
+        ? 'Cần cấp quyền micro cho trình duyệt.'
+        : e.error === 'no-speech'
+          ? 'Không nghe thấy gì. Thử lại ở nơi yên tĩnh.'
+          : 'Không nhận được giọng nói. Thử lại.'
+      finish()
+      toast(message)
+    }
+
+    setActive(true)
+    setHeard('')
+    try {
+      rec.start()
+      timer.current = setTimeout(() => { if (recRef.current === rec) { stop(); toast('Nghe quá lâu. Nhấn "Nói nào" rồi thử lại.') } }, 8000)
+    } catch {
+      finish()
+      toast('Không bật được micro. Kiểm tra quyền truy cập.')
+    }
+  }
+
+  const match = !active && heard && matches(heard, word.hanzi)
 
   return (
     <div className="app stack">
@@ -40,11 +113,11 @@ export function Speak() {
         <div className="word-pinyin">{word.pinyin}</div>
         <div>{word.meaning}</div>
         <SpeedPicker />
-        <button className="btn" onClick={listen} disabled={active}>{active ? 'Đang nghe…' : '🎤 Nói nào'}</button>
+        <button className="btn" onClick={listen}>{active ? 'Đang nghe… nhấn để dừng' : '🎤 Nói nào'}</button>
         {heard && <div className="card-soft">
-          <div className="muted">Mình nghe được</div>
+          <div className="muted">{active ? 'Nghe được…' : 'Mình nghe được'}</div>
           <div className="cn">{heard}</div>
-          <div className={match ? 'word-pinyin' : 'muted'}>{match ? 'Khớp rồi! Giỏi lắm.' : 'Chưa khớp. Nghe mẫu rồi thử lại.'}</div>
+          {!active && <div className={match ? 'word-pinyin' : 'muted'}>{match ? 'Khớp rồi! Giỏi lắm.' : 'Chưa khớp. Nghe mẫu rồi thử lại.'}</div>}
         </div>}
         <div className="row">
           <button className="btn btn-ghost" onClick={() => { if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }; if (!speak(word.hanzi, speedRates[state.settings.speechRate])) toast('Thiết bị không hỗ trợ phát âm') }}>Nghe mẫu</button>

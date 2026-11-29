@@ -18,7 +18,7 @@ npm run preview
 
 ## Tính năng
 
-- **Học:** 72 bài theo tuần, HSK1-9 (HSK7-9 gộp theo nguồn); mỗi bài có phần ngữ pháp chi tiết và bài tập ngữ pháp riêng. Các dạng câu: nghĩa, pinyin, dịch, sắp xếp, nghe, ngữ pháp.
+- **Học:** 72 bài theo tuần, HSK1-9 (HSK7-9 gộp theo nguồn). Mỗi bài mở trang tổng quan: số từ, dạng câu, ngữ pháp, danh sách từ vựng có nút nghe, hướng dẫn cách học; bấm "Bắt đầu làm bài" mới vào phần thi. Các dạng câu: nghĩa, pinyin, dịch, sắp xếp, nghe, ngữ pháp.
 - **Ôn tập:** SRS SM-2 rút gọn, Again/Hard/Good/Easy, hàng đợi ổn định theo phiên, lưu IndexedDB.
 - **Viết chữ:** Hanzi Writer dạy từng nét theo thứ tự. Xem nét, xem cả chữ, tự viết từng nét, chấm ngay, gợi ý sau 2 lần sai. Mở trực tiếp từ danh sách từ vựng của từng chứng chỉ (chọn từng chữ trong từ nhiều chữ); dữ liệu nét tải theo yêu cầu và cache offline.
 - **Nghe:** phát âm zh-CN, chọn tốc độ chậm/bình thường/nhanh, transcript toggle, chọn nghĩa. **Nói:** SpeechRecognition, so sánh câu nói với mẫu, chỉ gợi ý, không chặn tiến trình.

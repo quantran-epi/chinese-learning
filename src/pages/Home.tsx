@@ -29,7 +29,7 @@ export function Home() {
           <div><div className="muted">Bài tiếp theo</div><div className="h2">{next.title}</div><div className="muted">{hskLabel(next.hsk)} · {next.exercises.length} câu · ~5 phút</div></div>
           <span className="chip">{hskLabel(next.hsk)}</span>
         </div>
-        <Link className="btn btn-block" to={`/lesson/${next.id}`}>Học bài này</Link>
+        <Link className="btn btn-block" to={`/lesson/${next.id}`}>Xem bài này</Link>
       </section>
       <div className="tool-grid">
         {([
