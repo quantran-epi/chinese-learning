@@ -50,17 +50,21 @@ export function Read() {
             })}
           </div>
           {picked && (() => {
-            const word = words.find((w) => w.hanzi === picked)
-            const saved = !!word && state.savedWords.includes(word.id)
+            const matches = words.filter((w) => w.hanzi === picked)
+            if (!matches.length) return <div className="card-soft"><strong>Dấu câu</strong></div>
             return (
-              <div className="card-soft">
-                {word ? <><strong className="cn">{word.hanzi}</strong> · {word.pinyin} · {word.meaning}</> : <strong>Dấu câu</strong>}
-                {showPinyin && word && <div className="muted">{word.examplePinyin ?? word.pinyin}</div>}
-                <button className="btn btn-ghost" style={{ marginLeft: 8, minHeight: 32 }} disabled={!word}
-                  onClick={() => { if (word) { saveWord(word.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') } }}>
-                  <Icon name="star" size={15} /> {saved ? 'Đã lưu' : 'Lưu'}
-                </button>
-                {word && <button className="btn btn-ghost" style={{ minHeight: 32 }} onClick={() => play(word.hanzi)}>Nghe</button>}
+              <div className="card-soft stack">
+                {matches.map((w) => {
+                  const saved = state.savedWords.includes(w.id)
+                  return <div key={w.id}>
+                    <strong className="cn">{w.hanzi}</strong> · {w.pinyin} · {w.meaning}
+                    {showPinyin && <div className="muted">{w.examplePinyin ?? w.pinyin}</div>}
+                    <button className="btn btn-ghost" style={{ minHeight: 32 }} onClick={() => { saveWord(w.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') }}>
+                      <Icon name="star" size={15} /> {saved ? 'Đã lưu' : 'Lưu'}
+                    </button>
+                    <button className="btn btn-ghost" style={{ marginLeft: 8, minHeight: 32 }} onClick={() => play(w.hanzi)}>Nghe</button>
+                  </div>
+                })}
               </div>
             )
           })()}

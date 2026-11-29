@@ -6,10 +6,11 @@ import { speak as say } from '../engine/speech'
 import { SpeedPicker, speedRates } from '../components/SpeedPicker'
 import { Icon } from '../components/Icons'
 
-const sample = words.filter((w) => w.hsk <= 2).slice(0, 12)
-
 export function Listen() {
   const { state, setting, rate, toast } = useLearner()
+  const level = state.level ?? 1
+  const pool = words.filter((w) => w.hsk === level)
+  const sample = pool.length ? pool.slice(0, 12) : words.filter((w) => w.hsk <= 2).slice(0, 12)
   const [index, setIndex] = useState(0)
   const [show, setShow] = useState(false)
   const [picked, setPicked] = useState<string | null>(null)

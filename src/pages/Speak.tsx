@@ -5,7 +5,6 @@ import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
 import { SpeedPicker, speedRates } from '../components/SpeedPicker'
 
-const sample = words.filter((w) => w.hsk <= 2).slice(10, 22)
 interface Recognition {
   lang: string
   continuous: boolean
@@ -26,6 +25,9 @@ function matches(heard: string, expected: string) {
 
 export function Speak() {
   const { state, rate, toast } = useLearner()
+  const level = state.level ?? 1
+  const pool = words.filter((w) => w.hsk === level)
+  const sample = (pool.length ? pool : words.filter((w) => w.hsk <= 2)).slice(10, 22)
   const [index, setIndex] = useState(0)
   const [heard, setHeard] = useState<{ id: string; text: string } | null>(null)
   const [active, setActive] = useState(false)
@@ -128,7 +130,7 @@ export function Speak() {
         </div>}
         <div className="row">
           <button className="btn btn-ghost" onClick={() => { if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }; if (!speak(word.hanzi, speedRates[state.settings.speechRate])) toast('Thiết bị không hỗ trợ phát âm') }}>Nghe mẫu</button>
-          <button className="btn" onClick={() => { if (match) rate(word.id, 'good'); setHeard(null); setIndex((index + 1) % sample.length) }}>Từ tiếp</button>
+          <button className="btn" onClick={() => { if (active) stop(); if (match) rate(word.id, 'good'); setHeard(null); setIndex((index + 1) % sample.length) }}>Từ tiếp</button>
         </div>
         <div className="muted">Chấm điểm chỉ để gợi ý, không chặn tiến trình học.</div>
       </section>

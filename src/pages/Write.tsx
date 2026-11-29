@@ -62,11 +62,27 @@ export function Write() {
   function practice() {
     const w = writer.current
     if (!w) return
+    // Rebuilt instance: watching a stroke leaves drawn strokes behind; reset so quiz starts on a clean board.
+    w.cancelQuiz()
+    const node = target.current
+    if (!node) return
+    node.innerHTML = ''
+    const fresh = HanziWriter.create(node, item.char, {
+      width: 300, height: 300, padding: 12,
+      showOutline: state.settings.handwritingHints, showCharacter: false,
+      ...writerColors(),
+      charDataLoader: (char, done, err) => {
+        const data = charData[char]
+        if (data) done(data)
+        else err?.(new Error(`Không có dữ liệu nét cho ${char}`))
+      }
+    })
+    writer.current = fresh
     setMode('practice')
     setFeedback(`Viết nét ${stroke + 1}: ${item.strokes[stroke].hint}`)
-    w.hideCharacter({ duration: 0 })
-    w.showOutline({ duration: 0 })
-    w.quiz({
+    fresh.hideCharacter({ duration: 0 })
+    fresh.showOutline({ duration: 0 })
+    fresh.quiz({
       quizStartStrokeNum: stroke,
       leniency: 1,
       showHintAfterMisses: state.settings.handwritingHints ? 2 : 999,

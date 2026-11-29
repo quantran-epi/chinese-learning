@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import HanziWriter from 'hanzi-writer'
+import HanziWriter, { type CharacterJson } from 'hanzi-writer'
 import { loadHanziData } from '../engine/hanziData'
 import { writerColors } from '../engine/theme'
 import { useLearner } from '../state/LearnerContext'
@@ -13,6 +13,7 @@ export function HanziPractice({ char, pinyin, meaning }: { char: string; pinyin?
   const nextStroke = () => Math.min(stroke, Math.max(0, total.current - 1))
   const target = useRef<HTMLDivElement>(null)
   const writer = useRef<HanziWriter | null>(null)
+  const charData = useRef<CharacterJson | null>(null)
 
   useEffect(() => {
     const node = target.current
@@ -23,6 +24,7 @@ export function HanziPractice({ char, pinyin, meaning }: { char: string; pinyin?
     setStroke(0)
     void loadHanziData(char).then((data) => {
       if (cancelled) return
+      charData.current = data
       total.current = data.strokes?.length ?? 0
       const w = HanziWriter.create(node, char, {
         width: 300, height: 300, padding: 12,
@@ -64,9 +66,20 @@ export function HanziPractice({ char, pinyin, meaning }: { char: string; pinyin?
     if (!w) return
     const start = nextStroke()
     setFeedback(`Viết nét ${start + 1}/${total.current}. Chạm hoặc kéo trên bảng để viết.`)
-    w.hideCharacter({ duration: 0 })
-    w.showOutline({ duration: 0 })
-    w.quiz({
+    w.cancelQuiz()
+    const node = target.current
+    if (!node) return
+    node.innerHTML = ''
+    const fresh = HanziWriter.create(node, char, {
+      width: 300, height: 300, padding: 12,
+      showOutline: state.settings.handwritingHints, showCharacter: false,
+      ...writerColors(),
+      charDataLoader: (_char, done, err) => { if (charData.current) done(charData.current); else err?.(new Error('No stroke data')) }
+    })
+    writer.current = fresh
+    fresh.hideCharacter({ duration: 0 })
+    fresh.showOutline({ duration: 0 })
+    fresh.quiz({
       quizStartStrokeNum: start,
       leniency: 1,
       showHintAfterMisses: state.settings.handwritingHints ? 2 : false,

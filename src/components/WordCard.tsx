@@ -7,11 +7,6 @@ import { speedRates } from './SpeedPicker'
 export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer: boolean; onFlip?: () => void }) {
   const { state, saveWord, toast } = useLearner()
   const saved = state.savedWords.includes(word.id)
-  const example = {
-    hanzi: word.example ?? word.hanzi,
-    pinyin: word.examplePinyin ?? word.pinyin,
-    meaning: word.exampleMeaning ?? word.meaning
-  }
   return (
     <div className="card stack">
       <div className="row" style={{ justifyContent: 'space-between' }}>
@@ -31,9 +26,9 @@ export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer:
             <span className="word-pinyin">{word.pinyin}</span>
             <span className="h2">{word.meaning}</span>
             {word.example && <span className="card-soft">
-              <span className="cn">{example.hanzi}</span>
-              <span className="muted">{example.pinyin}</span>
-              <span>{example.meaning}</span>
+              <span className="cn">{word.example}</span>
+              <span className="muted">{word.examplePinyin}</span>
+              <span>{word.exampleMeaning}</span>
             </span>}
           </>
         ) : <span className="muted">Chạm để xem nghĩa và pinyin</span>}

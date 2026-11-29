@@ -31,6 +31,12 @@ test('early review schedules from existing due date', () => {
   assert.equal(schedule(card, 'good', NOW + 2 * DAY).due, NOW + 35 * DAY)
 })
 
+test('overdue review schedules forward from now', () => {
+  const card = { ...newCard('w-晚', NOW - 30 * DAY), due: NOW - 20 * DAY, intervalDays: 10 }
+  assert.equal(schedule(card, 'hard', NOW).due, NOW + 10 * DAY)
+  assert.equal(schedule(card, 'good', NOW).due, NOW + 25 * DAY)
+})
+
 test('hard never shortens an established interval', () => {
   const card = { ...newCard('w-苹果', NOW), intervalDays: 12 }
   const next = schedule(card, 'hard', NOW)

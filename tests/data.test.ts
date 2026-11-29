@@ -76,3 +76,14 @@ test('Vietnamese meanings have no raw POS tags and keep basic senses', () => {
   assert.notEqual(find('不动产', 'búdòngchǎn')?.meaning, find('房地产', 'fángdìchǎn')?.meaning)
   assert.notEqual(find('星球', 'xīngqiú')?.meaning, find('行星', 'xíngxīng')?.meaning)
 })
+
+test('exercise options include distinct meanings and correct pinyin answers', () => {
+  const byId = new Map(allWords.map((w) => [w.id, w]))
+  for (const lesson of allLessons) for (const e of lesson.exercises) {
+    if (e.type === 'pinyin' && e.wordId) assert.equal(e.answer, byId.get(e.wordId)?.pinyin, `${e.id} pinyin answer`)
+    if ((e.type === 'choice' || e.type === 'listen') && e.wordId) {
+      assert.equal(e.answer.toLowerCase(), byId.get(e.wordId)?.meaning.toLowerCase(), `${e.id} meaning answer`)
+    }
+    assert.ok(e.options.filter((o) => o === e.answer).length === 1, `${e.id} answer duplicated`)
+  }
+})
