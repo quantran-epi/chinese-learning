@@ -1,0 +1,800 @@
+[
+  {
+    "id": "gx1-0",
+    "title": "Khẳng định với 是",
+    "pattern": "S + 是 + 名词/短语",
+    "explanation": "是 nối chủ ngữ với danh từ hoặc cụm danh từ. Phủ định dùng 不是, không dùng 没.",
+    "examples": [
+      {
+        "hanzi": "我是学生。",
+        "pinyin": "Wǒ shì xuésheng.",
+        "meaning": "Tôi là học sinh."
+      },
+      {
+        "hanzi": "他不是老师。",
+        "pinyin": "Tā bú shì lǎoshī.",
+        "meaning": "Anh ấy không phải giáo viên."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gx1-1",
+    "title": "Câu hỏi với 吗 và 呢",
+    "pattern": "Câu khẳng định + 吗？ / 名词 + 呢？",
+    "explanation": "吗 biến câu khẳng định thành câu hỏi có/không. 呢 dùng khi hỏi ngược lại hoặc hỏi vị trí, hoàn cảnh.",
+    "examples": [
+      {
+        "hanzi": "你去学校吗？",
+        "pinyin": "Nǐ qù xuéxiào ma?",
+        "meaning": "Bạn có đi học không?"
+      },
+      {
+        "hanzi": "我叫小明，你呢？",
+        "pinyin": "Wǒ jiào Xiǎomíng, nǐ ne?",
+        "meaning": "Tôi là Tiểu Minh, còn bạn?"
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gx1-2",
+    "title": "Sở hữu với 的",
+    "pattern": "A + 的 + B",
+    "explanation": "的 nối người sở hữu với danh từ. Với người thân hoặc quan hệ thân thiết có thể bỏ 的.",
+    "examples": [
+      {
+        "hanzi": "这是我的书。",
+        "pinyin": "Zhè shì wǒ de shū.",
+        "meaning": "Đây là sách của tôi."
+      },
+      {
+        "hanzi": "这是我妈妈。",
+        "pinyin": "Zhè shì wǒ māma.",
+        "meaning": "Đây là mẹ tôi."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gx1-3",
+    "title": "Có với 有",
+    "pattern": "S + 有 + O / 没(有) + O",
+    "explanation": "有 nói sở hữu hoặc tồn tại. Phủ định là 没 hoặc 没有; không dùng 不有.",
+    "examples": [
+      {
+        "hanzi": "我有一个朋友。",
+        "pinyin": "Wǒ yǒu yí gè péngyou.",
+        "meaning": "Tôi có một người bạn."
+      },
+      {
+        "hanzi": "我没有时间。",
+        "pinyin": "Wǒ méiyǒu shíjiān.",
+        "meaning": "Tôi không có thời gian."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gx1-4",
+    "title": "Vị trí với 在",
+    "pattern": "S + 在 + nơi chốn",
+    "explanation": "在 đứng trước nơi chốn để nói người hoặc vật ở đâu. Với hành động đang diễn ra, 在 đứng trước động từ.",
+    "examples": [
+      {
+        "hanzi": "我在学校。",
+        "pinyin": "Wǒ zài xuéxiào.",
+        "meaning": "Tôi ở trường."
+      },
+      {
+        "hanzi": "他在家学习。",
+        "pinyin": "Tā zài jiā xuéxí.",
+        "meaning": "Anh ấy học ở nhà."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gx1-5",
+    "title": "Phủ định 不 và 没",
+    "pattern": "不 + V/Adj / 没(有) + V/有",
+    "explanation": "不 phủ định thói quen, ý định hoặc tính chất. 没(有) phủ định hành động đã xảy ra hoặc sự sở hữu.",
+    "examples": [
+      {
+        "hanzi": "我不喝茶。",
+        "pinyin": "Wǒ bù hē chá.",
+        "meaning": "Tôi không uống trà."
+      },
+      {
+        "hanzi": "我没去学校。",
+        "pinyin": "Wǒ méi qù xuéxiào.",
+        "meaning": "Tôi đã không đi học."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gx2-0",
+    "title": "Hoàn thành với 了",
+    "pattern": "V + 了 + O",
+    "explanation": "了 ngay sau động từ báo hành động đã xong. Nếu có tân ngữ, 了 thường đứng giữa động từ và tân ngữ.",
+    "examples": [
+      {
+        "hanzi": "我买了一本书。",
+        "pinyin": "Wǒ mǎi le yì běn shū.",
+        "meaning": "Tôi đã mua một quyển sách."
+      },
+      {
+        "hanzi": "他吃了饭就去。",
+        "pinyin": "Tā chī le fàn jiù qù.",
+        "meaning": "Anh ấy ăn xong rồi đi."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gx2-1",
+    "title": "Kinh nghiệm với 过",
+    "pattern": "V + 过 + O",
+    "explanation": "过 sau động từ nói từng có trải nghiệm, không nhấn mạnh thời điểm cụ thể. Phủ định: 没(有) + V + 过.",
+    "examples": [
+      {
+        "hanzi": "我去过北京。",
+        "pinyin": "Wǒ qù guo Běijīng.",
+        "meaning": "Tôi đã từng đi Bắc Kinh."
+      },
+      {
+        "hanzi": "我没看过这个电影。",
+        "pinyin": "Wǒ méi kàn guo zhège diànyǐng.",
+        "meaning": "Tôi chưa từng xem phim này."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gx2-2",
+    "title": "Đang diễn ra với 正在",
+    "pattern": "S + 正在/在 + V",
+    "explanation": "正在 hoặc 在 đứng trước động từ để nói hành động đang xảy ra. 正在 nhấn mạnh thời điểm nói hơn.",
+    "examples": [
+      {
+        "hanzi": "我正在学习中文。",
+        "pinyin": "Wǒ zhèngzài xuéxí Zhōngwén.",
+        "meaning": "Tôi đang học tiếng Trung."
+      },
+      {
+        "hanzi": "他们在外面玩。",
+        "pinyin": "Tāmen zài wàimiàn wán.",
+        "meaning": "Họ đang chơi ở ngoài."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gx2-3",
+    "title": "So sánh với 比",
+    "pattern": "A + 比 + B + Adj",
+    "explanation": "比 đưa đối tượng bị so sánh. Không dùng 很 sau tính từ trong câu 比.",
+    "examples": [
+      {
+        "hanzi": "今天比昨天冷。",
+        "pinyin": "Jīntiān bǐ zuótiān lěng.",
+        "meaning": "Hôm nay lạnh hơn hôm qua."
+      },
+      {
+        "hanzi": "他比我忙。",
+        "pinyin": "Tā bǐ wǒ máng.",
+        "meaning": "Anh ấy bận hơn tôi."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gx2-4",
+    "title": "Nguyên nhân với 因为",
+    "pattern": "因为 + lí do，所以 + kết quả",
+    "explanation": "因为 mở vế nguyên nhân; 所以 mở vế kết quả. Có thể bỏ 所以 nếu kết quả đã rõ từ ngữ cảnh.",
+    "examples": [
+      {
+        "hanzi": "因为下雨，所以我没去。",
+        "pinyin": "Yīnwèi xiàyǔ, suǒyǐ wǒ méi qù.",
+        "meaning": "Vì mưa nên tôi không đi."
+      },
+      {
+        "hanzi": "我很高兴，因为你来了。",
+        "pinyin": "Wǒ hěn gāoxìng, yīnwèi nǐ lái le.",
+        "meaning": "Tôi rất vui vì bạn đã đến."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gx2-5",
+    "title": "Năng lực với 会 và 能",
+    "pattern": "会/能/可以 + V",
+    "explanation": "会 là kỹ năng học được; 能 là khả năng hoặc điều kiện; 可以 là được phép hoặc có thể.",
+    "examples": [
+      {
+        "hanzi": "我会说中文。",
+        "pinyin": "Wǒ huì shuō Zhōngwén.",
+        "meaning": "Tôi biết nói tiếng Trung."
+      },
+      {
+        "hanzi": "我今天不能去。",
+        "pinyin": "Wǒ jīntiān bù néng qù.",
+        "meaning": "Hôm nay tôi không thể đi."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gx3-0",
+    "title": "Câu 把",
+    "pattern": "S + 把 + O + V + kết quả",
+    "explanation": "把 đưa tân ngữ lên trước động từ, nhấn mạnh kết quả hoặc sự thay đổi của vật. Động từ thường đi kèm 了, 好, 完 hoặc hướng.",
+    "examples": [
+      {
+        "hanzi": "我把门打开了。",
+        "pinyin": "Wǒ bǎ mén dǎkāi le.",
+        "meaning": "Tôi đã mở cửa."
+      },
+      {
+        "hanzi": "请把书放在桌上。",
+        "pinyin": "Qǐng bǎ shū fàng zài zhuōshang.",
+        "meaning": "Xin đặt sách lên bàn."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gx3-1",
+    "title": "Câu bị động với 被",
+    "pattern": "O + 被 + S + V",
+    "explanation": "被 đưa đối tượng chịu tác động lên làm chủ ngữ; có thể bỏ người gây tác động nếu không quan trọng.",
+    "examples": [
+      {
+        "hanzi": "门被风吹开了。",
+        "pinyin": "Mén bèi fēng chuī kāi le.",
+        "meaning": "Cửa bị gió thổi mở."
+      },
+      {
+        "hanzi": "我的钱包被人拿走了。",
+        "pinyin": "Wǒ de qiánbāo bèi rén ná zǒu le.",
+        "meaning": "Ví của tôi bị người ta lấy mất."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gx3-2",
+    "title": "Hai tân ngữ với 给",
+    "pattern": "S + 给 + người nhận + O；S + V + 给 + người nhận",
+    "explanation": "给 nêu người nhận hoặc người được lợi. Có thể dùng câu 把 để nhấn mạnh vật được đưa.",
+    "examples": [
+      {
+        "hanzi": "我给他一本书。",
+        "pinyin": "Wǒ gěi tā yì běn shū.",
+        "meaning": "Tôi tặng anh ấy một quyển sách."
+      },
+      {
+        "hanzi": "请把这封信给他。",
+        "pinyin": "Qǐng bǎ zhè fēng xìn gěi tā.",
+        "meaning": "Xin đưa bức thư này cho anh ấy."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gx3-3",
+    "title": "Cùng tham gia với 跟",
+    "pattern": "S + 跟 + người +一起 + V",
+    "explanation": "跟 nêu người cùng làm hành động; 一起 nhấn mạnh sự cùng nhau.",
+    "examples": [
+      {
+        "hanzi": "我跟朋友一起去。",
+        "pinyin": "Wǒ gēn péngyou yìqǐ qù.",
+        "meaning": "Tôi đi cùng bạn."
+      },
+      {
+        "hanzi": "他跟我说中文。",
+        "pinyin": "Tā gēn wǒ shuō Zhōngwén.",
+        "meaning": "Anh ấy nói tiếng Trung với tôi."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gx3-4",
+    "title": "Từ ... đến ... với 从...到...",
+    "pattern": "从 + nơi/thời gian + 到 + nơi/thời gian",
+    "explanation": "从 nêu điểm bắt đầu, 到 nêu điểm kết thúc; đứng trước động từ hoặc làm cụm thời gian.",
+    "examples": [
+      {
+        "hanzi": "我从家到学校要走十分钟。",
+        "pinyin": "Wǒ cóng jiā dào xuéxiào yào zǒu shí fēnzhōng.",
+        "meaning": "Tôi đi từ nhà đến trường mười phút."
+      },
+      {
+        "hanzi": "商店从早上八点开到晚上九点。",
+        "pinyin": "Shāngdiàn cóng zǎoshang bā diǎn kāi dào wǎnshang jiǔ diǎn.",
+        "meaning": "Cửa hàng mở từ 8 giờ sáng đến 9 giờ tối."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gx3-5",
+    "title": "Trình tự với 先...再...",
+    "pattern": "先 + V1，再 + V2",
+    "explanation": "先 nêu hành động làm trước, 再 nêu hành động làm tiếp theo. 然后 cũng có thể thay 再 trong khẩu ngữ.",
+    "examples": [
+      {
+        "hanzi": "我先写作业，再吃饭。",
+        "pinyin": "Wǒ xiān xiě zuòyè, zài chīfàn.",
+        "meaning": "Tôi làm bài trước rồi mới ăn cơm."
+      },
+      {
+        "hanzi": "先买票，然后进去。",
+        "pinyin": "Xiān mǎi piào, ránhòu jìnqù.",
+        "meaning": "Mua vé trước rồi vào trong."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gx4-0",
+    "title": "Nhượng bộ với 虽然...但是...",
+    "pattern": "虽然 + A，但是 + B",
+    "explanation": "虽然 mở vế thừa nhận, 但是 mở vế đối lập. Thường chọn một trong hai từ thừa nhận (虽然 hoặc 尽管), không dùng cả hai trong cùng một câu.",
+    "examples": [
+      {
+        "hanzi": "虽然很累，但是我很高兴。",
+        "pinyin": "Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.",
+        "meaning": "Dù rất mệt nhưng tôi rất vui."
+      },
+      {
+        "hanzi": "虽然贵，我还是买了。",
+        "pinyin": "Suīrán guì, wǒ háishì mǎi le.",
+        "meaning": "Dù đắt tôi vẫn mua."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gx4-1",
+    "title": "Điều kiện với 如果...就...",
+    "pattern": "如果 + điều kiện，就 + kết quả",
+    "explanation": "如果 nêu giả thiết, 就 dẫn kết quả. Có thể bỏ 如果 trong khẩu ngữ nếu ngữ cảnh rõ.",
+    "examples": [
+      {
+        "hanzi": "如果有时间，我就去。",
+        "pinyin": "Rúguǒ yǒu shíjiān, wǒ jiù qù.",
+        "meaning": "Nếu có thời gian thì tôi đi."
+      },
+      {
+        "hanzi": "如果明天下雨，我们就不去了。",
+        "pinyin": "Rúguǒ míngtiān xiàyǔ, wǒmen jiù bú qù le.",
+        "meaning": "Nếu ngày mai mưa thì chúng tôi không đi."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gx4-2",
+    "title": "Tăng dần với 越...越...",
+    "pattern": "越 + V/Adj，越 + V/Adj",
+    "explanation": "Cặp 越...越... diễn tả mức độ thay đổi tỉ lệ thuận theo hành động hoặc thời gian.",
+    "examples": [
+      {
+        "hanzi": "越走越远。",
+        "pinyin": "Yuè zǒu yuè yuǎn.",
+        "meaning": "Càng đi càng xa."
+      },
+      {
+        "hanzi": "天气越来越冷。",
+        "pinyin": "Tiānqì yuè lái yuè lěng.",
+        "meaning": "Thời tiết càng lúc càng lạnh."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gx4-3",
+    "title": "Hành động đồng thời với 一边...一边...",
+    "pattern": "一边 + V1，一边 + V2",
+    "explanation": "一边...一边... nói hai hành động xảy ra cùng lúc, thường là hành động có thể kết hợp.",
+    "examples": [
+      {
+        "hanzi": "他一边吃饭一边看电视。",
+        "pinyin": "Tā yìbiān chīfàn yìbiān kàn diànshì.",
+        "meaning": "Anh ấy vừa ăn cơm vừa xem tivi."
+      },
+      {
+        "hanzi": "我一边走一边听音乐。",
+        "pinyin": "Wǒ yìbiān zǒu yìbiān tīng yīnyuè.",
+        "meaning": "Tôi vừa đi vừa nghe nhạc."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gx4-4",
+    "title": "Thêm ý với 不但...而且...",
+    "pattern": "不但 + A，而且 + B",
+    "explanation": "不但 mở ý thứ nhất, 而且 mở ý bổ sung mạnh hơn. Có thể dùng 还 thay 而且.",
+    "examples": [
+      {
+        "hanzi": "他不但是学生，而且是医生。",
+        "pinyin": "Tā búdàn shì xuésheng, érqiě shì yīshēng.",
+        "meaning": "Anh ấy không chỉ là học sinh mà còn là bác sĩ."
+      },
+      {
+        "hanzi": "这里不但便宜，而且东西好。",
+        "pinyin": "Zhèlǐ búdàn piányi, érqiě dōngxi hǎo.",
+        "meaning": "Ở đây không chỉ rẻ mà đồ còn tốt."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gx4-5",
+    "title": "Giả định nhượng bộ với 即使...也...",
+    "pattern": "即使 + giả định，也 + kết quả",
+    "explanation": "即使 nêu tình huống giả định hoặc cực đoan, 也 nói kết quả vẫn không đổi; khác với 虽然 nói sự thật.",
+    "examples": [
+      {
+        "hanzi": "即使很忙，我也来。",
+        "pinyin": "Jíshǐ hěn máng, wǒ yě lái.",
+        "meaning": "Dù rất bận tôi vẫn đến."
+      },
+      {
+        "hanzi": "即使下雨，比赛也继续。",
+        "pinyin": "Jíshǐ xiàyǔ, bǐsài yě jìxù.",
+        "meaning": "Dù mưa trận đấu vẫn tiếp tục."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gx5-0",
+    "title": "Tiền đề đã biết với 既然...就...",
+    "pattern": "既然 + tiền đề，就 + suy luận",
+    "explanation": "既然 nêu điều cả hai đã biết làm tiền đề, 就 dẫn quyết định hoặc lời khuyên; khác với 因为...所以... nhấn nguyên nhân.",
+    "examples": [
+      {
+        "hanzi": "既然你来了，就一起吃吧。",
+        "pinyin": "Jìrán nǐ lái le, jiù yìqǐ chī ba.",
+        "meaning": "Vì bạn đã đến rồi thì ăn cùng nhau nhé."
+      },
+      {
+        "hanzi": "既然不喜欢，就别买了。",
+        "pinyin": "Jìrán bù xǐhuan, jiù bié mǎi le.",
+        "meaning": "Vì đã không thích thì đừng mua."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gx5-1",
+    "title": "Bất chấp với 无论...都...",
+    "pattern": "无论 + biến đổi，都 + kết quả",
+    "explanation": "无论 nêu điều kiện bất kể nào, 都 hoặc 也 dẫn kết quả không đổi. Thay được bằng 不管 trong khẩu ngữ.",
+    "examples": [
+      {
+        "hanzi": "无论多忙，他都来。",
+        "pinyin": "Wúlùn duō máng, tā dōu lái.",
+        "meaning": "Dù bận đến đâu anh ấy vẫn đến."
+      },
+      {
+        "hanzi": "无论你去不去，我都去。",
+        "pinyin": "Wúlùn nǐ qù bú qù, wǒ dōu qù.",
+        "meaning": "Dù bạn đi hay không tôi vẫn đi."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gx5-2",
+    "title": "Ngoại trừ với 除了...以外",
+    "pattern": "除了 + A + 以外，还/都...",
+    "explanation": "除了...以外 nêu cái được loại trừ hoặc cái được thêm vào; 还 chỉ thêm, 都 chỉ toàn bộ còn lại.",
+    "examples": [
+      {
+        "hanzi": "除了茶，我还喝咖啡。",
+        "pinyin": "Chúle chá, wǒ hái hē kāfēi.",
+        "meaning": "Ngoài trà tôi còn uống cà phê."
+      },
+      {
+        "hanzi": "除了他，大家都来了。",
+        "pinyin": "Chúle tā, dàjiā dōu lái le.",
+        "meaning": "Trừ anh ấy ra, mọi người đều đến rồi."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gx5-3",
+    "title": "Kết quả với 从而",
+    "pattern": "Hành động，从而 + kết quả",
+    "explanation": "从而 nêu kết quả tự nhiên hoặc mục đích của hành động trước, thường dùng trong văn viết hoặc phát biểu trang trọng.",
+    "examples": [
+      {
+        "hanzi": "我们改进了方法，从而提高了效率。",
+        "pinyin": "Wǒmen gǎijìn le fāngfǎ, cóng'ér tígāo le xiàolǜ.",
+        "meaning": "Chúng tôi cải tiến phương pháp, từ đó nâng cao hiệu quả."
+      },
+      {
+        "hanzi": "先了解问题，从而找到答案。",
+        "pinyin": "Xiān liǎojiě wèntí, cóng'ér zhǎodào dá'àn.",
+        "meaning": "Tìm hiểu vấn đề trước, từ đó tìm ra đáp án."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gx5-4",
+    "title": "Tóm kết với 总之",
+    "pattern": "总之 + kết luận",
+    "explanation": "总之 đặt ở đầu câu để tóm tắt nhiều ý trước đó; tương tự 总而言之, trang trọng hơn.",
+    "examples": [
+      {
+        "hanzi": "总之，大家都同意。",
+        "pinyin": "Zǒngzhī, dàjiā dōu tóngyì.",
+        "meaning": "Tóm lại, mọi người đều đồng ý."
+      },
+      {
+        "hanzi": "总之，这个办法最好。",
+        "pinyin": "Zǒngzhī, zhège bànfǎ zuì hǎo.",
+        "meaning": "Nói chung cách này là tốt nhất."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gx5-5",
+    "title": "Nghe nói với 据说",
+    "pattern": "据说 + câu",
+    "explanation": "据说 đặt đầu câu để nói thông tin nghe được, người nói không khẳng định chắc chắn. Tương tự 听说.",
+    "examples": [
+      {
+        "hanzi": "据说他明天来。",
+        "pinyin": "Jùshuō tā míngtiān lái.",
+        "meaning": "Nghe nói anh ấy ngày mai đến."
+      },
+      {
+        "hanzi": "据说这家店不错。",
+        "pinyin": "Jùshuō zhè jiā diàn búcuò.",
+        "meaning": "Nghe nói quán này không tệ."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gx6-0",
+    "title": "Dù...nhưng với 尽管",
+    "pattern": "尽管 + A，但是/可是 + B",
+    "explanation": "尽管 nêu sự thật được thừa nhận, vế sau nêu kết quả trái ngược; dùng 但是/可是 ở vế sau.",
+    "examples": [
+      {
+        "hanzi": "尽管很累，他还是完成了。",
+        "pinyin": "Jǐnguǎn hěn lèi, tā háishì wánchéng le.",
+        "meaning": "Dù rất mệt anh ấy vẫn hoàn thành."
+      },
+      {
+        "hanzi": "尽管贵，我还是买了。",
+        "pinyin": "Jǐnguǎn guì, wǒ háishì mǎi le.",
+        "meaning": "Dù đắt tôi vẫn mua."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gx6-1",
+    "title": "Chưa chắc với 未必",
+    "pattern": "S + 未必 + V/Adj",
+    "explanation": "未必 phủ định sự chắc chắn, nghĩa là 'chưa hẳn/chưa chắc'. Khác với 不: không nói chắc chắn ngược lại.",
+    "examples": [
+      {
+        "hanzi": "他未必知道。",
+        "pinyin": "Tā wèibì zhīdào.",
+        "meaning": "Anh ấy chưa chắc đã biết."
+      },
+      {
+        "hanzi": "贵的东西未必好。",
+        "pinyin": "Guì de dōngxi wèibì hǎo.",
+        "meaning": "Đồ đắt chưa chắc đã tốt."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gx6-2",
+    "title": "Phủ định kèm bổ sung với 不但不...反而...",
+    "pattern": "不但不 + A，反而 + B",
+    "explanation": "Cấu trúc nói kết quả trái ngược với kỳ vọng: không những không A mà trái lại B. B là hành động hoặc trạng thái ngược lại.",
+    "examples": [
+      {
+        "hanzi": "他不但不生气，反而笑了。",
+        "pinyin": "Tā búdàn bú shēngqì, fǎn'ér xiào le.",
+        "meaning": "Anh ấy không những không giận mà trái lại còn cười."
+      },
+      {
+        "hanzi": "价格不但没降，反而涨了。",
+        "pinyin": "Jiàgé búdàn méi jiàng, fǎn'ér zhǎng le.",
+        "meaning": "Giá không những không giảm mà trái lại còn tăng."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gx6-3",
+    "title": "Văn viết với 于",
+    "pattern": "V + 于 + thời gian/nơi chốn",
+    "explanation": "于 nêu thời gian hoặc nơi chốn trong văn viết, tương đương 在 trong khẩu ngữ nhưng trang trọng hơn.",
+    "examples": [
+      {
+        "hanzi": "会议将于明天举行。",
+        "pinyin": "Huìyì jiāng yú míngtiān jǔxíng.",
+        "meaning": "Cuộc họp sẽ được tổ chức vào ngày mai."
+      },
+      {
+        "hanzi": "该公司成立于一九九零年。",
+        "pinyin": "Gāi gōngsī chénglì yú yījiǔjiǔlíng nián.",
+        "meaning": "Công ty được thành lập năm 1990."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gx6-4",
+    "title": "Phạm vi với 乃至",
+    "pattern": "A，乃至 + B",
+    "explanation": "乃至 nêu mức độ hoặc phạm vi được mở rộng lên, thường dùng trong văn viết, nghĩa là 'thậm chí đến'.",
+    "examples": [
+      {
+        "hanzi": "这个牌子在全国乃至世界都有名。",
+        "pinyin": "Zhège páizi zài quánguó nǎizhì shìjiè dōu yǒumíng.",
+        "meaning": "Thương hiệu này nổi tiếng trong nước thậm chí trên thế giới."
+      },
+      {
+        "hanzi": "影响到个人乃至家庭。",
+        "pinyin": "Yǐngxiǎng dào gèrén nǎizhì jiātíng.",
+        "meaning": "Ảnh hưởng đến cá nhân thậm chí gia đình."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gx6-5",
+    "title": "Nhấn mạnh với 偏偏",
+    "pattern": "偏偏 + V/Adj",
+    "explanation": "偏偏 nói điều gì đó xảy ra trái với mong đợi hoặc chỉ đúng một trường hợp, mang sắc thái nhấn mạnh.",
+    "examples": [
+      {
+        "hanzi": "我正好没空，他偏偏今天来。",
+        "pinyin": "Wǒ zhènghǎo méi kòng, tā piānpiān jīntiān lái.",
+        "meaning": "Tôi vừa bận thì anh ấy lại đúng hôm nay đến."
+      },
+      {
+        "hanzi": "别人都可以，偏偏他不行。",
+        "pinyin": "Biérén dōu kěyǐ, piānpiān tā bùxíng.",
+        "meaning": "Người khác đều được, riêng anh ấy thì không."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gx7-0",
+    "title": "Chứng nhận trong văn bản với 兹",
+    "pattern": "兹 + V",
+    "explanation": "兹 là từ cổ dùng trong văn bản trang trọng, nghĩa là 'nay/của này'; thường gặp trong giấy chứng nhận, thông báo.",
+    "examples": [
+      {
+        "hanzi": "兹证明此事属实。",
+        "pinyin": "Zī zhèngmíng cǐ shì shǔshí.",
+        "meaning": "Nay chứng nhận việc này là đúng sự thật."
+      },
+      {
+        "hanzi": "兹定于明天开会。",
+        "pinyin": "Zī dìng yú míngtiān kāihuì.",
+        "meaning": "Nay định tổ chức họp vào ngày mai."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gx7-1",
+    "title": "Thực hiện với 予以",
+    "pattern": "予以 + danh từ trừu tượng",
+    "explanation": "予以 là cụm động từ trang trọng nghĩa là 'đưa ra/thực hiện', đi với danh từ như 考虑, 支持, 处理.",
+    "examples": [
+      {
+        "hanzi": "请予以考虑。",
+        "pinyin": "Qǐng yǔyǐ kǎolǜ.",
+        "meaning": "Xin vui lòng xem xét."
+      },
+      {
+        "hanzi": "政府予以支持。",
+        "pinyin": "Zhèngfǔ yǔyǐ zhīchí.",
+        "meaning": "Chính phủ đã ủng hộ."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gx7-2",
+    "title": "Tiếp tục xử lý với 加以",
+    "pattern": "加以 + danh từ trừu tượng",
+    "explanation": "加以 nghĩa là 'tiến hành thêm một bước xử lý', dùng trong văn viết với danh từ như 解决, 研究, 改进.",
+    "examples": [
+      {
+        "hanzi": "问题需要加以解决。",
+        "pinyin": "Wèntí xūyào jiāyǐ jiějué.",
+        "meaning": "Vấn đề cần được giải quyết thêm."
+      },
+      {
+        "hanzi": "请加以改进。",
+        "pinyin": "Qǐng jiāyǐ gǎijìn.",
+        "meaning": "Xin cải tiến thêm."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gx7-3",
+    "title": "Cấu trúc 所...的",
+    "pattern": "所 + V + 的 + danh từ",
+    "explanation": "所...的 biến cụm động từ thành định ngữ trong văn viết, tương đương 'được/cái mà...' trong khẩu ngữ.",
+    "examples": [
+      {
+        "hanzi": "这就是所需要的材料。",
+        "pinyin": "Zhè jiù shì suǒ xūyào de cáiliào.",
+        "meaning": "Đây chính là vật liệu cần thiết."
+      },
+      {
+        "hanzi": "他所写的文章很有名。",
+        "pinyin": "Tā suǒ xiě de wénzhāng hěn yǒumíng.",
+        "meaning": "Bài viết anh ấy viết rất nổi tiếng."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gx7-4",
+    "title": "Giới hạn ý với 无非...罢了",
+    "pattern": "无非/不过 + ý，(罢了/而已)",
+    "explanation": "Các cặp từ này hạn chế ý nói, nghĩa là 'chỉ là... thôi'; 罢了 và 而已 đứng cuối câu, 而已 trang trọng hơn.",
+    "examples": [
+      {
+        "hanzi": "这无非是个小问题。",
+        "pinyin": "Zhè wúfēi shì gè xiǎo wèntí.",
+        "meaning": "Đây chỉ là một vấn đề nhỏ."
+      },
+      {
+        "hanzi": "不过开个玩笑而已。",
+        "pinyin": "Búguò kāi gè wánxiào éryǐ.",
+        "meaning": "Chỉ là đùa một chút thôi."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gx7-5",
+    "title": "Kết luận trang trọng với 综上所述",
+    "pattern": "综上所述，kết luận",
+    "explanation": "综上所述 mở câu kết luận sau khi nêu các luận điểm, dùng trong bài luận và báo cáo; tương tự 总之 nhưng trang trọng hơn.",
+    "examples": [
+      {
+        "hanzi": "综上所述，这个方案可行。",
+        "pinyin": "Zōngshàng suǒshù, zhège fāng'àn kěxíng.",
+        "meaning": "Xét từ những điều trên, phương án này khả thi."
+      },
+      {
+        "hanzi": "综上所述，我们应该继续。",
+        "pinyin": "Zōngshàng suǒshù, wǒmen yīnggāi jìxù.",
+        "meaning": "Tóm lại, chúng ta nên tiếp tục."
+      }
+    ],
+    "hsk": 7
+  }
+]

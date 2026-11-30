@@ -1,0 +1,1040 @@
+{
+  "stages": [
+    {
+      "id": "j1",
+      "title": "Chào hỏi và làm quen",
+      "hsk": 1,
+      "goal": "Giới thiệu bản thân, hỏi tên và đáp lời chào tự nhiên.",
+      "before": "Nghe mẫu trước. Nhận diện 你好, 我叫, 你叫什么名字? Đoán nghĩa từ ngữ cảnh trước khi xem giải thích.",
+      "notice": "Chú ý 是 (là) và 叫 (gọi là); câu hỏi với 吗 giữ nguyên trật tự khẳng định.",
+      "practice": "Nhắc lại từng câu, rồi tự thay tên của bạn vào mẫu. Tự kiểm tra bằng cách giấu pinyin và nghĩa.",
+      "reuse": "Dùng mẫu này ở bài hội thoại đầu tiên, sau đó ôn lại vào ngày mai.",
+      "grammarIds": [
+        "gx1-0",
+        "gx1-1",
+        "gx1-2",
+        "gx1-3",
+        "gx1-4",
+        "gx1-5"
+      ],
+      "dialogueIds": [
+        "d-j1",
+        "d-你好"
+      ],
+      "check": [
+        {
+          "prompt": "Tôi là học sinh.",
+          "options": [
+            "我是学生。",
+            "我是学生吗？",
+            "学生是我。"
+          ],
+          "answer": "我是学生。",
+          "why": "是 đứng giữa chủ ngữ và danh từ vị ngữ; 吗 chỉ thêm khi hỏi."
+        },
+        {
+          "prompt": "Bạn tên gì?",
+          "options": [
+            "你叫什么名字？",
+            "你名字什么？",
+            "什么是你名字？"
+          ],
+          "answer": "你叫什么名字？",
+          "why": "什么 đứng tại vị trí cần hỏi, không đảo ngữ."
+        }
+      ]
+    },
+    {
+      "id": "j2",
+      "title": "Gia đình và sở hữu",
+      "hsk": 1,
+      "goal": "Nói về người thân và đồ vật của mình.",
+      "before": "Xem các cụm 我的, 你的 và danh từ chỉ người thân. Đọc to một lượt trước khi xem nghĩa.",
+      "notice": "的 nối người sở hữu với danh từ; với người thân thân thiết có thể bỏ 的: 我妈妈.",
+      "practice": "Thay 我 bằng 你/他 và nói lại. Tự viết câu có 的 rồi đối chiếu mẫu.",
+      "reuse": "Kể ngắn về gia đình bạn trong bài hội thoại; ôn lại sau 2 ngày.",
+      "grammarIds": [
+        "gx1-2",
+        "gx1-3",
+        "gx1-0",
+        "gx1-1"
+      ],
+      "dialogueIds": [
+        "d-j2",
+        "d-时间"
+      ],
+      "check": [
+        {
+          "prompt": "quyển sách của tôi",
+          "options": [
+            "我的书",
+            "我书",
+            "书的我"
+          ],
+          "answer": "我的书",
+          "why": "的 đứng sau đại từ sở hữu trước danh từ."
+        },
+        {
+          "prompt": "Đây là mẹ tôi.",
+          "options": [
+            "这是我妈妈。",
+            "这是我妈妈的。",
+            "这是妈妈我。"
+          ],
+          "answer": "这是我妈妈。",
+          "why": "Với người thân, có thể bỏ 的 sau đại từ nhân xưng."
+        }
+      ]
+    },
+    {
+      "id": "j3",
+      "title": "Thời gian và thói quen",
+      "hsk": 2,
+      "goal": "Hỏi giờ, nói ngày trong tuần và thói quen hàng ngày.",
+      "before": "Nghe câu hỏi 现在几点? và các câu có 每天, 常常. Đoán cấu trúc giờ trước khi xem giải thích.",
+      "notice": "Thời gian đứng trước động từ; 在 và 正在 đi với hành động đang diễn ra; hỏi giờ dùng 几点.",
+      "practice": "Đổi giờ trong mẫu, rồi tự nói lịch trình của bạn. Giấu pinyin và tự kiểm tra.",
+      "reuse": "Dùng lịch trình thật của bạn để luyện lại sau 3 ngày.",
+      "grammarIds": [
+        "gx2-0",
+        "gx2-2",
+        "gx2-4",
+        "gx1-4",
+        "gx2-3"
+      ],
+      "dialogueIds": [
+        "d-j3"
+      ],
+      "check": [
+        {
+          "prompt": "Bây giờ mấy giờ?",
+          "options": [
+            "现在几点？",
+            "现在几小时？",
+            "几点现在？"
+          ],
+          "answer": "现在几点？",
+          "why": "几点 là cách hỏi giờ tự nhiên; 小时 là đơn vị, không dùng để hỏi giờ."
+        },
+        {
+          "prompt": "Tôi đang học tiếng Trung.",
+          "options": [
+            "我正在学中文。",
+            "我学正在中文。",
+            "我正在学了中文。"
+          ],
+          "answer": "我正在学中文。",
+          "why": "正在 đứng trước động từ và không đi kèm 了 cho hành động đang diễn ra."
+        }
+      ]
+    },
+    {
+      "id": "j4",
+      "title": "Ăn uống và mua sắm",
+      "hsk": 2,
+      "goal": "Gọi món, hỏi giá và phản hồi về đồ ăn.",
+      "before": "Đọc hội thoại mua đồ, đoán nghĩa 多少钱, 太...了 từ ngữ cảnh.",
+      "notice": "Lượng từ đứng giữa số từ và danh từ: 一杯茶. 太 + tính từ + 了 diễn tả mức quá đà.",
+      "practice": "Thay đồ vật và giá trong mẫu; tự hỏi - đáp với bạn học. Ẩn nghĩa và đoán lại.",
+      "reuse": "Đóng vai người mua và người bán; ôn sau 4 ngày.",
+      "grammarIds": [
+        "gx1-3",
+        "gx1-5",
+        "gx2-0",
+        "gx2-4"
+      ],
+      "dialogueIds": [
+        "d-j4"
+      ],
+      "check": [
+        {
+          "prompt": "Cái này bao nhiêu tiền?",
+          "options": [
+            "这个多少钱？",
+            "这个多少钱呢？",
+            "多少钱这个？"
+          ],
+          "answer": "这个多少钱？",
+          "why": "多少钱 là cách hỏi giá chuẩn, đứng sau chủ đề."
+        },
+        {
+          "prompt": "Một ly trà",
+          "options": [
+            "一杯茶",
+            "一个茶",
+            "一茶杯"
+          ],
+          "answer": "一杯茶",
+          "why": "杯 là lượng từ cho đồ uống, đứng giữa số từ và danh từ."
+        }
+      ]
+    },
+    {
+      "id": "j5",
+      "title": "Đi lại và hỏi đường",
+      "hsk": 2,
+      "goal": "Hỏi đường, chỉ hướng và nói phương tiện.",
+      "before": "Xem bản đồ trong đầu: 前, 后, 左, 右, 往. Nghe mẫu chỉ đường một lượt.",
+      "notice": "往 + hướng + động từ chỉ lộ trình; 在 + nơi chốn báo vị trí; 从...到... chỉ điểm đi và điểm đến.",
+      "practice": "Chỉ đường từ chỗ bạn đến một địa điểm thật; tự kiểm tra bằng cách giấu pinyin.",
+      "reuse": "Kể lại lộ trình đã đi trong ngày; ôn sau 5 ngày.",
+      "grammarIds": [
+        "gx1-4",
+        "gx2-2",
+        "gx2-5"
+      ],
+      "dialogueIds": [
+        "d-j5"
+      ],
+      "check": [
+        {
+          "prompt": "Ga tàu điện ngầm ở đâu?",
+          "options": [
+            "地铁站在哪里？",
+            "地铁站在什么？",
+            "哪里地铁站？"
+          ],
+          "answer": "地铁站在哪里？",
+          "why": "在哪里 hỏi vị trí; 在哪里 đứng sau danh từ cần hỏi."
+        },
+        {
+          "prompt": "Đi thẳng, bên phải là.",
+          "options": [
+            "往前走，右边就是。",
+            "往前走，右边就是吗。",
+            "往走前，右边就是。"
+          ],
+          "answer": "往前走，右边就是。",
+          "why": "往 đứng trước từ chỉ hướng; 就是 xác nhận vị trí."
+        }
+      ]
+    },
+    {
+      "id": "j6",
+      "title": "Học tập và công việc",
+      "hsk": 3,
+      "goal": "Nói về nghề nghiệp, nơi làm và lịch trình.",
+      "before": "Đọc câu có 在...工作, 做 và 忙. Đoán nghĩa trước khi xem bản dịch.",
+      "notice": "在 + nơi chốn + động từ; 跟 nêu người cùng tham gia; 给 nêu người nhận lợi ích.",
+      "practice": "Giới thiệu công việc hoặc việc học của bạn bằng 3 câu; tự ghi âm và nghe lại.",
+      "reuse": "Dùng lại cấu trúc khi đóng vai phỏng vấn; ôn sau 1 tuần.",
+      "grammarIds": [
+        "gx3-2",
+        "gx3-3",
+        "gx3-4",
+        "gx3-5"
+      ],
+      "dialogueIds": [
+        "d-j6"
+      ],
+      "check": [
+        {
+          "prompt": "Tôi làm thiết kế ở một công ty.",
+          "options": [
+            "我在一家公司做设计。",
+            "我做设计在一家公司。",
+            "在一家公司我做设计。"
+          ],
+          "answer": "我在一家公司做设计。",
+          "why": "Cụm nơi chốn với 在 đứng trước động từ."
+        },
+        {
+          "prompt": "Bạn hiện làm việc ở đâu?",
+          "options": [
+            "你现在在哪儿工作？",
+            "你现在工作在哪儿？",
+            "在哪儿你现在工作？"
+          ],
+          "answer": "你现在在哪儿工作？",
+          "why": "在 + nơi chốn + động từ; từ hỏi đứng trong cụm 在."
+        }
+      ]
+    },
+    {
+      "id": "j7",
+      "title": "Sức khỏe và cảm giác",
+      "hsk": 3,
+      "goal": "Kể triệu chứng, nghe lời khuyên và dùng 应该.",
+      "before": "Đọc mẫu 我头疼, 你应该休息. Đoán nghĩa 应该, 疼 từ ngữ cảnh.",
+      "notice": "应该 + động từ để khuyên; 了 sau tính từ có thể báo thay đổi trạng thái: 好了.",
+      "practice": "Đóng vai bác sĩ và bệnh nhân; đổi triệu chứng và lời khuyên. Tự kiểm tra không nhìn đáp án.",
+      "reuse": "Viết 3 câu về một lần bị ốm; ôn sau 1 tuần.",
+      "grammarIds": [
+        "gx1-5",
+        "gx2-1",
+        "gx2-4",
+        "gx2-0"
+      ],
+      "dialogueIds": [
+        "d-j7"
+      ],
+      "check": [
+        {
+          "prompt": "Bạn nên nghỉ ngơi.",
+          "options": [
+            "你应该休息。",
+            "你应该休息了。",
+            "你休息应该。"
+          ],
+          "answer": "你应该休息。",
+          "why": "应该 là động từ tình thái, đứng trước động từ chính."
+        },
+        {
+          "prompt": "Tôi bị đau đầu.",
+          "options": [
+            "我头疼。",
+            "我疼头。",
+            "我头疼了。"
+          ],
+          "answer": "我头疼。",
+          "why": "Với triệu chứng, chủ thể bộ phận đứng trước 疼."
+        }
+      ]
+    },
+    {
+      "id": "j8",
+      "title": "Kể chuyện đã qua",
+      "hsk": 4,
+      "goal": "Dùng 了 và 过 để kể sự kiện hoàn thành và kinh nghiệm.",
+      "before": "So sánh 我去了 và 我去过. Đọc hai câu và đoán khác biệt trước khi xem giải thích.",
+      "notice": "了 nói hành động đã xong hoặc tình huống đổi; 过 nói kinh nghiệm từng xảy ra, không nhấn mạnh thời điểm cụ thể.",
+      "practice": "Kể 3 việc bạn đã làm hôm qua và 2 nơi bạn từng đi; tự đối chiếu với mẫu.",
+      "reuse": "Kể lại chuyến đi ngắn; ôn sau 10 ngày.",
+      "grammarIds": [
+        "gx2-0",
+        "gx2-1",
+        "gx3-4",
+        "gx4-2"
+      ],
+      "dialogueIds": [
+        "d-j8"
+      ],
+      "check": [
+        {
+          "prompt": "Tôi đã đến Bắc Kinh (kinh nghiệm).",
+          "options": [
+            "我去过北京。",
+            "我去了北京。",
+            "我去北京过。"
+          ],
+          "answer": "我去过北京。",
+          "why": "过 đứng sau động từ để nói kinh nghiệm."
+        },
+        {
+          "prompt": "Tôi đã ăn táo (xong rồi).",
+          "options": [
+            "我吃了苹果。",
+            "我吃过苹果。",
+            "我吃苹果了。"
+          ],
+          "answer": "我吃了苹果。",
+          "why": "了 ngay sau động từ báo hành động hoàn thành."
+        }
+      ]
+    },
+    {
+      "id": "j9",
+      "title": "Kế hoạch và điều kiện",
+      "hsk": 4,
+      "goal": "Nói dự định, lí do và điều kiện.",
+      "before": "Đọc mẫu có 因为...所以..., 虽然...但是..., 如果...就.... Đoán quan hệ giữa các vế.",
+      "notice": "Cặp liên từ cần đi cùng nhau; 就 dẫn vế kết quả; 因为 và 所以 không nhất thiết dùng cùng lúc nhưng thường đi cặp khi nhấn mạnh.",
+      "practice": "Viết 3 câu về kế hoạch cuối tuần, mỗi câu một cặp liên từ; tự thu âm và kiểm tra.",
+      "reuse": "Thảo luận kế hoạch thật với bạn học; ôn sau 10 ngày.",
+      "grammarIds": [
+        "gx4-0",
+        "gx4-1",
+        "gx4-4",
+        "gx2-4",
+        "gx4-3"
+      ],
+      "dialogueIds": [
+        "d-j9"
+      ],
+      "check": [
+        {
+          "prompt": "Vì trời mưa nên tôi ở nhà.",
+          "options": [
+            "因为下雨，所以我在家。",
+            "因为下雨，我在家所以。",
+            "所以下雨，因为我在家。"
+          ],
+          "answer": "因为下雨，所以我在家。",
+          "why": "因为 mở vế nguyên nhân, 所以 mở vế kết quả."
+        },
+        {
+          "prompt": "Nếu bạn có thời gian, chúng ta đi nhé.",
+          "options": [
+            "如果你有时间，我们就去吧。",
+            "如果你有时间，我们去就吧。",
+            "你有时间，如果我们就去吧。"
+          ],
+          "answer": "如果你有时间，我们就去吧。",
+          "why": "就 đứng đầu vế kết quả sau câu điều kiện với 如果."
+        }
+      ]
+    },
+    {
+      "id": "j10",
+      "title": "Giao tiếp xã hội",
+      "hsk": 5,
+      "goal": "Mời, từ chối lịch sự, góp ý và phản hồi.",
+      "before": "Nghe các câu mời và từ chối; chú ý 吧, 还是 và 不过.",
+      "notice": "吧 làm câu mềm hơn; 还是 nêu lựa chọn; 不过 mở vế đối lập nhẹ nhàng.",
+      "practice": "Đóng vai: mời bạn đi, bạn từ chối và đưa lí do. Đổi vai rồi lặp lại.",
+      "reuse": "Dùng trong tình huống thật trong tuần; ôn sau 2 tuần.",
+      "grammarIds": [
+        "gx5-0",
+        "gx5-2",
+        "gx4-0",
+        "gx4-4"
+      ],
+      "dialogueIds": [
+        "d-j10"
+      ],
+      "check": [
+        {
+          "prompt": "Chúng ta đi ăn nhé.",
+          "options": [
+            "我们去吃饭吧。",
+            "我们去吃饭了。",
+            "我们吧去吃饭。"
+          ],
+          "answer": "我们去吃饭吧。",
+          "why": "吧 ở cuối câu làm lời mời nhẹ nhàng."
+        },
+        {
+          "prompt": "Tuy nhiên, tôi hơi bận.",
+          "options": [
+            "不过，我有点儿忙。",
+            "不过我有忙点儿。",
+            "我不过有点儿忙。"
+          ],
+          "answer": "不过，我有点儿忙。",
+          "why": "不过 đứng đầu câu để nối ý đối lập nhẹ."
+        }
+      ]
+    },
+    {
+      "id": "j11",
+      "title": "Tin tức và quan điểm",
+      "hsk": 5,
+      "goal": "Thuật lại lời người khác và nêu nhận xét.",
+      "before": "Đọc đoạn tin ngắn; gạch chân động từ nói và cụm trích dẫn.",
+      "notice": "Với so sánh dùng 比 + đối tượng + tính từ; 不但...而且... thêm ý; 总之 tóm kết.",
+      "practice": "Thuật lại một tin bạn đọc bằng 3 câu; tự kiểm tra các từ nối.",
+      "reuse": "Viết bản tin ngắn 5 câu; ôn sau 2 tuần.",
+      "grammarIds": [
+        "gx5-3",
+        "gx5-4",
+        "gx5-5",
+        "gx4-4"
+      ],
+      "dialogueIds": [
+        "d-j11"
+      ],
+      "check": [
+        {
+          "prompt": "Hôm nay lạnh hơn hôm qua.",
+          "options": [
+            "今天比昨天冷。",
+            "今天冷比昨天。",
+            "今天比昨天更冷了。"
+          ],
+          "answer": "今天比昨天冷。",
+          "why": "Cấu trúc so sánh: A + 比 + B + tính từ."
+        },
+        {
+          "prompt": "Không chỉ rẻ mà còn tốt.",
+          "options": [
+            "不但便宜，而且好。",
+            "不但好，而且便宜。",
+            "不但便宜，好而且。"
+          ],
+          "answer": "不但便宜，而且好。",
+          "why": "不但 mở vế đầu, 而且 mở vế bổ sung."
+        }
+      ]
+    },
+    {
+      "id": "j12",
+      "title": "Du lịch và trải nghiệm",
+      "hsk": 6,
+      "goal": "Giới thiệu địa điểm, so sánh trải nghiệm và kể lộ trình.",
+      "before": "Xem hội thoại về chuyến đi; đoán nghĩa 景点, 票, 旅行 từ ngữ cảnh.",
+      "notice": "先...再... rồi nêu trình tự; 越...越... nêu mức tăng; 从...到... nêu phạm vi.",
+      "practice": "Kể chuyến đi thật của bạn theo trình tự: trước - sau - cuối cùng. Tự thu âm.",
+      "reuse": "Viết review ngắn về một địa điểm; ôn sau 3 tuần.",
+      "grammarIds": [
+        "gx6-0",
+        "gx6-1",
+        "gx3-5",
+        "gx2-3",
+        "gx6-2"
+      ],
+      "dialogueIds": [
+        "d-j12"
+      ],
+      "check": [
+        {
+          "prompt": "Trước tiên mua vé, sau đó vào cổng.",
+          "options": [
+            "先买票，再进去。",
+            "先买票，就进去。",
+            "买票先，进去再。"
+          ],
+          "answer": "先买票，再进去。",
+          "why": "先...再... nêu hai hành động nối tiếp."
+        },
+        {
+          "prompt": "Càng đi càng thấy đẹp.",
+          "options": [
+            "越走越觉得漂亮。",
+            "越走就漂亮。",
+            "走越漂亮越。"
+          ],
+          "answer": "越走越觉得漂亮。",
+          "why": "越 + V, 越 + tính từ diễn tả mức độ tăng dần."
+        }
+      ]
+    },
+    {
+      "id": "j13",
+      "title": "Lập luận và tranh luận",
+      "hsk": 7,
+      "goal": "Nêu quan điểm, phản biện và rút ra kết luận.",
+      "before": "Đọc đoạn lập luận ngắn; xác định câu chủ đề, lí do và kết luận.",
+      "notice": "既然 nêu tiền đề đã biết; 即使...也... nhượng bộ; 因此/总之 dẫn kết luận.",
+      "practice": "Viết đoạn 5 câu về một quan điểm: luận điểm - lí do - phản biện - kết luận.",
+      "reuse": "Thảo luận nhóm ngắn bằng tiếng Trung; ôn sau 1 tháng.",
+      "grammarIds": [
+        "gx7-3",
+        "gx7-4",
+        "gx7-5",
+        "gx5-0",
+        "gx4-5",
+        "gx5-1",
+        "gx6-4",
+        "gx6-5"
+      ],
+      "dialogueIds": [
+        "d-j13"
+      ],
+      "check": [
+        {
+          "prompt": "Vì đã biết nên hãy làm ngay.",
+          "options": [
+            "既然知道了，就马上做吧。",
+            "既然知道了，所以马上做吧。",
+            "知道了既然，就马上做吧。"
+          ],
+          "answer": "既然知道了，就马上做吧。",
+          "why": "既然 nêu tiền đề, 就 dẫn hành động nên làm."
+        },
+        {
+          "prompt": "Dù khó đến đâu cũng thử một lần.",
+          "options": [
+            "即使困难，也试一次。",
+            "虽然困难，所以试一次。",
+            "困难即使，也试一次。"
+          ],
+          "answer": "即使困难，也试一次。",
+          "why": "即使 đi với 也 để nhượng bộ giả định."
+        }
+      ]
+    },
+    {
+      "id": "j14",
+      "title": "Văn phong trang trọng",
+      "hsk": 7,
+      "goal": "Đọc hiểu văn bản chính thức và dùng cấu trúc phù hợp.",
+      "before": "Xem mẫu thông báo; chú ý từ trang trọng và cấu trúc bị động.",
+      "notice": "兹, 本, 予以 mang sắc thái văn bản; 把 nhấn tân ngữ; 被 nêu chủ thể chịu tác động.",
+      "practice": "Viết lại một thông báo ngắn ở văn phong trung tính, rồi đối chiếu bản mẫu.",
+      "reuse": "Đọc một thông báo thật bằng tiếng Trung mỗi tuần; ôn định kỳ.",
+      "grammarIds": [
+        "gx7-0",
+        "gx7-1",
+        "gx7-2",
+        "gx3-0",
+        "gx3-1",
+        "gx6-3"
+      ],
+      "dialogueIds": [
+        "d-j14"
+      ],
+      "check": [
+        {
+          "prompt": "Tôi đã mở cửa (nhấn tân ngữ).",
+          "options": [
+            "我把门打开了。",
+            "我被门打开了。",
+            "我把开门了。"
+          ],
+          "answer": "我把门打开了。",
+          "why": "把 đưa tân ngữ lên trước động từ; 了 đứng cuối động từ."
+        },
+        {
+          "prompt": "Cửa đã được mở.",
+          "options": [
+            "门被打开了。",
+            "门把打开了。",
+            "被门打开了。"
+          ],
+          "answer": "门被打开了。",
+          "why": "被 có thể đứng trước nguồn gây tác động; nếu không nêu nguồn thì bỏ ngay sau 被."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "d-j1",
+      "title": "Làm quen ở lớp học",
+      "hsk": 1,
+      "stageId": "j1",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "你好！我叫小明。",
+          "pinyin": "Nǐ hǎo! Wǒ jiào Xiǎomíng.",
+          "meaning": "Xin chào! Tôi là Tiểu Minh."
+        },
+        {
+          "speaker": "b",
+          "hanzi": "你好！我叫小红。认识你很高兴。",
+          "pinyin": "Nǐ hǎo! Wǒ jiào Xiǎohóng. Rènshi nǐ hěn gāoxìng.",
+          "meaning": "Xin chào! Tôi là Tiểu Hồng. Rất vui được quen bạn."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "你是学生吗？",
+          "pinyin": "Nǐ shì xuésheng ma?",
+          "meaning": "Bạn là học sinh đúng không?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "是，我是学生。",
+          "pinyin": "Shì, wǒ shì xuésheng.",
+          "meaning": "Vâng, tôi là học sinh."
+        }
+      ]
+    },
+    {
+      "id": "d-j2",
+      "title": "Kể về gia đình",
+      "hsk": 1,
+      "stageId": "j2",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "这是你的妈妈吗？",
+          "pinyin": "Zhè shì nǐ de māma ma?",
+          "meaning": "Đây là mẹ bạn phải không?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "是，这是我妈妈。这是我爸爸。",
+          "pinyin": "Shì, zhè shì wǒ māma. Zhè shì wǒ bàba.",
+          "meaning": "Vâng, đây là mẹ tôi. Đây là bố tôi."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "你的朋友呢？",
+          "pinyin": "Nǐ de péngyou ne?",
+          "meaning": "Còn bạn của bạn?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "这是我的朋友，他叫小李。",
+          "pinyin": "Zhè shì wǒ de péngyou, tā jiào Xiǎo Lǐ.",
+          "meaning": "Đây là bạn tôi, anh ấy tên là Tiểu Lý."
+        }
+      ]
+    },
+    {
+      "id": "d-j3",
+      "title": "Một ngày của tôi",
+      "hsk": 2,
+      "stageId": "j3",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "meaning": "Bây giờ mấy giờ?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "现在八点。我正在学习中文。",
+          "pinyin": "Xiànzài bā diǎn. Wǒ zhèngzài xuéxí Zhōngwén.",
+          "meaning": "Bây giờ tám giờ. Tôi đang học tiếng Trung."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "你每天几点去学校？",
+          "pinyin": "Nǐ měitiān jǐ diǎn qù xuéxiào?",
+          "meaning": "Hàng ngày bạn mấy giờ đi học?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "我每天七点半去。",
+          "pinyin": "Wǒ měitiān qī diǎn bàn qù.",
+          "meaning": "Tôi đi lúc bảy giờ rưỡi hàng ngày."
+        }
+      ]
+    },
+    {
+      "id": "d-j4",
+      "title": "Gọi món và trả tiền",
+      "hsk": 2,
+      "stageId": "j4",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "我要一杯茶和一碗米饭。",
+          "pinyin": "Wǒ yào yì bēi chá hé yì wǎn mǐfàn.",
+          "meaning": "Tôi muốn một ly trà và một bát cơm."
+        },
+        {
+          "speaker": "b",
+          "hanzi": "好的。还要别的吗？",
+          "pinyin": "Hǎo de. Hái yào bié de ma?",
+          "meaning": "Vâng. Bạn có muốn thêm gì không?"
+        },
+        {
+          "speaker": "a",
+          "hanzi": "不要了。多少钱？",
+          "pinyin": "Bú yào le. Duōshao qián?",
+          "meaning": "Không cần nữa. Bao nhiêu tiền?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "一共三十块。",
+          "pinyin": "Yígòng sānshí kuài.",
+          "meaning": "Tổng cộng ba mươi tệ."
+        }
+      ]
+    },
+    {
+      "id": "d-j5",
+      "title": "Đi đến ga tàu điện ngầm",
+      "hsk": 2,
+      "stageId": "j5",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "请问，地铁站在哪里？",
+          "pinyin": "Qǐngwèn, dìtiě zhàn zài nǎlǐ?",
+          "meaning": "Xin lỗi, ga tàu điện ngầm ở đâu?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "从这儿往前走，到路口往右拐。",
+          "pinyin": "Cóng zhèr wǎng qián zǒu, dào lùkǒu wǎng yòu guǎi.",
+          "meaning": "Từ đây đi thẳng, tới ngã tư thì rẽ phải."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "远吗？",
+          "pinyin": "Yuǎn ma?",
+          "meaning": "Có xa không?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "不远，走五分钟就到了。",
+          "pinyin": "Bù yuǎn, zǒu wǔ fēnzhōng jiù dào le.",
+          "meaning": "Không xa, đi năm phút là tới."
+        }
+      ]
+    },
+    {
+      "id": "d-j6",
+      "title": "Nói về công việc",
+      "hsk": 3,
+      "stageId": "j6",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "你现在在哪儿工作？",
+          "pinyin": "Nǐ xiànzài zài nǎr gōngzuò?",
+          "meaning": "Bạn hiện làm việc ở đâu?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "我在一家公司做设计，跟同事一起工作。",
+          "pinyin": "Wǒ zài yì jiā gōngsī zuò shèjì, gēn tóngshì yìqǐ gōngzuò.",
+          "meaning": "Tôi làm thiết kế ở một công ty, làm cùng đồng nghiệp."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "工作忙吗？",
+          "pinyin": "Gōngzuò máng ma?",
+          "meaning": "Công việc có bận không?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "有一点儿忙，但是很有意思。",
+          "pinyin": "Yǒu yìdiǎnr máng, dànshì hěn yǒu yìsi.",
+          "meaning": "Hơi bận nhưng rất thú vị."
+        }
+      ]
+    },
+    {
+      "id": "d-j7",
+      "title": "Không khỏe",
+      "hsk": 3,
+      "stageId": "j7",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "你怎么了？",
+          "pinyin": "Nǐ zěnme le?",
+          "meaning": "Bạn bị sao vậy?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "我头疼，还有点儿咳嗽。",
+          "pinyin": "Wǒ tóu téng, hái yǒu diǎnr késou.",
+          "meaning": "Tôi đau đầu, lại hơi ho."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "你应该去看医生。",
+          "pinyin": "Nǐ yīnggāi qù kàn yīshēng.",
+          "meaning": "Bạn nên đi khám bác sĩ."
+        },
+        {
+          "speaker": "b",
+          "hanzi": "好的，谢谢你。",
+          "pinyin": "Hǎo de, xièxie nǐ.",
+          "meaning": "Vâng, cảm ơn bạn."
+        }
+      ]
+    },
+    {
+      "id": "d-j8",
+      "title": "Cuối tuần vừa qua",
+      "hsk": 4,
+      "stageId": "j8",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "周末你做什么了？",
+          "pinyin": "Zhōumò nǐ zuò shénme le?",
+          "meaning": "Cuối tuần bạn đã làm gì?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "我去公园了，还照了很多照片。",
+          "pinyin": "Wǒ qù gōngyuán le, hái zhào le hěn duō zhàopiàn.",
+          "meaning": "Tôi đã đi công viên và chụp nhiều ảnh."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "你去过长城吗？",
+          "pinyin": "Nǐ qù guo Chángchéng ma?",
+          "meaning": "Bạn đã từng đi Vạn Lý Trường Thành chưa?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "去过一次，很有意思。",
+          "pinyin": "Qù guo yí cì, hěn yǒu yìsi.",
+          "meaning": "Đã đi một lần, rất thú vị."
+        }
+      ]
+    },
+    {
+      "id": "d-j9",
+      "title": "Kế hoạch cuối tuần",
+      "hsk": 4,
+      "stageId": "j9",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "周末你打算做什么？",
+          "pinyin": "Zhōumò nǐ dǎsuàn zuò shénme?",
+          "meaning": "Cuối tuần bạn định làm gì?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "如果不下雨，我们就去公园。",
+          "pinyin": "Rúguǒ bú xià yǔ, wǒmen jiù qù gōngyuán.",
+          "meaning": "Nếu không mưa thì chúng tôi đi công viên."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "虽然有点儿远，但是风景很好。",
+          "pinyin": "Suīrán yǒudiǎnr yuǎn, dànshì fēngjǐng hěn hǎo.",
+          "meaning": "Dù hơi xa nhưng phong cảnh rất đẹp."
+        },
+        {
+          "speaker": "b",
+          "hanzi": "好，那我们一起去吧。",
+          "pinyin": "Hǎo, nà wǒmen yìqǐ qù ba.",
+          "meaning": "Vậy thì chúng ta cùng đi nhé."
+        }
+      ]
+    },
+    {
+      "id": "d-j10",
+      "title": "Mời bạn ăn tối",
+      "hsk": 5,
+      "stageId": "j10",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "晚上一起吃饭吧，我请你。",
+          "pinyin": "Wǎnshang yìqǐ chī fàn ba, wǒ qǐng nǐ.",
+          "meaning": "Tối nay ăn cơm cùng nhau nhé, tôi mời."
+        },
+        {
+          "speaker": "b",
+          "hanzi": "谢谢！不过我今天有点儿忙。",
+          "pinyin": "Xièxie! Búguò wǒ jīntiān yǒudiǎnr máng.",
+          "meaning": "Cảm ơn! Nhưng hôm nay tôi hơi bận."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "那明天呢？还是你想换一天？",
+          "pinyin": "Nà míngtiān ne? Háishì nǐ xiǎng huàn yì tiān?",
+          "meaning": "Thế ngày mai thì sao? Hay bạn muốn đổi ngày khác?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "明天可以，那就明天见。",
+          "pinyin": "Míngtiān kěyǐ, nà jiù míngtiān jiàn.",
+          "meaning": "Ngày mai được, thế hẹn gặp ngày mai."
+        }
+      ]
+    },
+    {
+      "id": "d-j11",
+      "title": "Đọc tin ngắn",
+      "hsk": 5,
+      "stageId": "j11",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "你看新闻了吗？",
+          "pinyin": "Nǐ kàn xīnwén le ma?",
+          "meaning": "Bạn xem tin tức chưa?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "看了。一家公司不但扩大了业务，而且提高了工资。",
+          "pinyin": "Kàn le. Yì jiā gōngsī búdàn kuòdà le yèwù, érqiě tígāo le gōngzī.",
+          "meaning": "Rồi. Một công ty không chỉ mở rộng hoạt động mà còn tăng lương."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "我觉得这个消息很重要。",
+          "pinyin": "Wǒ juéde zhège xiāoxi hěn zhòngyào.",
+          "meaning": "Tôi nghĩ tin này rất quan trọng."
+        },
+        {
+          "speaker": "b",
+          "hanzi": "总之，大家都希望情况越来越好。",
+          "pinyin": "Zǒngzhī, dàjiā dōu xīwàng qíngkuàng yuè lái yuè hǎo.",
+          "meaning": "Tóm lại, mọi người đều hy vọng tình hình tốt dần lên."
+        }
+      ]
+    },
+    {
+      "id": "d-j12",
+      "title": "Chuyến đi đến thành phố cổ",
+      "hsk": 6,
+      "stageId": "j12",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "你旅行得怎么样？",
+          "pinyin": "Nǐ lǚxíng de zěnmeyàng?",
+          "meaning": "Chuyến đi của bạn thế nào?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "很好。我们先坐火车，再坐公共汽车到景点。",
+          "pinyin": "Hěn hǎo. Wǒmen xiān zuò huǒchē, zài zuò gōnggòng qìchē dào jǐngdiǎn.",
+          "meaning": "Rất tốt. Chúng tôi đi tàu hỏa trước, rồi xe buýt đến điểm tham quan."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "人多吗？",
+          "pinyin": "Rén duō ma?",
+          "meaning": "Có đông người không?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "人越来越多，但是风景越看越美。",
+          "pinyin": "Rén yuè lái yuè duō, dànshì fēngjǐng yuè kàn yuè měi.",
+          "meaning": "Người càng lúc càng đông nhưng cảnh càng nhìn càng đẹp."
+        }
+      ]
+    },
+    {
+      "id": "d-j13",
+      "title": "Thảo luận quan điểm",
+      "hsk": 7,
+      "stageId": "j13",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "既然大家都同意，为什么还不开始？",
+          "pinyin": "Jìrán dàjiā dōu tóngyì, wèishénme hái bù kāishǐ?",
+          "meaning": "Vì mọi người đều đồng ý rồi, sao vẫn chưa bắt đầu?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "即使有人反对，也应该先试一试。",
+          "pinyin": "Jíshǐ yǒurén fǎnduì, yě yīnggāi xiān shì yi shì.",
+          "meaning": "Dù có người phản đối cũng nên thử trước."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "你的理由是什么？",
+          "pinyin": "Nǐ de lǐyóu shì shénme?",
+          "meaning": "Lí do của bạn là gì?"
+        },
+        {
+          "speaker": "b",
+          "hanzi": "因此我认为，可以先做一个小计划。",
+          "pinyin": "Yīncǐ wǒ rènwéi, kěyǐ xiān zuò yí gè xiǎo jìhuà.",
+          "meaning": "Vì thế tôi nghĩ có thể lập một kế hoạch nhỏ trước."
+        }
+      ]
+    },
+    {
+      "id": "d-j14",
+      "title": "Thông báo chính thức",
+      "hsk": 7,
+      "stageId": "j14",
+      "lines": [
+        {
+          "speaker": "a",
+          "hanzi": "本公司将于明天上午九点开会。",
+          "pinyin": "Běn gōngsī jiāng yú míngtiān shàngwǔ jiǔ diǎn kāihuì.",
+          "meaning": "Công ty chúng tôi sẽ họp vào 9 giờ sáng mai."
+        },
+        {
+          "speaker": "b",
+          "hanzi": "请把材料交给办公室。",
+          "pinyin": "Qǐng bǎ cáiliào jiāo gěi bàngōngshì.",
+          "meaning": "Xin nộp tài liệu cho văn phòng."
+        },
+        {
+          "speaker": "a",
+          "hanzi": "门已经被打开了，大家可以进去。",
+          "pinyin": "Mén yǐjīng bèi dǎkāi le, dàjiā kěyǐ jìnqù.",
+          "meaning": "Cửa đã được mở, mọi người có thể vào."
+        },
+        {
+          "speaker": "b",
+          "hanzi": "兹证明此事属实。",
+          "pinyin": "Zī zhèngmíng cǐ shì shǔshí.",
+          "meaning": "Xin chứng nhận rằng việc này là đúng sự thật."
+        }
+      ]
+    }
+  ]
+}

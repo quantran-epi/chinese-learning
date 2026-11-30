@@ -1,11 +1,12 @@
 import { useState } from 'react'
-import { dialogues, extraDialogues } from '../data/dialogues'
+import { Link } from 'react-router-dom'
 import { allGrammar as grammarPoints, allWords as words } from '../data/all'
 import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
 import { SpeedPicker, speedRates } from '../components/SpeedPicker'
 import { Icon } from '../components/Icons'
 import { LazyWordWriting } from '../components/LazyWordWriting'
+import { allDialogues } from '../data/journey'
 import { hskLabel, hskLevels, type Word } from '../types'
 
 const shortText = ['今天', '我', '去', '学校', '。']
@@ -36,10 +37,14 @@ export function Read() {
   const [picked, setPicked] = useState<string | null>(null)
   const [grammarLevel, setGrammarLevel] = useState<0 | 1 | 2 | 3 | 4 | 5 | 6 | 7>(1)
   const [grammarLimit, setGrammarLimit] = useState(10)
+  const [dialogueLevel, setDialogueLevel] = useState<0 | 1 | 2 | 3 | 4 | 5 | 6 | 7>(0)
+  const [dialogueLimit, setDialogueLimit] = useState(6)
   const showPinyin = state.settings.pinyinByDefault
   const play = (text: string) => { if (state.settings.sound) speak(text, speedRates[state.settings.speechRate]); else toast('Bật âm thanh để nghe mẫu') }
   const grammarTotal = grammarPoints.filter((g) => grammarLevel === 0 || g.hsk === grammarLevel).length
   const shownGrammar = grammarPoints.filter((g) => grammarLevel === 0 || g.hsk === grammarLevel).slice(0, grammarLimit)
+  const dialogueTotal = allDialogues.filter((d) => dialogueLevel === 0 || d.hsk === dialogueLevel).length
+  const shownDialogues = allDialogues.filter((d) => dialogueLevel === 0 || d.hsk === dialogueLevel).slice(0, dialogueLimit)
 
   return (
     <div className="app stack">
@@ -50,6 +55,7 @@ export function Read() {
         ))}
       </div>
       <SpeedPicker />
+      <Link className="btn btn-ghost btn-block" to="/journey">Mở hành trình ngữ pháp & hội thoại có dẫn dắt →</Link>
       {tab === 'story' && (
         <section className="card stack">
           <div className="row" style={{ justifyContent: 'space-between' }}>
@@ -104,7 +110,13 @@ export function Read() {
         </>
       )}
       {tab === 'talk' && (
-        <div className="stack">{[...dialogues, ...extraDialogues].map((d) => (
+        <>
+        <div className="row">
+          {([0, ...hskLevels] as const).map((lv) => <button key={lv} className={`chip ${dialogueLevel === lv ? 'chip-mint' : ''}`}
+            onClick={() => { setDialogueLevel(lv); setDialogueLimit(6) }}>{hskLabel(lv)}</button>)}
+        </div>
+        <div className="muted">{dialogueTotal} hội thoại · hiển thị {shownDialogues.length}</div>
+        <div className="stack">{shownDialogues.map((d) => (
           <section className="card stack" key={d.id}>
             <div className="row" style={{ justifyContent: 'space-between' }}><strong>{d.title}</strong><span className="chip chip-mint">{hskLabel(d.hsk)}</span></div>
             {d.lines.map((line, i) => (
@@ -117,6 +129,8 @@ export function Read() {
             ))}
           </section>
         ))}</div>
+        {dialogueTotal > dialogueLimit && <button className="btn btn-ghost btn-block" onClick={() => setDialogueLimit((n) => n + 6)}>Xem thêm hội thoại</button>}
+        </>
       )}
     </div>
   )

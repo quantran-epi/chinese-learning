@@ -8,6 +8,7 @@ export const navItems: { to: string; label: string; icon: IconName }[] = [
   { to: '/write', label: 'Viết', icon: 'write' },
   { to: '/listen', label: 'Nghe', icon: 'listen' },
   { to: '/speak', label: 'Nói', icon: 'speak' },
+  { to: '/journey', label: 'Hành trình', icon: 'journey' },
   { to: '/read', label: 'Đọc', icon: 'read' },
   { to: '/dictionary', label: 'Tra từ', icon: 'dictionary' },
   { to: '/progress', label: 'Tiến độ', icon: 'progress' },
@@ -17,7 +18,7 @@ export const navItems: { to: string; label: string; icon: IconName }[] = [
 
 const primary = navItems.filter((i) => ['/', '/certificates', '/review', '/write', '/profile'].includes(i.to))
 
-const learningRoutes = ['/read', '/exam', '/lesson']
+const learningRoutes = ['/journey', '/read', '/exam', '/lesson']
 
 export function BottomNav() {
   const { pathname } = useLocation()

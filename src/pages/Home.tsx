@@ -33,6 +33,7 @@ export function Home() {
       <div className="tool-grid">
         {([
           ['certificate', '/certificates', 'Chứng chỉ', 'Lộ trình HSK 1-9'],
+          ['journey', '/journey', 'Hành trình', 'Ngữ pháp & hội thoại'],
           ['review', '/review', 'Ôn từ', `${due} từ đến hạn`],
           ['write', '/write', 'Viết chữ', 'Thứ tự nét'],
           ['listen', '/listen', 'Nghe', 'Chọn nghĩa'],

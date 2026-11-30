@@ -14,6 +14,7 @@ import { LearnerProvider, useLearner } from './state/LearnerContext'
 import { registerSW } from 'virtual:pwa-register'
 import './styles/app.css'
 
+const Journey = lazy(() => import('./pages/Journey').then((m) => ({ default: m.Journey })))
 const Write = lazy(() => import('./pages/Write').then((m) => ({ default: m.Write })))
 const Listen = lazy(() => import('./pages/Listen').then((m) => ({ default: m.Listen })))
 const Speak = lazy(() => import('./pages/Speak').then((m) => ({ default: m.Speak })))
@@ -43,6 +44,7 @@ function App() {
             <Route path="/lesson/:id/practice" element={<Lesson />} />
             <Route path="/" element={<><Home /><BottomNav /></>} />
             <Route path="/certificates" element={<><Certificates /><BottomNav /></>} />
+            <Route path="/journey" element={<><Journey /><BottomNav /></>} />
             <Route path="/review" element={<><Review /><BottomNav /></>} />
             <Route path="/write" element={<><Write /><BottomNav /></>} />
             <Route path="/listen" element={<><Listen /><BottomNav /></>} />
