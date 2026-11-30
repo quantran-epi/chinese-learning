@@ -5,12 +5,33 @@ import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
 import { SpeedPicker, speedRates } from '../components/SpeedPicker'
 import { Icon } from '../components/Icons'
-import { hskLabel, hskLevels } from '../types'
+import { LazyWordWriting } from '../components/LazyWordWriting'
+import { hskLabel, hskLevels, type Word } from '../types'
 
 const shortText = ['今天', '我', '去', '学校', '。']
 
+function LookupRow({ word: w, showPinyin, play }: { word: Word; showPinyin: boolean; play: (text: string) => void }) {
+  const { state, saveWord, toast } = useLearner()
+  const [writing, setWriting] = useState(false)
+  const saved = state.savedWords.includes(w.id)
+  return (
+    <div className="stack" style={{ gap: 6 }}>
+      <div><strong className="cn">{w.hanzi}</strong> · {w.pinyin} · {w.meaning}</div>
+      {showPinyin && <div className="muted">{w.examplePinyin ?? w.pinyin}</div>}
+      <div className="row">
+        <button className="btn btn-ghost" style={{ minHeight: 32 }} onClick={() => { saveWord(w.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') }}>
+          <Icon name="star" size={15} /> {saved ? 'Đã lưu' : 'Lưu'}
+        </button>
+        <button className="btn btn-ghost" style={{ minHeight: 32 }} onClick={() => play(w.hanzi)}>Nghe</button>
+        <button className="btn btn-ghost" style={{ minHeight: 32 }} aria-expanded={writing} onClick={() => setWriting(!writing)}>Viết</button>
+      </div>
+      {writing && <LazyWordWriting hanzi={w.hanzi} pinyin={w.pinyin} meaning={w.meaning} />}
+    </div>
+  )
+}
+
 export function Read() {
-  const { setting, state, saveWord, toast } = useLearner()
+  const { setting, state, toast } = useLearner()
   const [tab, setTab] = useState<'story' | 'grammar' | 'talk'>('story')
   const [picked, setPicked] = useState<string | null>(null)
   const [grammarLevel, setGrammarLevel] = useState<0 | 1 | 2 | 3 | 4 | 5 | 6 | 7>(1)
@@ -54,17 +75,7 @@ export function Read() {
             if (!matches.length) return <div className="card-soft"><strong>Dấu câu</strong></div>
             return (
               <div className="card-soft stack">
-                {matches.map((w) => {
-                  const saved = state.savedWords.includes(w.id)
-                  return <div key={w.id}>
-                    <strong className="cn">{w.hanzi}</strong> · {w.pinyin} · {w.meaning}
-                    {showPinyin && <div className="muted">{w.examplePinyin ?? w.pinyin}</div>}
-                    <button className="btn btn-ghost" style={{ minHeight: 32 }} onClick={() => { saveWord(w.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') }}>
-                      <Icon name="star" size={15} /> {saved ? 'Đã lưu' : 'Lưu'}
-                    </button>
-                    <button className="btn btn-ghost" style={{ marginLeft: 8, minHeight: 32 }} onClick={() => play(w.hanzi)}>Nghe</button>
-                  </div>
-                })}
+                {matches.map((w) => <LookupRow key={w.id} word={w} showPinyin={showPinyin} play={play} />)}
               </div>
             )
           })()}

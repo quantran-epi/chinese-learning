@@ -87,6 +87,13 @@ a.stroke-step:hover { background: var(--surface-soft) }
 .cert-word { align-items: center }
 .cert-word > div:first-child { overflow-wrap: anywhere }
 .cert-word small { display: block }
+.virtual-list { overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; min-width: 0 }
+.virtual-row { padding-bottom: var(--space-2); min-width: 0; overflow: hidden }
+.virtual-row .card, .virtual-row .card-soft { min-height: 0 }
+.virtual-row .card > div:first-child > div:not(:first-child),
+.virtual-row .card-soft > div:first-child > div:not(:first-child) {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
 .answer-correct { color: var(--success) }
 .answer-wrong { color: var(--danger) }
 details.card > summary, details.card-soft > summary { padding: 2px 0 }

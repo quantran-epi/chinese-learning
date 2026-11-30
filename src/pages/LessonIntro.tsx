@@ -6,7 +6,33 @@ import { speak } from '../engine/speech'
 import { speedRates } from '../components/SpeedPicker'
 import { StudyGuide } from '../components/StudyGuide'
 import { Icon } from '../components/Icons'
-import { hskLabel } from '../types'
+import { LazyWordWriting } from '../components/LazyWordWriting'
+import { hanChars } from '../components/wordChars'
+import { hskLabel, type Word } from '../types'
+
+function LessonWord({ word: w, play }: { word: Word; play: (hanzi: string) => void }) {
+  const [writing, setWriting] = useState(false)
+  return (
+    <div className="stack" style={{ gap: 8 }}>
+      <div className="card-soft row cert-word" style={{ justifyContent: 'space-between' }}>
+        <div style={{ minWidth: 0 }}>
+          <div className="cn" style={{ fontSize: '1.3rem' }}>{w.hanzi}</div>
+          <div className="word-pinyin">{w.pinyin}</div>
+          <div className="muted">{w.meaning}</div>
+        </div>
+        <div className="row" style={{ flexWrap: 'nowrap', gap: 6 }}>
+          {hanChars(w.hanzi).length > 0 && <button className="btn btn-ghost" style={{ minHeight: 40, padding: '0 12px' }}
+            aria-expanded={writing} aria-label={`Xem cách viết ${w.hanzi}`} onClick={() => setWriting(!writing)}>
+            <Icon name="write" size={17} />
+          </button>}
+          <button className="btn btn-ghost" style={{ minHeight: 40, padding: '0 12px' }} aria-label={`Nghe ${w.hanzi}`}
+            onClick={() => play(w.hanzi)}><Icon name="speak-out" size={17} /></button>
+        </div>
+      </div>
+      {writing && hanChars(w.hanzi).length > 0 && <LazyWordWriting hanzi={w.hanzi} pinyin={w.pinyin} meaning={w.meaning} />}
+    </div>
+  )
+}
 
 export function LessonIntro() {
   const { id } = useParams()
@@ -56,18 +82,8 @@ export function LessonIntro() {
           <span className="muted">{open ? 'Ẩn ▲' : 'Xem ▼'}</span>
         </button>
         {open && <div className="stack">
-          {words.map((w) => (
-            <div className="card-soft row cert-word" key={w.id} style={{ justifyContent: 'space-between' }}>
-              <div style={{ minWidth: 0 }}>
-                <div className="cn" style={{ fontSize: '1.3rem' }}>{w.hanzi}</div>
-                <div className="word-pinyin">{w.pinyin}</div>
-                <div className="muted">{w.meaning}</div>
-              </div>
-              <button className="btn btn-ghost" style={{ minHeight: 40, padding: '0 12px' }} aria-label={`Nghe ${w.hanzi}`}
-                onClick={() => play(w.hanzi)}><Icon name="speak-out" size={17} /></button>
-            </div>
-          ))}
-          <div className="muted">Nghe mẫu trước, rồi vào bài để tự nhớ nghĩa.</div>
+          {words.map((w) => <LessonWord key={w.id} word={w} play={play} />)}
+          <div className="muted">Nghe mẫu, xem cách viết rồi vào bài để tự nhớ nghĩa.</div>
         </div>}
       </section>
 

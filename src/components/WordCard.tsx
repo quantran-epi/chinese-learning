@@ -1,13 +1,18 @@
+import { useState } from 'react'
 import type { Word } from '../types'
 import { useLearner } from '../state/LearnerContext'
 import { Icon } from './Icons'
 import { speak } from '../engine/speech'
 import { hskLabel } from '../types'
 import { speedRates } from './SpeedPicker'
+import { LazyWordWriting } from './LazyWordWriting'
+import { hanChars } from './wordChars'
 
 export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer: boolean; onFlip?: () => void }) {
   const { state, saveWord, toast } = useLearner()
+  const [writing, setWriting] = useState(false)
   const saved = state.savedWords.includes(word.id)
+  const canWrite = hanChars(word.hanzi).length > 0
   return (
     <div className="card stack">
       <div className="row" style={{ justifyContent: 'space-between' }}>
@@ -34,10 +39,15 @@ export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer:
           </>
         ) : <span className="muted">Chạm để xem nghĩa và pinyin</span>}
       </button>
-      <button className="btn btn-ghost btn-block" aria-label={`Nghe ${word.hanzi}`}
-        onClick={() => { if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }; if (!speak(word.hanzi, speedRates[state.settings.speechRate])) toast('Thiết bị không hỗ trợ phát âm') }}>
-        <Icon name="speak-out" size={16} /> Nghe mẫu
-      </button>
+      <div className="row">
+        <button className="btn btn-ghost" style={{ flex: 1 }} aria-label={`Nghe ${word.hanzi}`}
+          onClick={() => { if (!state.settings.sound) { toast('Bật âm thanh để nghe mẫu'); return }; if (!speak(word.hanzi, speedRates[state.settings.speechRate])) toast('Thiết bị không hỗ trợ phát âm') }}>
+          <Icon name="speak-out" size={16} /> Nghe mẫu
+        </button>
+        {canWrite && <button className="btn btn-ghost" style={{ flex: 1 }} aria-expanded={writing} aria-label={`Xem cách viết ${word.hanzi}`}
+          onClick={() => setWriting(!writing)}><Icon name="write" size={16} /> Viết chữ</button>}
+      </div>
+      {writing && canWrite && <LazyWordWriting hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} />}
     </div>
   )
 }

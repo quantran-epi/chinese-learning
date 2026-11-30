@@ -20,13 +20,13 @@ npm run preview
 
 - **Học:** 72 bài theo tuần, HSK1-9 (HSK7-9 gộp theo nguồn). Mỗi bài mở trang tổng quan: số từ, dạng câu, ngữ pháp, danh sách từ vựng có nút nghe, hướng dẫn cách học; bấm "Bắt đầu làm bài" mới vào phần thi. Các dạng câu: chọn nghĩa, pinyin, nghe, ngữ pháp; bài seed có thêm dịch và sắp xếp. Khi làm bài, phần giải thích được ẩn nếu trùng đáp án.
 - **Ôn tập:** SRS SM-2 rút gọn, Again/Hard/Good/Easy, hàng đợi ổn định theo phiên, lưu IndexedDB.
-- **Viết chữ:** Hanzi Writer dạy từng nét theo thứ tự. Xem nét, xem cả chữ, tự viết từng nét, chấm ngay, gợi ý sau 2 lần sai. Mở trực tiếp từ danh sách từ vựng của từng chứng chỉ (chọn từng chữ trong từ nhiều chữ); dữ liệu nét tải theo yêu cầu và cache offline.
+- **Viết chữ:** Hanzi Writer dạy từng nét theo thứ tự. Xem nét, xem cả chữ, tự viết từng nét, chấm ngay, gợi ý sau 2 lần sai. Mở được từ mọi từ vựng: trang Viết chữ, danh sách từ của từng chứng chỉ, từ điển, tổng quan bài học và thẻ ôn tập; chọn từng chữ trong từ nhiều chữ. Dữ liệu nét có đủ 3087 chữ trong từ vựng, tải theo yêu cầu và cache offline.
 - **Nghe:** phát âm zh-CN, chọn tốc độ chậm/bình thường/nhanh, transcript toggle, chọn nghĩa. **Nói:** SpeechRecognition, so sánh câu nói với mẫu, chỉ gợi ý, không chặn tiến trình.
-- **Đọc & giao tiếp:** 8 đoạn hội thoại HSK1-4, 598 điểm ngữ pháp lọc theo cấp, tap-to-lookup, bật/tắt pinyin.
-- **Từ điển:** tra cứu 10962 từ theo chữ/pinyin/nghĩa, lọc HSK, lưu từ, phát âm.
+- **Đọc & giao tiếp:** 8 đoạn hội thoại HSK1-4, 598 điểm ngữ pháp lọc theo cấp, tap-to-lookup có nghe/lưu/luyện viết, bật/tắt pinyin.
+- **Từ điển:** tra cứu 10962 từ theo chữ/pinyin/nghĩa, lọc HSK, lưu từ, phát âm, luyện viết; danh sách dùng virtual scrolling để chỉ render các hàng đang thấy.
 - **Tiến độ:** streak ngày liên tiếp (local date), độ chính xác, kỹ năng, mức sẵn sàng HSK.
 - **Thi thử:** 10 câu theo cấp đang học, có timer, chấm điểm, thử lại.
-- **Lộ trình chứng chỉ:** tổng quan HSK1-9, số từ/ngữ pháp/bài, kỹ năng, tiến độ từng cấp; bài tuần tự chỉ là gợi ý, học tự do; tra cứu, nghe, xem cách viết, luyện viết và ôn toàn bộ từ vựng của từng cấp; danh sách ngữ pháp đầy đủ của từng cấp.
+- **Lộ trình chứng chỉ:** tổng quan HSK1-9, số từ/ngữ pháp/bài, kỹ năng, tiến độ từng cấp; bài tuần tự chỉ là gợi ý, học tự do; tra cứu, nghe, xem cách viết, luyện viết và ôn toàn bộ từ vựng của từng cấp với danh sách ảo hóa; danh sách ngữ pháp đầy đủ của từng cấp.
 - **Cài đặt:** âm thanh, tốc độ đọc, pinyin, mẫu viết chữ; đổi 4 theme giao diện, lưu offline, áp dụng trước khi render.
 - **Chất lượng:** error boundary, hydrate state trước khi render, debounced persistence, lazy-load pages, font self-hosted, manifest/icons PWA.
 

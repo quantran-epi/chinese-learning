@@ -1,29 +1,81 @@
-import { lazy, Suspense, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { allGrammar, allLessons, allWords } from '../data/all'
+import { allGrammar, allLessons, allWords, type LessonData } from '../data/all'
 import { certificateProgress, certificates, officialTargets } from '../data/certificates'
 import { useLearner } from '../state/LearnerContext'
 import { speak } from '../engine/speech'
 import { speedRates } from '../components/SpeedPicker'
 import { Icon } from '../components/Icons'
-import { hskLabel, hskLevels, type HskLevel } from '../types'
+import { LazyWordWriting } from '../components/LazyWordWriting'
+import { VirtualWordList } from '../components/VirtualWordList'
+import { hanChars } from '../components/wordChars'
+import { hskLabel, hskLevels, type HskLevel, type Word } from '../types'
 
-const HanziPractice = lazy(() => import('../components/HanziPractice').then((m) => ({ default: m.HanziPractice })))
-const PAGE_SIZE = 20
-const normalize = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+const normalize = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()
 type WordFilter = 'all' | 'saved' | 'new'
+const WORD_ROW_HEIGHT = 132
+
+function LessonList({ lessons }: { lessons: LessonData[] }) {
+  const { state } = useLearner()
+  return (
+    <ol className="stroke-list">
+      {lessons.map((lesson, i) => {
+        const done = state.completedLessons.includes(lesson.id)
+        const suggested = !done && lessons.slice(0, i).every((l) => state.completedLessons.includes(l.id))
+        return (
+          <li key={lesson.id}>
+            <Link className="stroke-step" to={`/lesson/${lesson.id}`}>
+              <span className={`stroke-num ${done ? 'done' : ''}`}>{done ? '✓' : i + 1}</span>
+              <span><strong>{lesson.title}</strong><small className="muted">{lesson.exercises.length} câu · {done ? 'Đã xong' : suggested ? 'Gợi ý tiếp theo' : 'Chưa học'}</small></span>
+            </Link>
+          </li>
+        )
+      })}
+    </ol>
+  )
+}
+
+function CertificateWord({ word: w, onWrite }: { word: Word; onWrite: (w: Word) => void }) {
+  const { state, saveWord, toast } = useLearner()
+  const saved = state.savedWords.includes(w.id)
+  const chars = hanChars(w.hanzi)
+  return (
+    <div className="card-soft row cert-word" style={{ justifyContent: 'space-between' }}>
+      <div style={{ minWidth: 0 }}>
+        <div className="cn" style={{ fontSize: '1.35rem' }}>{w.hanzi}</div>
+        <div className="word-pinyin">{w.pinyin}</div>
+        <div>{w.meaning}</div>
+        {state.srs[w.id] && <small className="muted">Đã ôn · {state.srs[w.id].reps} lần</small>}
+      </div>
+      <div className="row" style={{ flex: 'none', flexWrap: 'nowrap', gap: 6 }}>
+        {chars.length > 0 && <button className="btn btn-ghost" style={{ minHeight: 40, padding: '0 12px' }}
+          aria-label={`Luyện viết ${w.hanzi}`} onClick={() => onWrite(w)}>
+          <Icon name="write" size={17} /> Viết
+        </button>}
+        <button className="btn btn-ghost" style={{ minHeight: 40, padding: '0 12px' }}
+          aria-label={saved ? `Bỏ lưu ${w.hanzi}` : `Lưu ${w.hanzi}`}
+          onClick={() => { saveWord(w.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') }}>
+          <Icon name="star" size={17} />
+        </button>
+        <button className="btn btn-ghost" style={{ minHeight: 40, padding: '0 12px' }}
+          aria-label={`Nghe ${w.hanzi}`}
+          onClick={() => { if (state.settings.sound) speak(w.hanzi, speedRates[state.settings.speechRate]); else toast('Bật âm thanh để nghe mẫu') }}>
+          <Icon name="speak-out" size={17} />
+        </button>
+      </div>
+    </div>
+  )
+}
 
 export function Certificates() {
-  const { state, saveWord, toast } = useLearner()
+  const { state } = useLearner()
   const [level, setLevel] = useState<HskLevel>(state.level ?? 1)
   const [query, setQuery] = useState('')
   const [filter, setFilter] = useState<WordFilter>('all')
-  const [limit, setLimit] = useState(PAGE_SIZE)
   const [grammarLimit, setGrammarLimit] = useState(10)
-  const [writingWordId, setWritingWordId] = useState<string | null>(null)
-  const [writingCharIndex, setWritingCharIndex] = useState(0)
+  const [writingWord, setWritingWord] = useState<Word | null>(null)
   const info = certificates.find((c) => c.level === level) ?? certificates[0]
-  const lessons = allLessons.filter((l) => l.hsk === level)
+  const lessons = useMemo(() => allLessons.filter((l) => l.hsk === level), [level])
   const progress = certificateProgress(level, state.completedLessons)
   const target = officialTargets[level - 1]
   const levelWords = useMemo(() => allWords.filter((w) => w.hsk === level), [level])
@@ -36,16 +88,14 @@ export function Certificates() {
       return !needle || w.hanzi.includes(query.trim()) || normalize(w.pinyin).includes(needle) || normalize(w.meaning).includes(needle)
     })
   }, [levelWords, query, filter, state.savedWords, state.srs])
-  const shownWords = filteredWords.slice(0, limit)
   const learnedCount = levelWords.filter((w) => !!state.srs[w.id]).length
 
   function chooseLevel(lv: HskLevel) {
     setLevel(lv)
     setQuery('')
     setFilter('all')
-    setLimit(PAGE_SIZE)
     setGrammarLimit(10)
-    setWritingWordId(null)
+    setWritingWord(null)
   }
 
   return (
@@ -80,20 +130,7 @@ export function Certificates() {
       <section className="card stack">
         <div className="h2">Lộ trình từng tuần</div>
         <div className="muted">Cứ học bài bạn muốn. Thứ tự chỉ là gợi ý để bạn đi từ dễ đến khó.</div>
-        <ol className="stroke-list">
-          {lessons.map((lesson, i) => {
-            const done = state.completedLessons.includes(lesson.id)
-            const suggested = !done && lessons.slice(0, i).every((l) => state.completedLessons.includes(l.id))
-            return (
-              <li key={lesson.id}>
-                <Link className="stroke-step" to={`/lesson/${lesson.id}`}>
-                  <span className={`stroke-num ${done ? 'done' : ''}`}>{done ? '✓' : i + 1}</span>
-                  <span><strong>{lesson.title}</strong><small className="muted">{lesson.exercises.length} câu · {done ? 'Đã xong' : suggested ? 'Gợi ý tiếp theo' : 'Chưa học'}</small></span>
-                </Link>
-              </li>
-            )
-          })}
-        </ol>
+        <LessonList lessons={lessons} />
       </section>
 
       <section className="card stack">
@@ -102,69 +139,24 @@ export function Certificates() {
           <Link className="btn btn-ghost" to={`/review?level=${level}`}>Ôn cấp này</Link>
         </div>
         <input className="card" style={{ width: '100%', minHeight: 48 }} placeholder="Tìm chữ, pinyin hoặc nghĩa…"
-          value={query} onChange={(e) => { setQuery(e.target.value); setLimit(PAGE_SIZE) }} aria-label="Tìm từ trong chứng chỉ" />
+          value={query} onChange={(e) => { setQuery(e.target.value) }} aria-label="Tìm từ trong chứng chỉ" />
         <div className="row" style={{ flexWrap: 'wrap' }}>
           {([['all', 'Tất cả'], ['new', 'Chưa ôn'], ['saved', 'Đã lưu']] as const).map(([key, label]) => (
             <button key={key} className={`chip ${filter === key ? 'chip-mint' : ''}`}
-              onClick={() => { setFilter(key); setLimit(PAGE_SIZE) }}>{label}</button>
+              onClick={() => setFilter(key)}>{label}</button>
           ))}
           <span className="muted">{filteredWords.length} kết quả</span>
         </div>
-        {shownWords.length ? (
-          <div className="stack">
-            {shownWords.map((w) => {
-              const saved = state.savedWords.includes(w.id)
-              const chars = Array.from(w.hanzi).filter((c) => /\p{Script=Han}/u.test(c))
-              const writing = writingWordId === w.id
-              return (
-                <div className="stack" key={w.id} style={{ gap: 8 }}>
-                  <div className="card-soft row cert-word" style={{ justifyContent: 'space-between' }}>
-                    <div style={{ minWidth: 0 }}>
-                      <div className="cn" style={{ fontSize: '1.35rem' }}>{w.hanzi}</div>
-                      <div className="word-pinyin">{w.pinyin}</div>
-                      <div>{w.meaning}</div>
-                      {state.srs[w.id] && <small className="muted">Đã ôn · {state.srs[w.id].reps} lần</small>}
-                    </div>
-                    <div className="row" style={{ flex: 'none', flexWrap: 'wrap', justifyContent: 'flex-end' }}>
-                      {chars.length > 0 && <button className="btn btn-ghost" style={{ minHeight: 40, padding: '0 12px' }}
-                        aria-expanded={writing} aria-label={`Xem cách viết ${w.hanzi}`}
-                        onClick={() => { setWritingWordId(writing ? null : w.id); setWritingCharIndex(0) }}>
-                        <Icon name="write" size={17} /> Viết
-                      </button>}
-                      <button className="btn btn-ghost" style={{ minHeight: 40, padding: '0 12px' }}
-                        aria-label={saved ? `Bỏ lưu ${w.hanzi}` : `Lưu ${w.hanzi}`}
-                        onClick={() => { saveWord(w.id); toast(saved ? 'Đã bỏ khỏi danh sách lưu' : 'Đã lưu từ') }}>
-                        <Icon name="star" size={17} />
-                      </button>
-                      <button className="btn btn-ghost" style={{ minHeight: 40, padding: '0 12px' }}
-                        aria-label={`Nghe ${w.hanzi}`}
-                        onClick={() => { if (state.settings.sound) speak(w.hanzi, speedRates[state.settings.speechRate]); else toast('Bật âm thanh để nghe mẫu') }}>
-                        <Icon name="speak-out" size={17} />
-                      </button>
-                    </div>
-                  </div>
-                  {writing && chars.length > 0 && (
-                    <div className="stack" style={{ gap: 8 }}>
-                      {chars.length > 1 && <div className="row" style={{ flexWrap: 'wrap' }}>
-                        <span className="muted">Chọn chữ:</span>
-                        {chars.map((c, i) => <button key={i} className={`chip ${i === writingCharIndex ? 'chip-mint' : ''}`}
-                          onClick={() => setWritingCharIndex(i)}>{c}</button>)}
-                      </div>}
-                      <Suspense fallback={<div className="card-soft muted">Đang mở bảng viết…</div>}>
-                        <HanziPractice char={chars[writingCharIndex] ?? chars[0]} pinyin={chars.length === 1 ? w.pinyin : undefined} meaning={chars.length === 1 ? w.meaning : undefined} />
-                      </Suspense>
-                    </div>
-                  )}
-                </div>
-              )
-            })}
-          </div>
+        {filteredWords.length ? (
+          <VirtualWordList items={filteredWords} rowHeight={WORD_ROW_HEIGHT} keyOf={(w) => w.id}>
+            {(w) => <CertificateWord word={w} onWrite={setWritingWord} />}
+          </VirtualWordList>
         ) : <div className="card-soft muted">Không có từ nào khớp. Thử đổi bộ lọc hoặc tìm kiếm khác.</div>}
-        {filteredWords.length > limit && (
-          <button className="btn btn-ghost btn-block" onClick={() => setLimit((n) => n + PAGE_SIZE)}>
-            Xem thêm {Math.min(PAGE_SIZE, filteredWords.length - limit)} từ
-          </button>
-        )}
+        {writingWord && <>
+          <div className="h2">Luyện viết {writingWord.hanzi}</div>
+          <LazyWordWriting hanzi={writingWord.hanzi} pinyin={writingWord.pinyin} meaning={writingWord.meaning} />
+          <button className="btn btn-ghost btn-block" onClick={() => setWritingWord(null)}>Đóng bảng viết</button>
+        </>}
       </section>
 
       <section className="card stack">
