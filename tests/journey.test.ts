@@ -4,8 +4,8 @@ import { allGrammar } from '../src/data/all'
 import { allDialogues, journeyDialogues, journeyStages, stageDialogues, stageGrammar } from '../src/data/journey'
 import { extraGrammar } from '../src/data/grammarExtra'
 
-test('journey covers 14 guided stages with all five learning steps', () => {
-  assert.equal(journeyStages.length, 14)
+test('journey covers 30 guided stages with all five learning steps', () => {
+  assert.equal(journeyStages.length, 30)
   const ids = new Set(journeyStages.map((s) => s.id))
   assert.equal(ids.size, journeyStages.length)
   for (const s of journeyStages) {
@@ -29,8 +29,8 @@ test('journey checks have unambiguous answers and explanations', () => {
 })
 
 test('curated grammar expansion is complete and unique', () => {
-  assert.equal(extraGrammar.length, 42)
-  assert.equal(new Set(extraGrammar.map((g) => g.id)).size, 42)
+  assert.equal(extraGrammar.length, 102)
+  assert.equal(new Set(extraGrammar.map((g) => g.id)).size, 102)
   for (const g of extraGrammar) {
     assert.ok(g.title && g.pattern && g.explanation, `${g.id} incomplete`)
     assert.ok(g.hsk >= 1 && g.hsk <= 7, `${g.id} bad level`)
@@ -48,7 +48,7 @@ test('journey dialogues have valid HSK levels, unique ids and complete lines', (
     assert.ok(d.lines.length >= 3, `${d.id} too short`)
     for (const l of d.lines) assert.ok(l.hanzi && l.pinyin && l.meaning, `${d.id} incomplete line`)
   }
-  assert.equal(new Set(journeyDialogues.map((d) => d.id)).size, 14)
+  assert.equal(new Set(journeyDialogues.map((d) => d.id)).size, 30)
   for (const d of journeyDialogues) assert.ok(journeyStages.some((s) => s.id === d.stageId), `${d.id} orphan stage`)
   for (const s of journeyStages) assert.ok(s.dialogueIds.includes(`d-${s.id}`), `${s.id} missing authored dialogue`)
 })

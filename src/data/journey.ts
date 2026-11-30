@@ -1,4 +1,5 @@
 import guide from '../../data/generated/journey-guide.json'
+import guide2 from '../../data/generated/journey-guide-2.json'
 import type { Dialogue, GrammarPoint, HskLevel } from '../types'
 import { dialogues as seedDialogues, extraDialogues } from './dialogues'
 
@@ -27,8 +28,8 @@ export interface JourneyDialogue extends Dialogue {
   stageId: string
 }
 
-export const journeyStages = guide.stages as JourneyStage[]
-export const journeyDialogues = guide.dialogues as JourneyDialogue[]
+export const journeyStages = [...guide.stages, ...guide2.stages] as JourneyStage[]
+export const journeyDialogues = [...guide.dialogues, ...guide2.dialogues] as JourneyDialogue[]
 export const allDialogues: Dialogue[] = [...seedDialogues, ...extraDialogues, ...journeyDialogues]
 export const stageById = new Map(journeyStages.map((s) => [s.id, s]))
 export const dialogueById = new Map(allDialogues.map((d) => [d.id, d]))

@@ -41,7 +41,7 @@ test('each HSK band has ten weekly lessons', () => {
 
 test('grammar index covers all 593 HSK1-9 topics plus curated expansion', () => {
   assert.equal(generated.grammar.length, 593)
-  assert.equal(allGrammar.length, 640)
+  assert.equal(allGrammar.length, 700)
 })
 
 test('homographs have pinyin-specific meanings', () => {

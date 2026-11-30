@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "gy1-0",
+    "title": "Đại từ 我、你、他/她/它",
+    "pattern": "我 / 你 / 他、她、它 + V/Adj",
+    "explanation": "我 là tôi, 你 là bạn, 他 là anh ấy, 她 là cô ấy, 它 là nó (vật/con vật). 他 và 她 cùng đọc tā, chỉ phân biệt khi viết. Không dùng 您 khi nói với bạn bè cùng tuổi; 您 là cách xưng hô lịch sự.",
+    "examples": [
+      {
+        "hanzi": "我是学生，他是老师。",
+        "pinyin": "Wǒ shì xuésheng, tā shì lǎoshī.",
+        "meaning": "Tôi là học sinh, anh ấy là giáo viên."
+      },
+      {
+        "hanzi": "她喜欢这个苹果。",
+        "pinyin": "Tā xǐhuan zhège píngguǒ.",
+        "meaning": "Cô ấy thích quả táo này."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gy1-1",
+    "title": "Từ hỏi 谁、什么、哪、哪儿",
+    "pattern": "谁 / 什么 / 哪 + danh từ / 哪儿 + V",
+    "explanation": "Đặt từ hỏi đúng vị trí cần hỏi, không đảo ngữ như tiếng Việt: 你叫什么名字？ Giữ nguyên trật tự câu khẳng định. 哪儿 hỏi nơi chốn, 哪 hỏi 'cái nào' và cần đi với danh từ.",
+    "examples": [
+      {
+        "hanzi": "你是谁？",
+        "pinyin": "Nǐ shì shuí?",
+        "meaning": "Bạn là ai?"
+      },
+      {
+        "hanzi": "你去哪儿？",
+        "pinyin": "Nǐ qù nǎr?",
+        "meaning": "Bạn đi đâu?"
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gy1-2",
+    "title": "Lượng từ cơ bản 个、本、杯",
+    "pattern": "số + lượng từ + danh từ",
+    "explanation": "Tiếng Trung bắt buộc có lượng từ giữa số từ và danh từ: 一个朋友, 一本书, 一杯水. 个 là lượng từ chung; 本 dùng cho sách; 杯 dùng cho ly nước. Không nói 一书 hay 三水.",
+    "examples": [
+      {
+        "hanzi": "我有一个朋友。",
+        "pinyin": "Wǒ yǒu yí gè péngyou.",
+        "meaning": "Tôi có một người bạn."
+      },
+      {
+        "hanzi": "我要一杯水和一本书。",
+        "pinyin": "Wǒ yào yì bēi shuǐ hé yì běn shū.",
+        "meaning": "Tôi muốn một ly nước và một quyển sách."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gy1-3",
+    "title": "Chỉ định 这、那、这些、那些",
+    "pattern": "这/那 + (số + lượng từ) + danh từ",
+    "explanation": "这 chỉ cái gần, 那 chỉ cái xa. Muốn nói số nhiều thì thêm 些: 这些书, 那些人, không dùng 这们 hay 那们. Sau 这/那 thường có lượng từ hoặc 些 trước danh từ đếm được.",
+    "examples": [
+      {
+        "hanzi": "这本书很贵。",
+        "pinyin": "Zhè běn shū hěn guì.",
+        "meaning": "Quyển sách này rất đắt."
+      },
+      {
+        "hanzi": "那些人是我的朋友。",
+        "pinyin": "Nàxiē rén shì wǒ de péngyou.",
+        "meaning": "Những người đó là bạn của tôi."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gy1-4",
+    "title": "Mức độ với 很、太、有点儿",
+    "pattern": "Adj + 很/太/有点儿",
+    "explanation": "Tính từ tiếng Trung thường cần 很 ở trước khi làm vị ngữ: 他很忙, không nói 他忙 trong câu khẳng định thông thường. 太 là 'quá', 有点儿 là 'hơi' và dùng cho điều không mong muốn. Phủ định dùng 不 + Adj.",
+    "examples": [
+      {
+        "hanzi": "今天有点儿冷。",
+        "pinyin": "Jīntiān yǒudiǎnr lěng.",
+        "meaning": "Hôm nay hơi lạnh."
+      },
+      {
+        "hanzi": "这杯茶太贵了。",
+        "pinyin": "Zhè bēi chá tài guì le.",
+        "meaning": "Ly trà này quá đắt."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gy1-5",
+    "title": "Nối danh từ với 和",
+    "pattern": "A + 和 + B",
+    "explanation": "和 nối hai danh từ hoặc cụm danh từ đứng ngang hàng: 我和朋友. Dùng để nối từ, cụm từ; khi nối cả câu thì dùng 还有 hoặc 而且. Trong câu có 跟 (cùng với) thì không lạm dụng 和 ở vị trí giới từ.",
+    "examples": [
+      {
+        "hanzi": "我和朋友去学校。",
+        "pinyin": "Wǒ hé péngyou qù xuéxiào.",
+        "meaning": "Tôi và bạn đi học."
+      },
+      {
+        "hanzi": "这是水和茶。",
+        "pinyin": "Zhè shì shuǐ hé chá.",
+        "meaning": "Đây là nước và trà."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gy1-6",
+    "title": "Hành động ngắn với V + 一下",
+    "pattern": "V + 一下",
+    "explanation": "一下 sau động từ biểu thị làm một lần ngắn gọn, cũng làm lời đề nghị lịch sự: 看一下, 等一下. Chỉ dùng với động từ có thể lặp lại trong thời gian ngắn; không nói 死一下 hay 是一下.",
+    "examples": [
+      {
+        "hanzi": "请等一下。",
+        "pinyin": "Qǐng děng yíxià.",
+        "meaning": "Xin đợi một chút."
+      },
+      {
+        "hanzi": "我看一下这本书。",
+        "pinyin": "Wǒ kàn yíxià zhè běn shū.",
+        "meaning": "Tôi xem qua quyển sách này."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gy1-7",
+    "title": "Câu mệnh lệnh với 请",
+    "pattern": "请 + V",
+    "explanation": "Muốn bảo đừng làm thì nói 请别 + V, 请不要 + V hoặc trực tiếp 别 + V.",
+    "examples": [
+      {
+        "hanzi": "请坐！",
+        "pinyin": "Qǐng zuò!",
+        "meaning": "Mời ngồi!"
+      },
+      {
+        "hanzi": "请说话慢一点儿。",
+        "pinyin": "Qǐng shuōhuà màn yìdiǎnr.",
+        "meaning": "Xin nói chậm một chút."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gy1-8",
+    "title": "Thời gian ở đầu câu",
+    "pattern": "thời gian + S + V",
+    "explanation": "Cụm thời gian thường đứng trước chủ ngữ hoặc ngay sau chủ ngữ, nhưng trước động từ: 今天我去学校 / 我今天去学校. Không đặt cụm thời gian sau động từ như trong tiếng Việt.",
+    "examples": [
+      {
+        "hanzi": "今天我去学校。",
+        "pinyin": "Jīntiān wǒ qù xuéxiào.",
+        "meaning": "Hôm nay tôi đi học."
+      },
+      {
+        "hanzi": "我明天打电话。",
+        "pinyin": "Wǒ míngtiān dǎ diànhuà.",
+        "meaning": "Ngày mai tôi gọi điện thoại."
+      }
+    ],
+    "hsk": 1
+  },
+  {
+    "id": "gy2-0",
+    "title": "Lặp động từ: V + V / V一下",
+    "pattern": "V + V（+/ 一 + V）",
+    "explanation": "Lặp động từ để nói hành động nhẹ nhàng, thử một lần: 看看, 想想, 说一说. Động từ hai âm tiết thường lặp cả cụm: 休息休息. Không dùng với động từ chỉ trạng thái tĩnh như 是, 有, 喜欢.",
+    "examples": [
+      {
+        "hanzi": "我看看这本书。",
+        "pinyin": "Wǒ kànkan zhè běn shū.",
+        "meaning": "Tôi xem thử quyển sách này."
+      },
+      {
+        "hanzi": "你想一想这个问题。",
+        "pinyin": "Nǐ xiǎng yi xiǎng zhège wèntí.",
+        "meaning": "Bạn suy nghĩ thử vấn đề này."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gy2-1",
+    "title": "Số nhiều với 们",
+    "pattern": "đại từ/danh từ chỉ người + 们",
+    "explanation": "们 tạo số nhiều cho đại từ nhân xưng và danh từ chỉ người: 我们, 朋友们. Không dùng 们 sau danh từ chỉ vật hay sau số từ cụ thể: không nói 三个学生们, cũng không nói 书们.",
+    "examples": [
+      {
+        "hanzi": "我们都是学生。",
+        "pinyin": "Wǒmen dōu shì xuésheng.",
+        "meaning": "Chúng tôi đều là học sinh."
+      },
+      {
+        "hanzi": "朋友们，请进！",
+        "pinyin": "Péngyou men, qǐng jìn!",
+        "meaning": "Các bạn, mời vào!"
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gy2-2",
+    "title": "Đã và sắp với 已经、快要、就要",
+    "pattern": "已经 + V；快要/就要 + V + 了",
+    "explanation": "已经 nói hành động đã xảy ra; 快要 / 就要 nói sắp xảy ra và thường cần 了 cuối câu: 快要下雨了. 就要 nhấn mạnh thời điểm gần hơn. 已经 không dùng cho dự định tương lai.",
+    "examples": [
+      {
+        "hanzi": "我已经吃完饭了。",
+        "pinyin": "Wǒ yǐjīng chī wán fàn le.",
+        "meaning": "Tôi đã ăn xong cơm rồi."
+      },
+      {
+        "hanzi": "快要下雨了，我们快走吧。",
+        "pinyin": "Kuàiyào xiàyǔ le, wǒmen kuài zǒu ba.",
+        "meaning": "Sắp mưa rồi, chúng ta đi nhanh nhé."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gy2-3",
+    "title": "Cấm đoán với 别",
+    "pattern": "别 + V",
+    "explanation": "别 là 'đừng', dùng để cấm hoặc khuyên ai đó không làm gì: 别说话. Không dùng 不 thay 别 trong mệnh lệnh trực tiếp; với người lớn tuổi nói 请不要 + V để lịch sự hơn.",
+    "examples": [
+      {
+        "hanzi": "上课的时候别说话。",
+        "pinyin": "Shàngkè de shíhou bié shuōhuà.",
+        "meaning": "Trong giờ học thì đừng nói chuyện."
+      },
+      {
+        "hanzi": "别担心，我来帮忙。",
+        "pinyin": "Bié dānxīn, wǒ lái bāngmáng.",
+        "meaning": "Đừng lo, tôi đến giúp."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gy2-4",
+    "title": "Bổ ngữ kết quả 完、好、错、懂",
+    "pattern": "V + 完/好/错/懂 (+ 了)",
+    "explanation": "Bổ ngữ kết quả đứng ngay sau động từ, báo kết quả hành động: 吃完 'ăn xong', 看懂 'hiểu được'. Nếu có tân ngữ thì đặt sau bổ ngữ: 我看懂了这篇文章, không nói 我懂看.",
+    "examples": [
+      {
+        "hanzi": "我写完作业了。",
+        "pinyin": "Wǒ xiě wán zuòyè le.",
+        "meaning": "Tôi đã viết xong bài tập."
+      },
+      {
+        "hanzi": "这个词你写错了。",
+        "pinyin": "Zhège cí nǐ xiě cuò le.",
+        "meaning": "Bạn viết sai từ này rồi."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gy2-5",
+    "title": "Bổ ngữ xu hướng 来、去",
+    "pattern": "V + 来 / 去 (+ nơi chốn)",
+    "explanation": "来 chỉ hướng về phía người nói hoặc nơi nói, 去 chỉ hướng đi khỏi đó: 进来, 出去. Nếu có tân ngữ là nơi chốn, đặt nó giữa động từ và 来/去: 回家去, không nói 回去家.",
+    "examples": [
+      {
+        "hanzi": "请进来吧。",
+        "pinyin": "Qǐng jìnlái ba.",
+        "meaning": "Mời vào đi."
+      },
+      {
+        "hanzi": "他回家去了。",
+        "pinyin": "Tā huí jiā qù le.",
+        "meaning": "Anh ấy về nhà rồi."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gy2-6",
+    "title": "Bổ ngữ xu hướng 上、下、进、出、回",
+    "pattern": "V + 上/下/进/出/回 (+ 了)",
+    "explanation": "Các bổ ngữ này chỉ hướng đi kèm hành động: 走上楼 'đi lên lầu', 走进教室 'bước vào lớp'. Khác với 来/去, chúng nói hướng tuyệt đối; muốn nói cả hướng lẫn chiều thì dùng bổ ngữ kép như 走进去.",
+    "examples": [
+      {
+        "hanzi": "他走进学校去了。",
+        "pinyin": "Tā zǒu jìn xuéxiào qù le.",
+        "meaning": "Anh ấy bước vào trường rồi."
+      },
+      {
+        "hanzi": "请拿出你的书。",
+        "pinyin": "Qǐng ná chū nǐ de shū.",
+        "meaning": "Xin lấy sách của bạn ra."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gy2-7",
+    "title": "Câu hỏi lựa chọn với 还是",
+    "pattern": "A + 还是 + B？",
+    "explanation": "还是 nối hai lựa chọn trong câu hỏi: 喝茶还是喝咖啡？ Không nhầm với 还 (vẫn, còn) hay 还是 nghĩa 'vẫn là'. Đáp án phải chọn một trong các phương án nêu ra.",
+    "examples": [
+      {
+        "hanzi": "你喝茶还是喝咖啡？",
+        "pinyin": "Nǐ hē chá háishì hē kāfēi?",
+        "meaning": "Bạn uống trà hay cà phê?"
+      },
+      {
+        "hanzi": "你去学校还是在家？",
+        "pinyin": "Nǐ qù xuéxiào háishì zài jiā?",
+        "meaning": "Bạn đi học hay ở nhà?"
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gy2-8",
+    "title": "So sánh ngang bằng với 有 / 没有",
+    "pattern": "A + 有 / 没有 + B + Adj",
+    "explanation": "有 nghĩa là 'bằng, đạt đến mức': 他有我高 (anh ấy cao bằng tôi). Phủ định là 没有: 我没有他高. Khác với 比 (hơn); câu khẳng định với 有 thường mang sắc thái ngạc nhiên hoặc đạt mức mong đợi.",
+    "examples": [
+      {
+        "hanzi": "他有我高。",
+        "pinyin": "Tā yǒu wǒ gāo.",
+        "meaning": "Anh ấy cao bằng tôi."
+      },
+      {
+        "hanzi": "我没有他忙。",
+        "pinyin": "Wǒ méiyǒu tā máng.",
+        "meaning": "Tôi không bận bằng anh ấy."
+      }
+    ],
+    "hsk": 2
+  },
+  {
+    "id": "gy3-0",
+    "title": "Động từ khuyết thiếu 需要、应该、愿意",
+    "pattern": "S + 需要/应该/愿意 + V",
+    "explanation": "需要 là cần, 应该 là nên/phải theo nghĩa vụ, 愿意 là sẵn sàng. Đều đứng trước động từ chính; phủ định dùng 不: 不应该, 不愿意. 需要 có thể nhận danh từ làm tân ngữ: 需要帮助.",
+    "examples": [
+      {
+        "hanzi": "我需要帮助。",
+        "pinyin": "Wǒ xūyào bāngzhù.",
+        "meaning": "Tôi cần giúp đỡ."
+      },
+      {
+        "hanzi": "他应该认真做作业。",
+        "pinyin": "Tā yīnggāi rènzhēn zuò zuòyè.",
+        "meaning": "Anh ấy nên làm bài tập nghiêm túc."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gy3-1",
+    "title": "Thời điểm bắt đầu với 从……起",
+    "pattern": "从 + thời gian + 起",
+    "explanation": "从……起 nêu mốc bắt đầu có hiệu lực, thường đứng trước cụm chủ-vị: 从明天起我不喝咖啡了. Có thể thêm 开 始 thành 从……开始. Không dùng 起 khi nói điểm đến; điểm đến dùng 到.",
+    "examples": [
+      {
+        "hanzi": "从明天起，我不喝咖啡了。",
+        "pinyin": "Cóng míngtiān qǐ, wǒ bù hē kāfēi le.",
+        "meaning": "Từ ngày mai trở đi, tôi không uống cà phê nữa."
+      },
+      {
+        "hanzi": "从今天起，我每天跑步。",
+        "pinyin": "Cóng jīntiān qǐ, wǒ měitiān pǎobù.",
+        "meaning": "Từ hôm nay trở đi, tôi chạy bộ mỗi ngày."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gy3-2",
+    "title": "Mục đích với 为了",
+    "pattern": "为了 + mục đích，S + V",
+    "explanation": "为了 nêu mục đích và thường đứng đầu câu; 为 cũng được nhưng 为了 rõ hơn. Cụm 为了... có thể đứng sau chủ ngữ: 我为了健康每天跑步. Không nhầm với 因为 (nguyên nhân).",
+    "examples": [
+      {
+        "hanzi": "为了健康，我每天跑步。",
+        "pinyin": "Wèile jiànkāng, wǒ měitiān pǎobù.",
+        "meaning": "Vì sức khỏe, tôi chạy bộ mỗi ngày."
+      },
+      {
+        "hanzi": "他为了找工作来到这里。",
+        "pinyin": "Tā wèile zhǎo gōngzuò láidào zhèlǐ.",
+        "meaning": "Anh ấy đến đây để tìm việc."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gy3-3",
+    "title": "Lựa chọn với 或者",
+    "pattern": "A + 或者 + B",
+    "explanation": "或者 có thể nối từ, cụm từ hoặc cả vế câu.",
+    "examples": [
+      {
+        "hanzi": "晚上我看书或者看电视。",
+        "pinyin": "Wǎnshang wǒ kàn shū huòzhě kàn diànshì.",
+        "meaning": "Tối tôi đọc sách hoặc xem tivi."
+      },
+      {
+        "hanzi": "你可以坐火车或者飞机去。",
+        "pinyin": "Nǐ kěyǐ zuò huǒchē huòzhě fēijī qù.",
+        "meaning": "Bạn có thể đi tàu hỏa hoặc máy bay."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gy3-4",
+    "title": "Dựa trên với 根据",
+    "pattern": "根据 + căn cứ，S + V",
+    "explanation": "根据 nêu tài liệu, dữ liệu hoặc quy định làm căn cứ hành động: 根据天气预报. Mục đích dùng 为了, nguyên nhân dùng 因为; 根据 không thay được cho hai từ đó.",
+    "examples": [
+      {
+        "hanzi": "根据天气预报，明天有雨。",
+        "pinyin": "Gēnjù tiānqì yùbào, míngtiān yǒu yǔ.",
+        "meaning": "Theo dự báo thời tiết, ngày mai có mưa."
+      },
+      {
+        "hanzi": "我们根据情况决定。",
+        "pinyin": "Wǒmen gēnjù qíngkuàng juédìng.",
+        "meaning": "Chúng tôi quyết định dựa trên tình hình."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gy3-5",
+    "title": "Điều kiện với ……的话",
+    "pattern": "S + V，……的话，S + V",
+    "explanation": "的话 đặt cuối vế điều kiện, tương đương 如果 đặt đầu vế: 你去的话，我也去. Thường đi kèm 就 ở vế sau; có thể bỏ 的话 trong khẩu ngữ nếu ngữ cảnh rõ.",
+    "examples": [
+      {
+        "hanzi": "你去的话，我也去。",
+        "pinyin": "Nǐ qù dehuà, wǒ yě qù.",
+        "meaning": "Nếu bạn đi thì tôi cũng đi."
+      },
+      {
+        "hanzi": "明天下雨的话，我们就不去了。",
+        "pinyin": "Míngtiān xiàyǔ dehuà, wǒmen jiù bú qù le.",
+        "meaning": "Nếu ngày mai mưa thì chúng tôi không đi."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gy3-6",
+    "title": "Góc nhìn với 对……来说",
+    "pattern": "对 + người + 来说，S + V/Adj",
+    "explanation": "对……来说 nêu quan điểm hoặc đánh giá từ phía ai: 对我来说，这很难. Đặt trước chủ ngữ chính, phân biệt với 对 + người + V (hướng hành động tới người đó).",
+    "examples": [
+      {
+        "hanzi": "对我来说，汉语很难。",
+        "pinyin": "Duì wǒ lái shuō, Hànyǔ hěn nán.",
+        "meaning": "Đối với tôi thì tiếng Trung rất khó."
+      },
+      {
+        "hanzi": "对他来说，这个问题很容易。",
+        "pinyin": "Duì tā lái shuō, zhège wèntí hěn róngyì.",
+        "meaning": "Đối với anh ấy, vấn đề này rất dễ."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gy3-7",
+    "title": "Bổ ngữ năng lực V + 得/不 + 结果",
+    "pattern": "V + 得/不 + 补语",
+    "explanation": "Đặt 得/不 giữa động từ và bổ ngữ kết quả để nói làm được/không làm được: 听得懂 / 听不懂, 看得见 / 看不见. Không nhầm với bổ ngữ kết quả khẳng định 听懂, 看见 (không có 得). Tân ngữ đứng sau toàn bộ bổ ngữ: 我看不懂这篇文章, không nói 我看文章不懂.",
+    "examples": [
+      {
+        "hanzi": "我听不懂这句话。",
+        "pinyin": "Wǒ tīng bu dǒng zhè jù huà.",
+        "meaning": "Tôi không hiểu câu này."
+      },
+      {
+        "hanzi": "太远了，我看不见。",
+        "pinyin": "Tài yuǎn le, wǒ kàn bu jiàn.",
+        "meaning": "Xa quá, tôi không nhìn thấy."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gy3-8",
+    "title": "Cực độ với 极了、得很",
+    "pattern": "Adj + 极了 / Adj + 得很",
+    "explanation": "极了 và 得很 đứng sau tính từ để nhấn mạnh mức độ rất cao: 好极了, 忙得很. Không dùng thêm 很 trước tính từ đã có 得很; cũng không thêm 了 sau 得很.",
+    "examples": [
+      {
+        "hanzi": "这个办法好极了！",
+        "pinyin": "Zhège bànfǎ hǎo jí le!",
+        "meaning": "Cách này tuyệt vời!"
+      },
+      {
+        "hanzi": "他最近忙得很。",
+        "pinyin": "Tā zuìjìn máng de hěn.",
+        "meaning": "Dạo này anh ấy bận cực kỳ."
+      }
+    ],
+    "hsk": 3
+  },
+  {
+    "id": "gy4-0",
+    "title": "Đối lập với 却",
+    "pattern": "S1 + V/Adj，S2 + 却 + V/Adj",
+    "explanation": "却 đứng trước động từ hoặc tính từ ở vế sau để nêu điều trái với kỳ vọng: 很忙，却不休息. Khác với 但是 nối hai vế, 却 là phó từ nằm trong vế và thường đi cùng 虽然/尽管.",
+    "examples": [
+      {
+        "hanzi": "他很累，却不想休息。",
+        "pinyin": "Tā hěn lèi, què bù xiǎng xiūxi.",
+        "meaning": "Anh ấy rất mệt nhưng lại không muốn nghỉ."
+      },
+      {
+        "hanzi": "天气很冷，他却只穿一件衬衫。",
+        "pinyin": "Tiānqì hěn lěng, tā què zhǐ chuān yí jiàn chènshān.",
+        "meaning": "Thời tiết rất lạnh nhưng anh ấy chỉ mặc một cái áo sơ mi."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gy4-1",
+    "title": "Suy đoán cẩn trọng với 也许、恐怕",
+    "pattern": "也许/恐怕 + câu",
+    "explanation": "也许 là 'có lẽ', mức độ chắc chắn thấp; 恐怕 là 'e rằng', dùng khi đoán điều không mong muốn. Cả hai đứng trước chủ ngữ hoặc trước động từ; 恐怕 không dùng cho tin tốt chắc chắn.",
+    "examples": [
+      {
+        "hanzi": "也许他今天不来。",
+        "pinyin": "Yěxǔ tā jīntiān bù lái.",
+        "meaning": "Có lẽ hôm nay anh ấy không đến."
+      },
+      {
+        "hanzi": "恐怕我们赶不上火车。",
+        "pinyin": "Kǒngpà wǒmen gǎn bu shàng huǒchē.",
+        "meaning": "E rằng chúng tôi không kịp tàu hỏa."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gy4-2",
+    "title": "Ngạc nhiên với 竟然 và hỏi sát với 究竟",
+    "pattern": "竟然 + V；究竟 + từ hỏi/câu hỏi",
+    "explanation": "竟然 biểu thị ngạc nhiên vì điều ngoài dự liệu. 究竟 dùng trong câu hỏi để hỏi sát, nghĩa là 'rốt cuộc'. 究竟 không phải là 'ngạc nhiên'; hai từ không thay thế cho nhau.",
+    "examples": [
+      {
+        "hanzi": "他竟然来了！",
+        "pinyin": "Tā jìngrán lái le!",
+        "meaning": "Anh ấy lại đến thật sao!"
+      },
+      {
+        "hanzi": "你究竟去不去？",
+        "pinyin": "Nǐ jiūjìng qù bú qù?",
+        "meaning": "Rốt cuộc bạn đi hay không đi?"
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gy4-3",
+    "title": "Câu hỏi tu từ với 难道……吗？",
+    "pattern": "难道 + câu + 吗？",
+    "explanation": "难道 mở câu hỏi tu từ, người nói thực chất khẳng định điều ngược lại: 难道你不知道吗？ = bạn đáng lẽ phải biết. Không dùng 吗 thiếu 难道 nếu muốn sắc thái phản biện này.",
+    "examples": [
+      {
+        "hanzi": "难道这不是你的书吗？",
+        "pinyin": "Nándào zhè búshì nǐ de shū ma?",
+        "meaning": "Lẽ nào đây không phải sách của bạn sao?"
+      },
+      {
+        "hanzi": "难道他不知道吗？",
+        "pinyin": "Nándào tā bù zhīdào ma?",
+        "meaning": "Lẽ nào anh ấy không biết sao?"
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gy4-4",
+    "title": "Kết quả với 于是",
+    "pattern": "S1 + V，于是 + S2 + V",
+    "explanation": "于是 nối hành động xảy ra ngay sau đó như kết quả tự nhiên: 下雨了，于是我们没去. Dùng trong văn viết và kể chuyện; không dùng cho nguyên nhân trực tiếp như 因为.",
+    "examples": [
+      {
+        "hanzi": "下雨了，于是我们没去。",
+        "pinyin": "Xiàyǔ le, yúshì wǒmen méi qù.",
+        "meaning": "Trời mưa, thế là chúng tôi không đi."
+      },
+      {
+        "hanzi": "他病了，于是请假了。",
+        "pinyin": "Tā bìng le, yúshì qǐngjià le.",
+        "meaning": "Anh ấy ốm, vì thế đã xin nghỉ."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gy4-5",
+    "title": "Nhấn mạnh với 甚至",
+    "pattern": "A，甚至 + B",
+    "explanation": "甚至 đưa ra trường hợp cực đoan hơn để nhấn mạnh: 很忙，甚至没时间吃饭. Thường đi với 都/也 ở vế sau. B phải là trường hợp mạnh hơn A, không được yếu hơn.",
+    "examples": [
+      {
+        "hanzi": "他很忙，甚至没时间吃饭。",
+        "pinyin": "Tā hěn máng, shènzhì méi shíjiān chīfàn.",
+        "meaning": "Anh ấy bận đến mức không có thời gian ăn cơm."
+      },
+      {
+        "hanzi": "这里很安静，甚至能听见风声。",
+        "pinyin": "Zhèlǐ hěn ānjìng, shènzhì néng tīngjiàn fēngshēng.",
+        "meaning": "Ở đây rất yên tĩnh, thậm chí nghe cả tiếng gió."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gy4-6",
+    "title": "Đủ kịp với 来得及 / 来不及",
+    "pattern": "S + 来得及 / 来不及 + V",
+    "explanation": "来得及 là còn kịp, 来不及 là không kịp; chúng là đơn vị cố định, không thêm 得/不 vào giữa. Nếu có tân ngữ thì đặt sau: 来得及做作业.",
+    "examples": [
+      {
+        "hanzi": "现在走还来得及。",
+        "pinyin": "Xiànzài zǒu hái láidejí.",
+        "meaning": "Đi ngay bây giờ vẫn kịp."
+      },
+      {
+        "hanzi": "太晚了，我来不及做作业。",
+        "pinyin": "Tài wǎn le, wǒ láibují zuò zuòyè.",
+        "meaning": "Quá muộn rồi, tôi không kịp làm bài tập."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gy4-7",
+    "title": "Khả năng với V + 得/不 + 了",
+    "pattern": "V + 得/不 + 了",
+    "explanation": "了 sau 得/不 là bổ ngữ năng lực, nghĩa là 'xong được / không xong được': 吃得了, 吃不了. Phân biệt với 了 chỉ hoàn thành đứng thẳng sau động từ. 不了 đọc bu liǎo.",
+    "examples": [
+      {
+        "hanzi": "这么多饭我吃不了。",
+        "pinyin": "Zhème duō fàn wǒ chī bu liǎo.",
+        "meaning": "Nhiều cơm thế này tôi ăn không xong."
+      },
+      {
+        "hanzi": "时间太短，做不了。",
+        "pinyin": "Shíjiān tài duǎn, zuò bu liǎo.",
+        "meaning": "Thời gian quá ngắn, làm không xong."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gy4-8",
+    "title": "Bị động khẩu ngữ với 叫、让",
+    "pattern": "O + 叫/让 + S + V",
+    "explanation": "叫 và 让 cũng đánh dấu câu bị động như 被 nhưng mang tính khẩu ngữ, thường dùng khi chủ thể chịu tác động bất lợi. Có thể bỏ người gây tác động nếu không rõ: 我的书叫人拿走了.",
+    "examples": [
+      {
+        "hanzi": "我的书叫他拿走了。",
+        "pinyin": "Wǒ de shū jiào tā ná zǒu le.",
+        "meaning": "Sách của tôi bị anh ấy lấy mất."
+      },
+      {
+        "hanzi": "杯子让猫打碎了。",
+        "pinyin": "Bēizi ràng māo dǎsuì le.",
+        "meaning": "Cái cốc bị con mèo đánh vỡ."
+      }
+    ],
+    "hsk": 4
+  },
+  {
+    "id": "gy5-0",
+    "title": "Kể từ với 自从……以来",
+    "pattern": "自从 + mốc quá khứ + 以来，S + V",
+    "explanation": "自从……以来 chỉ khoảng thời gian từ một mốc trong quá khứ đến hiện tại, thường đi với 一直, 就 hoặc 已经. Mốc phải là quá khứ; nói thời điểm tương lai dùng 从……起.",
+    "examples": [
+      {
+        "hanzi": "自从去年以来，他一直住在这里。",
+        "pinyin": "Zìcóng qùnián yǐlái, tā yìzhí zhù zài zhèlǐ.",
+        "meaning": "Từ năm ngoái đến nay, anh ấy vẫn ở đây."
+      },
+      {
+        "hanzi": "自从来到中国，我学了很多汉字。",
+        "pinyin": "Zìcóng láidào Zhōngguó, wǒ xué le hěn duō Hànzì.",
+        "meaning": "Từ khi đến Trung Quốc, tôi học được nhiều chữ Hán."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gy5-1",
+    "title": "Hướng và lộ trình với 朝、沿着",
+    "pattern": "朝 + hướng + V；沿着 + lộ trình + V",
+    "explanation": "朝 chỉ hướng đi tới (朝东走), 沿着 chỉ đi dọc theo một đường hoặc mép vật (沿着河走). 朝 không dùng để chỉ nơi ở, 在 mới dùng cho vị trí tĩnh.",
+    "examples": [
+      {
+        "hanzi": "我们朝学校走吧。",
+        "pinyin": "Wǒmen cháo xuéxiào zǒu ba.",
+        "meaning": "Chúng ta đi hướng về trường nhé."
+      },
+      {
+        "hanzi": "沿着这条路一直走。",
+        "pinyin": "Yánzhe zhè tiáo lù yìzhí zǒu.",
+        "meaning": "Đi thẳng dọc theo con đường này."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gy5-2",
+    "title": "Dựa vào với 凭",
+    "pattern": "凭 + căn cứ/phương tiện + V",
+    "explanation": "凭 nêu cái làm căn cứ, phương tiện hoặc tư cách để hành động: 凭票入场 (vào cửa bằng vé). Không nhầm với 根据 (dựa trên tài liệu, dữ liệu); 凭 nhấn vào 'có cái gì đó trong tay làm điều kiện'.",
+    "examples": [
+      {
+        "hanzi": "凭票入场。",
+        "pinyin": "Píng piào rùchǎng.",
+        "meaning": "Vào cửa bằng vé."
+      },
+      {
+        "hanzi": "他凭经验解决了问题。",
+        "pinyin": "Tā píng jīngyàn jiějué le wèntí.",
+        "meaning": "Anh ấy dựa vào kinh nghiệm giải quyết vấn đề."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gy5-3",
+    "title": "Giống như với 似的",
+    "pattern": "cụm so sánh + 似的 (+ V/Adj)",
+    "explanation": "似的 đứng sau cụm được dùng làm cơ sở so sánh, nghĩa là 'giống như': 像个孩子似的. Có thể bỏ 个 mà nói 像孩子似的. Không dùng 似的 khi so sánh đẳng cấp bằng 跟……一样.",
+    "examples": [
+      {
+        "hanzi": "他像个孩子似的。",
+        "pinyin": "Tā xiàng gè háizi shìde.",
+        "meaning": "Anh ấy giống như một đứa trẻ."
+      },
+      {
+        "hanzi": "她高兴得像个孩子似的。",
+        "pinyin": "Tā gāoxìng de xiàng gè háizi shìde.",
+        "meaning": "Cô ấy vui như một đứa trẻ."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gy5-4",
+    "title": "Hành động lặp lại với A来A去",
+    "pattern": "V + 来 + V + 去",
+    "explanation": "Lặp cùng một động từ với 来…去 chỉ hành động qua lại hoặc lặp đi lặp lại: 走来走去, 想来想去. Động từ phải là hành động có thể lặp; không dùng cho trạng thái như 喜欢.",
+    "examples": [
+      {
+        "hanzi": "他在屋里走来走去。",
+        "pinyin": "Tā zài wū lǐ zǒu lái zǒu qù.",
+        "meaning": "Anh ấy đi qua đi lại trong phòng."
+      },
+      {
+        "hanzi": "我想来想去，还是这个办法好。",
+        "pinyin": "Wǒ xiǎng lái xiǎng qù, háishì zhège bànfǎ hǎo.",
+        "meaning": "Tôi suy đi nghĩ lại vẫn thấy cách này là tốt nhất."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gy5-5",
+    "title": "Đang làm thì với A着A着",
+    "pattern": "V + 着 + V + 着，S + V",
+    "explanation": "Lặp động từ với 着…着 chỉ một hành động đang tiếp diễn thì có sự việc khác xảy ra: 看着看着就睡着了. Vế thứ hai thường có 就 và 了.",
+    "examples": [
+      {
+        "hanzi": "看着看着，他就睡着了。",
+        "pinyin": "Kàn zhe kàn zhe, tā jiù shuìzháo le.",
+        "meaning": "Đang xem thì anh ấy ngủ gật."
+      },
+      {
+        "hanzi": "走着走着，天就黑了。",
+        "pinyin": "Zǒu zhe zǒu zhe, tiān jiù hēi le.",
+        "meaning": "Đang đi thì trời tối mất."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gy5-6",
+    "title": "Điều kiện đủ với 一旦……就……",
+    "pattern": "一旦 + điều kiện，就 + kết quả",
+    "explanation": "一旦 nói 'một khi' điều kiện xảy ra thì lập tức có kết quả, thường dùng cho tình huống cần phòng bị. Vế sau gần như luôn có 就. Khác với 如果 ở chỗ nhấn mạnh tính lập tức và hệ quả.",
+    "examples": [
+      {
+        "hanzi": "一旦发现错误，就马上改正。",
+        "pinyin": "Yídàn fāxiàn cuòwù, jiù mǎshàng gǎizhèng.",
+        "meaning": "Một khi phát hiện lỗi thì sửa ngay."
+      },
+      {
+        "hanzi": "一旦下雨，我们就不去。",
+        "pinyin": "Yídàn xiàyǔ, wǒmen jiù bú qù.",
+        "meaning": "Một khi trời mưa thì chúng tôi không đi."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gy5-7",
+    "title": "Phòng khi với 万一……就……",
+    "pattern": "万一 + khả năng nhỏ，就 + cách xử lý",
+    "explanation": "万一 nêu khả năng xảy ra thấp nhưng cần đề phòng: 万一下雨，就带把伞. Khác với 一旦 ở chỗ nhấn khả năng nhỏ. Vế sau thường là lời khuyên hoặc biện pháp chuẩn bị.",
+    "examples": [
+      {
+        "hanzi": "万一下雨，就带把伞。",
+        "pinyin": "Wànyī xiàyǔ, jiù dài bǎ sǎn.",
+        "meaning": "Phòng khi mưa thì mang theo ô."
+      },
+      {
+        "hanzi": "万一他不来，我们就先走。",
+        "pinyin": "Wànyī tā bù lái, wǒmen jiù xiān zǒu.",
+        "meaning": "Lỡ anh ấy không đến thì chúng tôi đi trước."
+      }
+    ],
+    "hsk": 5
+  },
+  {
+    "id": "gy6-0",
+    "title": "Chuyển chủ đề với 至于",
+    "pattern": "至于 + chủ đề mới，S + V",
+    "explanation": "至于 dùng để chuyển sang một chủ đề hoặc khía cạnh khác: 至于钱，不用担心. Đứng đầu câu, thường sau dấu phẩy của vế trước. Không nhầm với 至少 (ít nhất).",
+    "examples": [
+      {
+        "hanzi": "至于钱，你不用担心。",
+        "pinyin": "Zhìyú qián, nǐ bù yòng dānxīn.",
+        "meaning": "Còn về tiền thì bạn đừng lo."
+      },
+      {
+        "hanzi": "我都同意，至于时间，再商量吧。",
+        "pinyin": "Wǒ dōu tóngyì, zhìyú shíjiān, zài shāngliang ba.",
+        "meaning": "Tôi đều đồng ý, còn thời gian thì bàn thêm nhé."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gy6-1",
+    "title": "Bất ngờ với 不料",
+    "pattern": "S1 + V，不料 + S2 + V",
+    "explanation": "不料 nêu tình huống xảy ra ngoài dự kiến, thường là điều không may: 我以为他会来，不料他病了. Đứng đầu vế thứ hai, dùng trong văn viết và kể chuyện.",
+    "examples": [
+      {
+        "hanzi": "我以为他会来，不料他病了。",
+        "pinyin": "Wǒ yǐwéi tā huì lái, búliào tā bìng le.",
+        "meaning": "Tôi tưởng anh ấy sẽ đến, không ngờ anh ấy ốm."
+      },
+      {
+        "hanzi": "天气很好，不料下午下雨了。",
+        "pinyin": "Tiānqì hěn hǎo, búliào xiàwǔ xiàyǔ le.",
+        "meaning": "Thời tiết rất tốt, không ngờ chiều lại mưa."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gy6-2",
+    "title": "Lựa chọn dứt khoát với 要么……要么……",
+    "pattern": "要么 + A，要么 + B",
+    "explanation": "要么……要么…… bắt người nói phải chọn một trong hai, sắc thái dứt khoát hơn 或者. Khác với 或者只 nêu khả năng; 要么 có sắc thái 'hoặc là... hoặc là...' bắt buộc chọn.",
+    "examples": [
+      {
+        "hanzi": "要么现在走，要么就别去了。",
+        "pinyin": "Yàome xiànzài zǒu, yàome jiù bié qù le.",
+        "meaning": "Hoặc đi ngay bây giờ, hoặc là đừng đi nữa."
+      },
+      {
+        "hanzi": "周末要么看书，要么跑步。",
+        "pinyin": "Zhōumò yàome kàn shū, yàome pǎobù.",
+        "meaning": "Cuối tuần hoặc đọc sách, hoặc chạy bộ."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gy6-3",
+    "title": "Điều kiện cần với 除非……才……",
+    "pattern": "除非 + điều kiện，才 + kết quả",
+    "explanation": "除非 nêu điều kiện duy nhất để kết quả xảy ra: 除非你来，我才去. Vế sau cần 才. Nếu muốn nói hậu quả khi không làm thì dùng 除非……否则/不然……, không trộn 才 vào.",
+    "examples": [
+      {
+        "hanzi": "除非你来，我才去。",
+        "pinyin": "Chúfēi nǐ lái, wǒ cái qù.",
+        "meaning": "Trừ khi bạn đến thì tôi mới đi."
+      },
+      {
+        "hanzi": "除非下雨，否则我们明天去。",
+        "pinyin": "Chúfēi xiàyǔ, fǒuzé wǒmen míngtiān qù.",
+        "meaning": "Trừ khi trời mưa, nếu không chúng tôi đi ngày mai."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gy6-4",
+    "title": "Mục đích rõ ràng với 以便",
+    "pattern": "S1 + V，以便 + S2 + V",
+    "explanation": "以便 nêu mục đích của hành động trước, nghĩa là 'để mà': 说慢一点，以便大家听懂. Chủ ngữ của vế sau thường là người nói hoặc những người liên quan; không dùng cho kết quả đã xảy ra.",
+    "examples": [
+      {
+        "hanzi": "请说慢一点儿，以便大家听懂。",
+        "pinyin": "Qǐng shuō màn yìdiǎnr, yǐbiàn dàjiā tīng dǒng.",
+        "meaning": "Xin nói chậm một chút để mọi người hiểu được."
+      },
+      {
+        "hanzi": "我们早出发，以便赶上火车。",
+        "pinyin": "Wǒmen zǎo chūfā, yǐbiàn gǎnshàng huǒchē.",
+        "meaning": "Chúng tôi xuất phát sớm để kịp tàu hỏa."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gy6-5",
+    "title": "Đánh giá cao đến đâu với 好容易 / 好不容易",
+    "pattern": "好（不）容易 + V",
+    "explanation": "好容易 và 好不容易 là cụm cố định có nghĩa là “mất nhiều công sức mới làm được”: 好不容易才来. Thường đi với 才. Riêng 不容易 chỉ có nghĩa là “không dễ”, không tự nó nói việc gì đã thành công.",
+    "examples": [
+      {
+        "hanzi": "我好不容易才找到这本书。",
+        "pinyin": "Wǒ hǎo bù róngyì cái zhǎodào zhè běn shū.",
+        "meaning": "Tôi mất nhiều công mới tìm được quyển sách này."
+      },
+      {
+        "hanzi": "他好容易才赶上火车。",
+        "pinyin": "Tā hǎo róngyì cái gǎnshàng huǒchē.",
+        "meaning": "Anh ấy vất vả lắm mới kịp tàu hỏa."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gy6-6",
+    "title": "Chấp nhận với 算了、得了",
+    "pattern": "算了 / 得了（吧）",
+    "explanation": "算了 và 得了 đứng cuối câu hoặc đầu câu để nói 'thôi được, không cần làm nữa': 算了，别等了. 得了 cũng có nghĩa 'đủ rồi'; khi thêm 吧 mang sắc thái khuyên nhủ. Dùng trong khẩu ngữ.",
+    "examples": [
+      {
+        "hanzi": "他不来了，算了，我们走吧。",
+        "pinyin": "Tā bù lái le, suànle, wǒmen zǒu ba.",
+        "meaning": "Anh ấy không đến, thôi thì chúng ta đi nhé."
+      },
+      {
+        "hanzi": "得了，别说了。",
+        "pinyin": "Déle, bié shuō le.",
+        "meaning": "Thôi được, đừng nói nữa."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gy6-7",
+    "title": "Tách bạch với X归X，Y归Y",
+    "pattern": "X + 归 + X，Y + 归 + Y",
+    "explanation": "归 ở đây nghĩa là 'thuộc về'; cấu trúc nhấn mạnh hai việc phải tách riêng, không được lẫn: 工作归工作，休息归休息. Hai vế thường là danh từ hoặc động từ lặp lại.",
+    "examples": [
+      {
+        "hanzi": "工作归工作，健康归健康。",
+        "pinyin": "Gōngzuò guī gōngzuò, jiànkāng guī jiànkāng.",
+        "meaning": "Việc là việc, sức khỏe là sức khỏe, phải tách bạch."
+      },
+      {
+        "hanzi": "学习归学习，玩归玩。",
+        "pinyin": "Xuéxí guī xuéxí, wán guī wán.",
+        "meaning": "Học là học, chơi là chơi."
+      }
+    ],
+    "hsk": 6
+  },
+  {
+    "id": "gy7-0",
+    "title": "Văn phong trang trọng với 乃",
+    "pattern": "乃 + danh từ/động từ",
+    "explanation": "乃 là từ cổ trong văn viết, dùng như 'là/thì là' để khẳng định hoặc giải thích: 乃必要条件. Không dùng trong khẩu ngữ; khẩu ngữ dùng 是 hoặc 就是.",
+    "examples": [
+      {
+        "hanzi": "此事乃当务之急。",
+        "pinyin": "Cǐ shì nǎi dāngwùzhījí.",
+        "meaning": "Việc này là việc cấp bách nhất hiện nay."
+      },
+      {
+        "hanzi": "失败乃成功之母。",
+        "pinyin": "Shībài nǎi chénggōng zhī mǔ.",
+        "meaning": "Thất bại là mẹ thành công."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gy7-1",
+    "title": "Số không xác định với 若干",
+    "pattern": "若干 + lượng từ/đơn vị + danh từ",
+    "explanation": "若干 nghĩa là 'một số, vài' trong văn viết, đứng trước danh từ hoặc lượng từ: 若干问题, 若干年. Không dùng trong khẩu ngữ thay cho 几个; không đi sau số từ cụ thể.",
+    "examples": [
+      {
+        "hanzi": "还有若干问题需要解决。",
+        "pinyin": "Hái yǒu ruògān wèntí xūyào jiějué.",
+        "meaning": "Vẫn còn một số vấn đề cần giải quyết."
+      },
+      {
+        "hanzi": "若干年后，他回到了这里。",
+        "pinyin": "Ruògān nián hòu, tā huídào le zhèlǐ.",
+        "meaning": "Vài năm sau, anh ấy trở lại nơi này."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gy7-2",
+    "title": "Phản biện nhẹ với 何至于",
+    "pattern": "何至于 + V/Adj？",
+    "explanation": "何至于 là 'sao lại đến mức...?', dùng để phản biện rằng tình huống không nghiêm trọng đến vậy. Khác với 为何 (tại sao) chỉ hỏi nguyên nhân. Dùng trong văn viết hoặc lời nói trang trọng.",
+    "examples": [
+      {
+        "hanzi": "不过迟到十分钟，何至于这么生气？",
+        "pinyin": "Búguò chídào shí fēnzhōng, hézhìyú zhème shēngqì?",
+        "meaning": "Chỉ muộn mười phút thôi, sao lại giận đến thế?"
+      },
+      {
+        "hanzi": "一点小问题，何至于吵架？",
+        "pinyin": "Yìdiǎn xiǎo wèntí, hézhìyú chǎojià?",
+        "meaning": "Một vấn đề nhỏ thôi, sao lại cãi nhau?"
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gy7-3",
+    "title": "So sánh vượt trội với A + Adj + 于/过 + B",
+    "pattern": "A + Adj + 于/过 + B",
+    "explanation": "于 và 过 đứng sau tính từ để nối đối tượng bị so sánh trong văn viết: 优于 / 胜过. Khác với 比 đặt trước đối tượng và tính từ đứng cuối. 于 trang trọng hơn 过.",
+    "examples": [
+      {
+        "hanzi": "这个方案优于那个方案。",
+        "pinyin": "Zhège fāng'àn yōuyú nàge fāng'àn.",
+        "meaning": "Phương án này tốt hơn phương án kia."
+      },
+      {
+        "hanzi": "它的价值胜过金钱。",
+        "pinyin": "Tā de jiàzhí shèngguò jīnqián.",
+        "meaning": "Giá trị của nó vượt hơn tiền bạc."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gy7-4",
+    "title": "Định nghĩa thuật ngữ với 所谓……就是……",
+    "pattern": "所谓 + thuật ngữ，就是 + định nghĩa",
+    "explanation": "所谓 dẫn thuật ngữ sắp được giải thích, 就是 nêu định nghĩa. Có thể mang sắc thái hoài nghi khi nói cái gọi là. Không dùng 所谓 để giới thiệu điều mình khẳng định chắc chắn là tốt.",
+    "examples": [
+      {
+        "hanzi": "所谓健康，就是身体和心理都好。",
+        "pinyin": "Suǒwèi jiànkāng, jiùshì shēntǐ hé xīnlǐ dōu hǎo.",
+        "meaning": "Cái gọi là sức khỏe là cả thể chất lẫn tinh thần đều tốt."
+      },
+      {
+        "hanzi": "所谓经验，就是从工作中得到的知识。",
+        "pinyin": "Suǒwèi jīngyàn, jiùshì cóng gōngzuò zhōng dédào de zhīshi.",
+        "meaning": "Kinh nghiệm là kiến thức có được từ công việc."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gy7-5",
+    "title": "Chọn một trong hai với 宁可……也不……",
+    "pattern": "宁可 + A，也不 + B",
+    "explanation": "宁可 nói người nói chọn A dù A không tốt hơn, miễn là không phải B: 宁可走路，也不坐他的车. 宁愿 là dạng tương đương. Vế sau phải có 也不/绝不, không dùng 而是.",
+    "examples": [
+      {
+        "hanzi": "我宁可走路，也不坐他的车。",
+        "pinyin": "Wǒ nìngkě zǒulù, yě bú zuò tā de chē.",
+        "meaning": "Tôi thà đi bộ cũng không đi xe anh ấy."
+      },
+      {
+        "hanzi": "他宁可花钱，也不愿求人。",
+        "pinyin": "Tā nìngkě huā qián, yě bú yuàn qiú rén.",
+        "meaning": "Anh ấy thà tốn tiền cũng không nhờ người khác."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gy7-6",
+    "title": "So sánh lựa chọn với 与其……不如……",
+    "pattern": "与其 + A，不如 + B",
+    "explanation": "与其 nêu phương án bị loại, 不如 nêu phương án được chọn vì tốt hơn: 与其抱怨，不如自己努力. A và B phải cùng loại hành động hoặc tình huống.",
+    "examples": [
+      {
+        "hanzi": "与其抱怨，不如自己努力。",
+        "pinyin": "Yǔqí bàoyuàn, bùrú zìjǐ nǔlì.",
+        "meaning": "Thà tự mình nỗ lực còn hơn than phiền."
+      },
+      {
+        "hanzi": "与其等他，不如先走。",
+        "pinyin": "Yǔqí děng tā, bùrú xiān zǒu.",
+        "meaning": "Đi trước còn hơn đợi anh ấy."
+      }
+    ],
+    "hsk": 7
+  },
+  {
+    "id": "gy7-7",
+    "title": "Điều kiện miễn trừ với 凡……均……",
+    "pattern": "凡 + điều kiện（者），均 + kết quả",
+    "explanation": "凡 nghĩa là 'mọi, hễ' và 均 là 'đều', dùng trong văn bản quy định trang trọng: 凡符合条件者均可申请. 凡 thường đi với 是 hoặc 者; 均 đứng trước động từ.",
+    "examples": [
+      {
+        "hanzi": "凡符合条件者均可申请。",
+        "pinyin": "Fán fúhé tiáojiàn zhě jūn kě shēnqǐng.",
+        "meaning": "Ai đủ điều kiện đều có thể nộp đơn."
+      },
+      {
+        "hanzi": "凡本校学生，均可免费入场。",
+        "pinyin": "Fán běn xiào xuésheng, jūn kě miǎnfèi rùchǎng.",
+        "meaning": "Sinh viên trường này đều được vào cửa miễn phí."
+      }
+    ],
+    "hsk": 7
+  }
+]
