@@ -47,7 +47,7 @@ export function WordCard({ word, showAnswer, onFlip }: { word: Word; showAnswer:
         {canWrite && <button className="btn btn-ghost" style={{ flex: 1 }} aria-expanded={writing} aria-label={`Xem cách viết ${word.hanzi}`}
           onClick={() => setWriting(!writing)}><Icon name="write" size={16} /> Viết chữ</button>}
       </div>
-      {writing && canWrite && <LazyWordWriting hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} />}
+      {writing && canWrite && <LazyWordWriting hanzi={word.hanzi} pinyin={word.pinyin} meaning={word.meaning} onClose={() => setWriting(false)} />}
     </div>
   )
 }

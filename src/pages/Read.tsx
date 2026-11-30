@@ -26,7 +26,7 @@ function LookupRow({ word: w, showPinyin, play }: { word: Word; showPinyin: bool
         <button className="btn btn-ghost" style={{ minHeight: 32 }} onClick={() => play(w.hanzi)}>Nghe</button>
         <button className="btn btn-ghost" style={{ minHeight: 32 }} aria-expanded={writing} onClick={() => setWriting(!writing)}>Viết</button>
       </div>
-      {writing && <LazyWordWriting hanzi={w.hanzi} pinyin={w.pinyin} meaning={w.meaning} />}
+      {writing && <LazyWordWriting hanzi={w.hanzi} pinyin={w.pinyin} meaning={w.meaning} onClose={() => setWriting(false)} />}
     </div>
   )
 }

@@ -29,7 +29,7 @@ function LessonWord({ word: w, play }: { word: Word; play: (hanzi: string) => vo
             onClick={() => play(w.hanzi)}><Icon name="speak-out" size={17} /></button>
         </div>
       </div>
-      {writing && hanChars(w.hanzi).length > 0 && <LazyWordWriting hanzi={w.hanzi} pinyin={w.pinyin} meaning={w.meaning} />}
+      {writing && hanChars(w.hanzi).length > 0 && <LazyWordWriting hanzi={w.hanzi} pinyin={w.pinyin} meaning={w.meaning} onClose={() => setWriting(false)} />}
     </div>
   )
 }

@@ -55,6 +55,15 @@ button:focus-visible, a:focus-visible, input:focus-visible {
 .side-nav { display: none }
 .write-grid { display: grid; gap: var(--space-4); align-items: start; min-width: 0 }
 .write-board { width: min(300px, 100%); aspect-ratio: 1; max-width: 300px; touch-action: none; display: grid; place-items: center }
+/* Writing board opens as a bottom sheet: on phones the old inline panel rendered below the list, off-screen. */
+.sheet-overlay { position: fixed; z-index: 40; inset: 0; background: rgba(51, 50, 58, .45); display: flex; align-items: flex-end; justify-content: center }
+.sheet { width: min(520px, 100%); max-height: 92dvh; display: flex; flex-direction: column; background: var(--bg); border-radius: var(--radius-lg) var(--radius-lg) 0 0; box-shadow: var(--shadow-lg); animation: sheet-in .18s ease-out }
+.sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--border) }
+.sheet-close { min-height: 40px; width: 40px; padding: 0 }
+.sheet-body { overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 12px 16px calc(16px + env(safe-area-inset-bottom, 0px)) }
+@keyframes sheet-in { from { transform: translateY(24px); opacity: 0 } to { transform: none; opacity: 1 } }
+@media (min-width: 900px) { .sheet-overlay { align-items: center } .sheet { border-radius: var(--radius-lg) } }
+@media (prefers-reduced-motion: reduce) { .sheet { animation: none } }
 .write-board > svg { width: 100% !important; height: 100% !important; max-width: 300px }
 .stroke-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px }
 .stroke-step { display: flex; align-items: flex-start; gap: 12px; width: 100%; text-align: left; min-height: 56px; padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); color: var(--text) }

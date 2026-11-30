@@ -152,11 +152,7 @@ export function Certificates() {
             {(w) => <CertificateWord word={w} onWrite={setWritingWord} />}
           </VirtualWordList>
         ) : <div className="card-soft muted">Không có từ nào khớp. Thử đổi bộ lọc hoặc tìm kiếm khác.</div>}
-        {writingWord && <>
-          <div className="h2">Luyện viết {writingWord.hanzi}</div>
-          <LazyWordWriting hanzi={writingWord.hanzi} pinyin={writingWord.pinyin} meaning={writingWord.meaning} />
-          <button className="btn btn-ghost btn-block" onClick={() => setWritingWord(null)}>Đóng bảng viết</button>
-        </>}
+        {writingWord && <LazyWordWriting hanzi={writingWord.hanzi} pinyin={writingWord.pinyin} meaning={writingWord.meaning} onClose={() => setWritingWord(null)} />}
       </section>
 
       <section className="card stack">

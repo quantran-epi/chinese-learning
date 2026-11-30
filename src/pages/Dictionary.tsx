@@ -57,11 +57,7 @@ export function Dictionary() {
       <VirtualWordList items={results} rowHeight={ROW_HEIGHT} keyOf={(w) => w.id}>
         {(w) => <DictionaryWord word={w} onWrite={setWritingWord} />}
       </VirtualWordList>
-      {writingWord && <>
-        <div className="h2">Luyện viết {writingWord.hanzi}</div>
-        <LazyWordWriting hanzi={writingWord.hanzi} pinyin={writingWord.pinyin} meaning={writingWord.meaning} />
-        <button className="btn btn-ghost btn-block" onClick={() => setWritingWord(null)}>Đóng bảng viết</button>
-      </>}
+      {writingWord && <LazyWordWriting hanzi={writingWord.hanzi} pinyin={writingWord.pinyin} meaning={writingWord.meaning} onClose={() => setWritingWord(null)} />}
     </div>
   )
 }
